@@ -21,17 +21,7 @@ finish-args:
   # Ask about this page talks to the model service that runs on this computer
   - --filesystem=xdg-run/oculus-models
 modules:
-  # Marble: the Ask panel and the model service client. Pinned to a commit; bump it with the API the app uses.
-  - name: oculus-marble
-    buildsystem: meson
-    config-opts:
-      - -Dgranite=9
-    sources:
-      - type: git
-        url: https://github.com/oculus-desktop/oculus-marble.git
-        commit: 2e8b1a9e1d2b6beed625e9b4c53d7d85a033254d
-
-  # libpwquality comes from the Oculus Platform and SDK (Fedora's package), not from this manifest
+  # Marble (the Ask panel and the model service client) and libpwquality come from the Oculus Platform and SDK, not from this manifest
   - name: epiphany
     buildsystem: meson
     config-opts:
