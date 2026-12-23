@@ -51,7 +51,7 @@
 #include "window-commands.h"
 
 #ifdef USE_GRANITE
-#include <granite-7.h>
+#include <granite-9.h>
 #endif
 
 struct _EphyShell {
