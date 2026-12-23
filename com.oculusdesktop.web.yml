@@ -1,7 +1,7 @@
 id: com.oculusdesktop.web
-runtime: io.elementary.Platform
-runtime-version: '9.1'
-sdk: io.elementary.Sdk
+runtime: com.oculusdesktop.Platform
+runtime-version: '27.0'
+sdk: com.oculusdesktop.Sdk
 command: epiphany
 finish-args:
   - --device=dri
