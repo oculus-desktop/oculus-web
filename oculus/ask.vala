@@ -50,10 +50,15 @@ public class AskHost : Gtk.Box {
         };
 
         revealer = new Gtk.Revealer () {
-            child = panel,
-            transition_type = Gtk.RevealerTransitionType.SLIDE_LEFT,
-            width_request = 340
+            child = new Adw.Clamp () {
+                child = panel,
+                maximum_size = 340,
+                tightening_threshold = 340
+            },
+            transition_type = Gtk.RevealerTransitionType.SLIDE_LEFT
         };
+        // The width belongs to the panel, not the revealer, so that a closed pane takes no room
+        revealer.hexpand = false;
 
         var separator = new Gtk.Separator (Gtk.Orientation.VERTICAL);
         revealer.bind_property ("reveal-child", separator, "visible", BindingFlags.SYNC_CREATE);
@@ -68,7 +73,6 @@ public class AskHost : Gtk.Box {
             shown = value.get_boolean ();
             toggle.set_state (value);
         });
-        toggle.activate.connect (() => toggle.change_state (new Variant.boolean (!shown)));
         actions.add_action (toggle);
 
         var app = GLib.Application.get_default () as Gtk.Application;
@@ -76,38 +80,7 @@ public class AskHost : Gtk.Box {
             app.set_accels_for_action ("win.toggle-ask", { "<Control><Alt>a" });
         }
 
-        var shot = Environment.get_variable ("OCULUS_ASK_SHOT");
-        if (shot != null) {
-            message ("oculus-ask: will take a picture (%s)", shot);
-            map.connect (() => screenshot_later (shot));
-        }
-    }
-
-    // For checking the pane off-screen: OCULUS_ASK_SHOT=<file>[,<seconds>[,<question>]] opens the pane, asks the question,
-    // saves the window as a picture and quits.
-    private void screenshot_later (string spec) {
-        var parts = spec.split (",", 3);
-        shown = true;
-        if (parts.length > 2) {
-            Timeout.add (parts.length > 1 ? (uint) int.parse (parts[1]) * 500 : 2000, () => {
-                panel.ask (parts[2], false, null, false);
-                return Source.REMOVE;
-            });
-        }
-        Timeout.add_seconds (parts.length > 1 ? (uint) int.parse (parts[1]) : 6, () => {
-            var native = get_native ();
-            var paintable = new Gtk.WidgetPaintable ((Gtk.Widget) native);
-            var snapshot = new Gtk.Snapshot ();
-            paintable.snapshot (snapshot, paintable.get_intrinsic_width (), paintable.get_intrinsic_height ());
-            var node = snapshot.free_to_node ();
-            if (node != null) {
-                var texture = native.get_renderer ().render_texture (node, null);
-                texture.save_to_png (parts[0]);
-                print ("saved %s\n", parts[0]);
-            }
-            GLib.Application.get_default ().quit ();
-            return Source.REMOVE;
-        });
+        map.connect (() => Shots.maybe_start ((Gtk.Window) get_root (), panel));
     }
 
     // The text of the page, with its title first so the model knows what it is reading, or only the selection
@@ -123,9 +96,6 @@ public class AskHost : Gtk.Box {
             var value = yield view.evaluate_javascript (script, -1, "oculus-ask", null, null);
             if (value != null && value.is_string ()) {
                 var text = value.to_string ();
-                if (Environment.get_variable ("OCULUS_ASK_SHOT") != null) {
-                    message ("oculus-ask: read %d characters, selection=%s: %s", text.length, selection.to_string (), text.replace ("\n", " | "));
-                }
                 return text.length > MAX_CHARS ? text.substring (0, MAX_CHARS) : text;
             }
         } catch (Error e) {
