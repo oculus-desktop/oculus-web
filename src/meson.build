@@ -143,6 +143,7 @@ libephymain_deps = [
   libarchive_dep,
   libadwaita_dep,
   libsoup_dep,
+  marble_dep,
   portal_dep,
   webkitgtk_dep,
 ]
@@ -150,6 +151,7 @@ libephymain_deps = [
 libephymain_includes = include_directories(
   '.',
   '..',
+  '../oculus',
   '../lib/contrib',
   'bookmarks',
   'preferences',
@@ -159,7 +161,9 @@ libephymain_includes = include_directories(
 
 libephymain = shared_library('ephymain',
   libephymain_sources,
+  oculus_ask,
   dependencies: libephymain_deps,
+  c_args: ['-DGETTEXT_PACKAGE="epiphany"'],  # for the Vala code, which does not include config.h
   include_directories: libephymain_includes,
   install: true,
   install_dir: pkglibdir,

@@ -72,6 +72,7 @@
 #include "ephy-view-source-handler.h"
 #include "ephy-web-app-utils.h"
 #include "ephy-web-view.h"
+#include "oculus-ask.h"
 #include "ephy-zoom.h"
 #include "window-commands.h"
 
@@ -4493,6 +4494,29 @@ shortcuts_action_cb (EphyWindow *window)
   }
 }
 
+/* Oculus: Ask about this page (ADR 0040, oculus/ask.vala). The pane is Vala and reads the page itself; the window only
+ * tells it which page is open. */
+static WebKitWebView *
+oculus_active_view (gpointer user_data)
+{
+  EphyWindow *window = user_data;
+
+  return window->active_embed ? WEBKIT_WEB_VIEW (ephy_embed_get_web_view (window->active_embed)) : NULL;
+}
+
+static void
+oculus_install_ask (EphyWindow *window)
+{
+  AdwToastOverlay *overlay = ADW_TOAST_OVERLAY (window->toast_overlay);
+  g_autoptr (GtkWidget) content = g_object_ref (adw_toast_overlay_get_child (overlay));
+  GtkWidget *host;
+
+  adw_toast_overlay_set_child (overlay, NULL);
+  host = GTK_WIDGET (oculus_ask_host_new (content, G_ACTION_MAP (ephy_window_get_action_group (window, "win")),
+                                          oculus_active_view, window, NULL));
+  adw_toast_overlay_set_child (overlay, host);
+}
+
 static void
 ephy_window_constructed (GObject *object)
 {
@@ -4593,6 +4617,11 @@ ephy_window_constructed (GObject *object)
     gtk_widget_add_css_class (GTK_WIDGET (window), "automation-mode");
 
   window->location_controller = setup_location_controller (window, EPHY_HEADER_BAR (window->header_bar));
+
+  /* Oculus: Ask about this page, in ordinary browser windows (also with --profile) only: not in private windows, web apps
+   * or automation */
+  if (mode == EPHY_EMBED_SHELL_MODE_BROWSER || mode == EPHY_EMBED_SHELL_MODE_STANDALONE)
+    oculus_install_ask (window);
 
   /* other notifiers */
   action = g_action_map_lookup_action (G_ACTION_MAP (shell),

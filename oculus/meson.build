@@ -23,4 +23,14 @@ migrate = executable('oculus-web-migrate',
   install_dir: pkglibexecdir
 )
 
+# Ask about this page (ADR 0040): the side pane is Vala (ask.vala). valac makes C and a header from it here, and
+# src/meson.build compiles the C into libephymain, so that the window's C can use the header. It uses Marble.
+marble_dep = dependency('marble-9')
+oculus_ask = custom_target('oculus-ask',
+  input: 'ask.vala',
+  output: ['ask.c', 'oculus-ask.h'],
+  command: [find_program('valac'), '-C', '--pkg', 'gtk4', '--pkg', 'marble-9', '--pkg', 'WebKit-6.0', '--pkg', 'JavaScriptCore-6.0', '--target-glib', '2.84',
+            '--directory', '@OUTDIR@', '--header', '@OUTDIR@/oculus-ask.h', '@INPUT@']
+)
+
 test('oculus-web-migrate', find_program('migrate-test.sh'), args: [migrate])

@@ -79,6 +79,13 @@ menu page_menu {
       label: _("Firefox _Sync");
       action: "app.firefox-sync-dialog";
     }
+
+    item {
+      /* Oculus: a side pane that answers questions about the page, with a model that runs on this computer */
+      label: _("_Ask About This Page");
+      action: "win.toggle-ask";
+      hidden-when: "action-missing";
+    }
   }
 
   section {
