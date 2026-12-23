@@ -29,7 +29,7 @@ marble_dep = dependency('marble-9')
 oculus_ask = custom_target('oculus-ask',
   input: ['ask.vala', 'shots.vala'],
   output: ['ask.c', 'shots.c', 'oculus-ask.h'],
-  command: [find_program('valac'), '-C', '--pkg', 'gtk4', '--pkg', 'marble-9', '--pkg', 'libadwaita-1', '--pkg', 'WebKit-6.0', '--pkg', 'JavaScriptCore-6.0', '--target-glib', '2.84',
+  command: [find_program('valac'), '-C', '--pkg', 'gtk4', '--pkg', 'marble-core-1', '--pkg', 'marble-9', '--pkg', 'libadwaita-1', '--pkg', 'WebKit-6.0', '--pkg', 'JavaScriptCore-6.0', '--target-glib', '2.84',
             '--directory', '@OUTDIR@', '--header', '@OUTDIR@/oculus-ask.h', '@INPUT@']
 )
 

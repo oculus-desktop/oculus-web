@@ -20,6 +20,8 @@ finish-args:
   - --talk-name=com.oculusdesktop.Activity1
   # Ask about this page talks to the model service that runs on this computer
   - --filesystem=xdg-run/oculus-models
+  # Lets the AI gate start the model service when the setting is on
+  - --talk-name=com.oculusdesktop.Models1
 modules:
   # Marble (the Ask panel and the model service client) and libpwquality come from the Oculus Platform and SDK, not from this manifest
   - name: epiphany

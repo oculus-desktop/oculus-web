@@ -77,19 +77,40 @@ public class AskHost : Gtk.Box {
         append (separator);
         append (revealer);
 
+        // With AI off the action does not exist at all (the menu item has hidden-when: action-missing) and the shortcut is
+        // unbound, so nothing of this is visible or reachable
         var toggle = new SimpleAction.stateful ("toggle-ask", null, new Variant.boolean (false));
         toggle.change_state.connect ((value) => {
             shown = value.get_boolean ();
             toggle.set_state (value);
         });
-        actions.add_action (toggle);
-
-        var app = GLib.Application.get_default () as Gtk.Application;
-        if (app != null) {
-            app.set_accels_for_action ("win.toggle-ask", { "<Control><Alt>a" });
-        }
+        var gate = Marble.AiGate.get_default ();
+        gate.notify["available"].connect (() => apply_availability (actions, toggle));
+        apply_availability (actions, toggle);
 
         map.connect (() => Shots.maybe_start ((Gtk.Window) get_root (), panel));
+    }
+
+    private void apply_availability (ActionMap actions, SimpleAction toggle) {
+        var available = Marble.AiGate.get_default ().available;
+        var app = GLib.Application.get_default () as Gtk.Application;
+        if (available) {
+            if (actions.lookup_action ("toggle-ask") == null) {
+                actions.add_action (toggle);
+            }
+            if (app != null) {
+                app.set_accels_for_action ("win.toggle-ask", { "<Control><Alt>a" });
+            }
+        } else {
+            shown = false;
+            toggle.set_state (new Variant.boolean (false));
+            if (actions.lookup_action ("toggle-ask") != null) {
+                actions.remove_action ("toggle-ask");
+            }
+            if (app != null) {
+                app.set_accels_for_action ("win.toggle-ask", {});
+            }
+        }
     }
 
     // The text of the page, with its title first so the model knows what it is reading, or only the selection
