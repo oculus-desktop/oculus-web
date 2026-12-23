@@ -13,6 +13,8 @@ finish-args:
   - --socket=wayland
   - --system-talk-name=org.freedesktop.GeoClue2
   - --own-name=org.gnome.Epiphany.WebAppProvider
+  # The old browser's data, read once on the first start to bring it across (ADR 0040); never written
+  - --filesystem=~/.var/app/org.gnome.Epiphany:ro
   # Parental controls and the activity history (the blocked page and the activity patches)
   - --talk-name=com.oculusdesktop.FamilyAgent
   - --talk-name=com.oculusdesktop.Activity1

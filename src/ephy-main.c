@@ -177,6 +177,21 @@ maximize_fd_limit (void)
     g_warning ("Failed to set file descriptor limit: %s", g_strerror (errno));
 }
 
+/* Oculus: start the migration helper (oculus/migrate.vala). It does nothing when there is nothing to migrate. */
+static void
+oculus_migrate_from_gnome_web (void)
+{
+  g_autoptr (GError) error = NULL;
+  const char *argv[] = { PKGLIBEXECDIR "/oculus-web-migrate", "--new-app-id", APPLICATION_ID, NULL };
+
+#if DEVELOPER_MODE
+  argv[0] = BUILD_ROOT "/oculus/oculus-web-migrate";
+#endif
+
+  if (!g_spawn_sync (NULL, (char **)argv, NULL, G_SPAWN_DEFAULT, NULL, NULL, NULL, NULL, NULL, &error))
+    g_warning ("Could not run the migration from GNOME Web: %s", error->message);
+}
+
 int
 main (int   argc,
       char *argv[])
@@ -346,6 +361,11 @@ main (int   argc,
     flags |= EPHY_FILE_HELPERS_PRIVATE_PROFILE;
   if (incognito_mode)
     flags |= EPHY_FILE_HELPERS_STEAL_DATA;
+
+  /* Oculus: on the first start, bring the data of GNOME Web across and give web apps the new ID (ADR 0040). It has to
+   * run before the profile folder is created, because it looks for a profile that is not there yet. */
+  if (!incognito_mode && !private_instance && !automation_mode)
+    oculus_migrate_from_gnome_web ();
 
   if (!ephy_file_helpers_init (profile_directory, flags, &error)) {
     g_error ("Fatal initialization error: %s", error->message);

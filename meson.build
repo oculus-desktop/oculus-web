@@ -160,6 +160,7 @@ add_project_arguments(cflags,
                       language: 'c')
 
 subdir('data')
+subdir('oculus')
 subdir('help')
 subdir('po')
 subdir('third-party')
