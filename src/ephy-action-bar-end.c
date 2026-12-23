@@ -324,7 +324,8 @@ ephy_action_bar_end_init (EphyActionBarEnd *action_bar_end)
     gtk_button_set_icon_name (GTK_BUTTON (action_bar_end->bookmarks_button),
                               "user-bookmarks");
     gtk_button_set_icon_name (GTK_BUTTON (action_bar_end->overview_button),
-                              "view-grid");
+                              "adw-tab-overview-symbolic");
+    gtk_widget_remove_css_class (action_bar_end->overview_button, "toolbar-button");
   }
 
   gtk_widget_set_visible (action_bar_end->overview_button,
