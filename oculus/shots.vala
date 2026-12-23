@@ -27,8 +27,8 @@ public class Shots : Object {
                 window.activate_action (action, null);
             }
             if (question != "" && panel != null) {
-                Timeout.add_seconds (2, () => {
-                    panel.ask (question, false, null, false);
+                Timeout.add_seconds (6, () => {
+                    panel.ask (question, true, null, false);
                     return Source.REMOVE;
                 });
             }

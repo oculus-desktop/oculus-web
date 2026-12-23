@@ -46,7 +46,16 @@ public class AskHost : Gtk.Box {
         panel.add_quick_ask (_("Explain selection"), _("Explain the selected text in simple words."), false, null, true);
         panel.add_quick_ask (_("Translate selection"), _("Translate the selected text into English."), false, null, true);
         panel.context_func = (done) => {
-            read_page.begin (panel.needs_selection, (obj, res) => done (read_page.end (res)));
+            var selection = panel.needs_selection;
+            read_page.begin (selection, (obj, res) => {
+                var text = read_page.end (res);
+                if (text.strip () == "" && !selection) {
+                    // Without this the model would answer a question about a page that has no text yet (still loading, or only
+                    // pictures) from nothing
+                    text = "(This page has no text to read yet.)";
+                }
+                done (text);
+            });
         };
 
         revealer = new Gtk.Revealer () {
