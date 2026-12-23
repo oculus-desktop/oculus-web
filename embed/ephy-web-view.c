@@ -28,6 +28,9 @@
 #include <glib/gi18n.h>
 #include <glib/gstdio.h>
 #include <gtk/gtk.h>
+#include <signal.h>
+#include <stdio.h>
+#include <unistd.h>
 #include <jsc/jsc.h>
 #include <webkit/webkit.h>
 
@@ -127,6 +130,19 @@ struct _EphyWebView {
   char *tls_error_failing_uri;
 
   EphyWebViewErrorPage error_page;
+
+  /* Parental controls: asking why a page failed to load, and the address shown as blocked */
+  GCancellable *blocked_check;
+  char *blocked_uri;
+  /* What can be asked: "none" without a linked parent, else "" or the state of the request */
+  char *blocked_request;
+  char *blocked_reason;
+  guint blocked_poll_id;
+  gboolean allowing_site;
+
+  /* Activity history: the wait for a page to settle, and the address last recorded */
+  guint activity_id;
+  char *activity_uri;
 
   EphyWebViewMessageHandler message_handlers_to_register;
   EphyWebViewMessageHandler registered_message_handlers;
@@ -706,6 +722,76 @@ run_readability_js_if_needed (gpointer data)
   web_view->reader_js_timeout = 0;
 }
 
+/* The activity history of Oculus Desktop, which holds what was done in every app and is managed in System Settings.
+ * A page is recorded once it has settled, with its title, including pages that change their address without
+ * loading. Only normal and web app windows record. Where there is no such service the call just fails. */
+static void
+activity_sent_cb (GObject      *source,
+                  GAsyncResult *result,
+                  gpointer      data)
+{
+  g_autoptr (GError) error = NULL;
+  g_autoptr (GVariant) reply = g_dbus_connection_call_finish (G_DBUS_CONNECTION (source), result, &error);
+
+  if (!reply)
+    g_debug ("The page was not recorded: %s", error->message);
+}
+
+static gboolean
+record_activity (gpointer data)
+{
+  EphyWebView *view = data;
+  WebKitWebView *web_view = data;
+  const char *uri = webkit_web_view_get_uri (web_view);
+  const char *title = webkit_web_view_get_title (web_view);
+  g_autoptr (GUri) parsed = NULL;
+  g_autoptr (GDBusConnection) bus = NULL;
+  g_autofree char *url = NULL;
+  GVariantBuilder values;
+
+  view->activity_id = 0;
+
+  if (!uri || view->error_page != EPHY_WEB_VIEW_ERROR_PAGE_NONE || webkit_web_view_is_loading (web_view) ||
+      g_strcmp0 (uri, view->activity_uri) == 0)
+    return G_SOURCE_REMOVE;
+
+  parsed = g_uri_parse (uri, G_URI_FLAGS_HAS_PASSWORD | G_URI_FLAGS_ENCODED, NULL);
+  if (!parsed || (g_strcmp0 (g_uri_get_scheme (parsed), "http") != 0 &&
+                  g_strcmp0 (g_uri_get_scheme (parsed), "https") != 0))
+    return G_SOURCE_REMOVE;
+
+  bus = g_bus_get_sync (G_BUS_TYPE_SESSION, NULL, NULL);
+  if (!bus)
+    return G_SOURCE_REMOVE;
+
+  g_set_str (&view->activity_uri, uri);
+  url = g_uri_to_string_partial (parsed, G_URI_HIDE_PASSWORD | G_URI_HIDE_USERINFO);
+
+  g_variant_builder_init (&values, G_VARIANT_TYPE_VARDICT);
+  g_variant_builder_add (&values, "{sv}", "verb", g_variant_new_string ("visited"));
+  g_variant_builder_add (&values, "{sv}", "kind", g_variant_new_string ("webpage"));
+  g_variant_builder_add (&values, "{sv}", "url", g_variant_new_string (url));
+  g_variant_builder_add (&values, "{sv}", "title", g_variant_new_string (title ? title : ""));
+
+  g_dbus_connection_call (bus, "com.oculusdesktop.Activity1", "/com/oculusdesktop/Activity1",
+                          "com.oculusdesktop.Activity1", "Record", g_variant_new ("(a{sv})", &values),
+                          NULL, G_DBUS_CALL_FLAGS_NONE, -1, NULL, activity_sent_cb, NULL);
+
+  return G_SOURCE_REMOVE;
+}
+
+static void
+queue_activity (EphyWebView *view)
+{
+  EphyEmbedShellMode mode = ephy_embed_shell_get_mode (ephy_embed_shell_get_default ());
+
+  if (mode != EPHY_EMBED_SHELL_MODE_BROWSER && mode != EPHY_EMBED_SHELL_MODE_APPLICATION)
+    return;
+
+  g_clear_handle_id (&view->activity_id, g_source_remove);
+  view->activity_id = g_timeout_add_seconds (2, record_activity, view);
+}
+
 static void
 title_changed_cb (WebKitWebView *web_view,
                   GParamSpec    *spec,
@@ -729,6 +815,9 @@ title_changed_cb (WebKitWebView *web_view,
    */
   if (uri && title && *title && !ephy_web_view_is_history_frozen (webview))
     ephy_history_service_set_url_title (history, uri, title, NULL, NULL, NULL);
+
+  if (!webkit_web_view_is_loading (web_view) && !ephy_web_view_is_history_frozen (webview))
+    queue_activity (webview);
 
   g_free (title_from_address);
 }
@@ -780,6 +869,9 @@ uri_changed_cb (WebKitWebView *web_view,
 
   ephy_web_view_set_address (view, webkit_web_view_get_uri (web_view));
   view->autofill_popup_enabled = TRUE;
+
+  if (!webkit_web_view_is_loading (web_view) && !ephy_web_view_is_history_frozen (view))
+    queue_activity (view);
 }
 
 static void
@@ -1300,6 +1392,275 @@ reload_page_message_received_cb (WebKitUserContentManager *ucm,
 }
 
 
+/* Parental controls of Oculus Desktop. Sites blocked for this account don't resolve, which to the browser looks
+ * like any other failed load, so the session's family agent is asked whether that is the reason. Where there is
+ * no such service the call fails and the usual error page is shown. */
+#define FAMILY_NAME "com.oculusdesktop.FamilyAgent"
+#define FAMILY_PATH "/com/oculusdesktop/FamilyAgent"
+
+static char *
+family_host (const char *uri)
+{
+  g_autoptr (GUri) parsed = g_uri_parse (uri, G_URI_FLAGS_PARSE_RELAXED, NULL);
+  const char *scheme;
+  const char *host;
+
+  if (!parsed)
+    return NULL;
+
+  scheme = g_uri_get_scheme (parsed);
+  host = g_uri_get_host (parsed);
+  if (!host || (g_strcmp0 (scheme, "http") != 0 && g_strcmp0 (scheme, "https") != 0))
+    return NULL;
+
+  return g_hostname_to_ascii (host);
+}
+
+/* WebKit's network process remembers where a host was until minutes after its last use, so a site that was blocked
+ * keeps failing after it has been allowed, and there is no call to forget it. Starting the process again is what
+ * WebKit itself does after a crash. */
+static void
+restart_network_process (void)
+{
+  g_autoptr (GDir) processes = g_dir_open ("/proc", 0, NULL);
+  const char *name;
+
+  while (processes && (name = g_dir_read_name (processes))) {
+    g_autofree char *path = NULL;
+    g_autofree char *stat_line = NULL;
+    const char *after_name;
+    int pid = atoi (name);
+    int parent = 0;
+
+    if (pid <= 0)
+      continue;
+
+    path = g_strdup_printf ("/proc/%d/stat", pid);
+    if (!g_file_get_contents (path, &stat_line, NULL, NULL) || !strstr (stat_line, "(WebKitNetworkPr"))
+      continue;
+
+    after_name = strrchr (stat_line, ')');
+    if (after_name && sscanf (after_name + 1, " %*c %d", &parent) == 1 && parent == getpid ())
+      kill (pid, SIGTERM);
+  }
+}
+
+typedef struct {
+  char *uri;
+  EphyWebView *view;
+} Retry;
+
+static gboolean
+retry_load_cb (gpointer user_data)
+{
+  Retry *retry = user_data;
+
+  webkit_web_view_load_uri (WEBKIT_WEB_VIEW (retry->view), retry->uri);
+  g_object_unref (retry->view);
+  g_free (retry->uri);
+  g_free (retry);
+
+  return G_SOURCE_REMOVE;
+}
+
+typedef struct {
+  EphyWebView *view;
+  char *uri;
+  EphyWebViewErrorPage page;
+  GError *error;
+  /* Looking again while the blocked page is up: only a change matters */
+  gboolean poll;
+} BlockedCheck;
+
+static void check_blocked_site (EphyWebView          *view,
+                                const char           *uri,
+                                EphyWebViewErrorPage  page,
+                                GError               *error,
+                                gboolean              poll);
+
+static gboolean
+blocked_poll_cb (gpointer user_data)
+{
+  EphyWebView *view = user_data;
+
+  if (view->error_page != EPHY_WEB_VIEW_ERROR_BLOCKED_SITE || !view->blocked_uri ||
+      g_strcmp0 (view->blocked_request, "waiting") != 0 ||
+      g_strcmp0 (webkit_web_view_get_uri (WEBKIT_WEB_VIEW (view)), view->blocked_uri) != 0) {
+    view->blocked_poll_id = 0;
+    return G_SOURCE_REMOVE;
+  }
+
+  check_blocked_site (view, view->blocked_uri, EPHY_WEB_VIEW_ERROR_BLOCKED_SITE, NULL, TRUE);
+
+  return G_SOURCE_CONTINUE;
+}
+
+static void
+website_status_cb (GObject      *source,
+                   GAsyncResult *result,
+                   gpointer      user_data)
+{
+  BlockedCheck *check = user_data;
+  g_autoptr (GError) error = NULL;
+  g_autoptr (GVariant) reply = g_dbus_connection_call_finish (G_DBUS_CONNECTION (source), result, &error);
+
+  /* Cancelled: the view went on to another page, or away */
+  if (!g_error_matches (error, G_IO_ERROR, G_IO_ERROR_CANCELLED)) {
+    gboolean blocked = FALSE;
+    const char *reason = NULL;
+    const char *request = NULL;
+
+    if (reply)
+      g_variant_get (reply, "(b&s&s)", &blocked, &reason, &request);
+
+    if (check->poll && (!reply || (blocked && g_strcmp0 (request, check->view->blocked_request) == 0))) {
+      /* Nothing new: leave the page as it is */
+    } else if (!blocked && reply && g_strcmp0 (check->view->blocked_uri, check->uri) == 0) {
+      /* It was blocked and is not any more: once, drop what is remembered about it and try again */
+      Retry *retry = g_new0 (Retry, 1);
+
+      retry->view = g_object_ref (check->view);
+      retry->uri = g_strdup (check->uri);
+      g_clear_pointer (&check->view->blocked_uri, g_free);
+      restart_network_process ();
+      g_timeout_add (500, retry_load_cb, retry);
+    } else if (blocked) {
+      g_set_str (&check->view->blocked_uri, check->uri);
+      g_set_str (&check->view->blocked_request, request);
+      /* The error page takes no user data any more, so the reason waits on the view */
+      g_set_str (&check->view->blocked_reason, reason);
+      ephy_web_view_load_error_page (check->view, check->uri, EPHY_WEB_VIEW_ERROR_BLOCKED_SITE, NULL);
+      if (g_strcmp0 (request, "waiting") == 0 && !check->view->blocked_poll_id)
+        check->view->blocked_poll_id = g_timeout_add_seconds (5, blocked_poll_cb, check->view);
+    } else {
+      ephy_web_view_load_error_page (check->view, check->uri, check->page, check->error);
+    }
+  }
+
+  g_clear_error (&check->error);
+  g_free (check->uri);
+  g_free (check);
+}
+
+static void
+check_blocked_site (EphyWebView          *view,
+                    const char           *uri,
+                    EphyWebViewErrorPage  page,
+                    GError               *error,
+                    gboolean              poll)
+{
+  g_autofree char *host = family_host (uri);
+  g_autoptr (GDBusConnection) bus = host ? g_bus_get_sync (G_BUS_TYPE_SESSION, NULL, NULL) : NULL;
+  BlockedCheck *check;
+
+  if (!bus) {
+    ephy_web_view_load_error_page (view, uri, page, error);
+    return;
+  }
+
+  check = g_new0 (BlockedCheck, 1);
+  check->view = view;
+  check->uri = g_strdup (uri);
+  check->page = page;
+  check->error = error ? g_error_copy (error) : NULL;
+  check->poll = poll;
+
+  g_cancellable_cancel (view->blocked_check);
+  g_clear_object (&view->blocked_check);
+  view->blocked_check = g_cancellable_new ();
+
+  g_dbus_connection_call (bus, FAMILY_NAME, FAMILY_PATH, FAMILY_NAME, "BlockedSite",
+                          g_variant_new ("(s)", host), G_VARIANT_TYPE ("(bss)"),
+                          G_DBUS_CALL_FLAGS_NONE, 15000, view->blocked_check,
+                          website_status_cb, check);
+}
+
+/* Shows the error page for @uri, or the blocked page if that is why it failed */
+static void
+load_error_page_unless_blocked (EphyWebView          *view,
+                                const char           *uri,
+                                EphyWebViewErrorPage  page,
+                                GError               *error)
+{
+  check_blocked_site (view, uri, page, error, FALSE);
+}
+
+static void
+ask_website_cb (GObject      *source,
+                GAsyncResult *result,
+                gpointer      user_data)
+{
+  g_autoptr (EphyWebView) view = user_data;
+  g_autoptr (GError) error = NULL;
+  g_autoptr (GVariant) reply = g_dbus_connection_call_finish (G_DBUS_CONNECTION (source), result, &error);
+
+  view->allowing_site = FALSE;
+  if (!reply)
+    g_message ("The parent could not be asked: %s", error->message);
+
+  /* Shows that the request is waiting, or the site if it has been allowed meanwhile */
+  if (view->error_page == EPHY_WEB_VIEW_ERROR_BLOCKED_SITE && view->blocked_uri)
+    check_blocked_site (view, view->blocked_uri, EPHY_WEB_VIEW_ERROR_BLOCKED_SITE, NULL, FALSE);
+}
+
+static void
+allow_website_cb (GObject      *source,
+                  GAsyncResult *result,
+                  gpointer      user_data)
+{
+  g_autoptr (EphyWebView) view = user_data;
+  g_autoptr (GError) error = NULL;
+  g_autoptr (GVariant) reply = g_dbus_connection_call_finish (G_DBUS_CONNECTION (source), result, &error);
+
+  view->allowing_site = FALSE;
+  if (!reply) {
+    g_message ("The website was not allowed: %s", error->message);
+    return;
+  }
+
+  if (view->error_page == EPHY_WEB_VIEW_ERROR_BLOCKED_SITE && view->blocked_uri)
+    webkit_web_view_load_uri (WEBKIT_WEB_VIEW (view), view->blocked_uri);
+}
+
+static void
+allow_site_message_received_cb (WebKitUserContentManager *ucm,
+                                JSCValue                 *message,
+                                EphyWebView              *view)
+{
+  g_autofree char *host = NULL;
+  g_autoptr (GDBusConnection) bus = NULL;
+  guint64 page_id = jsc_value_to_double (message);
+
+  if (webkit_web_view_get_page_id (WEBKIT_WEB_VIEW (view)) != page_id ||
+      view->error_page != EPHY_WEB_VIEW_ERROR_BLOCKED_SITE || view->allowing_site || !view->blocked_uri)
+    return;
+
+  host = family_host (view->blocked_uri);
+  bus = g_bus_get_sync (G_BUS_TYPE_SESSION, NULL, NULL);
+  if (!host || !bus)
+    return;
+
+  if (g_strcmp0 (view->blocked_request, "waiting") == 0) {
+    check_blocked_site (view, view->blocked_uri, EPHY_WEB_VIEW_ERROR_BLOCKED_SITE, NULL, FALSE);
+    return;
+  }
+
+  view->allowing_site = TRUE;
+  if (g_strcmp0 (view->blocked_request, "none") != 0) {
+    g_dbus_connection_call (bus, FAMILY_NAME, FAMILY_PATH, FAMILY_NAME, "AskWebsite",
+                            g_variant_new ("(s)", host), NULL,
+                            G_DBUS_CALL_FLAGS_NONE, 30000, NULL,
+                            ask_website_cb, g_object_ref (view));
+    return;
+  }
+
+  /* No time limit: an administrator has to be asked for their password */
+  g_dbus_connection_call (bus, FAMILY_NAME, FAMILY_PATH, FAMILY_NAME, "AllowWebsite",
+                          g_variant_new ("(s)", host), NULL,
+                          G_DBUS_CALL_FLAGS_NONE, G_MAXINT, NULL,
+                          allow_website_cb, g_object_ref (view));
+}
+
 typedef struct {
   WebKitWebView *view;
   char *app_id;
@@ -1457,6 +1818,12 @@ register_message_handler (EphyWebView               *view,
                                G_CALLBACK (about_apps_message_received_cb),
                                view, G_CONNECT_DEFAULT);
       break;
+    case EPHY_WEB_VIEW_BLOCKED_PAGE_MESSAGE_HANDLER:
+      webkit_user_content_manager_register_script_message_handler (ucm, "allowSite", NULL);
+      g_signal_connect_object (ucm, "script-message-received::allowSite",
+                               G_CALLBACK (allow_site_message_received_cb),
+                               view, G_CONNECT_DEFAULT);
+      break;
   }
 }
 
@@ -1471,6 +1838,9 @@ register_pending_message_handlers (EphyWebView *view)
 
   if (view->message_handlers_to_register & EPHY_WEB_VIEW_ABOUT_APPS_MESSAGE_HANDLER)
     register_message_handler (view, EPHY_WEB_VIEW_ABOUT_APPS_MESSAGE_HANDLER);
+
+  if (view->message_handlers_to_register & EPHY_WEB_VIEW_BLOCKED_PAGE_MESSAGE_HANDLER)
+    register_message_handler (view, EPHY_WEB_VIEW_BLOCKED_PAGE_MESSAGE_HANDLER);
 
   view->message_handlers_to_register = 0;
 }
@@ -1499,6 +1869,11 @@ unregister_message_handlers (EphyWebView *view)
   if (view->registered_message_handlers & EPHY_WEB_VIEW_ABOUT_APPS_MESSAGE_HANDLER) {
     webkit_user_content_manager_unregister_script_message_handler (ucm, "aboutApps", NULL);
     g_signal_handlers_disconnect_by_func (ucm, about_apps_message_received_cb, view);
+  }
+
+  if (view->registered_message_handlers & EPHY_WEB_VIEW_BLOCKED_PAGE_MESSAGE_HANDLER) {
+    webkit_user_content_manager_unregister_script_message_handler (ucm, "allowSite", NULL);
+    g_signal_handlers_disconnect_by_func (ucm, allow_site_message_received_cb, view);
   }
 
   view->registered_message_handlers = 0;
@@ -1665,6 +2040,8 @@ load_changed_cb (WebKitWebView   *web_view,
   switch (load_event) {
     case WEBKIT_LOAD_STARTED: {
       view->load_failed = FALSE;
+      /* An answer about the page before this one is of no use now */
+      g_cancellable_cancel (view->blocked_check);
       view->document_type = EPHY_WEB_VIEW_DOCUMENT_HTML;
 
       g_clear_handle_id (&view->snapshot_timeout_id, g_source_remove);
@@ -1768,6 +2145,12 @@ load_changed_cb (WebKitWebView   *web_view,
                                                                   web_view, NULL);
           g_set_str (&view->pending_snapshot_uri, webkit_web_view_get_uri (WEBKIT_WEB_VIEW (view)));
         }
+      }
+
+      if (!ephy_web_view_is_history_frozen (view)) {
+        /* Loading a page again is another visit */
+        g_clear_pointer (&view->activity_uri, g_free);
+        queue_activity (view);
       }
 
       ephy_web_view_thaw_history (view);
@@ -2204,6 +2587,53 @@ format_no_such_file_error_page (EphyWebView  *view,
   *style = "default";
 }
 
+static void
+format_blocked_site_error_page (EphyWebView  *view,
+                                const char   *uri,
+                                const char   *reason,
+                                char        **page_title,
+                                char        **message_title,
+                                char        **message_body,
+                                char        **button_label,
+                                char        **button_action,
+                                const char  **button_accesskey,
+                                const char  **icon_name,
+                                const char  **style)
+{
+  g_autofree char *host = family_host (uri);
+  g_autofree char *encoded_host = ephy_encode_for_html (host ? host : uri);
+  g_autofree char *encoded_reason = ephy_encode_for_html (reason ? reason : "");
+
+  /* Page title on the page shown for a website blocked by parental controls */
+  *page_title = g_strdup (_("Website blocked"));
+  *message_title = g_strdup (_("This site is blocked"));
+
+  if (g_strcmp0 (view->blocked_request, "waiting") == 0) {
+    *message_body = g_strdup_printf ("<p><strong>%s</strong></p><p>%s</p><p>%s</p>", encoded_host, encoded_reason,
+                                     _("Waiting for your parent. This page opens by itself when they allow it."));
+    /* The button on the blocked website page. DO NOT ADD MNEMONICS HERE. */
+    *button_label = g_strdup (_("Check Again"));
+  } else if (g_strcmp0 (view->blocked_request, "declined") == 0) {
+    *message_body = g_strdup_printf ("<p><strong>%s</strong></p><p>%s</p><p>%s</p>", encoded_host, encoded_reason,
+                                     _("Your parent said no."));
+    /* The button on the blocked website page. DO NOT ADD MNEMONICS HERE. */
+    *button_label = g_strdup (_("Ask Again"));
+  } else {
+    *message_body = g_strdup_printf ("<p><strong>%s</strong></p><p>%s</p>", encoded_host, encoded_reason);
+    /* The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE. */
+    *button_label = g_strdup (g_strcmp0 (view->blocked_request, "none") == 0 ? _("Allow This Website…")
+                                                                             : _("Ask a Parent"));
+  }
+
+  *button_action = g_strdup_printf ("window.webkit.messageHandlers.allowSite.postMessage(%"G_GUINT64_FORMAT ");",
+                                    webkit_web_view_get_page_id (WEBKIT_WEB_VIEW (view)));
+  /* Mnemonic for the button on the blocked website page. */
+  *button_accesskey = C_("allow-access-key", "A");
+
+  *icon_name = "website-blocked.svg";
+  *style = "blocked";
+}
+
 /**
  * ephy_web_view_load_error_page:
  * @view: an #EphyWebView
@@ -2340,6 +2770,20 @@ ephy_web_view_load_error_page (EphyWebView          *view,
                                       &style);
       break;
 
+    case EPHY_WEB_VIEW_ERROR_BLOCKED_SITE:
+      format_blocked_site_error_page (view,
+                                      uri,
+                                      view->blocked_reason,
+                                      &page_title,
+                                      &msg_title,
+                                      &msg_body,
+                                      &button_label,
+                                      &button_action,
+                                      &button_accesskey,
+                                      &icon_name,
+                                      &style);
+      break;
+
     case EPHY_WEB_VIEW_ERROR_PAGE_NONE:
     default:
       g_assert_not_reached ();
@@ -2373,6 +2817,8 @@ ephy_web_view_load_error_page (EphyWebView          *view,
   ephy_web_view_register_message_handler_for_next_load (view, EPHY_WEB_VIEW_RELOAD_PAGE_MESSAGE_HANDLER);
   if (page == EPHY_WEB_VIEW_ERROR_INVALID_TLS_CERTIFICATE)
     ephy_web_view_register_message_handler_for_next_load (view, EPHY_WEB_VIEW_TLS_ERROR_PAGE_MESSAGE_HANDLER);
+  if (page == EPHY_WEB_VIEW_ERROR_BLOCKED_SITE)
+    ephy_web_view_register_message_handler_for_next_load (view, EPHY_WEB_VIEW_BLOCKED_PAGE_MESSAGE_HANDLER);
 
   /* Make our history backend ignore the next page load, since it will be an error page. */
   ephy_web_view_freeze_history (view);
@@ -2397,7 +2843,7 @@ load_failed_cb (WebKitWebView   *web_view,
     if (view->address && g_str_has_prefix (view->address, "file:"))
       ephy_web_view_load_error_page (view, uri, EPHY_WEB_VIEW_ERROR_NO_SUCH_FILE, error);
     else
-      ephy_web_view_load_error_page (view, uri, EPHY_WEB_VIEW_ERROR_PAGE_NETWORK_ERROR, error);
+      load_error_page_unless_blocked (view, uri, EPHY_WEB_VIEW_ERROR_PAGE_NETWORK_ERROR, error);
     return TRUE;
   }
 
@@ -2410,7 +2856,7 @@ load_failed_cb (WebKitWebView   *web_view,
     case WEBKIT_POLICY_ERROR_CANNOT_SHOW_MIME_TYPE:
     case WEBKIT_POLICY_ERROR_CANNOT_SHOW_URI:
     case WEBKIT_POLICY_ERROR_CANNOT_USE_RESTRICTED_PORT:
-      ephy_web_view_load_error_page (view, uri, EPHY_WEB_VIEW_ERROR_PAGE_NETWORK_ERROR, error);
+      load_error_page_unless_blocked (view, uri, EPHY_WEB_VIEW_ERROR_PAGE_NETWORK_ERROR, error);
       return TRUE;
     case WEBKIT_NETWORK_ERROR_CANCELLED: {
       if (!view->typed_address) {
@@ -2451,8 +2897,7 @@ load_failed_with_tls_error_cb (WebKitWebView        *web_view,
   view->certificate = g_object_ref (certificate);
   view->tls_errors = errors;
   view->tls_error_failing_uri = g_strdup (uri);
-  ephy_web_view_load_error_page (EPHY_WEB_VIEW (web_view), uri,
-                                 EPHY_WEB_VIEW_ERROR_INVALID_TLS_CERTIFICATE, NULL);
+  load_error_page_unless_blocked (view, uri, EPHY_WEB_VIEW_ERROR_INVALID_TLS_CERTIFICATE, NULL);
 
   return TRUE;
 }
@@ -4011,6 +4456,12 @@ ephy_web_view_dispose (GObject *object)
     g_clear_object (&view->unresponsive_process_dialog);
   }
 
+  g_cancellable_cancel (view->blocked_check);
+  g_clear_object (&view->blocked_check);
+  g_clear_pointer (&view->blocked_uri, g_free);
+  g_clear_pointer (&view->blocked_request, g_free);
+  g_clear_pointer (&view->blocked_reason, g_free);
+  g_clear_handle_id (&view->blocked_poll_id, g_source_remove);
   g_clear_object (&view->opensearch_engines);
   g_clear_object (&view->certificate);
   g_clear_object (&view->file_monitor);
@@ -4023,6 +4474,8 @@ ephy_web_view_dispose (GObject *object)
 
   g_clear_handle_id (&view->snapshot_timeout_id, g_source_remove);
   g_clear_handle_id (&view->reader_js_timeout, g_source_remove);
+  g_clear_handle_id (&view->activity_id, g_source_remove);
+  g_clear_pointer (&view->activity_uri, g_free);
   g_clear_handle_id (&view->unresponsive_process_timeout_id, g_source_remove);
 
   g_clear_pointer (&view->client_certificate_manager, ephy_client_certificate_manager_free);

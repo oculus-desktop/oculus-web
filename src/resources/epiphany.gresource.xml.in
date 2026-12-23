@@ -60,6 +60,7 @@
     <file preprocess="xml-stripblanks" compressed="true">computer-fail-symbolic.svg</file>
     <file preprocess="xml-stripblanks" compressed="true">private-mode.svg</file>
     <file preprocess="xml-stripblanks" compressed="true">web-watermark.svg</file>
+    <file compressed="true">website-blocked.svg</file>
     <file preprocess="xml-stripblanks" compressed="true">overview-remove-item.svg</file>
     <file preprocess="xml-stripblanks" compressed="true">overview-pin-item.svg</file>
     <file preprocess="xml-stripblanks" compressed="true">network-error-symbolic.svg</file>

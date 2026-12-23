@@ -105,6 +105,14 @@ html {
     opacity: 1;
 }
 
+/* A full colour icon: not tinted and faded like the symbolic ones */
+.blocked .msg-icon {
+    width: 138px;
+    height: 132px;
+    opacity: 1;
+    filter: none;
+}
+
 #msg-description {
     text-align: center;
     font-size: 16px;
