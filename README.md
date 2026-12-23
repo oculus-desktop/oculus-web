@@ -1,3 +1,10 @@
+> **Oculus Desktop fork.** This is `oculus-desktop/oculus-web`, a downstream rolling fork of
+> [GNOME Web (Epiphany)](https://gitlab.gnome.org/GNOME/epiphany), tracking its `main` branch. It is the
+> `com.oculusdesktop.web` Flatpak built by [flatpak-remote](https://github.com/oculus-desktop/flatpak-remote), uses Granite 9 and
+> elementary's patches, carries the Oculus parental-controls and activity-history patches, and is where the browser's AI
+> features will go. Changes are never sent to GNOME. See the Oculus `docs` repository (ADR 0040). The `upstream` remote is
+> GNOME's repository; `git fetch upstream && git merge upstream/main` brings it up to date.
+
 # GNOME Web
 
 GNOME Web (codename: Epiphany) is a GNOME web browser based on

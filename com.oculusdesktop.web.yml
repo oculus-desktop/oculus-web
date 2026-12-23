@@ -1,0 +1,36 @@
+id: com.oculusdesktop.web
+runtime: io.elementary.Platform
+runtime-version: '9.1'
+sdk: io.elementary.Sdk
+command: epiphany
+finish-args:
+  - --device=dri
+  - --filesystem=xdg-download
+  - --share=ipc
+  - --share=network
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --socket=wayland
+  - --system-talk-name=org.freedesktop.GeoClue2
+  - --own-name=org.gnome.Epiphany.WebAppProvider
+  # Parental controls and the activity history (the blocked page and the activity patches)
+  - --talk-name=com.oculusdesktop.FamilyAgent
+  - --talk-name=com.oculusdesktop.Activity1
+modules:
+  - name: libpwquality
+    buildsystem: autotools
+    config-opts:
+      - --disable-python-bindings
+      - --with-securedir=/app/lib/security
+    sources:
+      - type: archive
+        url: https://github.com/libpwquality/libpwquality/archive/libpwquality-1.5.0.tar.gz
+        sha256: 2a04824d81950a2bc961f3706f8c0a19ae91d4dc720b60f5ac7f3818df8aa562
+
+  - name: epiphany
+    buildsystem: meson
+    config-opts:
+      - -Dgranite=enabled
+    sources:
+      - type: dir
+        path: .
