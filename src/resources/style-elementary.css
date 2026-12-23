@@ -75,7 +75,56 @@ popover.suggestions listview > row:selected {
   background-color: alpha(currentColor, 0.15);
 }
 
+/* Granite 9's entry is taller than the elementary stylesheet's (the original Web had a 44px header bar): the address entry sets the
+ * header bar's height, so trim its padding */
+.top-bar headerbar entry {
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+/* Preferences: the libadwaita view switcher (round pills with icons) becomes the segmented text switcher the other Oculus apps use */
+viewswitcher {
+  border-spacing: 0;
+}
+
+viewswitcher > button.toggle {
+  margin: 0 -1px 0 0;
+  min-width: 88px;
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  background: var(--bg-level-1);
+  box-shadow: none;
+}
+
+viewswitcher > button.toggle:first-child {
+  border-top-left-radius: var(--control-radius);
+  border-bottom-left-radius: var(--control-radius);
+}
+
+viewswitcher > button.toggle:last-child {
+  border-top-right-radius: var(--control-radius);
+  border-bottom-right-radius: var(--control-radius);
+}
+
+viewswitcher > button.toggle:checked {
+  background: alpha(currentColor, 0.18);
+}
+
+viewswitcher > button.toggle indicatorbin > image {
+  -gtk-icon-size: 1px;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  opacity: 0;
+}
+
 /* bookmarks */
+/* The sidebar pane has no background of its own under the elementary stylesheet, so it was white in dark mode */
+toolbarview.bookmarks-dialog {
+  background-color: @bg_color;
+  color: @fg_color;
+}
+
 .bookmarks-row:hover {
   background: alpha(currentColor, 0.15);
 }

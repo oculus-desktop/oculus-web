@@ -314,18 +314,6 @@ show_help (GSimpleAction *action,
 }
 
 static void
-show_about (GSimpleAction *action,
-            GVariant      *parameter,
-            gpointer       user_data)
-{
-  GtkWindow *window;
-
-  window = gtk_application_get_active_window (GTK_APPLICATION (ephy_shell));
-
-  window_cmd_show_about (NULL, NULL, GTK_WIDGET (window));
-}
-
-static void
 quit_application (GSimpleAction *action,
                   GVariant      *parameter,
                   gpointer       user_data)
@@ -435,7 +423,6 @@ static GActionEntry app_entries[] = {
   { "clear-data-view", show_clear_data_view, NULL, NULL, NULL},
   { "preferences", show_preferences, NULL, NULL, NULL },
   { "help", show_help, NULL, NULL, NULL },
-  { "about", show_about, NULL, NULL, NULL },
   { "quit", quit_application, NULL, NULL, NULL },
   { "show-downloads", show_downloads, NULL, NULL, NULL },
   { "launch-app", launch_app, "s", NULL, NULL },
@@ -457,7 +444,6 @@ static GActionEntry app_mode_app_entries[] = {
   { "history", show_history, NULL, NULL, NULL },
   { "clear-data-view", show_clear_data_view, NULL, NULL, NULL},
   { "preferences", show_preferences, NULL, NULL, NULL },
-  { "about", show_about, NULL, NULL, NULL },
   { "quit", quit_application, NULL, NULL, NULL },
   { "run-in-background", NULL, NULL, "false", NULL},
   { "uninstall-web-app", uninstall_web_app },
@@ -609,6 +595,45 @@ run_in_background_set_mapping (const GValue       *value,
   return g_variant_new_boolean (g_variant_get_boolean (var));
 }
 
+#if USE_GRANITE
+static void
+update_stylesheet_accent (void)
+{
+  static const struct {
+    const char *name;
+    double red, green, blue;
+  } accents[] = {
+    { "strawberry", 0xc6, 0x26, 0x2e }, { "orange", 0xf3, 0x73, 0x29 }, { "banana", 0xf9, 0xc4, 0x40 },
+    { "lime", 0x68, 0xb7, 0x23 }, { "mint", 0x28, 0xbc, 0xa3 }, { "blueberry", 0x36, 0x89, 0xe6 },
+    { "grape", 0xa5, 0x6d, 0xe2 }, { "bubblegum", 0xde, 0x3e, 0x80 }, { "cocoa", 0x71, 0x53, 0x44 },
+    { "slate", 0x66, 0x78, 0x85 },
+  };
+  GdkRGBA *accent = NULL;
+  const char *best = "blueberry";
+  double best_distance = G_MAXDOUBLE;
+  g_autofree char *theme = NULL;
+
+  g_object_get (granite_settings_get_default (), "accent-color", &accent, NULL);
+  if (accent) {
+    for (guint i = 0; i < G_N_ELEMENTS (accents); i++) {
+      double dr = accent->red * 255 - accents[i].red;
+      double dg = accent->green * 255 - accents[i].green;
+      double db = accent->blue * 255 - accents[i].blue;
+      double distance = dr * dr + dg * dg + db * db;
+
+      if (distance < best_distance) {
+        best_distance = distance;
+        best = accents[i].name;
+      }
+    }
+    gdk_rgba_free (accent);
+  }
+
+  theme = g_strdup_printf ("io.elementary.stylesheet.%s", best);
+  g_object_set (gtk_settings_get_default (), "gtk-theme-name", theme, NULL);
+}
+#endif
+
 static void
 ephy_shell_startup (GApplication *application)
 {
@@ -631,20 +656,16 @@ ephy_shell_startup (GApplication *application)
   if (is_desktop_pantheon ()) {
     /* If we are under Pantheon set the icon-theme and cursor-theme accordingly. */
     GtkSettings *settings = gtk_settings_get_default ();
-    g_autofree char *theme_name = NULL;
 
     g_object_set (settings,
                   "gtk-icon-theme-name", "elementary",
                   "gtk-cursor-theme-name", "elementary",
                   NULL);
 
-    g_object_get (settings, "gtk-theme-name", &theme_name, NULL);
-
-    if (!g_str_has_prefix (theme_name, "io.elementary")) {
-      g_object_set (settings,
-                    "gtk-theme-name", "io.elementary.stylesheet.blueberry",
-                    NULL);
-    }
+    /* The elementary stylesheet styles the libadwaita widgets; use the variant that matches the system accent colour */
+    update_stylesheet_accent ();
+    g_signal_connect (granite_settings_get_default (), "notify::accent-color",
+                      G_CALLBACK (update_stylesheet_accent), NULL);
 
     shell->style_provider = GTK_STYLE_PROVIDER (gtk_css_provider_new ());
     gtk_css_provider_load_from_resource (GTK_CSS_PROVIDER (shell->style_provider),
