@@ -23,8 +23,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: epiphany main\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/epiphany/issues/\n"
-"POT-Creation-Date: 2026-09-05 14:27+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2026-09-06 11:16+0900\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.gnome.org/teams/ja/>\n"
@@ -34,68 +34,90 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: data/org.gnome.Epiphany.desktop.in.in:2
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:6 embed/ephy-about-handler.c:206
-#: embed/ephy-about-handler.c:238 src/ephy-main.c:104 src/ephy-main.c:268
-#: src/ephy-main.c:430
-msgid "Web"
-msgstr "Web"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
-#: data/org.gnome.Epiphany.desktop.in.in:3
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "Web ブラウザー"
 
-#: data/org.gnome.Epiphany.desktop.in.in:4
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:7
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "ウェブを閲覧します"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Epiphany.desktop.in.in:6
-msgid "web;browser;internet;epiphany;"
-msgstr "web;browser;internet;epiphany;ウェブ;ブラウザー;インターネット;"
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr "web;browser;internet;ウェブ;ブラウザー;インターネット;"
 
-#: data/org.gnome.Epiphany.desktop.in.in:20
+#: data/com.oculusdesktop.web.desktop.in.in:20
 msgid "New Window"
 msgstr "新しいウィンドウ"
 
-#: data/org.gnome.Epiphany.desktop.in.in:24
+#: data/com.oculusdesktop.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "新しい匿名ウィンドウ"
 
-#: data/org.gnome.epiphany.gschema.xml:13
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr "ブラウザーウィンドウ"
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "ブラウザーにカーソルを表示する"
 
-#: data/org.gnome.epiphany.gschema.xml:17
+#: data/com.oculusdesktop.web.gschema.xml:16
 msgid "Home page"
 msgstr "ホームページ"
 
-#: data/org.gnome.epiphany.gschema.xml:18
+#: data/com.oculusdesktop.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "ユーザーのホームページのアドレス。"
 
-#: data/org.gnome.epiphany.gschema.xml:22
+#: data/com.oculusdesktop.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "デフォルトの検索エンジン"
 
-#: data/org.gnome.epiphany.gschema.xml:23
+#: data/com.oculusdesktop.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "デフォルトで選択される検索エンジンの名前です。"
 
-#: data/org.gnome.epiphany.gschema.xml:27
+#: data/com.oculusdesktop.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "匿名モードの検索エンジン"
 
-#: data/org.gnome.epiphany.gschema.xml:28
+#: data/com.oculusdesktop.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "匿名モードで選択される検索エンジンの名前です。"
 
-#: data/org.gnome.epiphany.gschema.xml:39
+#: data/com.oculusdesktop.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "検索エンジンの一覧。"
 
-#: data/org.gnome.epiphany.gschema.xml:40
+#: data/com.oculusdesktop.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -108,30 +130,30 @@ msgstr ""
 "ワードは %s に置き換えられます。\"bang\" は検索エンジンの bang (ショートカッ"
 "トの単語) です。"
 
-#: data/org.gnome.epiphany.gschema.xml:50
+#: data/com.oculusdesktop.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "検索のサジェストを有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:51
+#: data/com.oculusdesktop.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "URL 入力欄のポップダウンに検索のサジェストを表示するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:55
+#: data/com.oculusdesktop.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "新しいウィンドウを強制的にタブで開く"
 
-#: data/org.gnome.epiphany.gschema.xml:56
+#: data/com.oculusdesktop.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 "新しいウィンドウを開く要求があった場合に、新しいウィンドウを開く代わりにタブ"
 "で開きます。"
 
-#: data/org.gnome.epiphany.gschema.xml:63
+#: data/com.oculusdesktop.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "自動的に前回のセッションを復元するかどうか"
 
-#: data/org.gnome.epiphany.gschema.xml:64
+#: data/com.oculusdesktop.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -141,13 +163,13 @@ msgstr ""
 "回、アプリケーションを前回の状態に復元します)、“crashed” (アプリケーションが"
 "クラッシュした場合のみセッションを復元します) です。"
 
-#: data/org.gnome.epiphany.gschema.xml:68
+#: data/com.oculusdesktop.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
 msgstr "セッション復元時にすぐに表示されないタブの読み込みを遅延させるかどうか"
 
-#: data/org.gnome.epiphany.gschema.xml:69
+#: data/com.oculusdesktop.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -155,11 +177,11 @@ msgstr ""
 "このオプションを true に設定すると、セッション復元時に、ユーザーがタブを開く"
 "まで該当のタブのページ読み込みを開始しません。"
 
-#: data/org.gnome.epiphany.gschema.xml:73
+#: data/com.oculusdesktop.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "広告ブロックフィルターの一覧"
 
-#: data/org.gnome.epiphany.gschema.xml:74
+#: data/com.oculusdesktop.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
@@ -167,11 +189,11 @@ msgstr ""
 "広告ブロッカーが使用するコンテンツフィルタリングルールを持つ URL の JSON 形式"
 "のリスト。"
 
-#: data/org.gnome.epiphany.gschema.xml:78
+#: data/com.oculusdesktop.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "標準のブラウザーに設定することを確認するかどうか"
 
-#: data/org.gnome.epiphany.gschema.xml:79
+#: data/com.oculusdesktop.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
@@ -179,21 +201,21 @@ msgstr ""
 "このオプションを true に設定すると、Web がデフォルトのブラウザーに設定されて"
 "いない場合、デフォルトにするか確認します。"
 
-#: data/org.gnome.epiphany.gschema.xml:83
+#: data/com.oculusdesktop.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "匿名モードで起動する"
 
-#: data/org.gnome.epiphany.gschema.xml:84
+#: data/com.oculusdesktop.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr ""
 "このオプションを true に設定すると常にブラウザーを匿名モードで起動します"
 
-#: data/org.gnome.epiphany.gschema.xml:88
+#: data/com.oculusdesktop.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "データのクリアを有効にする項目。"
 
-#: data/org.gnome.epiphany.gschema.xml:89
+#: data/com.oculusdesktop.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -207,11 +229,11 @@ msgstr ""
 "ベース、64 = プラグインデータ、128 = HSTS ポリシーキャッシュ、256 = "
 "Intelligent Tracking Prevention データ。"
 
-#: data/org.gnome.epiphany.gschema.xml:95
+#: data/com.oculusdesktop.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr "タブのサイズをタブバーの空き領域に合わせて拡大する。"
 
-#: data/org.gnome.epiphany.gschema.xml:96
+#: data/com.oculusdesktop.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -219,19 +241,19 @@ msgstr ""
 "有効にすると、タブバーの利用可能な領域全体を使用するようにタブを拡大します。"
 "この設定は Pantheon デスクトップでは無視されます。"
 
-#: data/org.gnome.epiphany.gschema.xml:100
+#: data/com.oculusdesktop.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "URL バーを下に表示"
 
-#: data/org.gnome.epiphany.gschema.xml:101
+#: data/com.oculusdesktop.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "URL バーを下に表示するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:105
+#: data/com.oculusdesktop.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "タブバーの表示/非表示のポリシー。"
 
-#: data/org.gnome.epiphany.gschema.xml:106
+#: data/com.oculusdesktop.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -243,21 +265,21 @@ msgstr ""
 "す)、“never” (タブバーを表示しません) です。この設定は Pantheon デスクトップ"
 "または “always” を使用している場合は無視されます。"
 
-#: data/org.gnome.epiphany.gschema.xml:110
+#: data/com.oculusdesktop.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "最後のタブを閉じたときにウィンドウを開いたままにする"
 
-#: data/org.gnome.epiphany.gschema.xml:111
+#: data/com.oculusdesktop.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 "有効な場合、最後のタブを閉じてもアプリケーションウィンドウを開いたままにしま"
 "す。"
 
-#: data/org.gnome.epiphany.gschema.xml:115
+#: data/com.oculusdesktop.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "WebKit の機能の設定ページを表示する。"
 
-#: data/org.gnome.epiphany.gschema.xml:116
+#: data/com.oculusdesktop.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -267,11 +289,11 @@ msgstr ""
 "するかどうかを制御します。この設定は Technology Preview 版では無視され、常に "
 "true が使われます。"
 
-#: data/org.gnome.epiphany.gschema.xml:120
+#: data/com.oculusdesktop.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr "機能設定のページに内部的な WebKit の機能を表示する。"
 
-#: data/org.gnome.epiphany.gschema.xml:121
+#: data/com.oculusdesktop.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
@@ -279,11 +301,11 @@ msgstr ""
 "設定ウィンドウの機能設定のページに内部的な WebKit の機能を表示するかどうかを"
 "制御します。"
 
-#: data/org.gnome.epiphany.gschema.xml:127
+#: data/com.oculusdesktop.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "リーダーモードの記事のフォントスタイル。"
 
-#: data/org.gnome.epiphany.gschema.xml:128
+#: data/com.oculusdesktop.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -291,11 +313,11 @@ msgstr ""
 "リーダーモードで表示している記事のメインの本文で使用するスタイルを選択しま"
 "す。設定可能な値は ”sans” と ”serif” です。"
 
-#: data/org.gnome.epiphany.gschema.xml:132
+#: data/com.oculusdesktop.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "リーダーモードの配色。"
 
-#: data/org.gnome.epiphany.gschema.xml:133
+#: data/com.oculusdesktop.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -307,23 +329,25 @@ msgstr ""
 "設定は、GNOME 42 以降のように、システム全体でダークスタイルの設定を提供するシ"
 "ステムでは無視されます。"
 
-#: data/org.gnome.epiphany.gschema.xml:139
+#: data/com.oculusdesktop.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "最小のフォントサイズ"
 
-#: data/org.gnome.epiphany.gschema.xml:143
-msgid "Use GNOME fonts"
-msgstr "GNOME のシステムフォントを使用する"
+#: data/com.oculusdesktop.web.gschema.xml:142
+#, fuzzy
+msgid "Use system fonts"
+msgstr "カスタムフォントを使用する"
 
-#: data/org.gnome.epiphany.gschema.xml:144
-msgid "Use GNOME font settings."
+#: data/com.oculusdesktop.web.gschema.xml:143
+#, fuzzy
+msgid "Use the system font settings."
 msgstr "GNOME のフォント設定を使用します。"
 
-#: data/org.gnome.epiphany.gschema.xml:148
+#: data/com.oculusdesktop.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "ゴシック体 (Sans-serif)"
 
-#: data/org.gnome.epiphany.gschema.xml:149
+#: data/com.oculusdesktop.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
@@ -331,11 +355,11 @@ msgstr ""
 "use-gnome-fonts が設定されている場合に、Sans Serif のデスクトップフォントを上"
 "書きするための値です。"
 
-#: data/org.gnome.epiphany.gschema.xml:153
+#: data/com.oculusdesktop.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "明朝体 (Serif)"
 
-#: data/org.gnome.epiphany.gschema.xml:154
+#: data/com.oculusdesktop.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
@@ -343,11 +367,11 @@ msgstr ""
 "use-gnome-fonts が設定されている場合に、Serif のデスクトップフォントを上書き"
 "するための値です。"
 
-#: data/org.gnome.epiphany.gschema.xml:158
+#: data/com.oculusdesktop.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "等幅 (Monospace)"
 
-#: data/org.gnome.epiphany.gschema.xml:159
+#: data/com.oculusdesktop.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
@@ -355,78 +379,78 @@ msgstr ""
 "use-gnome-fonts が設定されている場合に、Monospace のデスクトップフォントを上"
 "書きするための値です。"
 
-#: data/org.gnome.epiphany.gschema.xml:163
+#: data/com.oculusdesktop.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "カスタム CSS を使用する"
 
-#: data/org.gnome.epiphany.gschema.xml:164
+#: data/com.oculusdesktop.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr ""
 "カスタムの CSS ファイルを使用して、ウェブサイト独自の CSS に変更を加えます。"
 
-#: data/org.gnome.epiphany.gschema.xml:168
+#: data/com.oculusdesktop.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "カスタム JS を使用する"
 
-#: data/org.gnome.epiphany.gschema.xml:169
+#: data/com.oculusdesktop.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "カスタムの JS を使用して、ウェブサイトに変更を加えます。"
 
-#: data/org.gnome.epiphany.gschema.xml:173
+#: data/com.oculusdesktop.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "スペルチェックを有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:174
+#: data/com.oculusdesktop.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "編集可能な領域に入力したテキストをスペルチェックします。"
 
-#: data/org.gnome.epiphany.gschema.xml:178
+#: data/com.oculusdesktop.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "デフォルトの文字エンコーディング"
 
-#: data/org.gnome.epiphany.gschema.xml:179
+#: data/com.oculusdesktop.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 "デフォルトの文字エンコーディングです。WebKitGTK が理解できる値が指定できま"
 "す。"
 
-#: data/org.gnome.epiphany.gschema.xml:183
+#: data/com.oculusdesktop.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "言語"
 
-#: data/org.gnome.epiphany.gschema.xml:184
+#: data/com.oculusdesktop.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "優先する言語です。ロケールコードの配列を指定するか、現在のロケールを使用する"
 "ために ”system” を指定します。"
 
-#: data/org.gnome.epiphany.gschema.xml:188
+#: data/com.oculusdesktop.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "ポップアップを許可する"
 
-#: data/org.gnome.epiphany.gschema.xml:189
+#: data/com.oculusdesktop.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 "JavaScript を使用して新しいウィンドウを開くことを許可します (JavaScript が有"
 "効な場合)。"
 
-#: data/org.gnome.epiphany.gschema.xml:193
+#: data/com.oculusdesktop.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "Cookie バナーを隠す"
 
-#: data/org.gnome.epiphany.gschema.xml:194
+#: data/com.oculusdesktop.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "Cookie バナーを隠します。"
 
-#: data/org.gnome.epiphany.gschema.xml:198
+#: data/com.oculusdesktop.web.gschema.xml:197
 msgid "User agent"
 msgstr "ユーザーエージェント"
 
-#: data/org.gnome.epiphany.gschema.xml:199
+#: data/com.oculusdesktop.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
@@ -434,37 +458,37 @@ msgstr ""
 "ユーザーエージェント文字列は、ウェブサーバーがブラウザーを識別するのに使用し"
 "ます。"
 
-#: data/org.gnome.epiphany.gschema.xml:203
+#: data/com.oculusdesktop.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "広告ブロック機能を有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:204
+#: data/com.oculusdesktop.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "ウェブページが表示しようとする埋め込みの広告をブロックするかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:208
+#: data/com.oculusdesktop.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "パスワードを保存する"
 
-#: data/org.gnome.epiphany.gschema.xml:209
+#: data/com.oculusdesktop.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "ウェブサイトのパスワードを保存し、事前に入力するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:213
+#: data/com.oculusdesktop.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "フォームデータを自動入力"
 
-#: data/org.gnome.epiphany.gschema.xml:214
+#: data/com.oculusdesktop.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "ウェブサイトのフォームデータを自動入力するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:218
+#: data/com.oculusdesktop.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "サイト固有の Quirks を有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:219
+#: data/com.oculusdesktop.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -472,19 +496,19 @@ msgstr ""
 "Quirks を有効にして、特定のウェブサイトの動作をより良くします。特定の問題をデ"
 "バッグする場合は、この設定を無効にすることをお勧めします。"
 
-#: data/org.gnome.epiphany.gschema.xml:223
+#: data/com.oculusdesktop.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "Intelligent Tracking Prevention (ITP) を有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:224
+#: data/com.oculusdesktop.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "Intelligent Tracking Preventionを有効にするかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:228
+#: data/com.oculusdesktop.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "ウェブサイトへローカルウェブサイトデータの保存を許可"
 
-#: data/org.gnome.epiphany.gschema.xml:229
+#: data/com.oculusdesktop.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -493,23 +517,23 @@ msgstr ""
 "ことを許可するかどうか。この設定を無効にすると、多くのウェブサイトが正常に動"
 "作しなくなります。"
 
-#: data/org.gnome.epiphany.gschema.xml:233
+#: data/com.oculusdesktop.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "新しいページのデフォルトの拡大率"
 
-#: data/org.gnome.epiphany.gschema.xml:237
+#: data/com.oculusdesktop.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "リーダーモードでのデフォルトの拡大率。"
 
-#: data/org.gnome.epiphany.gschema.xml:238
+#: data/com.oculusdesktop.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "リーダーモードで表示するページのデフォルトの拡大率を設定します。"
 
-#: data/org.gnome.epiphany.gschema.xml:242
+#: data/com.oculusdesktop.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "オートサーチを有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:243
+#: data/com.oculusdesktop.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -520,11 +544,11 @@ msgstr ""
 "るかどうか。この設定が無効な場合、ドロップダウンメニューから検索エンジンを明"
 "示的に選択しない限り、すべての文字列が URL として読み込まれます。"
 
-#: data/org.gnome.epiphany.gschema.xml:247
+#: data/com.oculusdesktop.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "マウスジェスチャーを有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:248
+#: data/com.oculusdesktop.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -532,35 +556,35 @@ msgstr ""
 "マウスジェスチャーを有効にするかどうか。マウスジェスチャーは Opera の動作に基"
 "づいており、中ボタン + ジェスチャーを使用してアクティブ化されます。"
 
-#: data/org.gnome.epiphany.gschema.xml:252
+#: data/com.oculusdesktop.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "ナビゲーションジェスチャーを有効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:253
+#: data/com.oculusdesktop.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "戻る/進むのナビゲーションジェスチャーを有効にするかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:257
+#: data/com.oculusdesktop.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "最近使用したアップロードディレクトリ"
 
-#: data/org.gnome.epiphany.gschema.xml:258
+#: data/com.oculusdesktop.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "最近使用したアップロードディレクトリを記録します"
 
-#: data/org.gnome.epiphany.gschema.xml:262
+#: data/com.oculusdesktop.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "最近使用したダウンロードディレクトリ"
 
-#: data/org.gnome.epiphany.gschema.xml:263
+#: data/com.oculusdesktop.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "最近使用したダウンロードディレクトリを記録します"
 
-#: data/org.gnome.epiphany.gschema.xml:267
+#: data/com.oculusdesktop.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "ハードウェアアクセラレーションポリシー"
 
-#: data/org.gnome.epiphany.gschema.xml:268
+#: data/com.oculusdesktop.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -573,47 +597,27 @@ msgstr ""
 "加し、深刻なハードウェア固有のグラフィックスドライバのバグに遭遇する可能性が"
 "あります。"
 
-#: data/org.gnome.epiphany.gschema.xml:272
+#: data/com.oculusdesktop.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "ダウンロードするディレクトリを常に確認する"
 
-#: data/org.gnome.epiphany.gschema.xml:273
+#: data/com.oculusdesktop.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr "ダウンロードするたびにディレクトリ選択ダイアログを表示するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:277
+#: data/com.oculusdesktop.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "新しく開いたタブにすぐに切り替える"
 
-#: data/org.gnome.epiphany.gschema.xml:278
+#: data/com.oculusdesktop.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "自動的に新しく開いたタブに切り替えるかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:282
-msgid "Enable WebExtensions"
-msgstr "WebExtensions を有効にする"
-
-#: data/org.gnome.epiphany.gschema.xml:283
-msgid ""
-"Whether to enable WebExtensions. WebExtensions is a cross-browser system for "
-"extensions."
-msgstr ""
-"WebExtensions を有効にするかどうか。WebExtensions は拡張機能用のクロスブラウ"
-"ザーシステムです。"
-
-#: data/org.gnome.epiphany.gschema.xml:287
-msgid "Active WebExtensions"
-msgstr "WebExtensions をアクティブにする"
-
-#: data/org.gnome.epiphany.gschema.xml:288
-msgid "Indicates which WebExtensions are set to active."
-msgstr "どの WebExtensions をアクティブにするかを示します。"
-
-#: data/org.gnome.epiphany.gschema.xml:292
+#: data/com.oculusdesktop.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "開発者用アクションを表示"
 
-#: data/org.gnome.epiphany.gschema.xml:293
+#: data/com.oculusdesktop.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
@@ -621,44 +625,44 @@ msgstr ""
 "開発者用のコンテキストメニューアクションを表示するかどうか。この設定を有効に"
 "すると、ページのソースの表示や要素の検査が可能になります。"
 
-#: data/org.gnome.epiphany.gschema.xml:297
+#: data/com.oculusdesktop.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "常に完全な URL を表示する"
 
-#: data/org.gnome.epiphany.gschema.xml:298
+#: data/com.oculusdesktop.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 "フォーカスが外れているときでも、アドレスバーに完全な URL を表示するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:302
+#: data/com.oculusdesktop.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "自動的に URI を開く"
 
-#: data/org.gnome.epiphany.gschema.xml:303
+#: data/com.oculusdesktop.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr "これは、セキュリティオリジンから URL スキームへの権限マップです。"
 
-#: data/org.gnome.epiphany.gschema.xml:309
+#: data/com.oculusdesktop.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "ウェブアプリケーションの追加 URL"
 
-#: data/org.gnome.epiphany.gschema.xml:310
+#: data/com.oculusdesktop.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "ウェブアプリケーションで開くべき URL の一覧"
 
-#: data/org.gnome.epiphany.gschema.xml:314
+#: data/com.oculusdesktop.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "WebApp にナビゲーションボタンを表示する"
 
-#: data/org.gnome.epiphany.gschema.xml:315
+#: data/com.oculusdesktop.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "WebApp にナビゲーションボタンを表示するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:319
+#: data/com.oculusdesktop.web.gschema.xml:308
 msgid "Run in background"
 msgstr "バックグラウンドで実行する"
 
-#: data/org.gnome.epiphany.gschema.xml:320
+#: data/com.oculusdesktop.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
@@ -666,19 +670,19 @@ msgstr ""
 "有効な場合、ウィンドウを閉じた後もアプリケーションはバックグラウンドで実行さ"
 "れます。"
 
-#: data/org.gnome.epiphany.gschema.xml:324
+#: data/com.oculusdesktop.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "WebApp をシステム全体で使用する"
 
-#: data/org.gnome.epiphany.gschema.xml:325
+#: data/com.oculusdesktop.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "有効な場合、アプリケーションは編集または削除できません。"
 
-#: data/org.gnome.epiphany.gschema.xml:331
+#: data/com.oculusdesktop.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "ダウンロードフォルダー"
 
-#: data/org.gnome.epiphany.gschema.xml:332
+#: data/com.oculusdesktop.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -686,43 +690,43 @@ msgstr ""
 "ダウンロードしたファイルを保存する先のフォルダーのパス: デフォルトでは“ダウン"
 "ロード”もしくは“デスクトップ”がダウンロードフォルダーに使用されます。"
 
-#: data/org.gnome.epiphany.gschema.xml:339
+#: data/com.oculusdesktop.web.gschema.xml:328
 msgid "Window position"
 msgstr "ウィンドウの位置"
 
-#: data/org.gnome.epiphany.gschema.xml:340
+#: data/com.oculusdesktop.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr "前のセッションから復元されていない新しいウィンドウの位置を指定します。"
 
-#: data/org.gnome.epiphany.gschema.xml:344
+#: data/com.oculusdesktop.web.gschema.xml:333
 msgid "Window size"
 msgstr "ウィンドウのサイズ"
 
-#: data/org.gnome.epiphany.gschema.xml:345
+#: data/com.oculusdesktop.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 "前のセッションから復元されていない新しいウィンドウのサイズを指定します。"
 
-#: data/org.gnome.epiphany.gschema.xml:349
+#: data/com.oculusdesktop.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "最大化"
 
-#: data/org.gnome.epiphany.gschema.xml:350
+#: data/com.oculusdesktop.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
 msgstr ""
 "前のセッションから復元されていない新しいウィンドウをまず最大化するかどうか。"
 
-#: data/org.gnome.epiphany.gschema.xml:365
+#: data/com.oculusdesktop.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "進む/戻るボタンを無効にする"
 
-#: data/org.gnome.epiphany.gschema.xml:366
+#: data/com.oculusdesktop.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -730,216 +734,11 @@ msgstr ""
 "“true” に設定すると、進む/戻るボタンが無効になり、ユーザーは直前のブラウザー"
 "履歴にアクセスできなくなります"
 
-#: data/org.gnome.epiphany.gschema.xml:384
-msgid "Firefox Sync Token Server URL"
-msgstr "Firefox Sync トークンサーバーの URL"
-
-#: data/org.gnome.epiphany.gschema.xml:385
-msgid "URL to a custom Firefox Sync token server."
-msgstr "カスタム Firefox Sync トークンサーバーの URL です。"
-
-#: data/org.gnome.epiphany.gschema.xml:389
-msgid "Firefox Sync Accounts Server URL"
-msgstr "Firefox Sync アカウントサーバーの URL"
-
-#: data/org.gnome.epiphany.gschema.xml:390
-msgid "URL to a custom Firefox Sync accounts server."
-msgstr "Firefox Sync アカウントサーバーのカスタム URL です。"
-
-#: data/org.gnome.epiphany.gschema.xml:394
-msgid "Currently signed in sync user"
-msgstr "現在サインインしている同期ユーザー"
-
-#: data/org.gnome.epiphany.gschema.xml:395
-msgid ""
-"The email linked to the Mozilla account used to sync data with Mozilla’s "
-"servers."
-msgstr ""
-"Mozilla のサーバーとデータを同期するために使用される Mozilla アカウントにリン"
-"クされたメールアドレス。"
-
-#: data/org.gnome.epiphany.gschema.xml:399
-msgid "Last sync timestamp"
-msgstr "最後の同期のタイムスタンプ"
-
-#: data/org.gnome.epiphany.gschema.xml:400
-msgid "The UNIX time at which last sync was made in seconds."
-msgstr "最後に同期が行われた UNIX 時間 (秒)。"
-
-#: data/org.gnome.epiphany.gschema.xml:404
-msgid "Sync device ID"
-msgstr "同期デバイス ID"
-
-#: data/org.gnome.epiphany.gschema.xml:405
-msgid "The sync device ID of the current device."
-msgstr "現在のデバイスの同期デバイス ID。"
-
-#: data/org.gnome.epiphany.gschema.xml:409
-msgid "Sync device name"
-msgstr "同期デバイス名"
-
-#: data/org.gnome.epiphany.gschema.xml:410
-msgid "The sync device name of the current device."
-msgstr "現在のデバイスの同期デバイス名。"
-
-#: data/org.gnome.epiphany.gschema.xml:414
-msgid "The sync frequency in minutes"
-msgstr "同期の頻度 (分単位)"
-
-#: data/org.gnome.epiphany.gschema.xml:415
-msgid "The number of minutes between two consecutive syncs."
-msgstr "2回の連続した同期の間隔 (分単位)。"
-
-#: data/org.gnome.epiphany.gschema.xml:419
-msgid "Sync data with Firefox"
-msgstr "Firefox とデータを同期する"
-
-#: data/org.gnome.epiphany.gschema.xml:420
-msgid ""
-"TRUE if Ephy collections should be synced with Firefox collections, FALSE "
-"otherwise."
-msgstr ""
-"Ephy コレクションを Firefox コレクションと同期する場合は TRUE、そうでなけれ"
-"ば FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:424
-msgid "Enable bookmarks sync"
-msgstr "ブックマークの同期を有効にする"
-
-#: data/org.gnome.epiphany.gschema.xml:425
-msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
-msgstr "ブックマークコレクションを同期する場合は TRUE、そうでなければ FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:429
-msgid "Bookmarks sync timestamp"
-msgstr "ブックマークの同期のタイムスタンプ"
-
-#: data/org.gnome.epiphany.gschema.xml:430
-msgid "The timestamp at which last bookmarks sync was made."
-msgstr "最後にブックマーク同期が行われたタイムスタンプ。"
-
-#: data/org.gnome.epiphany.gschema.xml:434
-#: data/org.gnome.epiphany.gschema.xml:449
-#: data/org.gnome.epiphany.gschema.xml:464
-#: data/org.gnome.epiphany.gschema.xml:479
-msgid "Initial sync or normal sync"
-msgstr "最初の同期または通常の同期"
-
-#: data/org.gnome.epiphany.gschema.xml:435
-msgid ""
-"TRUE if bookmarks collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"ブックマークコレクションを初めて同期する必要がある場合は TRUE、そうでなけれ"
-"ば FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:439
-msgid "Enable passwords sync"
-msgstr "パスワードの同期を有効にする"
-
-#: data/org.gnome.epiphany.gschema.xml:440
-msgid "TRUE if passwords collection should be synced, FALSE otherwise."
-msgstr "パスワードコレクションを同期する場合は TRUE、そうでなければ FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:444
-msgid "Passwords sync timestamp"
-msgstr "パスワードの同期のタイムスタンプ"
-
-#: data/org.gnome.epiphany.gschema.xml:445
-msgid "The timestamp at which last passwords sync was made."
-msgstr "最後にパスワード同期が行われたタイムスタンプ。"
-
-#: data/org.gnome.epiphany.gschema.xml:450
-msgid ""
-"TRUE if passwords collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"パスワードコレクションを初めて同期する必要がある場合は TRUE、そうでなければ "
-"FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:454
-msgid "Enable history sync"
-msgstr "履歴の同期を有効にする"
-
-#: data/org.gnome.epiphany.gschema.xml:455
-msgid "TRUE if history collection should be synced, FALSE otherwise."
-msgstr "履歴コレクションを同期する場合は TRUE、そうでなければ FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:459
-msgid "History sync timestamp"
-msgstr "履歴の同期のタイムスタンプ"
-
-#: data/org.gnome.epiphany.gschema.xml:460
-msgid "The timestamp at which last history sync was made."
-msgstr "最後に履歴同期が行われたタイムスタンプ。"
-
-#: data/org.gnome.epiphany.gschema.xml:465
-msgid ""
-"TRUE if history collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"履歴コレクションを初めて同期する必要がある場合は TRUE、そうでなければ FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:469
-msgid "Enable extension storage sync"
-msgstr "拡張機能のストレージの同期を有効にする"
-
-#: data/org.gnome.epiphany.gschema.xml:470
-msgid "TRUE if extension storage collection should be synced, FALSE otherwise."
-msgstr ""
-"拡張機能のストレージのコレクションを同期する場合は TRUE、そうでなければ "
-"FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:474
-msgid "Extension storage sync timestamp"
-msgstr "拡張機能のストレージの同期のタイムスタンプ"
-
-#: data/org.gnome.epiphany.gschema.xml:475
-msgid "The timestamp at which last extension storage sync was made."
-msgstr "最後に拡張機能のストレージの同期が行われたタイムスタンプ。"
-
-#: data/org.gnome.epiphany.gschema.xml:480
-msgid ""
-"TRUE if extension storage collection needs to be synced for the first time, "
-"FALSE otherwise."
-msgstr ""
-"拡張機能のストレージのコレクションを初めて同期する必要がある場合は TRUE、そう"
-"でなければ FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:484
-msgid "Enable open tabs sync"
-msgstr "開いているタブの同期を有効にする"
-
-#: data/org.gnome.epiphany.gschema.xml:485
-msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
-msgstr ""
-"開いているタブコレクションを同期する場合は TRUE、そうでなければ FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:489
-msgid "Open tabs sync timestamp"
-msgstr "開いているタブの同期のタイムスタンプ"
-
-#: data/org.gnome.epiphany.gschema.xml:490
-msgid "The timestamp at which last open tabs sync was made."
-msgstr "最後に開いているタブの同期が行われたタイムスタンプ。"
-
-#: data/org.gnome.epiphany.gschema.xml:494
-msgid "Enable sync change logging to disk"
-msgstr "同期の変更のロギングを有効にする"
-
-#: data/org.gnome.epiphany.gschema.xml:495
-msgid ""
-"Whether to log detailed sync record changes to sync-changes.log in the "
-"profile directory for debugging."
-msgstr ""
-"デバッグ目的で、プロファイルディレクトリー内の sync-changes.log に詳細な同期"
-"レコードの変更を記録するかどうか。"
-
-#: data/org.gnome.epiphany.gschema.xml:506
+#: data/com.oculusdesktop.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr "マイクのアクセス許可を要求されたときに適用する決定"
 
-#: data/org.gnome.epiphany.gschema.xml:507
+#: data/com.oculusdesktop.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -951,12 +750,12 @@ msgstr ""
 "ザーがユーザーに許可を求める必要があることを意味します。“allow” と “deny” "
 "は、リクエストに応じて自動的に決定を下すことを示します。"
 
-#: data/org.gnome.epiphany.gschema.xml:511
+#: data/com.oculusdesktop.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr "位置情報のアクセス許可を要求されたときに適用する決定"
 
-#: data/org.gnome.epiphany.gschema.xml:512
+#: data/com.oculusdesktop.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -968,12 +767,12 @@ msgstr ""
 "ウザーがユーザーに許可を求める必要があることを意味します。“allow” と “deny” "
 "は、リクエストに応じて自動的に決定を下すことを示します。"
 
-#: data/org.gnome.epiphany.gschema.xml:516
+#: data/com.oculusdesktop.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr "通知のアクセス許可を要求されたときに適用する決定"
 
-#: data/org.gnome.epiphany.gschema.xml:517
+#: data/com.oculusdesktop.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -985,12 +784,12 @@ msgstr ""
 "許可を求める必要があることを意味します。“allow” と “deny” は、リクエストに応"
 "じて自動的に決定を下すことを示します。"
 
-#: data/org.gnome.epiphany.gschema.xml:521
+#: data/com.oculusdesktop.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr "パスワード保存のアクセス許可を要求されたときに適用する決定"
 
-#: data/org.gnome.epiphany.gschema.xml:522
+#: data/com.oculusdesktop.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -1002,11 +801,11 @@ msgstr ""
 "ザーに許可を求める必要があることを意味します。“allow” と “deny” は、リクエス"
 "トに応じて自動的に決定を下すことを示します。"
 
-#: data/org.gnome.epiphany.gschema.xml:526
+#: data/com.oculusdesktop.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr "ウェブカメラのアクセス許可を要求されたときに適用する決定"
 
-#: data/org.gnome.epiphany.gschema.xml:527
+#: data/com.oculusdesktop.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -1018,11 +817,11 @@ msgstr ""
 "ブラウザーがユーザーに許可を求める必要があることを意味します。“allow” と "
 "“deny” は、リクエストに応じて自動的に決定を下すことを示します。"
 
-#: data/org.gnome.epiphany.gschema.xml:531
+#: data/com.oculusdesktop.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr "ディスプレイのアクセス許可を要求されたときに適用する決定"
 
-#: data/org.gnome.epiphany.gschema.xml:532
+#: data/com.oculusdesktop.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -1034,12 +833,12 @@ msgstr ""
 "ブラウザーがユーザーに許可を求める必要があることを意味します。“allow” と "
 "“deny” は、リクエストに応じて自動的に決定を下すことを示します。"
 
-#: data/org.gnome.epiphany.gschema.xml:536
+#: data/com.oculusdesktop.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr "このホストに対して広告のアクセス許可を要求されたときに適用する決定"
 
-#: data/org.gnome.epiphany.gschema.xml:537
+#: data/com.oculusdesktop.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -1051,13 +850,13 @@ msgstr ""
 "用されることを意味します。“allow” と “deny” は、リクエストに応じて自動的に決"
 "定を下すことを示します。"
 
-#: data/org.gnome.epiphany.gschema.xml:541
+#: data/com.oculusdesktop.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 "このホストに対して自動再生ポリシーのアクセス許可を要求されたときに適用する決"
 "定"
 
-#: data/org.gnome.epiphany.gschema.xml:542
+#: data/com.oculusdesktop.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -1069,78 +868,52 @@ msgstr ""
 "を許可することを意味します。“allow” と “deny” は、それぞれメディアの自動再生"
 "を許可/拒否することを示します。"
 
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:9
-msgid ""
-"The web browser for GNOME, featuring tight integration with the desktop and "
-"a simple and intuitive user interface that allows you to focus on your web "
-"pages. If you’re looking for a simple, clean, beautiful view of the web, "
-"this is the browser for you."
-msgstr ""
-"GNOME 向けのウェブブラウザーです。デスクトップ環境との緊密な統合、およびウェ"
-"ブページに集中できるシンプルで直感的なインターフェースを特徴としています。シ"
-"ンプルで、クリーンで、Web を美しく見るためのブラウザーを探しているのなら、こ"
-"のブラウザーは最適です。"
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:15
-msgid "Web is often referred to by its code name, Epiphany."
-msgstr "Web はコード名から「Epiphany」と呼ばれることもよくあります。"
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:21
-msgid "A browser window"
-msgstr "ブラウザーウィンドウ"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:36
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:38
-msgid "The GNOME Project"
-msgstr "The GNOME Project"
-
-#: embed/ephy-about-handler.c:117 embed/ephy-about-handler.c:119
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
 msgid "Memory usage"
 msgstr "メモリ使用量"
 
-#: embed/ephy-about-handler.c:172
+#: embed/ephy-about-handler.vala:111
 #, c-format
 msgid "Version %s"
 msgstr "バージョン %s"
 
-#: embed/ephy-about-handler.c:203
-msgid "About Web"
-msgstr "Web について"
+#: embed/ephy-about-handler.vala:113
+msgid "Oculus Web Technology Preview"
+msgstr "Oculus Web Technology Preview"
 
-#: embed/ephy-about-handler.c:208 src/window-commands.c:1231
-msgid "Epiphany Technology Preview"
-msgstr "Epiphany Technology Preview"
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr "Oculus Web について"
 
-#: embed/ephy-about-handler.c:211
+#: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
 msgstr "シンプル、キレイ、ウェブの美しい景色を"
 
 #. Displayed when opening applications without any installed web apps.
-#: embed/ephy-about-handler.c:275 embed/ephy-about-handler.c:278
-#: embed/ephy-about-handler.c:346 embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
 msgid "Apps"
 msgstr "アプリ"
 
-#: embed/ephy-about-handler.c:279
+#: embed/ephy-about-handler.vala:177
 msgid "List of installed web apps"
 msgstr "インストール済みウェブアプリの一覧"
 
 #. Translators: Desktop notification when a new web app is created.
-#: embed/ephy-about-handler.c:331 src/window-commands.c:2017
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
 msgid "Launch"
 msgstr "起動"
 
-#: embed/ephy-about-handler.c:331
+#: embed/ephy-about-handler.vala:218
 msgid "Delete"
 msgstr "削除"
 
 #. Note for translators: this refers to the installation date.
-#: embed/ephy-about-handler.c:333
+#: embed/ephy-about-handler.vala:220
 msgid "Installed on:"
 msgstr "インストール日:"
 
-#: embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:241
 msgid ""
 "You can add your favorite website by clicking <b>Install as Web App…</b> "
 "within the page menu."
@@ -1149,36 +922,36 @@ msgstr ""
 "と、お気に入りのウェブサイトを追加できます。"
 
 #. Displayed when opening the browser for the first time.
-#: embed/ephy-about-handler.c:487
-msgid "Welcome to Web"
-msgstr "Web へようこそ"
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr "Oculus Web へようこそ"
 
-#: embed/ephy-about-handler.c:487
+#: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
 msgstr "ブラウジングを始めましょう。よく訪れるサイトがここに表示されます。"
 
-#: embed/ephy-about-handler.c:523
+#: embed/ephy-about-handler.vala:337
 #: embed/web-process-extension/resources/js/overview.js:165
 msgid "Remove from overview"
 msgstr "よく見るページ一覧から削除"
 
-#: embed/ephy-about-handler.c:524
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:313
 msgid "Unpin from overview"
 msgstr "よく見るページ一覧からピン留めを外す"
 
-#: embed/ephy-about-handler.c:524
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:317
 msgid "Pin to overview"
 msgstr "よく見るページ一覧にピン留め"
 
-#: embed/ephy-about-handler.c:612 embed/ephy-about-handler.c:613
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
 msgid "Private Browsing"
 msgstr "プライベートブラウジング"
 
-#: embed/ephy-about-handler.c:614
+#: embed/ephy-about-handler.vala:395
 msgid ""
 "You are currently browsing incognito. Pages viewed in this mode will not "
 "show up in your browsing history and all stored information will be cleared "
@@ -1188,14 +961,14 @@ msgstr ""
 "らず、ウィンドウを閉じた時点ですべての格納情報を消去します。なお、ダウンロー"
 "ドしたファイルは保持します。"
 
-#: embed/ephy-about-handler.c:618
+#: embed/ephy-about-handler.vala:396
 msgid ""
 "Incognito mode hides your activity only from people using this computer."
 msgstr ""
 "匿名モードを使用してあなたのアクセス履歴を隠蔽できるのは、このコンピューター"
 "を共用する他の人に対してだけです。"
 
-#: embed/ephy-about-handler.c:620
+#: embed/ephy-about-handler.vala:397
 msgid ""
 "It will not hide your activity from your employer if you are at work. Your "
 "internet service provider, your government, other governments, the websites "
@@ -1206,161 +979,149 @@ msgstr ""
 "政府機関、訪れたウェブサイト、およびそのサイトの広告主などは、依然としてあな"
 "たの行動を追跡できます。"
 
-#: embed/ephy-client-certificate-manager.c:310
-msgid "PIN required"
-msgstr "PIN が必要です"
-
-#: embed/ephy-client-certificate-manager.c:313
+#: embed/ephy-client-certificate-manager.vala:242
 #, c-format
 msgid "Please enter PIN for %s, to authenticate at %s:%d."
 msgstr "%s の PIN を入力してください。%s:%d で認証します。"
 
-#: embed/ephy-client-certificate-manager.c:321
-#: embed/ephy-client-certificate-manager.c:445 embed/ephy-download.c:780
-#: embed/ephy-web-view.c:1347 src/ephy-history-dialog.c:873
-#: src/ephy-passwords-view.c:156 src/ephy-shell.c:419 src/ephy-window.c:275
-#: src/ephy-window.c:2447 src/preferences/autofill-view.c:365
-#: src/preferences/extension-view.c:115
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr "PIN が必要です"
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
 #: src/resources/gtk/bookmark-properties.blp:29
-#: src/resources/gtk/firefox-sync-dialog.blp:105
-#: src/resources/gtk/history-dialog.blp:55
-#: src/resources/gtk/prefs-lang-dialog.blp:16 src/window-commands.c:364
-#: src/window-commands.c:569 src/window-commands.c:935
-#: src/window-commands.c:1402 src/window-commands.c:2110
-#: src/window-commands.c:3226
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
 msgid "_Cancel"
 msgstr "キャンセル(_C)"
 
-#: embed/ephy-client-certificate-manager.c:322
+#: embed/ephy-client-certificate-manager.vala:250
 msgid "_Login"
 msgstr "ログイン(_L)"
 
-#: embed/ephy-client-certificate-manager.c:334
+#: embed/ephy-client-certificate-manager.vala:256
 msgid "PIN"
 msgstr "PIN"
 
-#: embed/ephy-client-certificate-manager.c:430
-msgid "Select certificate"
-msgstr "証明書の選択"
-
-#: embed/ephy-client-certificate-manager.c:434
+#: embed/ephy-client-certificate-manager.vala:338
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication "
 "for %s."
 msgstr "ウェブサイト %s:%d が認証のために %s の証明書を要求しています。"
 
-#: embed/ephy-client-certificate-manager.c:439
+#: embed/ephy-client-certificate-manager.vala:341
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication."
 msgstr "ウェブサイト %s:%d が認証のために証明書を要求しています。"
 
-#: embed/ephy-client-certificate-manager.c:446 src/window-commands.c:368
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr "証明書の選択"
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
 msgid "_Select"
 msgstr "選択(_S)"
 
-#: embed/ephy-client-certificate-manager.c:488
+#: embed/ephy-client-certificate-manager.vala:382
 msgid "Remember Decision"
 msgstr "選択を保存"
 
-#: embed/ephy-client-certificate-manager.c:491
+#: embed/ephy-client-certificate-manager.vala:385
 msgid "Never"
 msgstr "保存しない"
 
-#: embed/ephy-client-certificate-manager.c:492
+#: embed/ephy-client-certificate-manager.vala:386
 msgid "For Session"
 msgstr "このセッションのみ"
 
-#: embed/ephy-client-certificate-manager.c:493
+#: embed/ephy-client-certificate-manager.vala:387
 msgid "Permanently"
 msgstr "今後も同様に処理"
 
-#: embed/ephy-download.c:728 src/preferences/prefs-general-page.c:589
-msgid "Select a Directory"
-msgstr "ディレクトリを選択"
-
-#: embed/ephy-download.c:736
-msgid "Select the Destination"
-msgstr "ダウンロード先を選択"
-
-#: embed/ephy-download.c:778
+#: embed/ephy-download.vala:295
 msgid "Download Requested"
 msgstr "ダウンロード要求"
 
-#: embed/ephy-download.c:781
+#: embed/ephy-download.vala:299
 msgid "_Download"
 msgstr "ダウンロード(_D)"
 
 #. Type
-#: embed/ephy-download.c:809
+#: embed/ephy-download.vala:310
 #, c-format
 msgid "Type: %s (%s)"
 msgstr "種類: %s (%s)"
 
 #. Source
-#: embed/ephy-download.c:815
+#: embed/ephy-download.vala:318
 #, c-format
 msgid "Source: %s"
 msgstr "ダウンロード元: %s"
 
 #. Question
-#: embed/ephy-download.c:821
+#: embed/ephy-download.vala:326
 msgid "Where do you want to save the file?"
 msgstr "ファイルをどこに保存しますか?"
 
 #. Translators: a desktop notification when a download finishes.
-#: embed/ephy-download.c:981
+#: embed/ephy-download.vala:440
 #, c-format
 msgid "Finished downloading %s"
 msgstr "%s のダウンロードが完了しました"
 
 #. Translators: the title of the notification.
-#: embed/ephy-download.c:983 src/ephy-window.c:4265
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
 msgid "Download finished"
 msgstr "ダウンロード完了"
 
-#. Translators: 'ESC' and 'F11' are keyboard keys.
-#: embed/ephy-embed.c:554
-#, c-format
-msgid "Press %s to exit fullscreen"
-msgstr "%s を押すと全画面表示を解除します"
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "ディレクトリを選択"
 
-#: embed/ephy-embed.c:554
-msgid "ESC"
-msgstr "ESC"
+#: embed/ephy-download.vala:619
+msgid "Select the Destination"
+msgstr "ダウンロード先を選択"
 
-#: embed/ephy-embed.c:554
-msgid "F11"
-msgstr "F11"
-
-#. Translators: this means WebDriver control.
-#: embed/ephy-embed.c:828
-msgid "Web is being controlled by automation"
-msgstr "Web は自動操作されています"
-
-#: embed/ephy-embed-autofill.c:119
+#: embed/ephy-embed-autofill.vala:82
 msgid "Autofill All Fields"
 msgstr "すべてのフィールドを自動入力"
 
-#: embed/ephy-embed-autofill.c:129
+#: embed/ephy-embed-autofill.vala:87
 msgid "Autofill Personal Fields"
 msgstr "個人情報フィールドを自動入力"
 
-#: embed/ephy-embed-autofill.c:138
+#: embed/ephy-embed-autofill.vala:92
 msgid "Fill This Field"
 msgstr "このフィールドを自動入力"
 
-#: embed/ephy-embed-autofill.c:147
+#: embed/ephy-embed-autofill.vala:96
 msgid "Do Not Autofill"
 msgstr "自動入力しない"
 
-#: embed/ephy-embed-shell.c:722
-#, c-format
-msgid "URI %s not authorized to access Epiphany resource %s"
-msgstr "URL %s は Epiphany リソース %s へのアクセスを許可されていません"
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "空のページ"
 
-#: embed/ephy-embed-utils.c:74
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "新しいタブ"
+
+#: embed/ephy-embed-shell.vala:554
+#, c-format
+msgid "URI %s not authorized to access Oculus Web resource %s"
+msgstr "URL %s は Oculus Web リソース %s へのアクセスを許可されていません"
+
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr "“%s” にメールを送信します"
@@ -1373,309 +1134,319 @@ msgstr "“%s” にメールを送信します"
 #. * when you hover such link, at the same place as regular URLs when you hover
 #. * a link in a web page.
 #.
-#: embed/ephy-embed-utils.c:86
+#: embed/ephy-embed-utils.vala:84
 #, c-format
 msgid ", “%s”"
 msgstr "、“%s”"
 
-#: embed/ephy-embed-utils.h:32
-msgid "Blank page"
-msgstr "空のページ"
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr "Oculus Web は自動操作されています"
 
-#. Title for the blank page
-#: embed/ephy-embed-utils.h:33 src/resources/gtk/action-bar-start.blp:104
-msgid "New Tab"
-msgstr "新しいタブ"
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr "%s を押すと全画面表示を解除します"
 
-#: embed/ephy-encodings.c:59
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr "ESC"
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr "F11"
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "アラビア語 (IBM-864)(_I)"
 
-#: embed/ephy-encodings.c:60
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "アラビア語 (ISO-8859-6)(_8)"
 
-#: embed/ephy-encodings.c:61
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "アラビア語 (MacArabic)(_M)"
 
-#: embed/ephy-encodings.c:62
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "アラビア語 (Windows-1256)(_W)"
 
-#: embed/ephy-encodings.c:63
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr "バルト語 (ISO-8859-13)(_I)"
 
-#: embed/ephy-encodings.c:64
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr "バルト語 (ISO-8859-4)(_S)"
 
-#: embed/ephy-encodings.c:65
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr "バルト語 (Windows-1257)(_W)"
 
-#: embed/ephy-encodings.c:66
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr "アルメニア語 (ARMSCII-8)(_A)"
 
-#: embed/ephy-encodings.c:67
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr "グルジア語 (GEOSTD8)(_G)"
 
-#: embed/ephy-encodings.c:68
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr "中欧 (IBM-852)(_I)"
 
-#: embed/ephy-encodings.c:69
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr "中欧 (ISO-8859-2)(_S)"
 
-#: embed/ephy-encodings.c:70
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr "中欧 (MacCE)(_M)"
 
-#: embed/ephy-encodings.c:71
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr "中欧 (Windows-1250)(_W)"
 
-#: embed/ephy-encodings.c:72
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr "簡体字中国語 (GB18030)(_G)"
 
-#: embed/ephy-encodings.c:73
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr "簡体字中国語 (GB2312)(_B)"
 
-#: embed/ephy-encodings.c:74
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr "簡体字中国語 (GBK)(_K)"
 
-#: embed/ephy-encodings.c:75
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr "簡体字中国語 (HZ)(_H)"
 
-#: embed/ephy-encodings.c:76
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr "簡体字中国語 (ISO-2022-CN)(_I)"
 
-#: embed/ephy-encodings.c:77
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr "繁体字中国語 (Big5)(_5)"
 
-#: embed/ephy-encodings.c:78
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr "繁体字中国語 (Big5-HKSCS)(_S)"
 
-#: embed/ephy-encodings.c:79
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr "繁体字中国語 (EUC-TW)(_E)"
 
-#: embed/ephy-encodings.c:80
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr "キリル文字 (IBM-855)(_I)"
 
-#: embed/ephy-encodings.c:81
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr "キリル文字 (ISO-8859-5)(_S)"
 
-#: embed/ephy-encodings.c:82
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr "キリル文字 (ISO-IR-111)(_O)"
 
-#: embed/ephy-encodings.c:83
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr "キリル文字 (KOI8-R)(_K)"
 
-#: embed/ephy-encodings.c:84
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr "キリル文字 (MacCyrillic)(_M)"
 
-#: embed/ephy-encodings.c:85
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr "キリル文字 (Windows-1251)(_W)"
 
-#: embed/ephy-encodings.c:86
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr "キリル文字/ロシア語 (IBM-866)(_R)"
 
-#: embed/ephy-encodings.c:87
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr "ギリシア語 (ISO-8859-7)(_I)"
 
-#: embed/ephy-encodings.c:88
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr "ギリシア語 (MacGreek)(_M)"
 
-#: embed/ephy-encodings.c:89
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr "ギリシア語 (Windows-1253)(_W)"
 
-#: embed/ephy-encodings.c:90
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr "グジャラート語 (MacGujarati)(_M)"
 
-#: embed/ephy-encodings.c:91
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr "グルムキー文字 (MacGurmukhi)(_G)"
 
-#: embed/ephy-encodings.c:92
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr "ヒンディー語 (MacDevanagari)(_D)"
 
-#: embed/ephy-encodings.c:93
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr "ヘブライ語 (IBM-862)(_I)"
 
-#: embed/ephy-encodings.c:94
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr "ヘブライ語 (ISO-8859-8-I)(_O)"
 
-#: embed/ephy-encodings.c:95
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr "ヘブライ語 (MacHebrew)(_M)"
 
-#: embed/ephy-encodings.c:96
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr "ヘブライ語 (Windows-1255)(_W)"
 
-#: embed/ephy-encodings.c:97
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr "ヘブライ語 (ISO-8859-8)(_V)"
 
-#: embed/ephy-encodings.c:98
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr "日本語 (EUC-JP)(_E)"
 
-#: embed/ephy-encodings.c:99
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr "日本語 (ISO-2022-JP)(_I)"
 
-#: embed/ephy-encodings.c:100
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr "日本語 (シフトJIS)(_S)"
 
-#: embed/ephy-encodings.c:101
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr "韓国語 (EUC-KR)(_E)"
 
-#: embed/ephy-encodings.c:102
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr "韓国語 (ISO-2022-KR)(_I)"
 
-#: embed/ephy-encodings.c:103
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr "韓国語 (JOHAB)(_J)"
 
-#: embed/ephy-encodings.c:104
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr "韓国語 (UHC)(_U)"
 
-#: embed/ephy-encodings.c:105
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr "ケルト語 (ISO-8859-14)(_C)"
 
-#: embed/ephy-encodings.c:106
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr "アイスランド語 (MacIcelandic)(_I)"
 
-#: embed/ephy-encodings.c:107
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr "北欧 (ISO-8859-10)(_N)"
 
-#: embed/ephy-encodings.c:108
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr "ペルシア語 (MacFarsi)(_P)"
 
-#: embed/ephy-encodings.c:109
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr "クロアチア語 (MacCroatian)(_C)"
 
-#: embed/ephy-encodings.c:110
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr "ルーマニア語 (MacRomanian)(_R)"
 
-#: embed/ephy-encodings.c:111
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr "ルーマニア語 (ISO-8859-16)(_O)"
 
-#: embed/ephy-encodings.c:112
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr "南欧 (ISO-8859-3)(_E)"
 
-#: embed/ephy-encodings.c:113
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr "タイ語 (TIS-620)(_6)"
 
-#: embed/ephy-encodings.c:114
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr "タイ語 (ISO-8859-11)(_O)"
 
-#: embed/ephy-encodings.c:115
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr "タイ語 (Windows-874)(_T)"
 
-#: embed/ephy-encodings.c:116
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr "トルコ語 (IBM-857)(_I)"
 
-#: embed/ephy-encodings.c:117
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr "トルコ語 (ISO-8859-9)(_S)"
 
-#: embed/ephy-encodings.c:118
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr "トルコ語 (MacTurkish)(_M)"
 
-#: embed/ephy-encodings.c:119
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr "トルコ語 (Windows-1254)(_W)"
 
-#: embed/ephy-encodings.c:120
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr "Unicode (UTF-8)(_8)"
 
-#: embed/ephy-encodings.c:121
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr "キリル文字/ウクライナ語 (KOI8-U)(_K)"
 
-#: embed/ephy-encodings.c:122
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr "キリル文字/ウクライナ語 (MacUkrainian)(_U)"
 
-#: embed/ephy-encodings.c:123
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr "ベトナム語 (TCVN)(_T)"
 
-#: embed/ephy-encodings.c:124
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr "ベトナム語 (VISCII)(_V)"
 
-#: embed/ephy-encodings.c:125
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr "ベトナム語 (VPS)(_P)"
 
-#: embed/ephy-encodings.c:126
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr "ベトナム語 (Windows-1258)(_W)"
 
-#: embed/ephy-encodings.c:127
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr "西欧 (IBM-850)(_I)"
 
-#: embed/ephy-encodings.c:128
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr "西欧 (ISO-8859-1)(_I)"
 
-#: embed/ephy-encodings.c:129
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr "西欧 (ISO-8859-15)(_O)"
 
-#: embed/ephy-encodings.c:130
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr "西欧 (MacRoman)(_M)"
 
-#: embed/ephy-encodings.c:131
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr "西欧 (Windows-1252)(_W)"
 
@@ -1683,132 +1454,129 @@ msgstr "西欧 (Windows-1252)(_W)"
 #. * pollute the "related" part of the encodings menu with them, so we
 #. * set the language group to 0 here.
 #.
-#: embed/ephy-encodings.c:137
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr "英語 (US-ASCII)(_U)"
 
-#: embed/ephy-encodings.c:138
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "Unicode (UTF-16 BE)(_1)"
 
-#: embed/ephy-encodings.c:139
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "Unicode (UTF-16 LE)(_6)"
 
-#: embed/ephy-encodings.c:140
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "Unicode (UTF-32 BE)(_3)"
 
-#: embed/ephy-encodings.c:141
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "Unicode (UTF-32 LE)(_2)"
 
 #. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
-#: embed/ephy-encodings.c:220
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "不明 (%s)"
 
-#: embed/ephy-find-toolbar.c:286
+#: embed/ephy-find-toolbar.vala:74
 msgid "Type to search…"
 msgstr "検索ワードを入力…"
 
-#: embed/ephy-find-toolbar.c:292
+#: embed/ephy-find-toolbar.vala:80
 msgid "Find previous occurrence of the search string"
 msgstr "後方に出現する文字列を検索します"
 
-#: embed/ephy-find-toolbar.c:299
+#: embed/ephy-find-toolbar.vala:87
 msgid "Find next occurrence of the search string"
 msgstr "前方に出現する文字列を検索します"
 
-#: embed/ephy-find-toolbar.c:319
+#: embed/ephy-find-toolbar.vala:107
 msgid "_Case Sensitive"
 msgstr "大文字小文字を区別(_C)"
 
-#: embed/ephy-find-toolbar.c:320
+#: embed/ephy-find-toolbar.vala:108
 msgid "Match Whole _Word Only"
 msgstr "単語全体に一致(_W)"
 
-#: embed/ephy-find-toolbar.c:323
+#: embed/ephy-find-toolbar.vala:110
 msgid "Search Options"
 msgstr "検索オプション"
 
-#: embed/ephy-reader-handler.c:316 embed/ephy-view-source-handler.c:261
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
 msgid "%s is not a valid URI"
 msgstr "%s は有効な URI ではありません"
 
-#: embed/ephy-search-entry.c:491
+#: embed/ephy-search-entry.vala:109
 msgid "Text not found"
 msgstr "テキストが見つかりません"
 
-#: embed/ephy-search-entry.c:495
+#: embed/ephy-search-entry.vala:113
 msgid "Search wrapped back to the top"
 msgstr "末尾まで検索して先頭に戻りました"
 
-#: embed/ephy-web-view.c:247 lib/ephy-file-dialog-utils.c:76
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
 msgid "All files"
 msgstr "すべてのファイル"
 
-#: embed/ephy-web-view.c:256 lib/ephy-file-dialog-utils.c:64
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
 msgid "All supported types"
 msgstr "サポートしている全種類"
 
 #. Translators: Message appears when insecure password form is focused.
-#: embed/ephy-web-view.c:603
+#: embed/ephy-web-view.vala:672
 msgid "This form is not secure ‒ passwords will not be kept private"
 msgstr "このフォームは安全ではありません。パスワードは秘密にされません"
 
-#: embed/ephy-web-view.c:604 embed/ephy-web-view.c:3607
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
 msgid "_Dismiss"
 msgstr "無視(_D)"
 
-#: embed/ephy-web-view.c:779
+#: embed/ephy-web-view.vala:870
 msgid "Web process crashed"
 msgstr "Web のプロセスがクラッシュしました"
 
-#: embed/ephy-web-view.c:782
+#: embed/ephy-web-view.vala:873
 msgid "Web process terminated due to exceeding memory limit"
 msgstr "メモリの上限を超えたため Web のプロセスが終了しました"
 
-#: embed/ephy-web-view.c:785
+#: embed/ephy-web-view.vala:876
 msgid "Web process terminated by API request"
 msgstr "API リクエストにより Web のプロセスが終了しました"
 
-#: embed/ephy-web-view.c:830
+#: embed/ephy-web-view.vala:922
 msgid "Page Unresponsive"
 msgstr "応答のないページ"
 
-#: embed/ephy-web-view.c:833
+#: embed/ephy-web-view.vala:923
 #, c-format
 msgid "The current page “%s” is not responding"
 msgstr "現在のページ “%s” は応答していません"
 
-#: embed/ephy-web-view.c:837
+#: embed/ephy-web-view.vala:926
 msgid "_Wait"
 msgstr "待機(_W)"
 
-#: embed/ephy-web-view.c:838
+#: embed/ephy-web-view.vala:927
 msgid "Force _Stop"
 msgstr "強制停止(_S)"
 
 #. translators: %s here is the address of the web page
-#: embed/ephy-web-view.c:1101
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr "“%s” を読み込み中…"
 
-#: embed/ephy-web-view.c:1103 embed/ephy-web-view.c:1109
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "読み込み中…"
 
-#: embed/ephy-web-view.c:1340
-msgid "Delete Web App?"
-msgstr "ウェブアプリを削除しますか?"
-
-#: embed/ephy-web-view.c:1343
+#: embed/ephy-web-view.vala:1495
 #, c-format
 msgid ""
 "“%s” will be removed. You will have to re-install the website as an app from "
@@ -1817,19 +1585,24 @@ msgstr ""
 "“%s” を削除します。再度使用するには、メニューからウェブサイトをアプリとしてイ"
 "ンストールする必要があります。"
 
-#: embed/ephy-web-view.c:1348 src/ephy-passwords-view.c:157
-#: src/preferences/autofill-view.c:366 src/resources/gtk/history-dialog.blp:144
+#: embed/ephy-web-view.vala:1497
+msgid "Delete Web App?"
+msgstr "ウェブアプリを削除しますか?"
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
 msgid "_Delete"
 msgstr "削除(_D)"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1776
+#: embed/ephy-web-view.vala:1891
 msgid ""
 "This website presented identification that belongs to a different website."
 msgstr "このウェブサイトの提供する識別情報は、異なるウェブサイトのものです。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1781
+#: embed/ephy-web-view.vala:1896
 msgid ""
 "This website’s identification is too old to trust. Check the date on your "
 "computer’s calendar."
@@ -1838,14 +1611,14 @@ msgstr ""
 "てください。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1786
+#: embed/ephy-web-view.vala:1901
 msgid "This website’s identification was not issued by a trusted organization."
 msgstr ""
 "このウェブサイトの識別情報は、信頼された認証局で発行されたものではありませ"
 "ん。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1791
+#: embed/ephy-web-view.vala:1906
 msgid ""
 "This website’s identification could not be processed. It may be corrupted."
 msgstr ""
@@ -1853,7 +1626,7 @@ msgstr ""
 "ます。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1796
+#: embed/ephy-web-view.vala:1911
 msgid ""
 "This website’s identification has been revoked by the trusted organization "
 "that issued it."
@@ -1862,7 +1635,7 @@ msgstr ""
 "す。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1801
+#: embed/ephy-web-view.vala:1916
 msgid ""
 "This website’s identification cannot be trusted because it uses very weak "
 "encryption."
@@ -1871,7 +1644,7 @@ msgstr ""
 "す。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1806
+#: embed/ephy-web-view.vala:1921
 msgid ""
 "This website’s identification is only valid for future dates. Check the date "
 "on your computer’s calendar."
@@ -1879,26 +1652,50 @@ msgstr ""
 "このウェブサイトの識別情報は未来の日付でのみ有効です。お使いのコンピューター"
 "の日付を確認してください。"
 
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr "再読み込み"
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr "R"
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+msgid "Go Back"
+msgstr "戻る"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+msgctxt "back-access-key"
+msgid "B"
+msgstr "B"
+
 #. Page title when a site cannot be loaded due to a network error.
 #. Page title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1872 embed/ephy-web-view.c:1929
-#, c-format
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
 msgid "Problem Loading Page"
 msgstr "ページの読み込み時の問題"
 
 #. Message title when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1875
+#: embed/ephy-web-view.vala:1984
 msgid "Unable to display this website"
 msgstr "このウェブサイトを表示できません"
 
 #. Error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1880
+#: embed/ephy-web-view.vala:1988
 #, c-format
 msgid "The site at %s seems to be unavailable."
 msgstr "%s のサイトは利用できないようです。"
 
 #. Further error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1884
+#: embed/ephy-web-view.vala:1990
 msgid ""
 "It may be temporarily inaccessible or moved to a new address. You may wish "
 "to verify that your internet connection is working correctly."
@@ -1907,60 +1704,41 @@ msgstr ""
 "能性があります。インターネット接続が正常にできていることも確認してください。"
 
 #. Technical details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1895
+#: embed/ephy-web-view.vala:1995
 #, c-format
 msgid "The precise error was: %s"
 msgstr "エラーの詳細: %s"
 
-#. The button on the network error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the page crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the process crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the unresponsive process error page. DO NOT ADD MNEMONICS HERE.
-#. Translators: tooltip for the refresh button
-#: embed/ephy-web-view.c:1900 embed/ephy-web-view.c:1953
-#: embed/ephy-web-view.c:1989 embed/ephy-web-view.c:2025
-#: src/ephy-action-bar-start.c:37 src/ephy-location-entry.c:1597
-msgid "Reload"
-msgstr "再読み込み"
-
-#. Mnemonic for the Reload button on browser error pages.
-#: embed/ephy-web-view.c:1904 embed/ephy-web-view.c:1957
-#: embed/ephy-web-view.c:1993 embed/ephy-web-view.c:2029
-msgctxt "reload-access-key"
-msgid "R"
-msgstr "R"
-
 #. Message title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1932
+#: embed/ephy-web-view.vala:2008
 msgid "Oops! There may be a problem"
 msgstr "問題が発生した可能性があります"
 
 #. Error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1937
+#: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Web to close unexpectedly."
-msgstr "ページ %s が原因で Web が予期せず終了した可能性があります。"
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
+msgstr "ページ %s が原因で Oculus Web が予期せず終了した可能性があります。"
 
 #. Further error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1944
+#: embed/ephy-web-view.vala:2016
 #, c-format
 msgid "If this happens again, please report the problem to the %s developers."
 msgstr ""
 "もし同じ現象が再発するようであれば、%s の開発者に問題を報告してください。"
 
 #. Page title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1978
-#, c-format
+#: embed/ephy-web-view.vala:2027
 msgid "Problem Displaying Page"
 msgstr "ページの表示時の問題"
 
 #. Message title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1981
+#: embed/ephy-web-view.vala:2030
 msgid "Oops!"
 msgstr "おっと!"
 
 #. Error details when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1984
+#: embed/ephy-web-view.vala:2033
 msgid ""
 "Something went wrong while displaying this page. Please reload or visit a "
 "different page to continue."
@@ -1969,18 +1747,17 @@ msgstr ""
 "ページにアクセスしてください。"
 
 #. Page title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2014
-#, c-format
+#: embed/ephy-web-view.vala:2043
 msgid "Unresponsive Page"
 msgstr "応答のないページ"
 
 #. Message title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2017
+#: embed/ephy-web-view.vala:2046
 msgid "Uh-oh!"
 msgstr "うわぁ!"
 
 #. Error details when web content has become unresponsive.
-#: embed/ephy-web-view.c:2020
+#: embed/ephy-web-view.vala:2049
 msgid ""
 "This page has been unresponsive for too long. Please reload or visit a "
 "different page to continue."
@@ -1989,18 +1766,17 @@ msgstr ""
 "ページにアクセスしてください。"
 
 #. Page title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2056
-#, c-format
+#: embed/ephy-web-view.vala:2059
 msgid "Security Violation"
 msgstr "セキュリティ違反"
 
 #. Message title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2059
+#: embed/ephy-web-view.vala:2062
 msgid "This Connection is Not Secure"
 msgstr "この接続は安全ではありません"
 
 #. Error details when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2064
+#: embed/ephy-web-view.vala:2066
 #, c-format
 msgid ""
 "This does not look like the real %s. Attackers might be trying to steal or "
@@ -2009,44 +1785,29 @@ msgstr ""
 "これは本物の %s ではないようです。攻撃者が、このサイト上の情報を不正に取得/改"
 "変しようとしている可能性があります。"
 
-#. The button on the invalid TLS certificate error page. DO NOT ADD MNEMONICS HERE.
-#. The button on no such file error page. DO NOT ADD MNEMONICS HERE.
-#: embed/ephy-web-view.c:2074 embed/ephy-web-view.c:2124
-msgid "Go Back"
-msgstr "戻る"
-
-#. Mnemonic for the Go Back button on the invalid TLS certificate error page.
-#. Mnemonic for the Go Back button on the no such file error page.
-#: embed/ephy-web-view.c:2077 embed/ephy-web-view.c:2127
-msgctxt "back-access-key"
-msgid "B"
-msgstr "B"
-
 #. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
-#: embed/ephy-web-view.c:2080
+#: embed/ephy-web-view.vala:2074
 msgid "Accept Risk and Proceed"
 msgstr "リスクを許容して続行"
 
 #. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
-#: embed/ephy-web-view.c:2084
+#: embed/ephy-web-view.vala:2077
 msgctxt "proceed-anyway-access-key"
 msgid "P"
 msgstr "P"
 
 #. Page title on no such file error page
 #. Message title on the no such file error page.
-#: embed/ephy-web-view.c:2107 embed/ephy-web-view.c:2110
-#, c-format
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
 msgid "File not found"
 msgstr "ファイルが見つかりません"
 
-#: embed/ephy-web-view.c:2115
+#: embed/ephy-web-view.vala:2092
 #, c-format
 msgid "%s could not be found."
 msgstr "%s が見つかりませんでした。"
 
-#: embed/ephy-web-view.c:2117
-#, c-format
+#: embed/ephy-web-view.vala:2093
 msgid ""
 "Please check the file name for capitalization or other typing errors. Also "
 "check if it has been moved, renamed, or deleted."
@@ -2055,81 +1816,141 @@ msgstr ""
 "ファイルを移動していないか、削除していないか、名前を変更していないか確認して"
 "ください。"
 
-#: embed/ephy-web-view.c:2180
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
+
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
+
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2147
 msgid "None specified"
 msgstr "指定なし"
 
-#: embed/ephy-web-view.c:2294
+#: embed/ephy-web-view.vala:2207
 msgid "Technical information"
 msgstr "技術情報"
 
-#: embed/web-process-extension/resources/js/ephy.js:182
-msgid "Use and Save Suggested Password"
-msgstr "提案されたパスワードを採用して保存"
-
-#: embed/web-process-extension/resources/js/ephy.js:196
-msgid "Generate new password"
-msgstr "新しいパスワードを生成"
-
-#: lib/contrib/gnome-languages.c:719
+#: lib/contrib/gnome-languages.vala:411
 msgid "Unspecified"
 msgstr "未指定"
 
-#: lib/ephy-file-dialog-utils.c:68
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr "ウェブページ"
 
-#: lib/ephy-file-dialog-utils.c:72
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "画像"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:121 lib/ephy-file-helpers.c:192
-#: src/resources/gtk/action-bar-end.blp:10 src/resources/gtk/action-bar.blp:83
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
 #: src/resources/gtk/prefs-general-page.blp:112
 msgid "Downloads"
 msgstr "ダウンロード"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:173 lib/ephy-file-helpers.c:189
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "デスクトップ"
 
-#: lib/ephy-file-helpers.c:186
+#: lib/ephy-file-helpers.vala:96
 msgid "Home"
 msgstr "ホーム"
 
-#: lib/ephy-file-helpers.c:436
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr "“%s” に一時フォルダーを生成できませんでした。"
 
-#: lib/ephy-file-helpers.c:555
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr "ファイル “%s” が存在します。別の場所に移動させてください。"
 
-#: lib/ephy-file-helpers.c:574
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr "フォルダー “%s” の作成に失敗しました。"
 
-#: lib/ephy-file-helpers.c:730
+#: lib/ephy-file-helpers.vala:398
 #, c-format
 msgid "Error removing file %s: %s"
 msgstr "ファイル %s の削除に失敗しました: %s"
 
-#: lib/ephy-file-helpers.c:748
+#: lib/ephy-file-helpers.vala:405
 #, c-format
 msgid "Error removing directory %s: %s"
 msgstr "ディレクトリー %s の削除に失敗しました: %s"
 
-#: lib/ephy-opensearch-engine.c:112
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
+#, fuzzy
+msgid "Unnamed Download"
+msgstr "ダウンロード(_D)"
+
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr "無効な OpenSearch URL です"
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr "%s の検索エンジン説明ファイルをダウンロードできませんでした: "
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, fuzzy, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr "%s の検索エンジン説明ファイルをダウンロードできませんでした: "
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr "<Param> タグに名前または値の属性がないため、スキップします"
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
 #, c-format
 msgid "The %s search engine template URL can't be valid."
 msgstr "%s 検索エンジンのテンプレート URL は有効ではない可能性があります。"
 
-#: lib/ephy-opensearch-engine.c:210
+#: lib/ephy-opensearch-engine.vala:197
 #, c-format
 msgid ""
 "Found unclosed URL template parameter curly bracket at pos %d of URL %s."
@@ -2137,19 +1958,19 @@ msgstr ""
 "URL テンプレートパラメーターに閉じ中かっこがありません (URL %2$s の位置 "
 "%1$d)。"
 
-#: lib/ephy-opensearch-engine.c:220
+#: lib/ephy-opensearch-engine.vala:204
 #, c-format
 msgid "Found URL template parameter at %d in URL %s, but without any name."
 msgstr ""
 "URL %2$s の位置 %1$d に URL テンプレートパラメーターが見つかりましたが、名前"
 "がありません。"
 
-#: lib/ephy-opensearch-engine.c:243
+#: lib/ephy-opensearch-engine.vala:220
 #, c-format
 msgid "Found unknown URL template parameter %s in URL %s."
 msgstr "URL %2$s に未知の URL テンプレートパラメーター %1$s が見つかりました。"
 
-#: lib/ephy-opensearch-engine.c:262
+#: lib/ephy-opensearch-engine.vala:233
 #, c-format
 msgid ""
 "Parsing of URL template %s succeeded, but no search terms were found so it's "
@@ -2158,46 +1979,34 @@ msgstr ""
 "URL テンプレート %s の解析に成功しましたが、検索ワードが見つからなかったた"
 "め、検索エンジンとしては有用ではありません。"
 
-#: lib/ephy-opensearch-engine.c:339
-#, c-format
-msgid "Skipping <Param> tag as it has no name or value attribute"
-msgstr "<Param> タグに名前または値の属性がないため、スキップします"
-
 #. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:447
+#: lib/ephy-opensearch-engine.vala:262
 #, c-format
 msgid "Couldn't parse search engine description file for %s: "
 msgstr "%s の検索エンジン説明ファイルを解析できませんでした: "
 
-#: lib/ephy-opensearch-engine.c:459
-#, c-format
+#: lib/ephy-opensearch-engine.vala:268
 msgid ""
 "Couldn't create search engine as it did not provide sufficient information!"
 msgstr "十分な情報が提供されていないため、検索エンジンを作成できませんでした。"
 
-#. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:517
+#: lib/ephy-search-engine.vala:146
 #, c-format
-msgid "Couldn't download search engine description file for %s: "
-msgstr "%s の検索エンジン説明ファイルをダウンロードできませんでした: "
-
-#: lib/ephy-opensearch-engine.c:572
-msgid "Invalid OpenSearch URL"
-msgstr "無効な OpenSearch URL です"
+msgid "Invalid search suggestions URL: %s"
+msgstr "無効な検索のサジェスト URL です: %s"
 
 #. TRANSLATORS: The %s is the URL for the search suggestions.
-#: lib/ephy-search-engine.c:492
+#: lib/ephy-search-engine.vala:153
 #, c-format
 msgid "Couldn't load search engine suggestions from %s: "
 msgstr "%s の検索エンジン説明ファイルから読み込めませんでした: "
 
-#: lib/ephy-search-engine.c:501
+#: lib/ephy-search-engine.vala:160
 #, c-format
 msgid "No content provided, length %ld"
 msgstr "内容が提供されていません。長さは %ld です"
 
-#: lib/ephy-search-engine.c:520
-#, c-format
+#: lib/ephy-search-engine.vala:175
 msgid ""
 "Got empty JSON response or non-array root node or smaller than 2 elements "
 "array root node"
@@ -2206,631 +2015,572 @@ msgstr ""
 "るルートノードが返却されました"
 
 #. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
-#: lib/ephy-search-engine.c:525 lib/ephy-search-engine.c:540
+#: lib/ephy-search-engine.vala:193
 #, c-format
 msgid "Could not parse JSON suggestions from %s with JSON %s: "
 msgstr "JSON %1$s を使って %2$s から JSON のサジェストを解析できませんでした: "
 
-#: lib/ephy-search-engine.c:617
-#, c-format
-msgid "Invalid search suggestions URL: %s"
-msgstr "無効な検索のサジェスト URL です: %s"
-
-#. Translators: First %s is the name of the user currently logged in on the
-#. * machine. The second %s is the machine's name. You can use the variables
-#. * in a different order by changing them to %2$s and %1$s.
-#: lib/ephy-sync-utils.c:336
-#, c-format
-msgid "%s’s GNOME Web on %s"
-msgstr "%s の GNOME Web (%s)"
-
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
-#: lib/ephy-time-helpers.c:238
+#: lib/ephy-time-helpers.vala:160
 msgid "Today %I∶%M %p"
 msgstr "今日の%p%l:%M"
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
-#: lib/ephy-time-helpers.c:241
+#: lib/ephy-time-helpers.vala:163
 msgid "Today %H∶%M"
 msgstr "今日の%k:%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:256
+#: lib/ephy-time-helpers.vala:176
 msgid "Yesterday %I∶%M %p"
 msgstr "昨日の%p%l:%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 15∶34"
 #.
-#: lib/ephy-time-helpers.c:261
+#: lib/ephy-time-helpers.vala:181
 msgid "Yesterday %H∶%M"
 msgstr "昨日の%k:%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:279
+#: lib/ephy-time-helpers.vala:196
 msgid "%a %I∶%M %p"
 msgstr "%p%l:%M (%a)"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 15∶34"
 #.
-#: lib/ephy-time-helpers.c:284
+#: lib/ephy-time-helpers.vala:201
 msgid "%a %H∶%M"
 msgstr "%k:%M (%a)"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:298
+#: lib/ephy-time-helpers.vala:215
 msgid "%b %d %I∶%M %p"
 msgstr "%B%-e日 %p%l:%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 15∶34"
 #.
-#: lib/ephy-time-helpers.c:303
+#: lib/ephy-time-helpers.vala:220
 msgid "%b %d %H∶%M"
 msgstr "%B%-e日 %H:%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
-#: lib/ephy-time-helpers.c:309
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%Y年%B%-e日"
 
 #. impossible time or broken locale settings
-#: lib/ephy-time-helpers.c:318
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "不明"
 
-#: lib/ephy-web-app-utils.c:372
-#, c-format
-msgid "Failed to get desktop filename for webapp id %s"
-msgstr "WebApp ID %s のデスクトップファイル名の取得に失敗しました"
-
-#: lib/ephy-web-app-utils.c:396
+#: lib/ephy-web-app-utils.vala:248
 #, c-format
 msgid "Failed to install desktop file %s: "
 msgstr "デスクトップファイル %s のインストールに失敗しました: "
 
-#: lib/ephy-web-app-utils.c:435
+#: lib/ephy-web-app-utils.vala:265
 #, c-format
 msgid "Profile directory %s already exists"
 msgstr "プロファイルディレクトリー %s はすでに存在します"
 
-#: lib/ephy-web-app-utils.c:442
+#: lib/ephy-web-app-utils.vala:271
 #, c-format
 msgid "Failed to create directory %s"
 msgstr "ディレクトリー %s の作成に失敗しました"
 
-#: lib/ephy-web-app-utils.c:454
+#: lib/ephy-web-app-utils.vala:282
 #, c-format
 msgid "Failed to create .app file: %s"
 msgstr ".app ファイルの作成に失敗しました: %s"
 
-#: lib/sync/ephy-password-export.c:123
+#: lib/passwords/ephy-password-export.vala:84
 msgid "Error in exporting passwords to a CSV file"
 msgstr "パスワードを CSV ファイルにエクスポート中にエラーが発生しました"
 
-#: lib/sync/ephy-password-import.c:133
-#, c-format
-msgid "Cannot create SQLite connection. Close browser and try again."
-msgstr ""
-"SQLite への接続を作成できません。ブラウザーを閉じて再試行してください。"
-
-#: lib/sync/ephy-password-import.c:142 lib/sync/ephy-password-import.c:152
-#, c-format
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
 msgid ""
 "Browser password database could not be opened. Close browser and try again."
 msgstr ""
 "ブラウザーのパスワードデータベースを開くことができませんでした。ブラウザーを"
 "閉じて再試行してください。"
 
-#: lib/sync/ephy-password-import.c:361
+#: lib/passwords/ephy-password-import.vala:295
 msgid "Error in reading CSV file"
 msgstr "CSV ファイルの読み込み中にエラーが発生しました"
 
 #. Translators: The first %s is the username and the second one is the
 #. * security origin where this is happening. Example: gnome@gmail.com and
 #. * https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:498
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
 msgid "Password for %s in a form in %s"
 msgstr "%2$s のフォームの %1$s のパスワード"
 
 #. Translators: The %s is the security origin where this is happening.
 #. * Example: https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:502
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
 msgid "Password in a form in %s"
 msgstr "%s のフォームのパスワード"
 
-#: lib/sync/ephy-sync-service.c:724
-msgid "Response body is empty, do you need to install glib-networking?"
+#: lib/passwords/ephy-password-manager.vala:666
+#, fuzzy
+msgid "Password record not found"
+msgstr "%s が見つかりませんでした。"
+
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
 msgstr ""
-"応答の body が空です。glib-networking をインストールする必要がありますか?"
 
-#: lib/sync/ephy-sync-service.c:782
-msgid "Failed to obtain storage credentials."
-msgstr "ストレージの資格情報の取得に失敗しました。"
-
-#: lib/sync/ephy-sync-service.c:783 lib/sync/ephy-sync-service.c:1569
-msgid "Please visit Firefox Sync and sign in again to continue syncing."
-msgstr "同期を続けるには、Firefox Sync から再度ログインしてください。"
-
-#: lib/sync/ephy-sync-service.c:1594
-#, c-format
-msgid "The sync secrets for the current sync user are invalid: %s"
-msgstr "現在の同期ユーザーの同期シークレットは不正です: %s"
-
-#: lib/sync/ephy-sync-service.c:1601
-#, c-format
-msgid "The sync secrets for the current sync user are not valid JSON: %s"
-msgstr "現在の同期ユーザーの同期シークレットが不正な JSON です: %s"
-
-#: lib/sync/ephy-sync-service.c:1628
-#, c-format
-msgid "Could not find the sync secrets for the current sync user: %s"
-msgstr "現在の同期ユーザーの同期シークレットが見つかりません: %s"
-
-#: lib/sync/ephy-sync-service.c:1634
-msgid "Could not find the sync secrets for the current sync user."
-msgstr "現在の同期ユーザーの同期シークレットが見つかりません。"
-
-#: lib/sync/ephy-sync-service.c:1678
-msgid ""
-"Failed to store sync secrets (is the secret service or secrets portal "
-"broken?): "
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
 msgstr ""
-"同期シークレットの保存に失敗しました (シークレットサービスまたはシークレッツ"
-"ポータルが破損していませんか?): "
 
-#. Translators: %s is the email of the user.
-#: lib/sync/ephy-sync-service.c:1720
-#, c-format
-msgid "The sync secrets of %s"
-msgstr "%s の同期シークレット"
-
-#: lib/sync/ephy-sync-service.c:1750
-msgid "Failed to upload client record."
-msgstr "クライアントレコードのアップロードに失敗しました。"
-
-#: lib/sync/ephy-sync-service.c:1950
-msgid "Failed to upload crypto/keys record."
-msgstr "暗号鍵のレコードのアップロードに失敗しました。"
-
-#: lib/sync/ephy-sync-service.c:2090
-msgid "Failed to retrieve crypto keys."
-msgstr "暗号鍵の取得に失敗しました。"
-
-#: lib/sync/ephy-sync-service.c:2144
-msgid "Failed to upload meta/global record."
-msgstr "meta/global のレコードのアップロードに失敗しました。"
-
-#. Translators: the %d is the storage version, the \n is a newline character.
-#: lib/sync/ephy-sync-service.c:2266
-#, c-format
-msgid ""
-"Your Mozilla account uses storage version %d. Web only supports version %d."
+#: oculus/ask.vala:101
+msgid "Summarize"
 msgstr ""
-"あなたの Mozilla アカウントはストレージバージョン %d を使用しています。Web は"
-"バージョン %d のみをサポートしています。"
 
-#: lib/sync/ephy-sync-service.c:2277
-msgid "Failed to verify storage version."
-msgstr "ストレージのバージョン確認に失敗しました。"
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
+msgstr ""
 
-#: src/bookmarks/ephy-bookmark-properties.c:148
+#: oculus/ask.vala:102
+msgid "Key points"
+msgstr ""
+
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain selection"
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate selection"
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
+msgstr ""
+
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
+msgstr "お気に入り"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:201
 msgid "Select current tag"
 msgstr "現在のタグを選択"
 
-#: src/bookmarks/ephy-bookmark-properties.c:164
+#: src/bookmarks/ephy-bookmark-properties.vala:213
 msgid "Remove current tag"
 msgstr "現在のタグを削除"
 
-#: src/bookmarks/ephy-bookmark-properties.c:314
+#: src/bookmarks/ephy-bookmark-properties.vala:268
 msgid "Add Bookmark"
 msgstr "ブックマークを追加"
 
-#: src/bookmarks/ephy-bookmark-properties.c:354
-#: src/preferences/prefs-search-engine-page.c:91
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
 msgid "This field is required"
 msgstr "このフィールドは必須です"
 
-#: src/bookmarks/ephy-bookmark-properties.c:356
-#: src/preferences/prefs-search-engine-page.c:96
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
 msgid "Address must start with either http:// or https://"
 msgstr "アドレスは、http:// または https:// のどちらかで始まる必要があります"
 
-#: src/bookmarks/ephy-bookmark-properties.c:358
-#: src/preferences/prefs-search-engine-page.c:117
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
 msgid "Address is not a valid URL"
 msgstr "アドレスが有効な URL ではありません"
 
-#: src/bookmarks/ephy-bookmarks-dialog.c:658
-#: src/resources/gtk/bookmark-row.blp:67 src/resources/gtk/lang-row.blp:34
-msgid "Move Controls"
-msgstr "移動"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:663
-#: src/resources/gtk/bookmark-row.blp:7 src/resources/gtk/lang-row.blp:7
-msgid "Move Up"
-msgstr "上へ"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:664
-#: src/resources/gtk/bookmark-row.blp:12 src/resources/gtk/lang-row.blp:12
-msgid "Move Down"
-msgstr "下へ"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:849
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
 msgid "Bookmark removed"
 msgstr "ブックマークを削除しました"
 
 #. Undo, redo.
-#: src/bookmarks/ephy-bookmarks-dialog.c:851 src/ephy-window.c:1113
-#: src/preferences/prefs-features-page.c:275
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
 msgid "_Undo"
 msgstr "元に戻す(_U)"
 
-#: src/bookmarks/ephy-bookmarks-import.c:128
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing tags table"
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
 msgstr ""
-"有効な Epiphany ブックマークファイルではありません: タグテーブルがありません"
+"有効な Oculus Web ブックマークファイルではありません: タグテーブルがありませ"
+"ん"
 
-#: src/bookmarks/ephy-bookmarks-import.c:162
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing bookmarks table"
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
 msgstr ""
-"有効な Epiphany ブックマークファイルではありません: ブックマークテーブルがあ"
-"りません"
+"有効な Oculus Web ブックマークファイルではありません: ブックマークテーブルが"
+"ありません"
 
-#: src/bookmarks/ephy-bookmarks-import.c:322
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
+msgstr "Firefox ブックマークを取得できませんでした。"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr "モバイル"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:261
 msgid ""
 "Firefox bookmarks database could not be opened. Close Firefox and try again."
 msgstr ""
 "Firefox ブックマークデータベースを開くことができませんでした。Firefox を閉じ"
 "て再試行してください。"
 
-#: src/bookmarks/ephy-bookmarks-import.c:336
-#: src/bookmarks/ephy-bookmarks-import.c:372
-#, c-format
-msgid "Firefox bookmarks could not be retrieved!"
-msgstr "Firefox ブックマークを取得できませんでした。"
-
-#: src/bookmarks/ephy-bookmarks-import.c:574
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
 msgid "HTML bookmarks database could not be opened: %s"
 msgstr "HTML ブックマークデータベースを開くことができませんでした: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:585
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
 msgid "HTML bookmarks database could not be read."
 msgstr "HTML ブックマークデータベースを読み取れませんでした。"
 
-#: src/bookmarks/ephy-bookmarks-import.c:607
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
 msgid "HTML bookmarks database could not be parsed: %s"
 msgstr "HTML ブックマークデータベースを解析できませんでした: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:778
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:533
 msgid "Bookmarks file could not be parsed:"
 msgstr "ブックマークファイルを解析できませんでした:"
 
-#: src/bookmarks/ephy-bookmarks-manager.h:34
-msgid "Favorites"
-msgstr "お気に入り"
-
-#: src/bookmarks/ephy-bookmarks-manager.h:35
-msgid "Mobile"
-msgstr "モバイル"
-
-#: src/context-menu-commands.c:302
-msgid "Save Link As"
-msgstr "名前を付けてリンク先を保存"
-
-#: src/context-menu-commands.c:310
-msgid "Save Image As"
-msgstr "名前を付けて画像を保存"
-
-#: src/context-menu-commands.c:318
-msgid "Save Media As"
-msgstr "名前を付けてメディアを保存"
-
 #. Translators: tooltip for the stop button
-#: src/ephy-action-bar-start.c:581 src/ephy-location-entry.c:1606
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
 msgid "Stop"
 msgstr "停止"
 
-#: src/ephy-certificate-dialog.c:178
-msgid "Show More"
-msgstr "もっと見る"
-
-#: src/ephy-certificate-dialog.c:252
-msgid "The certificate does not match this website"
-msgstr "この証明書はこのウェブサイトと一致しません"
-
-#: src/ephy-certificate-dialog.c:255
-msgid "The certificate has expired"
-msgstr "この証明書は有効期限が切れています"
-
-#: src/ephy-certificate-dialog.c:258
-msgid "The signing certificate authority is not known"
-msgstr "この署名認証局は不明です"
-
-#: src/ephy-certificate-dialog.c:261
-msgid "The certificate contains errors"
-msgstr "この証明書にはエラーが含まれます"
-
-#: src/ephy-certificate-dialog.c:264
-msgid "The certificate has been revoked"
-msgstr "この証明書は破棄されたものです"
-
-#: src/ephy-certificate-dialog.c:267
-msgid "The certificate is signed using a weak signature algorithm"
-msgstr "この証明書は脆弱な署名アルゴリズムを使用して署名されています"
-
-#: src/ephy-certificate-dialog.c:270
-msgid "The certificate activation time is still in the future"
-msgstr "この証明書の有効期限の開始日が未来です"
-
-#: src/ephy-certificate-dialog.c:312
+#: src/ephy-certificate-dialog.vala:100
 msgid "The identity of this website has been verified."
 msgstr "このウェブサイトの識別情報は検証済みです。"
 
-#: src/ephy-certificate-dialog.c:313
+#: src/ephy-certificate-dialog.vala:101
 msgid "The identity of this website has not been verified."
 msgstr "このウェブサイトの識別情報を検証できません。"
 
 #. Message on certificate dialog
-#: src/ephy-certificate-dialog.c:325
+#: src/ephy-certificate-dialog.vala:109
 msgid "No problems have been detected with your connection."
 msgstr "この接続に関する問題は検出されませんでした。"
 
-#: src/ephy-downloads-popover.c:214 src/resources/gtk/autofill-view.blp:13
-#: src/resources/gtk/passwords-view.blp:11
-msgid "_Clear All"
-msgstr "すべて消去(_C)"
+#: src/ephy-certificate-dialog.vala:190
+msgid "Show More"
+msgstr "もっと見る"
 
-#: src/ephy-download-widget.c:72
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
+msgstr "この証明書はこのウェブサイトと一致しません"
+
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr "この証明書は有効期限が切れています"
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr "この署名認証局は不明です"
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr "この証明書にはエラーが含まれます"
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr "この証明書は破棄されたものです"
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr "この証明書は脆弱な署名アルゴリズムを使用して署名されています"
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr "この証明書の有効期限の開始日が未来です"
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
+#, c-format
+msgid "Error downloading: %s"
+msgstr "ダウンロード中にエラー: %s"
+
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "完了"
+
+#: src/ephy-download-widget.vala:74
+msgid "Starting…"
+msgstr "開始中…"
+
+#: src/ephy-download-widget.vala:130
 #, c-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] "残り %d 秒"
 
-#: src/ephy-download-widget.c:76
+#: src/ephy-download-widget.vala:133
 #, c-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] "残り %d 分"
 
-#: src/ephy-download-widget.c:80
+#: src/ephy-download-widget.vala:136
 #, c-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] "残り %d 時間"
 
-#: src/ephy-download-widget.c:84
+#: src/ephy-download-widget.vala:139
 #, c-format
 msgid "%d day left"
 msgid_plural "%d days left"
 msgstr[0] "残り %d 日"
 
-#: src/ephy-download-widget.c:88
+#: src/ephy-download-widget.vala:142
 #, c-format
 msgid "%d week left"
 msgid_plural "%d weeks left"
 msgstr[0] "残り %d 週間"
 
-#: src/ephy-download-widget.c:92
+#: src/ephy-download-widget.vala:145
 #, c-format
 msgid "%d month left"
 msgid_plural "%d months left"
 msgstr[0] "残り %d か月"
 
-#: src/ephy-download-widget.c:207 src/ephy-download-widget.c:393
-msgid "Finished"
-msgstr "完了"
-
-#: src/ephy-download-widget.c:216
+#: src/ephy-download-widget.vala:224
 msgid "Moved or deleted"
 msgstr "移動または削除されました"
 
-#: src/ephy-download-widget.c:231 src/ephy-download-widget.c:390
-#, c-format
-msgid "Error downloading: %s"
-msgstr "ダウンロード中にエラー: %s"
-
-#: src/ephy-download-widget.c:256
+#: src/ephy-download-widget.vala:246
 msgid "Cancelling…"
 msgstr "キャンセル中…"
 
-#: src/ephy-download-widget.c:395
-msgid "Starting…"
-msgstr "開始中…"
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
+msgstr "匿名モードでは使用できません"
 
-#. Translators: the %s refers to the time at which the last sync was made.
-#. * For example: Today 04:34 PM, Sun 11:25 AM, May 31 06:41 PM.
-#.
-#: src/ephy-firefox-sync-dialog.c:154
-#, c-format
-msgid "Last synchronized: %s"
-msgstr "最終同期日時: %s"
+#: src/ephy-history-dialog.vala:159
+msgid "Clear History"
+msgstr "履歴の消去"
 
-#: src/ephy-firefox-sync-dialog.c:583 src/ephy-firefox-sync-dialog.c:760
-msgid "Something went wrong, please try again later."
-msgstr "問題が発生しました。しばらくしてから再試行してください。"
-
-#: src/ephy-firefox-sync-dialog.c:1020
-#, c-format
-msgid "%u min"
-msgid_plural "%u mins"
-msgstr[0] "%u 分"
-
-#: src/ephy-header-bar.c:200
-msgid "Exit Fullscreen"
-msgstr "全画面表示を終了"
-
-#: src/ephy-history-dialog.c:265
+#: src/ephy-history-dialog.vala:305
 msgid "Select _None"
 msgstr "選択解除(_N)"
 
-#: src/ephy-history-dialog.c:268 src/ephy-window.c:1121
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
 #: src/resources/gtk/history-dialog.blp:47
 msgid "Select _All"
 msgstr "すべて選択(_A)"
 
-#: src/ephy-history-dialog.c:455
-msgid "Link copied"
-msgstr "リンクをコピーしました"
-
-#: src/ephy-history-dialog.c:544
-msgid "Remove the selected pages from history"
-msgstr "選択したページを履歴から削除します"
-
-#: src/ephy-history-dialog.c:551
-msgid "Copy URL"
-msgstr "URL をコピー"
-
-#: src/ephy-history-dialog.c:869
+#: src/ephy-history-dialog.vala:655
 msgid "Clear Browsing History?"
 msgstr "閲覧履歴を消去しますか?"
 
-#: src/ephy-history-dialog.c:870
+#: src/ephy-history-dialog.vala:656
 msgid "All visible links will be permanently deleted"
 msgstr "すべての表示されているリンクが完全に削除されます"
 
-#: src/ephy-history-dialog.c:874
+#: src/ephy-history-dialog.vala:659
 msgid "Cl_ear"
 msgstr "消去(_E)"
 
-#: src/ephy-history-dialog.c:1089
-msgid "Unavailable in Incognito Mode"
-msgstr "匿名モードでは使用できません"
-
-#: src/ephy-history-dialog.c:1092
-msgid "Clear History"
-msgstr "履歴の消去"
-
-#: src/ephy-location-entry.c:351 src/resources/gtk/location-entry.blp:77
-msgid "Search for websites, bookmarks, and open tabs"
-msgstr "ウェブサイトやブックマークを検索してタブで開きます"
-
-#: src/ephy-location-entry.c:375
-msgid "Not Secure — "
-msgstr "安全ではありません — "
-
-#: src/ephy-location-entry.c:1331
+#: src/ephy-location-entry.vala:77
 msgid "Secure Site"
 msgstr "安全なサイト"
 
-#: src/ephy-location-entry.c:1333
+#: src/ephy-location-entry.vala:77
 msgid "Insecure Site"
 msgstr "安全でないサイト"
 
-#: src/ephy-main.c:114
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
+msgstr "ウェブサイトやブックマークを検索してタブで開きます"
+
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
+msgstr "安全ではありません — "
+
+#: src/ephy-main.vala:76
 msgid "Open a new browser window instead of a new tab"
 msgstr "新しいタブではなく新しいブラウザーウィンドウを開く"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "Load the given session state file"
 msgstr "指定したセッションを読み込む"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "FILE"
 msgstr "FILE"
 
-#: src/ephy-main.c:122
+#: src/ephy-main.vala:80
 msgid "Start an instance with user data read-only"
 msgstr "ユーザーデータを読み取り専用にしてインスタンスを起動する"
 
-#: src/ephy-main.c:126
+#: src/ephy-main.vala:82
 msgid "Start a private instance with separate user data"
 msgstr "分離されたユーザーデータでプライベートなインスタンスを起動する"
 
-#: src/ephy-main.c:131
+#: src/ephy-main.vala:85
 msgid "Start a private instance in web application mode"
 msgstr "ウェブアプリケーションモードでプライベートなインスタンスを起動する"
 
-#: src/ephy-main.c:135
+#: src/ephy-main.vala:87
 msgid "Start a private instance for WebDriver control"
 msgstr "WebDriver 制御用のプライベートなインスタンスを起動する"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "Custom profile directory for private instance"
 msgstr "プライベートインスタンス用のプロファイルディレクトリを指定する"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr "DIR"
 
-#: src/ephy-main.c:143
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "URL…"
 
-#: src/ephy-main.c:269
-msgid "Web options"
-msgstr "Web のオプション"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
+msgstr "Oculus Web のオプション"
 
-#: src/ephy-passwords-view.c:105
-msgid "Password copied"
-msgstr "パスワードをコピーしました"
-
-#: src/ephy-passwords-view.c:152
+#: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
 msgstr "すべてのパスワードを削除しますか?"
 
-#: src/ephy-passwords-view.c:153
+#: src/ephy-passwords-view.vala:138
 msgid "This will clear all locally stored passwords, and can not be undone."
 msgstr ""
 "ローカルに保存されているパスワードをすべて消去します。元に戻すことはできませ"
 "ん。"
 
-#: src/ephy-passwords-view.c:253
+#: src/ephy-passwords-view.vala:209
+msgid "Password copied"
+msgstr "パスワードをコピーしました"
+
+#: src/ephy-passwords-view.vala:264
 msgid "Copy password"
 msgstr "パスワードをコピー"
 
-#: src/ephy-passwords-view.c:260 src/ephy-window.c:4370
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
 msgid "Username"
 msgstr "ユーザー名"
 
-#: src/ephy-passwords-view.c:271
+#: src/ephy-passwords-view.vala:278
 msgid "Copy username"
 msgstr "ユーザー名をコピー"
 
-#: src/ephy-passwords-view.c:278 src/ephy-window.c:4377
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
 msgid "Password"
 msgstr "パスワード"
 
-#: src/ephy-passwords-view.c:291
+#: src/ephy-passwords-view.vala:297
 msgid "Remove Password"
 msgstr "パスワードを削除"
 
-#: src/ephy-privacy-report.c:65
+#: src/ephy-privacy-report.vala:99
 msgid "Blocked trackers on this site"
 msgstr "このサイトでブロックされたトラッカー"
 
-#: src/ephy-privacy-report.c:85
+#: src/ephy-privacy-report.vala:112
 msgid "Sites this tracker was found on"
 msgstr "このトラッカーが見つかったサイト"
 
-#: src/ephy-privacy-report.c:254
+#: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "GNOME Web prevented %u tracker from following you across websites"
+msgid "Oculus Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"GNOME Web prevented %u trackers from following you across websites"
+"Oculus Web prevented %u trackers from following you across websites"
 msgstr[0] ""
-"GNOME Web は %u 個のトラッカーがあなたをウェブサイト間で追跡するのを防ぎまし"
+"Oculus Web は %u 個のトラッカーがあなたをウェブサイト間で追跡するのを防ぎまし"
 "た"
 
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
+msgstr "広告"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+msgid "Notifications"
+msgstr "通知"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+msgid "Password Saving"
+msgstr "パスワードの保存"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr "位置情報へのアクセス"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr "マイクへのアクセス"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr "ウェブカメラへのアクセス"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr "ディスプレイへのアクセス"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr "メディアの自動再生"
+
+#: src/ephy-security-dialog.vala:132
+msgid "Without Sound"
+msgstr "音声なし"
+
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "許可"
+
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "拒否"
+
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr "確認"
+
 #. Label in certificate dialog when site is untrusted. %s is a URL.
-#: src/ephy-security-dialog.c:185
+#: src/ephy-security-dialog.vala:221
 #, c-format
 msgid ""
 "This web site’s digital identification is not trusted. You may have "
@@ -2840,8 +2590,7 @@ msgstr ""
 "続している恐れがあります。"
 
 #. Label in certificate dialog when site uses HTTP. %s is a URL.
-#: src/ephy-security-dialog.c:192
-#, c-format
+#: src/ephy-security-dialog.vala:225
 msgid ""
 "This site has no security. An attacker could see any information you send, "
 "or control the content that you see"
@@ -2850,374 +2599,174 @@ msgstr ""
 "でき、またあなたの閲覧しているコンテンツをコントロールすることができます。"
 
 #. Label in certificate dialog on secure sites.
-#: src/ephy-security-dialog.c:199
+#: src/ephy-security-dialog.vala:229
 msgid "Your connection seems to be secure"
 msgstr "この接続は安全であるようです"
 
-#: src/ephy-security-dialog.c:484
-msgid "Allow"
-msgstr "許可"
-
-#: src/ephy-security-dialog.c:485
-msgid "Deny"
-msgstr "拒否"
-
-#: src/ephy-security-dialog.c:487
-msgid "Ask"
-msgstr "確認"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:510
-msgid "Advertisements"
-msgstr "広告"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:512
-msgid "Notifications"
-msgstr "通知"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:514
-msgid "Password Saving"
-msgstr "パスワードの保存"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:516
-msgid "Location Access"
-msgstr "位置情報へのアクセス"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:518
-msgid "Microphone Access"
-msgstr "マイクへのアクセス"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:520
-msgid "Webcam Access"
-msgstr "ウェブカメラへのアクセス"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:522
-msgid "Display Access"
-msgstr "ディスプレイへのアクセス"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:524
-msgid "Media Autoplay"
-msgstr "メディアの自動再生"
-
-#: src/ephy-security-dialog.c:524
-msgid "Without Sound"
-msgstr "音声なし"
-
-#: src/ephy-shell.c:416
+#: src/ephy-shell.vala:442
 msgid "Uninstall Web App?"
 msgstr "ウェブアプリをアンインストールしますか?"
 
-#: src/ephy-shell.c:416
+#: src/ephy-shell.vala:443
 msgid "This web appʼs data will be permanently deleted"
 msgstr "このウェブアプリのデータは完全に削除されます"
 
-#: src/ephy-shell.c:420
+#: src/ephy-shell.vala:446
 msgid "_Uninstall"
 msgstr "アンインストール(_U)"
 
-#: src/ephy-site-menu-button.c:279 src/resources/gtk/site-menu-button.blp:36
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
 msgid "Edit _Bookmark…"
 msgstr "ブックマークを編集(_B)…"
 
-#: src/ephy-site-menu-button.c:281
+#: src/ephy-site-menu-button.vala:133
 msgid "Add _Bookmark…"
 msgstr "ブックマークを追加(_B)…"
 
-#: src/ephy-suggestion-model.c:670
+#: src/ephy-suggestion-model.vala:343
 #, c-format
 msgid "Could not load search engines suggestions: %s"
 msgstr "検索エンジンのサジェストを読み込めませんでした: %s"
 
 #. Translators: tooltip for the new tab button
-#: src/ephy-tab-view.c:658
+#: src/ephy-tab-view.vala:408
 msgid "Open a new tab"
 msgstr "新しいタブを開きます"
 
-#: src/ephy-window.c:356 src/ephy-window.c:3583 src/ephy-window.c:5294
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
 msgid "Leave Website?"
 msgstr "ウェブサイトを離れますか?"
 
-#: src/ephy-window.c:357 src/ephy-window.c:3584 src/ephy-window.c:5295
-#: src/window-commands.c:1399
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
 msgid "A form was modified and has not been submitted"
 msgstr "フォームが変更されましたが、送信されていません"
 
-#: src/ephy-window.c:358 src/ephy-window.c:3585 src/ephy-window.c:5296
-#: src/window-commands.c:1403
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
 msgid "_Discard Form"
 msgstr "フォームを破棄(_D)"
 
-#: src/ephy-window.c:1114
-msgid "Re_do"
-msgstr "やり直す(_D)"
-
-#. Edit.
-#: src/ephy-window.c:1117
-msgid "Cu_t"
-msgstr "切り取り(_T)"
-
-#: src/ephy-window.c:1118
-msgid "_Copy"
-msgstr "コピー(_C)"
-
-#: src/ephy-window.c:1119
-msgid "_Paste"
-msgstr "貼り付け(_P)"
-
-#: src/ephy-window.c:1120
-msgid "_Paste Text Only"
-msgstr "テキストのみ貼り付け(_P)"
-
-#: src/ephy-window.c:1122
-msgid "Generate _Password"
-msgstr "パスワードを生成(_P)"
-
-#: src/ephy-window.c:1124
-msgid "S_end Link by Email…"
-msgstr "リンクをメールで送信(_E)…"
-
-#: src/ephy-window.c:1125
-msgid "Add _Link to Bookmarks"
-msgstr "ブックマークにリンクを追加(_L)"
-
-#: src/ephy-window.c:1127
-msgid "_Reload"
-msgstr "再読み込み(_R)"
-
-#: src/ephy-window.c:1128
-msgid "_Back"
-msgstr "戻る(_B)"
-
-#: src/ephy-window.c:1129
-msgid "_Forward"
-msgstr "進む(_F)"
-
-#. Bookmarks
-#: src/ephy-window.c:1132
-msgid "Add Boo_kmark…"
-msgstr "ブックマークを追加(_K)…"
-
-#. Links.
-#: src/ephy-window.c:1136
-msgid "Open Link in New _Window"
-msgstr "リンクを新しいウィンドウで開く(_W)"
-
-#: src/ephy-window.c:1137
-msgid "Open Link in New _Tab"
-msgstr "リンクを新しいタブで開く(_T)"
-
-#: src/ephy-window.c:1138
-msgid "Open Link in I_ncognito Window"
-msgstr "リンクを匿名ウィンドウで開く(_N)"
-
-#: src/ephy-window.c:1139
-msgid "_Save Link As…"
-msgstr "名前を付けてリンク先を保存(_S)…"
-
-#: src/ephy-window.c:1140
-msgid "_Copy Link Address"
-msgstr "リンクをコピー(_C)"
-
-#: src/ephy-window.c:1141
-msgid "_Copy E-mail Address"
-msgstr "メールアドレスをコピー(_C)"
-
-#. Images.
-#: src/ephy-window.c:1145
-msgid "View _Image in New Tab"
-msgstr "新しいタブで画像を表示(_I)"
-
-#: src/ephy-window.c:1146
-msgid "Copy I_mage Address"
-msgstr "画像のアドレスをコピー(_M)"
-
-#: src/ephy-window.c:1147
-msgid "_Save Image As…"
-msgstr "名前を付けて画像を保存(_S)…"
-
-#: src/ephy-window.c:1148
-msgid "Set as _Wallpaper"
-msgstr "壁紙に設定(_W)"
-
-#. Video.
-#: src/ephy-window.c:1152
-msgid "Open Video in New _Window"
-msgstr "新しいウィンドウでビデオを開く(_W)"
-
-#: src/ephy-window.c:1153
-msgid "Open Video in New _Tab"
-msgstr "新しいタブでビデオを開く(_T)"
-
-#: src/ephy-window.c:1154
-msgid "_Save Video As…"
-msgstr "名前を付けてビデオを保存(_S)…"
-
-#: src/ephy-window.c:1155
-msgid "_Copy Video Address"
-msgstr "ビデオのアドレスをコピー(_C)"
-
-#. Audio.
-#: src/ephy-window.c:1159
-msgid "Open Audio in New _Window"
-msgstr "新しいウィンドウで音声を開く(_W)"
-
-#: src/ephy-window.c:1160
-msgid "Open Audio in New _Tab"
-msgstr "新しいタブで音声を開く(_T)"
-
-#: src/ephy-window.c:1161
-msgid "_Save Audio As…"
-msgstr "名前を付けて音声を保存(_S)"
-
-#: src/ephy-window.c:1162
-msgid "_Copy Audio Address"
-msgstr "音声のアドレスをコピー(_C)"
-
-#: src/ephy-window.c:1168
-msgid "Save Pa_ge As…"
-msgstr "名前を付けてページを保存(_S)…"
-
-#: src/ephy-window.c:1169
-msgid "_Take Screenshot…"
-msgstr "スクリーンショットを撮影(_T)…"
-
-#: src/ephy-window.c:1170
-msgid "_Page Source"
-msgstr "ページのソース(_P)"
-
-#: src/ephy-window.c:1550
+#: src/ephy-window.vala:911
 #, c-format
 msgid "Search the Web for “%s”"
 msgstr "“%s” をウェブで検索"
 
-#: src/ephy-window.c:1579
+#: src/ephy-window.vala:937
 msgid "Open Link"
 msgstr "リンクを開く"
 
-#: src/ephy-window.c:1581
+#: src/ephy-window.vala:939
 msgid "Open Link In New Tab"
 msgstr "リンクを新しいタブで開く"
 
-#: src/ephy-window.c:1583
+#: src/ephy-window.vala:941
 msgid "Open Link In New Window"
 msgstr "リンクを新しいウィンドウで開く"
 
-#: src/ephy-window.c:1585
+#: src/ephy-window.vala:943
 msgid "Open Link In Incognito Window"
 msgstr "リンクを匿名ウィンドウで開く"
 
-#. Additional user interaction is required to prevent malicious websites
-#. * from launching URL handler application's on the user's computer without
-#. * explicit user consent. Notably, websites can download malicious files
-#. * without consent, so they should not be able to also open those files
-#. * without user interaction.
-#.
-#: src/ephy-window.c:2445
+#: src/ephy-window.vala:1473
 #, c-format
 msgid "Allow “%s” to open the “%s” link in an external app"
 msgstr "“%s” が外部のアプリで “%s” へのリンクを開くのを許可します"
 
-#: src/ephy-window.c:2446
+#: src/ephy-window.vala:1474
 msgid "Open in External App?"
 msgstr "外部のアプリで開きますか?"
 
-#: src/ephy-window.c:2448
+#: src/ephy-window.vala:1478
 msgid "_Open Link"
 msgstr "リンクを開く(_O)"
 
-#: src/ephy-window.c:2454
+#: src/ephy-window.vala:1484
 msgid "Always Allow"
 msgstr "常に許可"
 
-#: src/ephy-window.c:2736
+#: src/ephy-window.vala:1713
 msgid "Search Engine Available"
 msgstr "利用可能な検索エンジン"
 
 #. TRANSLATORS: %s is the name of the search engine for this row in the popover.
-#: src/ephy-window.c:2742
+#: src/ephy-window.vala:1718
 #, c-format
 msgid "Add “%s”"
 msgstr "“%s” を追加"
 
-#: src/ephy-window.c:2746 src/ephy-window.c:2754
-#: src/preferences/prefs-search-engine-page.c:307
-#: src/preferences/prefs-search-engine-page.c:309
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
 msgid "Add Search Engine"
 msgstr "検索エンジンを追加"
 
-#: src/ephy-window.c:3195
+#: src/ephy-window.vala:1992
 msgid "Reader Mode Available"
 msgstr "リーダーモードが利用可能"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3294
+#: src/ephy-window.vala:2023
 msgid "Notification Request"
 msgstr "通知リクエスト"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3296
+#: src/ephy-window.vala:2025
 #, c-format
 msgid "The page at “%s” would like to send you notifications"
 msgstr "“%s” のページが通知の送信を要求しています"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3301
+#: src/ephy-window.vala:2029
 msgid "Location Access Request"
 msgstr "位置情報へのアクセス要求"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3303
+#: src/ephy-window.vala:2031
 #, c-format
 msgid "The page at “%s” would like to know your location"
 msgstr "“%s” のページがあなたの位置情報を要求しています"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3308
+#: src/ephy-window.vala:2035
 msgid "Microphone Access Request"
 msgstr "マイクへのアクセス要求"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3310
+#: src/ephy-window.vala:2037
 #, c-format
 msgid "The page at “%s” would like to use your microphone"
 msgstr "“%s” のページがマイクの使用を要求しています"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3315
+#: src/ephy-window.vala:2041
 msgid "Webcam Access Request"
 msgstr "ウェブカメラへのアクセス要求"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3317
+#: src/ephy-window.vala:2043
 #, c-format
 msgid "The page at “%s” would like to use your webcam"
 msgstr "“%s” のページがウェブカメラの使用を要求しています"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3322
+#: src/ephy-window.vala:2047
 msgid "Webcam and Microphone Access Request"
 msgstr "ウェブカメラとマイクへのアクセス要求"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3324
+#: src/ephy-window.vala:2049
 #, c-format
 msgid "The page at “%s” would like to use your webcam and microphone"
 msgstr "“%s” のページがウェブカメラとマイクの使用を要求しています"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3338
+#: src/ephy-window.vala:2062
 msgid "Website Data Access Request"
 msgstr "ウェブサイトデータへのアクセス要求"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3340
+#: src/ephy-window.vala:2064
 #, c-format
 msgid ""
 "The page at “%s” would like to access its own data (including cookies) while "
@@ -3227,283 +2776,415 @@ msgstr ""
 "要求しています。“%s” は “%s” でのあなたの行動を追跡することができます。"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3345
+#: src/ephy-window.vala:2069
 msgid "Clipboard Access Request"
 msgstr "クリップボードへのアクセスの要求"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3347
+#: src/ephy-window.vala:2071
 #, c-format
 msgid "The page at “%s” would like to access your clipboard"
 msgstr "“%s” のページがクリップボードへのアクセスを要求しています"
 
-#: src/ephy-window.c:3375
+#: src/ephy-window.vala:2092
 msgid "_Ask Later"
 msgstr "あとで確認(_A)"
 
-#: src/ephy-window.c:3376
+#: src/ephy-window.vala:2093
 msgid "_Deny"
 msgstr "拒否(_D)"
 
-#: src/ephy-window.c:3377
+#: src/ephy-window.vala:2094
 msgid "_Allow"
 msgstr "許可(_A)"
 
-#: src/ephy-window.c:3606
+#: src/ephy-window.vala:2275
 msgid "Download operation"
 msgstr "ダウンロード操作"
 
-#: src/ephy-window.c:3608
+#: src/ephy-window.vala:2277
 msgid "Show details"
 msgstr "詳細を表示"
 
-#: src/ephy-window.c:3610
+#: src/ephy-window.vala:2278
 #, c-format
 msgid "%d download operation active"
 msgid_plural "%d download operations active"
 msgstr[0] "%d 個のダウンロードを実行中です"
 
-#: src/ephy-window.c:3888
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr ""
+"Oculus Web をデフォルトのブラウザーに設定し、外部リンクを開くために使用します"
+"か?"
+
+#: src/ephy-window.vala:2434
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr ""
+"Oculus Web Technology Preview をデフォルトのブラウザーに設定し、外部リンクを"
+"開くために使用しますか?"
+
+#: src/ephy-window.vala:2436
 msgid "Set as Default Browser?"
 msgstr "デフォルトのブラウザーに設定しますか?"
 
-#: src/ephy-window.c:3890
-msgid "Use Web as your default web browser and for opening external links"
-msgstr ""
-"Web をデフォルトのブラウザーに設定し、外部リンクを開くために使用しますか?"
-
-#: src/ephy-window.c:3892
-msgid ""
-"Use Epiphany Technology Preview as your default web browser and for opening "
-"external links"
-msgstr ""
-"Epiphany Technology Preview をデフォルトのブラウザーに設定し、外部リンクを開"
-"くために使用しますか?"
-
-#: src/ephy-window.c:3896
+#: src/ephy-window.vala:2438
 msgid "_Ask Again Later"
 msgstr "あとで確認(_A)"
 
-#: src/ephy-window.c:3897
+#: src/ephy-window.vala:2439
 msgid "_No"
 msgstr "いいえ(_N)"
 
-#: src/ephy-window.c:3898
+#: src/ephy-window.vala:2440
 msgid "_Yes"
 msgstr "はい(_Y)"
 
-#: src/ephy-window.c:4228
+#: src/ephy-window.vala:2610
 msgid "Download started"
 msgstr "ダウンロードが開始されました"
 
-#: src/ephy-window.c:4276
+#: src/ephy-window.vala:2644
 msgid "_Open Folder"
 msgstr "フォルダーを開く(_O)"
 
-#: src/ephy-window.c:4351
+#: src/ephy-window.vala:2663
 msgid "Save Password?"
 msgstr "パスワードを保存しますか?"
 
-#: src/ephy-window.c:4352
+#: src/ephy-window.vala:2664
 msgid "Passwords are saved only on your device and can be removed at any time."
 msgstr "パスワードはデバイスにのみ保存され、いつでも削除できます。"
 
-#: src/ephy-window.c:4354
+#: src/ephy-window.vala:2666
 msgid "Not Now"
 msgstr "今はしない"
 
-#: src/ephy-window.c:4355
+#: src/ephy-window.vala:2667
 msgid "Never Save"
 msgstr "決して保存しない"
 
-#: src/ephy-window.c:4356
+#: src/ephy-window.vala:2668
 msgid "Save"
 msgstr "保存"
 
-#: src/ephy-window.c:4557
+#: src/ephy-window.vala:2816
 msgctxt "shortcuts dialog"
 msgid "Web App"
 msgstr "ウェブアプリ"
 
-#: src/ephy-window.c:4560
+#: src/ephy-window.vala:2817
 msgctxt "shortcuts dialog"
 msgid "Install Site as Web App"
 msgstr "ウェブアプリとしてサイトをインストール"
 
-#: src/ephy-window.c:5086
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
+msgid "Re_do"
+msgstr "やり直す(_D)"
+
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "切り取り(_T)"
+
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "コピー(_C)"
+
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "貼り付け(_P)"
+
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr "テキストのみ貼り付け(_P)"
+
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
+
+#: src/ephy-window.vala:3034
+msgid "Generate _Password"
+msgstr "パスワードを生成(_P)"
+
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr "リンクをメールで送信(_E)…"
+
+#: src/ephy-window.vala:3037
+msgid "Add _Link to Bookmarks"
+msgstr "ブックマークにリンクを追加(_L)"
+
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr "再読み込み(_R)"
+
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "戻る(_B)"
+
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "進む(_F)"
+
+#. Bookmarks
+#: src/ephy-window.vala:3044
+msgid "Add Boo_kmark…"
+msgstr "ブックマークを追加(_K)…"
+
+#. Links.
+#: src/ephy-window.vala:3047
+msgid "Open Link in New _Window"
+msgstr "リンクを新しいウィンドウで開く(_W)"
+
+#: src/ephy-window.vala:3048
+msgid "Open Link in New _Tab"
+msgstr "リンクを新しいタブで開く(_T)"
+
+#: src/ephy-window.vala:3049
+msgid "Open Link in I_ncognito Window"
+msgstr "リンクを匿名ウィンドウで開く(_N)"
+
+#: src/ephy-window.vala:3050
+msgid "_Save Link As…"
+msgstr "名前を付けてリンク先を保存(_S)…"
+
+#: src/ephy-window.vala:3051
+msgid "_Copy Link Address"
+msgstr "リンクをコピー(_C)"
+
+#: src/ephy-window.vala:3052
+msgid "_Copy E-mail Address"
+msgstr "メールアドレスをコピー(_C)"
+
+#. Images.
+#: src/ephy-window.vala:3055
+msgid "View _Image in New Tab"
+msgstr "新しいタブで画像を表示(_I)"
+
+#: src/ephy-window.vala:3056
+msgid "Copy I_mage Address"
+msgstr "画像のアドレスをコピー(_M)"
+
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr "名前を付けて画像を保存(_S)…"
+
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
+msgstr "壁紙に設定(_W)"
+
+#. Video.
+#: src/ephy-window.vala:3061
+msgid "Open Video in New _Window"
+msgstr "新しいウィンドウでビデオを開く(_W)"
+
+#: src/ephy-window.vala:3062
+msgid "Open Video in New _Tab"
+msgstr "新しいタブでビデオを開く(_T)"
+
+#: src/ephy-window.vala:3063
+msgid "_Save Video As…"
+msgstr "名前を付けてビデオを保存(_S)…"
+
+#: src/ephy-window.vala:3064
+msgid "_Copy Video Address"
+msgstr "ビデオのアドレスをコピー(_C)"
+
+#. Audio.
+#: src/ephy-window.vala:3067
+msgid "Open Audio in New _Window"
+msgstr "新しいウィンドウで音声を開く(_W)"
+
+#: src/ephy-window.vala:3068
+msgid "Open Audio in New _Tab"
+msgstr "新しいタブで音声を開く(_T)"
+
+#: src/ephy-window.vala:3069
+msgid "_Save Audio As…"
+msgstr "名前を付けて音声を保存(_S)"
+
+#: src/ephy-window.vala:3070
+msgid "_Copy Audio Address"
+msgstr "音声のアドレスをコピー(_C)"
+
+#: src/ephy-window.vala:3076
+msgid "Save Pa_ge As…"
+msgstr "名前を付けてページを保存(_S)…"
+
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
+msgstr "スクリーンショットを撮影(_T)…"
+
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr "ページのソース(_P)"
+
+#: src/ephy-window.vala:3326
 msgid "Page URL copied"
 msgstr "ページの URL をコピーしました"
 
-#: src/ephy-window.c:5409
+#: src/ephy-window.vala:3495
 msgid "Close Multiple Tabs?"
 msgstr "複数のタブを閉じますか?"
 
-#: src/ephy-window.c:5410
+#: src/ephy-window.vala:3496
 msgid "If this window is closed, all open tabs will be lost"
 msgstr "このウィンドウを閉じると、開いているタブがすべて失われます"
 
-#: src/ephy-window.c:5411
+#: src/ephy-window.vala:3497
 msgid "C_lose Tabs"
 msgstr "タブを閉じる(_L)"
 
-#: src/ephy-window.c:5534
+#: src/ephy-window.vala:3619
 msgid "New tab opened"
 msgstr "新しいタブが開かれました"
 
-#: src/ephy-window.c:5538
+#: src/ephy-window.vala:3624
 msgid "Switch"
 msgstr "切り替え"
 
-#: src/preferences/autofill-view.c:361
+#: src/preferences/autofill-view.vala:297
 msgid "Delete All Entries?"
 msgstr "すべてのエントリを削除しますか?"
 
-#: src/preferences/autofill-view.c:362
+#: src/preferences/autofill-view.vala:298
 msgid "This will clear all locally stored entries, and can not be undone."
 msgstr ""
 "ローカルに保存されているエントリーをすべて消去します。元に戻すことはできませ"
 "ん。"
 
-#: src/preferences/clear-data-view.c:81
+#: src/preferences/clear-data-view.vala:63
 msgid "Cookies"
 msgstr "Cookie"
 
-#: src/preferences/clear-data-view.c:82
+#: src/preferences/clear-data-view.vala:64
 msgid "HTTP disk cache"
 msgstr "HTTP ディスクキャッシュ"
 
-#: src/preferences/clear-data-view.c:83
+#: src/preferences/clear-data-view.vala:65
 msgid "Local storage data"
 msgstr "localStorage データ"
 
-#: src/preferences/clear-data-view.c:84
+#: src/preferences/clear-data-view.vala:66
 msgid "Offline web application cache"
 msgstr "オフラインウェブアプリケーションキャッシュ"
 
-#: src/preferences/clear-data-view.c:85
+#: src/preferences/clear-data-view.vala:67
 msgid "IndexedDB databases"
 msgstr "IndexedDB データベース"
 
-#: src/preferences/clear-data-view.c:86
+#: src/preferences/clear-data-view.vala:68
 msgid "HSTS policies cache"
 msgstr "HSTS ポリシーキャッシュ"
 
-#: src/preferences/clear-data-view.c:87
+#: src/preferences/clear-data-view.vala:69
 msgid "Intelligent Tracking Prevention data"
 msgstr "インテリジェントトラッキング防止機能データ"
 
-#: src/preferences/clear-data-view.c:88
+#: src/preferences/clear-data-view.vala:70
 msgid "MediaDevices device IDs"
 msgstr "MediaDevices のデバイス ID"
 
-#: src/preferences/clear-data-view.c:89
+#: src/preferences/clear-data-view.vala:71
 msgid "ServiceWorker registrations"
 msgstr "ServiceWorker の登録"
 
-#: src/preferences/clear-data-view.c:90
+#: src/preferences/clear-data-view.vala:72
 msgid "CacheStorage data"
 msgstr "CacheStorage データ"
 
-#: src/preferences/clear-data-view.c:240
+#: src/preferences/clear-data-view.vala:262
 msgid "Data cleared"
 msgstr "データを消去しました"
 
-#: src/preferences/ephy-prefs-dialog.c:100
+#: src/preferences/ephy-prefs-dialog.vala:85
 msgid "New search engine"
 msgstr "新しい検索エンジン"
 
-#: src/preferences/ephy-search-engine-listbox.c:86
+#: src/preferences/ephy-search-engine-listbox.vala:58
 msgid "A_dd Search Engine"
 msgstr "検索エンジンを追加(_D)"
 
-#: src/preferences/ephy-search-engine-row.c:126
+#: src/preferences/ephy-search-engine-row.vala:47
 msgid "No search suggestions"
 msgstr "検索のサジェストなし"
 
-#: src/preferences/extension-view.c:111
-msgid "Remove Extension"
-msgstr "拡張機能を削除"
-
-#: src/preferences/extension-view.c:112
-msgid "Do you really want to remove this extension?"
-msgstr "この拡張機能を本当に削除しますか?"
-
-#: src/preferences/extension-view.c:116
-msgid "_Remove"
-msgstr "削除(_R)"
-
-#: src/preferences/prefs-appearance-page.c:67
+#: src/preferences/prefs-appearance-page.vala:91
 msgid "Sans"
 msgstr "Sans"
 
-#: src/preferences/prefs-appearance-page.c:69
+#: src/preferences/prefs-appearance-page.vala:93
 msgid "Serif"
 msgstr "Serif"
 
-#: src/preferences/prefs-appearance-page.c:111
+#: src/preferences/prefs-appearance-page.vala:124
 msgid "Light"
 msgstr "ライト"
 
-#: src/preferences/prefs-appearance-page.c:113
+#: src/preferences/prefs-appearance-page.vala:126
 msgid "Dark"
 msgstr "ダーク"
 
-#: src/preferences/prefs-extensions-page.c:101
-msgid "Install WebExtension?"
-msgstr "WebExtension をインストールしますか?"
-
-#: src/preferences/prefs-extensions-page.c:103
-#, c-format
-msgid "Do you want to install `%s`?"
-msgstr "“%s” をインストールしますか?"
-
-#: src/preferences/prefs-extensions-page.c:105
-msgid "Cancel"
-msgstr "キャンセル"
-
-#: src/preferences/prefs-extensions-page.c:106
-msgid "Install"
-msgstr "インストール"
-
-#. Translators: this is the title of a file chooser dialog.
-#: src/preferences/prefs-extensions-page.c:147
-msgid "Open File (manifest.json/xpi)"
-msgstr "ファイルを開く (manifest.json/xpi)"
-
-#: src/preferences/prefs-features-page.c:274
-msgid "All values reset"
-msgstr "すべての値をリセットしました"
-
-#: src/preferences/prefs-features-page.c:328
+#: src/preferences/prefs-features-page.vala:84
 msgid "Reset to default"
 msgstr "デフォルトにリセット"
 
-#: src/preferences/prefs-general-page.c:210
-#: src/resources/gtk/prefs-lang-dialog.blp:6
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr "すべての値をリセットしました"
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
 msgid "Add Language"
 msgstr "言語を追加"
 
-#: src/preferences/prefs-general-page.c:402
-#: src/preferences/prefs-general-page.c:554
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
 msgstr[0] "システム言語 (%s)"
 
-#: src/preferences/prefs-general-page.c:766
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
+msgid "_Add"
+msgstr "追加(_A)"
+
+#: src/preferences/prefs-general-page.vala:667
 msgid "Supported Image Files"
 msgstr "サポートしている画像ファイル"
 
-#: src/preferences/prefs-search-engine-page.c:108
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr "検索エンジンを編集"
+
+#: src/preferences/prefs-search-engine-page.vala:56
+msgid "Remove Search Engine"
+msgstr "検索エンジンを削除"
+
+#: src/preferences/prefs-search-engine-page.vala:105
 #, c-format
 msgid "Address must contain the search term represented by %s"
 msgstr "アドレスには、検索ワードを表す %s が含まれていなければなりません"
 
-#: src/preferences/prefs-search-engine-page.c:111
+#: src/preferences/prefs-search-engine-page.vala:108
 msgid "Address should not contain the search term several times"
 msgstr "アドレスには検索ワードを2個以上含めてはなりません"
 
-#: src/preferences/prefs-search-engine-page.c:122
+#: src/preferences/prefs-search-engine-page.vala:122
 #, c-format
 msgid ""
 "Address is not a valid URL. The address should look like https://"
@@ -3512,90 +3193,77 @@ msgstr ""
 "アドレスは有効な URL ではありません。このアドレスは https://www.example.com/"
 "search?q=%s のようになっていなければなりません"
 
-#: src/preferences/prefs-search-engine-page.c:147
+#: src/preferences/prefs-search-engine-page.vala:143
 msgid "A name is required"
 msgstr "名前が必要です"
 
-#: src/preferences/prefs-search-engine-page.c:149
+#: src/preferences/prefs-search-engine-page.vala:145
 msgid "This search engine already exists"
 msgstr "この検索エンジンはすでに存在しています"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #, c-format
 msgid "Address (with search term as %s)"
 msgstr "アドレス (検索ワードとして %s を含む)"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #: src/resources/gtk/autofill-view.blp:56
 #: src/resources/gtk/bookmark-properties.blp:54
 #: src/resources/gtk/prefs-search-engine-page.blp:16
 msgid "Address"
 msgstr "アドレス"
 
-#: src/preferences/prefs-search-engine-page.c:206
+#: src/preferences/prefs-search-engine-page.vala:192
 msgid "This shortcut is already used."
 msgstr "このショートカットはすでに使われています。"
 
-#: src/preferences/prefs-search-engine-page.c:208
+#: src/preferences/prefs-search-engine-page.vala:194
 msgid "Search shortcuts must not contain any space."
 msgstr "検索ショートカットにはスペースを含めてはいけません。"
 
-#: src/preferences/prefs-search-engine-page.c:216
+#: src/preferences/prefs-search-engine-page.vala:202
 msgid "Search shortcuts should start with a symbol such as !, # or @."
 msgstr "検索ショートカットは、!, #, @ などの記号で始まることが望ましいです。"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 msgid "Shortcut (for example !ddg)"
 msgstr "ショートカット (例: !ddg)"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 #: src/resources/gtk/prefs-search-engine-page.blp:49
 msgid "Shortcut"
 msgstr "ショートカット"
 
-#: src/preferences/prefs-search-engine-page.c:312
-msgid "Edit Search Engine"
-msgstr "検索エンジンを編集"
-
-#: src/preferences/prefs-search-engine-page.c:314
-msgid "Remove Search Engine"
-msgstr "検索エンジンを削除"
-
-#: src/preferences/webapp-additional-urls-dialog.c:72
+#: src/preferences/webapp-additional-urls-dialog.vala:64
 msgid "Remove URL"
 msgstr "URL を削除"
 
-#: src/profile-migrator/ephy-profile-migrator.c:376
+#: src/profile-migrator/ephy-profile-migrator.vala:316
 msgid "Executes only the n-th migration step"
 msgstr "指定回数の移行ステップを実行する"
 
-#: src/profile-migrator/ephy-profile-migrator.c:380
+#: src/profile-migrator/ephy-profile-migrator.vala:318
 msgid "Specifies the required version for the migrator"
 msgstr "プロファイル移行ツールに必要なバージョンを指定する"
 
-#: src/profile-migrator/ephy-profile-migrator.c:384
+#: src/profile-migrator/ephy-profile-migrator.vala:320
 msgid "Specifies the profile where the migrator should run"
 msgstr "プロファイル移行ツールを実行する対象のプロファイルを指定する"
 
-#: src/profile-migrator/ephy-profile-migrator.c:406
-msgid "Web profile migrator"
-msgstr "Web プロファイル移行ツール"
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr "Oculus Web プロファイル移行ツール"
 
-#: src/profile-migrator/ephy-profile-migrator.c:407
-msgid "Web profile migrator options"
-msgstr "Web プロファイル移行ツールのオプション"
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr "Oculus Web プロファイル移行ツールのオプション"
 
-#: src/resources/gtk/action-bar-end.blp:25
-#: src/resources/gtk/prefs-extensions-page.blp:6
-msgid "Extensions"
-msgstr "拡張機能"
-
-#: src/resources/gtk/action-bar-end.blp:93
+#: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
 msgstr "開いているタブを表示"
 
-#: src/resources/gtk/action-bar-end.blp:101 src/resources/gtk/action-bar.blp:71
-#: src/resources/gtk/bookmarks-dialog.blp:55
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
 msgid "Bookmarks"
 msgstr "ブックマーク"
 
@@ -3610,7 +3278,6 @@ msgid "Forward"
 msgstr "進む"
 
 #: src/resources/gtk/action-bar-start.blp:88
-#: src/resources/gtk/extension-view.blp:52
 #: src/resources/gtk/prefs-general-page.blp:67
 msgid "Homepage"
 msgstr "ホームページ"
@@ -3618,6 +3285,12 @@ msgstr "ホームページ"
 #: src/resources/gtk/autofill-view.blp:5
 msgid "Autofill Data"
 msgstr "データの自動入力"
+
+#: src/resources/gtk/autofill-view.blp:13
+#: src/resources/gtk/downloads-popover.blp:23
+#: src/resources/gtk/passwords-view.blp:112
+msgid "_Clear All"
+msgstr "すべて消去(_C)"
 
 #: src/resources/gtk/autofill-view.blp:24
 msgid "Personal"
@@ -3695,11 +3368,6 @@ msgstr "番号"
 msgid "Bookmark"
 msgstr "ブックマーク"
 
-#: src/resources/gtk/bookmark-properties.blp:37
-#: src/resources/gtk/prefs-lang-dialog.blp:24
-msgid "_Add"
-msgstr "追加(_A)"
-
 #: src/resources/gtk/bookmark-properties.blp:50
 #: src/resources/gtk/prefs-search-engine-page.blp:12
 msgid "Name"
@@ -3719,58 +3387,70 @@ msgstr "削除"
 msgid "Add Tag"
 msgstr "タグを追加"
 
-#: src/resources/gtk/bookmark-properties.blp:121
+#: src/resources/gtk/bookmark-properties.blp:122
 msgid "Add new tag"
 msgstr "新しいタグを追加"
 
-#: src/resources/gtk/bookmarks-dialog.blp:18
+#: src/resources/gtk/bookmark-row.blp:7
+#: src/resources/gtk/bookmark-tag-row.blp:7 src/resources/gtk/lang-row.blp:7
+msgid "Move Up"
+msgstr "上へ"
+
+#: src/resources/gtk/bookmark-row.blp:12
+#: src/resources/gtk/bookmark-tag-row.blp:12 src/resources/gtk/lang-row.blp:12
+msgid "Move Down"
+msgstr "下へ"
+
+#: src/resources/gtk/bookmark-row.blp:57
+msgid "Properties"
+msgstr ""
+
+#: src/resources/gtk/bookmark-row.blp:70
+#: src/resources/gtk/bookmark-tag-row.blp:49 src/resources/gtk/lang-row.blp:34
+msgid "Move Controls"
+msgstr "移動"
+
+#: src/resources/gtk/bookmarks-dialog.blp:22
 #: src/resources/gtk/search-engine-row.blp:9
 msgid "Edit"
 msgstr "編集"
 
-#: src/resources/gtk/bookmarks-dialog.blp:26
+#: src/resources/gtk/bookmarks-dialog.blp:30
 msgid "Done"
 msgstr "完了"
 
-#: src/resources/gtk/bookmarks-dialog.blp:33
+#: src/resources/gtk/bookmarks-dialog.blp:37
 msgid "Close"
 msgstr "閉じる"
 
-#: src/resources/gtk/bookmarks-dialog.blp:40 src/resources/gtk/data-view.blp:18
+#: src/resources/gtk/bookmarks-dialog.blp:44
+#: src/resources/gtk/passwords-view.blp:20
 msgid "Options"
 msgstr "オプション"
 
-#: src/resources/gtk/bookmarks-dialog.blp:70
+#: src/resources/gtk/bookmarks-dialog.blp:74
 msgid "Search bookmarks"
 msgstr "ブックマークを検索"
 
-#: src/resources/gtk/bookmarks-dialog.blp:163
+#: src/resources/gtk/bookmarks-dialog.blp:182
 msgid "No Bookmarks"
 msgstr "ブックマークなし"
 
-#: src/resources/gtk/bookmarks-dialog.blp:164
+#: src/resources/gtk/bookmarks-dialog.blp:183
 msgid "Bookmarked pages will appear here"
 msgstr "ブックマークしたページがここに表示されます"
 
-#: src/resources/gtk/bookmarks-dialog.blp:183
+#: src/resources/gtk/bookmarks-dialog.blp:201
 msgid "I_mport…"
 msgstr "インポート(_M)…"
 
-#: src/resources/gtk/bookmarks-dialog.blp:188
+#: src/resources/gtk/bookmarks-dialog.blp:206
 msgid "E_xport…"
 msgstr "エクスポート(_X)…"
 
 #: src/resources/gtk/clear-data-view.blp:5
 msgid "Website Data"
 msgstr "ウェブサイトデータ"
-
-#: src/resources/gtk/clear-data-view.blp:6
-msgid "_Clear Data"
-msgstr "データを消去(_C)"
-
-#: src/resources/gtk/clear-data-view.blp:7
-msgid "Remove selected website data"
-msgstr "選択したウェブサイトデータを削除"
 
 #: src/resources/gtk/clear-data-view.blp:8
 msgid "Search website data"
@@ -3785,8 +3465,8 @@ msgid "Website data will be listed here"
 msgstr "ウェブサイトデータがここに一覧表示されます"
 
 #: src/resources/gtk/clear-data-view.blp:32
-msgid "Clear selected website data:"
-msgstr "選択したウェブサイトデータを消去:"
+msgid "Clear selected website data"
+msgstr "選択したウェブサイトデータを消去"
 
 #: src/resources/gtk/clear-data-view.blp:63
 msgid ""
@@ -3795,17 +3475,25 @@ msgid ""
 msgstr ""
 "ここで消去したデータを元に戻すことはできません。データは完全に削除されます。"
 
+#: src/resources/gtk/clear-data-view.blp:78
+msgid "_Clear Data"
+msgstr "データを消去(_C)"
+
+#: src/resources/gtk/clear-data-view.blp:80
+msgid "Remove Selected Website Data"
+msgstr "選択したウェブサイトデータを削除"
+
 #: src/resources/gtk/data-view.blp:12 src/resources/gtk/history-dialog.blp:37
 #: src/resources/gtk/history-dialog.blp:62
 #: src/resources/gtk/prefs-general-page.blp:158
 msgid "Search"
 msgstr "検索"
 
-#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:130
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
 msgid "No Results Found"
 msgstr "結果がありません"
 
-#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:131
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
 msgid "Try a different search"
 msgstr "他のキーワードを試してください"
 
@@ -3829,99 +3517,17 @@ msgstr "関連するエンコーディング"
 msgid "Show All…"
 msgstr "すべて表示…"
 
-#: src/resources/gtk/extension-view.blp:7
-msgid "Open _Inspector"
-msgstr "インスペクターを開く(_I)"
+#: src/resources/gtk/header-bar.blp:14
+msgid "Exit Fullscreen"
+msgstr "全画面表示を終了"
 
-#: src/resources/gtk/extension-view.blp:29
-msgid "Author"
-msgstr "作者"
+#: src/resources/gtk/history-dialog-row.blp:18
+msgid "Remove the selected pages from history"
+msgstr "選択したページを履歴から削除します"
 
-#: src/resources/gtk/extension-view.blp:40
-msgid "Version"
-msgstr "バージョン"
-
-#: src/resources/gtk/extension-view.blp:63
-msgid "Enabled"
-msgstr "有効"
-
-#: src/resources/gtk/extension-view.blp:70
-msgid "Remove Extension…"
-msgstr "拡張機能を削除…"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:9
-msgid "Firefox Sync"
-msgstr "Firefox Sync"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:17
-msgid "Sync _Now"
-msgstr "今すぐ同期(_N)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:28
-msgid ""
-"Sign in with your Mozilla account to sync your data with GNOME Web and "
-"Firefox on other computers. GNOME Web is not Firefox and is not produced or "
-"endorsed by Mozilla."
-msgstr ""
-"Mozilla アカウントにログインして、他のコンピューターの GNOME Web や Firefox "
-"とデータを同期します。GNME Web は Firefox とは異なるもので、Mozilla は GNOME "
-"Web を制作しておらず、承認していません)。"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:43
-msgid "Mozilla Account"
-msgstr "Mozilla アカウント"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:46
-msgid "Logged in"
-msgstr "ログイン済み"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:50
-msgid "Sign _Out"
-msgstr "サインアウト(_O)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:59
-msgid "Sync Options"
-msgstr "同期オプション"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:62
-msgid "Sync _Bookmarks"
-msgstr "ブックマークを同期(_B)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:68
-msgid "Sync _Passwords"
-msgstr "パスワードを同期(_P)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:73
-msgid "Sync _History"
-msgstr "履歴を同期(_H)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:78
-msgid "Sync _Extensions"
-msgstr "拡張機能を同期(_E)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:83
-msgid "Sync Open _Tabs"
-msgstr "開いているタブを同期(_T)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:87
-msgid "S_ynced Tabs"
-msgstr "同期されたタブ(_Y)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:95
-msgid "Frequency"
-msgstr "頻度"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:101
-msgid "Device name"
-msgstr "デバイス名"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:113
-msgid "_Save"
-msgstr "保存(_S)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:121
-msgid "_Change"
-msgstr "変更(_C)"
+#: src/resources/gtk/history-dialog-row.blp:36
+msgid "Copy URL"
+msgstr "URL をコピー"
 
 #: src/resources/gtk/history-dialog.blp:7
 msgid "History"
@@ -3939,15 +3545,19 @@ msgstr "項目を選択"
 msgid "Search history"
 msgstr "履歴を検索"
 
-#: src/resources/gtk/history-dialog.blp:124
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr "リンクをコピーしました"
+
+#: src/resources/gtk/history-dialog.blp:130
 msgid "No History Found"
 msgstr "履歴が見つかりません"
 
-#: src/resources/gtk/history-dialog.blp:125
+#: src/resources/gtk/history-dialog.blp:131
 msgid "Visited pages will be listed here"
 msgstr "訪問したページの一覧がここに表示されます"
 
-#: src/resources/gtk/history-dialog.blp:155
+#: src/resources/gtk/history-dialog.blp:160
 msgid "_Open"
 msgstr "開く(_O)"
 
@@ -3959,47 +3569,6 @@ msgstr "言語を削除"
 msgid "Paste and _Go"
 msgstr "貼り付けて移動(_G)"
 
-#: src/resources/gtk/notebook-context-menu.blp:6
-msgid "R_eload"
-msgstr "再読み込み(_E)"
-
-#: src/resources/gtk/notebook-context-menu.blp:11
-msgid "Reload _All Tabs"
-msgstr "すべてのタブを再読み込み(_A)"
-
-#: src/resources/gtk/notebook-context-menu.blp:16
-msgid "_Duplicate"
-msgstr "複製(_D)"
-
-#: src/resources/gtk/notebook-context-menu.blp:23
-msgid "P_in Tab"
-msgstr "タブをピン止め(_I)"
-
-#: src/resources/gtk/notebook-context-menu.blp:29
-msgid "Unp_in Tab"
-msgstr "タブのピン止めを解除(_I)"
-
-#: src/resources/gtk/notebook-context-menu.blp:35
-#: src/resources/gtk/site-menu-button.blp:30
-msgid "_Mute Tab"
-msgstr "タブをミュート(_M)"
-
-#: src/resources/gtk/notebook-context-menu.blp:42
-msgid "Close Tabs to the _Left"
-msgstr "左のタブを閉じる(_L)"
-
-#: src/resources/gtk/notebook-context-menu.blp:47
-msgid "Close Tabs to the _Right"
-msgstr "右のタブを閉じる(_R)"
-
-#: src/resources/gtk/notebook-context-menu.blp:52
-msgid "Close _Other Tabs"
-msgstr "他のタブを閉じる(_O)"
-
-#: src/resources/gtk/notebook-context-menu.blp:57 src/window-commands.c:295
-msgid "_Close"
-msgstr "閉じる(_C)"
-
 #: src/resources/gtk/page-menu-button.blp:7
 msgid "Main Menu"
 msgstr "メインメニュー"
@@ -4009,18 +3578,15 @@ msgstr "メインメニュー"
 msgid "_Run in Background"
 msgstr "バックグラウンドで実行(_R)"
 
-#: src/resources/gtk/page-menu-button.blp:23
-#: src/resources/gtk/tab-overview-menu.blp:6
+#: src/resources/gtk/page-menu-button.blp:23 src/resources/gtk/window.blp:7
 msgid "_New Window"
 msgstr "新しいウィンドウ(_N)"
 
-#: src/resources/gtk/page-menu-button.blp:28
-#: src/resources/gtk/tab-overview-menu.blp:11
+#: src/resources/gtk/page-menu-button.blp:28 src/resources/gtk/window.blp:12
 msgid "New _Incognito Window"
 msgstr "新しい匿名ウィンドウ(_I)"
 
-#: src/resources/gtk/page-menu-button.blp:33
-#: src/resources/gtk/tab-overview-menu.blp:18
+#: src/resources/gtk/page-menu-button.blp:33 src/resources/gtk/window.blp:19
 msgid "Reopen Closed _Tab"
 msgstr "閉じたタブを再度開く(_T)"
 
@@ -4028,45 +3594,42 @@ msgstr "閉じたタブを再度開く(_T)"
 msgid "_Fullscreen"
 msgstr "全画面表示(_F)"
 
-#: src/resources/gtk/page-menu-button.blp:45
+#: src/resources/gtk/page-menu-button.blp:46
 msgid "Histo_ry"
 msgstr "履歴(_R)"
 
-#: src/resources/gtk/page-menu-button.blp:50
+#: src/resources/gtk/page-menu-button.blp:51
 msgid "_Web Apps"
 msgstr "ウェブアプリ(_W)"
 
-#: src/resources/gtk/page-menu-button.blp:55
+#: src/resources/gtk/page-menu-button.blp:56
 msgid "Install as _Web App…"
 msgstr "ウェブアプリとしてインストール(_W)…"
 
-#: src/resources/gtk/page-menu-button.blp:60
+#: src/resources/gtk/page-menu-button.blp:62
 msgid "Manag_e Web Apps"
 msgstr "ウェブアプリを管理(_E)"
 
-#: src/resources/gtk/page-menu-button.blp:67
+#: src/resources/gtk/page-menu-button.blp:69
 msgid "Pri_vacy Report"
 msgstr "プライバシーレポート(_V)"
 
-#: src/resources/gtk/page-menu-button.blp:72
+#: src/resources/gtk/page-menu-button.blp:74
 msgid "Passw_ords"
 msgstr "パスワード(_O)"
 
-#: src/resources/gtk/page-menu-button.blp:79
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:89
 msgid "Pr_eferences"
 msgstr "設定(_E)"
 
-#: src/resources/gtk/page-menu-button.blp:84
+#: src/resources/gtk/page-menu-button.blp:94
 msgid "_Keyboard Shortcuts"
 msgstr "キーボードショートカット(_K)"
-
-#: src/resources/gtk/page-menu-button.blp:89
-msgid "_Help"
-msgstr "ヘルプ(_H)"
-
-#: src/resources/gtk/page-menu-button.blp:94
-msgid "_About Web"
-msgstr "Web について(_A)"
 
 #: src/resources/gtk/page-menu-button.blp:101
 msgid "_Uninstall Web App"
@@ -4076,39 +3639,68 @@ msgstr "ウェブアプリをアンインストール(_U)"
 msgid "_Quit"
 msgstr "終了(_Q)"
 
-#: src/resources/gtk/passwords-view.blp:9
+#: src/resources/gtk/password-popover.blp:22
+#, fuzzy
+msgid "Saved Passwords"
+msgstr "パスワードを保存しますか?"
+
+#: src/resources/gtk/password-popover.blp:56
+#, fuzzy
+msgid "Manage Passwords…"
+msgstr "パスワードを保存しますか?"
+
+#: src/resources/gtk/password-popover.blp:95
+msgid "Use and Save Suggested Password"
+msgstr "提案されたパスワードを採用して保存"
+
+#: src/resources/gtk/password-popover.blp:119
+msgid "Generate new password"
+msgstr "新しいパスワードを生成"
+
+#: src/resources/gtk/passwords-view.blp:7
+#: src/resources/gtk/prefs-privacy-page.blp:52
 msgid "Passwords"
 msgstr "パスワード"
 
-#: src/resources/gtk/passwords-view.blp:12
-msgid "Remove All Passwords"
-msgstr "すべてのパスワードを削除"
-
-#: src/resources/gtk/passwords-view.blp:13
+#: src/resources/gtk/passwords-view.blp:10
 msgid "Search passwords"
 msgstr "パスワードを検索"
 
-#: src/resources/gtk/passwords-view.blp:14
+#: src/resources/gtk/passwords-view.blp:11
 msgid "No Passwords Found"
 msgstr "パスワードが見つかりません"
 
-#: src/resources/gtk/passwords-view.blp:15
+#: src/resources/gtk/passwords-view.blp:12
 msgid "Saved passwords will be listed here"
 msgstr "保存したパスワードがここに一覧表示されます"
 
-#: src/resources/gtk/passwords-view.blp:53
+#: src/resources/gtk/passwords-view.blp:50
+#, fuzzy
+msgid "Current Website"
+msgstr "ウェブサイトを離れますか?"
+
+#: src/resources/gtk/passwords-view.blp:80
+#, fuzzy
+msgid "Other Passwords"
+msgstr "パスワード"
+
+#: src/resources/gtk/passwords-view.blp:114
+msgid "Remove All Passwords"
+msgstr "すべてのパスワードを削除"
+
+#: src/resources/gtk/passwords-view.blp:127
 msgid "_Copy Password"
 msgstr "パスワードをコピー(_C)"
 
-#: src/resources/gtk/passwords-view.blp:58
+#: src/resources/gtk/passwords-view.blp:132
 msgid "C_opy Username"
 msgstr "ユーザー名をコピー(_O)"
 
-#: src/resources/gtk/passwords-view.blp:67
+#: src/resources/gtk/passwords-view.blp:141
 msgid "_Import…"
 msgstr "インポート(_I)…"
 
-#: src/resources/gtk/passwords-view.blp:72
+#: src/resources/gtk/passwords-view.blp:146
 msgid "_Export…"
 msgstr "エクスポート(_E)…"
 
@@ -4163,28 +3755,6 @@ msgstr "カスタム JavaScript を使用する"
 #: src/resources/gtk/prefs-appearance-page.blp:96
 msgid "Default Zoom Level"
 msgstr "デフォルトの拡大率"
-
-#: src/resources/gtk/prefs-extensions-page.blp:11
-msgid "Add New Extension"
-msgstr "新しい拡張機能を追加"
-
-#: src/resources/gtk/prefs-extensions-page.blp:12
-msgid "Extensions must be installed manually from their files"
-msgstr "拡張機能はファイルから手動でインストールする必要があります"
-
-#: src/resources/gtk/prefs-extensions-page.blp:26
-msgid ""
-"Epiphany is compatible with web extensions for Mozilla Firefox. To find and "
-"add web extensions, visit <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-msgstr ""
-"Epiphany は Mozilla Firefox の拡張機能と互換性があります。拡張機能を探して追"
-"加するには、<a href=\"https://addons.mozilla.org\">addons.mozilla.org</a> を"
-"訪問してください"
-
-#: src/resources/gtk/prefs-extensions-page.blp:55
-msgid "No Extensions Installed"
-msgstr "拡張機能はインストールされていません"
 
 #: src/resources/gtk/prefs-features-page.blp:6
 msgid "Features"
@@ -4306,7 +3876,7 @@ msgstr "開発者アクションを表示(_E)"
 msgid "Always Show Full _URL"
 msgstr "常に完全な URL を表示(_U)"
 
-#: src/resources/gtk/prefs-lang-dialog.blp:43
+#: src/resources/gtk/prefs-lang-dialog.blp:13
 msgid "Choose a language"
 msgstr "言語を選択"
 
@@ -4355,15 +3925,19 @@ msgstr "個人データ"
 msgid "Website _Data"
 msgstr "ウェブサイトデータ(_D)"
 
-#: src/resources/gtk/prefs-privacy-page.blp:53
+#: src/resources/gtk/prefs-privacy-page.blp:55
+msgid "_Remember Passwords"
+msgstr "パスワードを保存する"
+
+#: src/resources/gtk/prefs-privacy-page.blp:60
 msgid "Forms and Autofill"
 msgstr "フォームと自動入力"
 
-#: src/resources/gtk/prefs-privacy-page.blp:56
+#: src/resources/gtk/prefs-privacy-page.blp:63
 msgid "_Autofill Forms"
 msgstr "フォームの自動入力(_A)"
 
-#: src/resources/gtk/prefs-privacy-page.blp:62
+#: src/resources/gtk/prefs-privacy-page.blp:69
 msgid "Autofill _Data"
 msgstr "データの自動入力(_D)"
 
@@ -4392,18 +3966,18 @@ msgstr "ウェブサイト(_W)"
 msgid "_Trackers"
 msgstr "トラッカー(_T)"
 
-#: src/resources/gtk/privacy-report.blp:74
+#: src/resources/gtk/privacy-report.blp:73
 msgid "No Trackers Blocked"
 msgstr "トラッカーはブロックされていません"
 
-#: src/resources/gtk/privacy-report.blp:75
+#: src/resources/gtk/privacy-report.blp:74
 msgid ""
 "Trackers that tried to collect personal information across websites will "
 "appear here"
 msgstr ""
 "ウェブサイト間で個人情報を収集しようとしたトラッカーがここに表示されます"
 
-#: src/resources/gtk/privacy-report.blp:83
+#: src/resources/gtk/privacy-report.blp:82
 msgid "Details"
 msgstr "詳細"
 
@@ -4466,251 +4040,246 @@ msgstr "キーボードショートカット"
 
 #: src/resources/gtk/shortcuts-dialog.blp:49
 msgctxt "shortcuts dialog"
-msgid "Help"
-msgstr "ヘルプ"
-
-#: src/resources/gtk/shortcuts-dialog.blp:54
-msgctxt "shortcuts dialog"
 msgid "Open Menu"
 msgstr "メニューを開く"
 
-#: src/resources/gtk/shortcuts-dialog.blp:59
+#: src/resources/gtk/shortcuts-dialog.blp:54
 msgctxt "shortcuts dialog"
 msgid "Show Downloads List"
 msgstr "ダウンロード一覧を表示"
 
-#: src/resources/gtk/shortcuts-dialog.blp:65
+#: src/resources/gtk/shortcuts-dialog.blp:60
 msgid "Navigation"
 msgstr "ナビゲーション"
 
-#: src/resources/gtk/shortcuts-dialog.blp:68
+#: src/resources/gtk/shortcuts-dialog.blp:63
 msgctxt "shortcuts dialog"
 msgid "Go to Homepage"
 msgstr "ホームページに移動"
 
-#: src/resources/gtk/shortcuts-dialog.blp:73
+#: src/resources/gtk/shortcuts-dialog.blp:68
 msgctxt "shortcuts dialog"
 msgid "Reload Current Page"
 msgstr "現在のページを再読み込み"
 
-#: src/resources/gtk/shortcuts-dialog.blp:78
+#: src/resources/gtk/shortcuts-dialog.blp:73
 msgctxt "shortcuts dialog"
 msgid "Reload Bypassing Cache"
 msgstr "キャッシュを無視して再読み込み"
 
-#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:78
 msgctxt "shortcuts dialog"
 msgid "Stop Loading Current Page"
 msgstr "現在のページの読み込みを中止"
 
-#: src/resources/gtk/shortcuts-dialog.blp:88
-#: src/resources/gtk/shortcuts-dialog.blp:94
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
 msgctxt "shortcuts dialog"
 msgid "Go Back to Previous Page"
 msgstr "前のページに戻る"
 
-#: src/resources/gtk/shortcuts-dialog.blp:100
-#: src/resources/gtk/shortcuts-dialog.blp:106
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
 msgctxt "shortcuts dialog"
 msgid "Go Forward to Next Page"
 msgstr "次のページに進む"
 
-#: src/resources/gtk/shortcuts-dialog.blp:113
+#: src/resources/gtk/shortcuts-dialog.blp:108
 msgctxt "shortcuts dialog"
 msgid "Tabs"
 msgstr "タブ"
 
-#: src/resources/gtk/shortcuts-dialog.blp:116
+#: src/resources/gtk/shortcuts-dialog.blp:111
 msgctxt "shortcuts dialog"
 msgid "New Tab"
 msgstr "新しいタブ"
 
-#: src/resources/gtk/shortcuts-dialog.blp:121
+#: src/resources/gtk/shortcuts-dialog.blp:116
 msgctxt "shortcuts dialog"
 msgid "Close Current Tab"
 msgstr "現在のタブを閉じる"
 
-#: src/resources/gtk/shortcuts-dialog.blp:126
+#: src/resources/gtk/shortcuts-dialog.blp:121
 msgctxt "shortcuts dialog"
 msgid "Reopen Closed Tab"
 msgstr "閉じたタブを再度開く"
 
-#: src/resources/gtk/shortcuts-dialog.blp:131
+#: src/resources/gtk/shortcuts-dialog.blp:126
 msgctxt "shortcuts dialog"
 msgid "Go to Next Tab"
 msgstr "次のタブに移動"
 
-#: src/resources/gtk/shortcuts-dialog.blp:136
+#: src/resources/gtk/shortcuts-dialog.blp:131
 msgctxt "shortcuts dialog"
 msgid "Go to Previous Tab"
 msgstr "前のタブに移動"
 
-#: src/resources/gtk/shortcuts-dialog.blp:141
+#: src/resources/gtk/shortcuts-dialog.blp:136
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Left"
 msgstr "現在のタブを左に移動"
 
-#: src/resources/gtk/shortcuts-dialog.blp:146
+#: src/resources/gtk/shortcuts-dialog.blp:141
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Right"
 msgstr "現在のタブを右に移動"
 
-#: src/resources/gtk/shortcuts-dialog.blp:151
+#: src/resources/gtk/shortcuts-dialog.blp:146
 msgctxt "shortcuts dialog"
 msgid "Duplicate Current Tab"
 msgstr "現在のタブを複製"
 
-#: src/resources/gtk/shortcuts-dialog.blp:156
+#: src/resources/gtk/shortcuts-dialog.blp:151
 msgctxt "shortcuts dialog"
 msgid "View Open Tabs"
 msgstr "開いているタブを表示"
 
-#: src/resources/gtk/shortcuts-dialog.blp:162
+#: src/resources/gtk/shortcuts-dialog.blp:157
 msgctxt "shortcuts dialog"
 msgid "Miscellaneous"
 msgstr "その他"
 
-#: src/resources/gtk/shortcuts-dialog.blp:165
+#: src/resources/gtk/shortcuts-dialog.blp:160
 msgctxt "shortcuts dialog"
 msgid "History"
 msgstr "履歴"
 
-#: src/resources/gtk/shortcuts-dialog.blp:170
+#: src/resources/gtk/shortcuts-dialog.blp:165
 msgctxt "shortcuts dialog"
 msgid "Clear Website Data"
 msgstr "ウェブサイトデータを消去"
 
-#: src/resources/gtk/shortcuts-dialog.blp:175
+#: src/resources/gtk/shortcuts-dialog.blp:170
 msgctxt "shortcuts dialog"
 msgid "Preferences"
 msgstr "設定"
 
-#: src/resources/gtk/shortcuts-dialog.blp:180
+#: src/resources/gtk/shortcuts-dialog.blp:175
 msgctxt "shortcuts dialog"
 msgid "Bookmark Current Page"
 msgstr "現在のページをブックマーク"
 
-#: src/resources/gtk/shortcuts-dialog.blp:185
+#: src/resources/gtk/shortcuts-dialog.blp:180
 msgctxt "shortcuts dialog"
 msgid "Show Bookmarks List"
 msgstr "ブックマーク一覧を表示"
 
-#: src/resources/gtk/shortcuts-dialog.blp:190
+#: src/resources/gtk/shortcuts-dialog.blp:185
 msgctxt "shortcuts dialog"
 msgid "Import Bookmarks"
 msgstr "ブックマークをインポート"
 
-#: src/resources/gtk/shortcuts-dialog.blp:195
+#: src/resources/gtk/shortcuts-dialog.blp:190
 msgctxt "shortcuts dialog"
 msgid "Export Bookmarks"
 msgstr "ブックマークをエクスポート"
 
-#: src/resources/gtk/shortcuts-dialog.blp:200
+#: src/resources/gtk/shortcuts-dialog.blp:195
 msgctxt "shortcuts dialog"
 msgid "Toggle Caret Browsing"
 msgstr "キャレットブラウズモードを切り替え"
 
-#: src/resources/gtk/shortcuts-dialog.blp:206
+#: src/resources/gtk/shortcuts-dialog.blp:201
 msgctxt "shortcuts dialog"
 msgid "View"
 msgstr "表示"
 
-#: src/resources/gtk/shortcuts-dialog.blp:209
+#: src/resources/gtk/shortcuts-dialog.blp:204
 msgctxt "shortcuts dialog"
 msgid "Zoom In"
 msgstr "拡大"
 
-#: src/resources/gtk/shortcuts-dialog.blp:214
+#: src/resources/gtk/shortcuts-dialog.blp:209
 msgctxt "shortcuts dialog"
 msgid "Zoom Out"
 msgstr "縮小"
 
-#: src/resources/gtk/shortcuts-dialog.blp:219
+#: src/resources/gtk/shortcuts-dialog.blp:214
 msgctxt "shortcuts dialog"
 msgid "Reset Zoom"
 msgstr "拡大縮小をリセット"
 
-#: src/resources/gtk/shortcuts-dialog.blp:224
+#: src/resources/gtk/shortcuts-dialog.blp:219
 msgctxt "shortcuts dialog"
 msgid "Fullscreen"
 msgstr "全画面表示"
 
-#: src/resources/gtk/shortcuts-dialog.blp:229
+#: src/resources/gtk/shortcuts-dialog.blp:224
 msgctxt "shortcuts dialog"
 msgid "View Page Source"
 msgstr "ページのソースを表示"
 
-#: src/resources/gtk/shortcuts-dialog.blp:234
+#: src/resources/gtk/shortcuts-dialog.blp:229
 msgctxt "shortcuts dialog"
 msgid "Toggle Inspector"
 msgstr "インスペクターを切り替え"
 
-#: src/resources/gtk/shortcuts-dialog.blp:239
+#: src/resources/gtk/shortcuts-dialog.blp:234
 msgctxt "shortcuts dialog"
 msgid "Toggle Reader Mode"
 msgstr "リーダーモードを切り替え"
 
-#: src/resources/gtk/shortcuts-dialog.blp:245
+#: src/resources/gtk/shortcuts-dialog.blp:240
 msgctxt "shortcuts dialog"
 msgid "Editing"
 msgstr "編集"
 
-#: src/resources/gtk/shortcuts-dialog.blp:248
+#: src/resources/gtk/shortcuts-dialog.blp:243
 msgctxt "shortcuts dialog"
 msgid "Cut"
 msgstr "切り取り"
 
-#: src/resources/gtk/shortcuts-dialog.blp:253
+#: src/resources/gtk/shortcuts-dialog.blp:248
 msgctxt "shortcuts dialog"
 msgid "Copy"
 msgstr "コピー"
 
-#: src/resources/gtk/shortcuts-dialog.blp:258
+#: src/resources/gtk/shortcuts-dialog.blp:253
 msgctxt "shortcuts dialog"
 msgid "Paste"
 msgstr "貼り付け"
 
-#: src/resources/gtk/shortcuts-dialog.blp:263
+#: src/resources/gtk/shortcuts-dialog.blp:258
 msgctxt "shortcuts dialog"
 msgid "Undo"
 msgstr "元に戻す"
 
-#: src/resources/gtk/shortcuts-dialog.blp:268
+#: src/resources/gtk/shortcuts-dialog.blp:263
 msgctxt "shortcuts dialog"
 msgid "Redo"
 msgstr "やり直す"
 
-#: src/resources/gtk/shortcuts-dialog.blp:273
+#: src/resources/gtk/shortcuts-dialog.blp:268
 msgctxt "shortcuts dialog"
 msgid "Select All"
 msgstr "すべて選択"
 
-#: src/resources/gtk/shortcuts-dialog.blp:278
+#: src/resources/gtk/shortcuts-dialog.blp:273
 msgctxt "shortcuts dialog"
 msgid "Select Page URL"
 msgstr "ページの URL を選択"
 
-#: src/resources/gtk/shortcuts-dialog.blp:283
+#: src/resources/gtk/shortcuts-dialog.blp:278
 msgctxt "shortcuts dialog"
 msgid "Copy Page URL"
 msgstr "URL をコピー"
 
-#: src/resources/gtk/shortcuts-dialog.blp:288
+#: src/resources/gtk/shortcuts-dialog.blp:283
 msgctxt "shortcuts dialog"
 msgid "Search With Default Search Engine"
 msgstr "デフォルトの検索エンジンで検索"
 
-#: src/resources/gtk/shortcuts-dialog.blp:293
+#: src/resources/gtk/shortcuts-dialog.blp:288
 msgctxt "shortcuts dialog"
 msgid "Find"
 msgstr "検索"
 
-#: src/resources/gtk/shortcuts-dialog.blp:298
+#: src/resources/gtk/shortcuts-dialog.blp:293
 msgctxt "shortcuts dialog"
 msgid "Next Find Result"
 msgstr "次の検索結果"
 
-#: src/resources/gtk/shortcuts-dialog.blp:303
+#: src/resources/gtk/shortcuts-dialog.blp:298
 msgctxt "shortcuts dialog"
 msgid "Previous Find Result"
 msgstr "前の検索結果"
@@ -4719,61 +4288,83 @@ msgstr "前の検索結果"
 msgid "_Reader Mode"
 msgstr "リーダーモード(_R)"
 
-#: src/resources/gtk/site-menu-button.blp:20
+#: src/resources/gtk/site-menu-button.blp:21
 msgid "_Find…"
 msgstr "検索(_F)…"
 
-#: src/resources/gtk/site-menu-button.blp:25
+#: src/resources/gtk/site-menu-button.blp:27
 msgid "_Print…"
 msgstr "印刷(_P)…"
 
-#: src/resources/gtk/site-menu-button.blp:41
+#: src/resources/gtk/site-menu-button.blp:33 src/resources/gtk/tab-view.blp:38
+msgid "_Mute Tab"
+msgstr "タブをミュート(_M)"
+
+#: src/resources/gtk/site-menu-button.blp:46
 msgid "Add Search _Engine…"
 msgstr "検索エンジンを追加(_E)…"
 
-#: src/resources/gtk/site-menu-button.blp:47
+#: src/resources/gtk/site-menu-button.blp:52
 msgid "Text Enco_ding…"
 msgstr "テキストエンコーディング(_D)…"
 
-#: src/resources/gtk/site-menu-button.blp:52
+#: src/resources/gtk/site-menu-button.blp:57
 msgid "_Security & Permissions"
 msgstr "セキュリティと権限(_S)"
 
-#: src/resources/gtk/site-menu-button.blp:71
+#: src/resources/gtk/site-menu-button.blp:76
 msgctxt "tooltip"
 msgid "Zoom Out"
 msgstr "縮小"
 
-#: src/resources/gtk/site-menu-button.blp:77
+#: src/resources/gtk/site-menu-button.blp:82
 msgid "Restore Zoom"
 msgstr "拡大縮小を元に戻す"
 
-#: src/resources/gtk/site-menu-button.blp:86
+#: src/resources/gtk/site-menu-button.blp:91
 msgctxt "tooltip"
 msgid "Zoom In"
 msgstr "拡大"
 
-#: src/resources/gtk/site-menu-button.blp:94
+#: src/resources/gtk/site-menu-button.blp:99
 msgid "Site Menu"
 msgstr "サイトメニュー"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:9
-msgid "Synced Tabs"
-msgstr "同期されたタブ"
+#: src/resources/gtk/tab-view.blp:7
+msgid "R_eload"
+msgstr "再読み込み(_E)"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:27
-msgid ""
-"Below are the synced open tabs of your other devices that use Firefox Sync "
-"with this account. Open a tab by double clicking its name (tabs under Local "
-"Tabs cannot be opened)."
-msgstr ""
-"以下は、このアカウントで Firefox Sync を使っている別のデバイスで開いている、"
-"同期されたタブです。タブ名をダブルクリックすると開けます (ローカルタブの下に"
-"あるタブは開けません)。"
+#: src/resources/gtk/tab-view.blp:13
+msgid "Reload _All Tabs"
+msgstr "すべてのタブを再読み込み(_A)"
 
-#: src/resources/gtk/tab-overview-menu.blp:23
-msgid "Close _All Tabs"
-msgstr "すべてのタブを閉じる(_A)"
+#: src/resources/gtk/tab-view.blp:18
+msgid "_Duplicate"
+msgstr "複製(_D)"
+
+#: src/resources/gtk/tab-view.blp:26
+msgid "P_in Tab"
+msgstr "タブをピン止め(_I)"
+
+#: src/resources/gtk/tab-view.blp:32
+msgid "Unp_in Tab"
+msgstr "タブのピン止めを解除(_I)"
+
+#: src/resources/gtk/tab-view.blp:46
+msgid "Close Tabs to the _Left"
+msgstr "左のタブを閉じる(_L)"
+
+#: src/resources/gtk/tab-view.blp:51
+msgid "Close Tabs to the _Right"
+msgstr "右のタブを閉じる(_R)"
+
+#: src/resources/gtk/tab-view.blp:56
+msgid "Close _Other Tabs"
+msgstr "他のタブを閉じる(_O)"
+
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
+msgid "_Close"
+msgstr "閉じる(_C)"
 
 #: src/resources/gtk/webapp-additional-urls-dialog.blp:5
 msgid "Additional URLs"
@@ -4795,206 +4386,144 @@ msgstr "親ドメイン"
 msgid "Add URL"
 msgstr "URL を追加"
 
-#: src/search-provider/ephy-search-provider.c:217
+#: src/resources/gtk/window.blp:24
+msgid "Close _All Tabs"
+msgstr "すべてのタブを閉じる(_A)"
+
+#: src/search-provider/ephy-search-provider.vala:67
 #, c-format
 msgid "Search the web for “%s”"
 msgstr "ウェブを “%s” で検索"
 
-#: src/search-provider/ephy-search-provider.c:227
+#: src/search-provider/ephy-search-provider.vala:71
 #, c-format
 msgid "Load “%s”"
 msgstr "“%s” を読み込む"
 
-#: src/synced-tabs-dialog.c:136
-msgid "Local Tabs"
-msgstr "ローカルタブ"
-
-#: src/webapp-provider/ephy-webapp-provider.c:120
+#: src/webapp-provider/ephy-webapp-provider.vala:65
 msgid "The install_token is required for the Install() method"
 msgstr "Install() メソッドには install_token が必要です"
 
-#: src/webapp-provider/ephy-webapp-provider.c:126
+#: src/webapp-provider/ephy-webapp-provider.vala:70
 #, c-format
 msgid "The url passed was not valid: ‘%s’"
 msgstr "指定された URL は無効です: ‘%s’"
 
-#: src/webapp-provider/ephy-webapp-provider.c:132
+#: src/webapp-provider/ephy-webapp-provider.vala:74
 msgid "The name passed was not valid"
 msgstr "指定された名前が無効です"
 
-#: src/webapp-provider/ephy-webapp-provider.c:144
+#: src/webapp-provider/ephy-webapp-provider.vala:81
 #, c-format
 msgid "Installing the web application ‘%s’ (%s) failed: %s"
 msgstr "ウェブアプリケーション ‘%s’ (%s) のインストールに失敗しました: %s"
 
-#: src/webapp-provider/ephy-webapp-provider.c:176
+#: src/webapp-provider/ephy-webapp-provider.vala:100
 #, c-format
 msgid "The desktop file ID passed ‘%s’ was not valid"
 msgstr "指定されたデスクトップファイル ID ‘%s’ は無効です"
 
-#: src/webapp-provider/ephy-webapp-provider.c:185
+#: src/webapp-provider/ephy-webapp-provider.vala:107
 #, c-format
 msgid "The web application ‘%s’ does not exist"
 msgstr "ウェブアプリケーション ‘%s’ は存在しません"
 
-#: src/webapp-provider/ephy-webapp-provider.c:190
+#: src/webapp-provider/ephy-webapp-provider.vala:110
 #, c-format
 msgid "The web application ‘%s’ could not be deleted"
 msgstr "ウェブアプリケーション ‘%s’ を削除できませんでした"
 
-#: src/webextension/api/runtime.c:161
-#, c-format
-msgid "Options for %s"
-msgstr "%s のオプション"
-
-#: src/webextension/ephy-web-extension.c:949
-#: src/webextension/ephy-web-extension.c:961
-#, c-format
-msgid "Failed to parse manifest.json: %s"
-msgstr "manifest.json の解析に失敗しました: %s"
-
-#: src/webextension/ephy-web-extension.c:955
-#, c-format
-msgid "manifest.json not found"
-msgstr "manifest.json が見つかりません"
-
-#: src/webextension/ephy-web-extension.c:967
-#: src/webextension/ephy-web-extension.c:973
-#, c-format
-msgid "manifest.json invalid"
-msgstr "manifest.json が無効です"
-
-#: src/webextension/ephy-web-extension-manager.c:299
-#, c-format
-msgid "Failed to determine initiating URI"
-msgstr "起動 URI を決定できませんでした"
-
-#: src/window-commands.c:132
+#: src/window-commands.vala:38
 msgid "HTML File"
 msgstr "HTML ファイル"
 
-#: src/window-commands.c:133
+#: src/window-commands.vala:38
 msgid "Firefox"
 msgstr "Firefox"
 
-#: src/window-commands.c:134 src/window-commands.c:736
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chrome"
 msgstr "Chrome"
 
-#: src/window-commands.c:135 src/window-commands.c:737
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chromium"
 msgstr "Chromium"
 
-#: src/window-commands.c:177 src/window-commands.c:573
-#: src/window-commands.c:899 src/window-commands.c:939
-msgid "_Select File"
-msgstr "ファイルを選択(_S)"
-
-#: src/window-commands.c:179 src/window-commands.c:901
-msgid "I_mport"
-msgstr "インポート(_M)"
-
-#: src/window-commands.c:332 src/window-commands.c:421
-#: src/window-commands.c:465 src/window-commands.c:488
-#: src/window-commands.c:504
-msgid "Bookmarks successfully imported!"
-msgstr "ブックマークが正常にインポートされました。"
-
-#: src/window-commands.c:351
-msgid "Select Profile"
-msgstr "プロファイルを選択"
-
-#: src/window-commands.c:432 src/window-commands.c:694
-#: src/window-commands.c:820 src/window-commands.c:1042
-msgid "Choose File"
-msgstr "ファイルを選択"
-
-#: src/window-commands.c:559
-msgid "Import Bookmarks"
-msgstr "ブックマークをインポート"
-
-#: src/window-commands.c:587 src/window-commands.c:953
-msgid "File Type"
-msgstr "ファイルタイプ"
-
-#: src/window-commands.c:651
-msgid "Bookmarks successfully exported!"
-msgstr "ブックマークが正常にエクスポートされました。"
-
-#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
-#: src/window-commands.c:705
-msgid "bookmarks.html"
-msgstr "bookmarks.html"
-
-#: src/window-commands.c:735
+#: src/window-commands.vala:42
 msgid "CSV File"
 msgstr "CSV ファイル"
 
-#: src/window-commands.c:783 src/window-commands.c:809
+#: src/window-commands.vala:146
+msgid "File Type"
+msgstr "ファイルタイプ"
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+msgid "_Select File"
+msgstr "ファイルを選択(_S)"
+
+#: src/window-commands.vala:179
+msgid "I_mport"
+msgstr "インポート(_M)"
+
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
+msgid "Bookmarks successfully imported!"
+msgstr "ブックマークが正常にインポートされました。"
+
+#: src/window-commands.vala:223
+msgid "Select Profile"
+msgstr "プロファイルを選択"
+
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
+msgid "Choose File"
+msgstr "ファイルを選択"
+
+#: src/window-commands.vala:374
+msgid "Import Bookmarks"
+msgstr "ブックマークをインポート"
+
+#: src/window-commands.vala:396 src/window-commands.vala:431
 msgid "Passwords successfully imported!"
 msgstr "パスワードが正常にインポートされました。"
 
-#: src/window-commands.c:925
+#: src/window-commands.vala:482
 msgid "Import Passwords"
 msgstr "パスワードをインポート"
 
-#: src/window-commands.c:1001
-msgid "Passwords successfully exported!"
-msgstr "パスワードが正常にエクスポートされました。"
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+msgid "bookmarks.html"
+msgstr "bookmarks.html"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
+msgstr "ブックマークが正常にエクスポートされました。"
 
 #. Translators: Only translate the part before ".csv" (e.g. "passwords")
-#: src/window-commands.c:1052
+#: src/window-commands.vala:544
 msgid "passwords.csv"
 msgstr "passwords.csv"
 
-#: src/window-commands.c:1228
-msgid "Epiphany Canary"
-msgstr "Epiphany Canary"
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
+msgstr "パスワードが正常にエクスポートされました。"
 
-#: src/window-commands.c:1243
-msgid "translator-credits"
-msgstr ""
-"相花 毅 <takeshi.aihana@gmail.com>\n"
-"草野 貴之 https://bsky.app/profile/tkusano.jp\n"
-"佐藤 暁 <ss@gnome.gr.jp>\n"
-"Japanese Translation Team https://l10n.gnome.org/teams/ja/\n"
-"松澤 二郎 <jmatsuzawa@gnome.org>\n"
-"やまねひでき <henrich@debian.org>\n"
-"Aefgh39622 <aefgh39622@gmail.com>\n"
-"Hajime Taira <htaira@redhat.com>\n"
-"KAMAGASAKO Masatoshi <emerald@gnome.gr.jp>\n"
-"Ryo Nakano <ryonakaknock3@gmail.com>\n"
-"sicklylife <translation@sicklylife.jp>\n"
-"Takayoshi OKANO <kano@na.rim.or.jp>\n"
-"Takuro Ashie <ashie@homa.ne.jp>\n"
-"Yukihiro Nakai <nakai@gnome.gr.jp>\n"
-"Tomo Dote <fu7mu4@gmail.com>\n"
-"Yuki Okushi <yokushi@gnome.org>\n"
-"sujiniku <sujinikusityuu@gmail.com>"
-
-#: src/window-commands.c:1398
-msgid "Reload Website?"
-msgstr "ウェブサイトを再読み込みしますか?"
-
-#: src/window-commands.c:1946
+#: src/window-commands.vala:819
 msgid "New Web App"
 msgstr "新しいウェブアプリ"
 
-#: src/window-commands.c:1999
+#: src/window-commands.vala:863
 #, c-format
 msgid "The app “%s” is ready to be used"
 msgstr "アプリ “%s” の準備ができました"
 
-#: src/window-commands.c:2002
+#: src/window-commands.vala:865
 #, c-format
 msgid "The app “%s” could not be created"
 msgstr "アプリ “%s” を作成できませんでした"
 
-#: src/window-commands.c:2103
-msgid "Replace Existing Web App?"
-msgstr "既存のウェブアプリを置き換えますか?"
-
-#: src/window-commands.c:2106
+#: src/window-commands.vala:941
 #, c-format
 msgid ""
 "An application named “%s” already exists, replacing it will overwrite it"
@@ -5002,48 +4531,56 @@ msgstr ""
 "“%s”という名前のアプリケーションはすでに存在します。置き換えると上書きされま"
 "す。"
 
-#: src/window-commands.c:2111
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
+msgstr "既存のウェブアプリを置き換えますか?"
+
+#: src/window-commands.vala:946
 msgid "_Replace"
 msgstr "置き換える(_R)"
 
-#: src/window-commands.c:2417
+#: src/window-commands.vala:1209
+msgid "Reload Website?"
+msgstr "ウェブサイトを再読み込みしますか?"
+
+#: src/window-commands.vala:1285
 msgid "Screenshot finished"
 msgstr "スクリーンショットを撮影しました"
 
-#: src/window-commands.c:2539
-msgid "HTML"
-msgstr "HTML"
-
-#: src/window-commands.c:2543
-msgid "MHTML"
-msgstr "MHTML"
-
-#: src/window-commands.c:2589
-msgid "PNG"
-msgstr "PNG"
-
-#: src/window-commands.c:2637
-msgid "Item removed from overview"
-msgstr "項目をよく見るページ一覧から削除しました"
-
-#: src/window-commands.c:2639
-msgid "Undo"
-msgstr "元に戻す"
-
-#: src/window-commands.c:2958
+#: src/window-commands.vala:1363
 #, c-format
 msgid "Search engine “%s” added"
 msgstr "検索エンジン “%s” を追加しました"
 
-#: src/window-commands.c:2984
+#: src/window-commands.vala:1388
 msgid "Show"
 msgstr "表示"
 
-#: src/window-commands.c:3221
+#: src/window-commands.vala:1635
+msgid "HTML"
+msgstr "HTML"
+
+#: src/window-commands.vala:1639
+msgid "MHTML"
+msgstr "MHTML"
+
+#: src/window-commands.vala:1658
+msgid "PNG"
+msgstr "PNG"
+
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr "項目をよく見るページ一覧から削除しました"
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "元に戻す"
+
+#: src/window-commands.vala:1913
 msgid "Enable Caret Browsing Mode?"
 msgstr "キャレットブラウズモードを有効にしますか?"
 
-#: src/window-commands.c:3222
+#: src/window-commands.vala:1914
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
@@ -5053,6 +4590,483 @@ msgstr ""
 "効にするとウェブページ中に移動可能なカーソルが表示され、キーボードで動かすこ"
 "とができるようになります。キャレットブラウズモードを有効にしますか?"
 
-#: src/window-commands.c:3227
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "有効にする(_E)"
+
+#~ msgid "Use GNOME fonts"
+#~ msgstr "GNOME のシステムフォントを使用する"
+
+#~ msgid "Enable WebExtensions"
+#~ msgstr "WebExtensions を有効にする"
+
+#~ msgid ""
+#~ "Whether to enable WebExtensions. WebExtensions is a cross-browser system "
+#~ "for extensions."
+#~ msgstr ""
+#~ "WebExtensions を有効にするかどうか。WebExtensions は拡張機能用のクロスブラ"
+#~ "ウザーシステムです。"
+
+#~ msgid "Active WebExtensions"
+#~ msgstr "WebExtensions をアクティブにする"
+
+#~ msgid "Indicates which WebExtensions are set to active."
+#~ msgstr "どの WebExtensions をアクティブにするかを示します。"
+
+#~ msgid "Firefox Sync Token Server URL"
+#~ msgstr "Firefox Sync トークンサーバーの URL"
+
+#~ msgid "URL to a custom Firefox Sync token server."
+#~ msgstr "カスタム Firefox Sync トークンサーバーの URL です。"
+
+#~ msgid "Firefox Sync Accounts Server URL"
+#~ msgstr "Firefox Sync アカウントサーバーの URL"
+
+#~ msgid "URL to a custom Firefox Sync accounts server."
+#~ msgstr "Firefox Sync アカウントサーバーのカスタム URL です。"
+
+#~ msgid "Currently signed in sync user"
+#~ msgstr "現在サインインしている同期ユーザー"
+
+#~ msgid ""
+#~ "The email linked to the Mozilla account used to sync data with Mozilla’s "
+#~ "servers."
+#~ msgstr ""
+#~ "Mozilla のサーバーとデータを同期するために使用される Mozilla アカウントに"
+#~ "リンクされたメールアドレス。"
+
+#~ msgid "Last sync timestamp"
+#~ msgstr "最後の同期のタイムスタンプ"
+
+#~ msgid "The UNIX time at which last sync was made in seconds."
+#~ msgstr "最後に同期が行われた UNIX 時間 (秒)。"
+
+#~ msgid "Sync device ID"
+#~ msgstr "同期デバイス ID"
+
+#~ msgid "The sync device ID of the current device."
+#~ msgstr "現在のデバイスの同期デバイス ID。"
+
+#~ msgid "Sync device name"
+#~ msgstr "同期デバイス名"
+
+#~ msgid "The sync device name of the current device."
+#~ msgstr "現在のデバイスの同期デバイス名。"
+
+#~ msgid "The sync frequency in minutes"
+#~ msgstr "同期の頻度 (分単位)"
+
+#~ msgid "The number of minutes between two consecutive syncs."
+#~ msgstr "2回の連続した同期の間隔 (分単位)。"
+
+#~ msgid "Sync data with Firefox"
+#~ msgstr "Firefox とデータを同期する"
+
+#~ msgid ""
+#~ "TRUE if Ephy collections should be synced with Firefox collections, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "Ephy コレクションを Firefox コレクションと同期する場合は TRUE、そうでなけ"
+#~ "れば FALSE。"
+
+#~ msgid "Enable bookmarks sync"
+#~ msgstr "ブックマークの同期を有効にする"
+
+#~ msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "ブックマークコレクションを同期する場合は TRUE、そうでなければ FALSE。"
+
+#~ msgid "Bookmarks sync timestamp"
+#~ msgstr "ブックマークの同期のタイムスタンプ"
+
+#~ msgid "The timestamp at which last bookmarks sync was made."
+#~ msgstr "最後にブックマーク同期が行われたタイムスタンプ。"
+
+#~ msgid "Initial sync or normal sync"
+#~ msgstr "最初の同期または通常の同期"
+
+#~ msgid ""
+#~ "TRUE if bookmarks collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "ブックマークコレクションを初めて同期する必要がある場合は TRUE、そうでなけ"
+#~ "れば FALSE。"
+
+#~ msgid "Enable passwords sync"
+#~ msgstr "パスワードの同期を有効にする"
+
+#~ msgid "TRUE if passwords collection should be synced, FALSE otherwise."
+#~ msgstr "パスワードコレクションを同期する場合は TRUE、そうでなければ FALSE。"
+
+#~ msgid "Passwords sync timestamp"
+#~ msgstr "パスワードの同期のタイムスタンプ"
+
+#~ msgid "The timestamp at which last passwords sync was made."
+#~ msgstr "最後にパスワード同期が行われたタイムスタンプ。"
+
+#~ msgid ""
+#~ "TRUE if passwords collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "パスワードコレクションを初めて同期する必要がある場合は TRUE、そうでなけれ"
+#~ "ば FALSE。"
+
+#~ msgid "Enable history sync"
+#~ msgstr "履歴の同期を有効にする"
+
+#~ msgid "TRUE if history collection should be synced, FALSE otherwise."
+#~ msgstr "履歴コレクションを同期する場合は TRUE、そうでなければ FALSE。"
+
+#~ msgid "History sync timestamp"
+#~ msgstr "履歴の同期のタイムスタンプ"
+
+#~ msgid "The timestamp at which last history sync was made."
+#~ msgstr "最後に履歴同期が行われたタイムスタンプ。"
+
+#~ msgid ""
+#~ "TRUE if history collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "履歴コレクションを初めて同期する必要がある場合は TRUE、そうでなければ "
+#~ "FALSE。"
+
+#~ msgid "Enable extension storage sync"
+#~ msgstr "拡張機能のストレージの同期を有効にする"
+
+#~ msgid ""
+#~ "TRUE if extension storage collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "拡張機能のストレージのコレクションを同期する場合は TRUE、そうでなければ "
+#~ "FALSE。"
+
+#~ msgid "Extension storage sync timestamp"
+#~ msgstr "拡張機能のストレージの同期のタイムスタンプ"
+
+#~ msgid "The timestamp at which last extension storage sync was made."
+#~ msgstr "最後に拡張機能のストレージの同期が行われたタイムスタンプ。"
+
+#~ msgid ""
+#~ "TRUE if extension storage collection needs to be synced for the first "
+#~ "time, FALSE otherwise."
+#~ msgstr ""
+#~ "拡張機能のストレージのコレクションを初めて同期する必要がある場合は TRUE、"
+#~ "そうでなければ FALSE。"
+
+#~ msgid "Enable open tabs sync"
+#~ msgstr "開いているタブの同期を有効にする"
+
+#~ msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "開いているタブコレクションを同期する場合は TRUE、そうでなければ FALSE。"
+
+#~ msgid "Open tabs sync timestamp"
+#~ msgstr "開いているタブの同期のタイムスタンプ"
+
+#~ msgid "The timestamp at which last open tabs sync was made."
+#~ msgstr "最後に開いているタブの同期が行われたタイムスタンプ。"
+
+#~ msgid "Enable sync change logging to disk"
+#~ msgstr "同期の変更のロギングを有効にする"
+
+#~ msgid ""
+#~ "Whether to log detailed sync record changes to sync-changes.log in the "
+#~ "profile directory for debugging."
+#~ msgstr ""
+#~ "デバッグ目的で、プロファイルディレクトリー内の sync-changes.log に詳細な同"
+#~ "期レコードの変更を記録するかどうか。"
+
+#~ msgid ""
+#~ "The web browser for GNOME, featuring tight integration with the desktop "
+#~ "and a simple and intuitive user interface that allows you to focus on "
+#~ "your web pages. If you’re looking for a simple, clean, beautiful view of "
+#~ "the web, this is the browser for you."
+#~ msgstr ""
+#~ "GNOME 向けのウェブブラウザーです。デスクトップ環境との緊密な統合、および"
+#~ "ウェブページに集中できるシンプルで直感的なインターフェースを特徴としていま"
+#~ "す。シンプルで、クリーンで、Web を美しく見るためのブラウザーを探しているの"
+#~ "なら、このブラウザーは最適です。"
+
+#~ msgid "Web is often referred to by its code name, Epiphany."
+#~ msgstr "Web はコード名から「Oculus Web」と呼ばれることもよくあります。"
+
+#~ msgid "The GNOME Project"
+#~ msgstr "The GNOME Project"
+
+#, c-format
+#~ msgid "%s’s GNOME Web on %s"
+#~ msgstr "%s の Oculus Web (%s)"
+
+#, c-format
+#~ msgid "Failed to get desktop filename for webapp id %s"
+#~ msgstr "WebApp ID %s のデスクトップファイル名の取得に失敗しました"
+
+#, c-format
+#~ msgid "Cannot create SQLite connection. Close browser and try again."
+#~ msgstr ""
+#~ "SQLite への接続を作成できません。ブラウザーを閉じて再試行してください。"
+
+#~ msgid "Response body is empty, do you need to install glib-networking?"
+#~ msgstr ""
+#~ "応答の body が空です。glib-networking をインストールする必要がありますか?"
+
+#~ msgid "Failed to obtain storage credentials."
+#~ msgstr "ストレージの資格情報の取得に失敗しました。"
+
+#~ msgid "Please visit Firefox Sync and sign in again to continue syncing."
+#~ msgstr "同期を続けるには、Firefox Sync から再度ログインしてください。"
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are invalid: %s"
+#~ msgstr "現在の同期ユーザーの同期シークレットは不正です: %s"
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#~ msgstr "現在の同期ユーザーの同期シークレットが不正な JSON です: %s"
+
+#, c-format
+#~ msgid "Could not find the sync secrets for the current sync user: %s"
+#~ msgstr "現在の同期ユーザーの同期シークレットが見つかりません: %s"
+
+#~ msgid "Could not find the sync secrets for the current sync user."
+#~ msgstr "現在の同期ユーザーの同期シークレットが見つかりません。"
+
+#~ msgid ""
+#~ "Failed to store sync secrets (is the secret service or secrets portal "
+#~ "broken?): "
+#~ msgstr ""
+#~ "同期シークレットの保存に失敗しました (シークレットサービスまたはシークレッ"
+#~ "ツポータルが破損していませんか?): "
+
+#, c-format
+#~ msgid "The sync secrets of %s"
+#~ msgstr "%s の同期シークレット"
+
+#~ msgid "Failed to upload client record."
+#~ msgstr "クライアントレコードのアップロードに失敗しました。"
+
+#~ msgid "Failed to upload crypto/keys record."
+#~ msgstr "暗号鍵のレコードのアップロードに失敗しました。"
+
+#~ msgid "Failed to retrieve crypto keys."
+#~ msgstr "暗号鍵の取得に失敗しました。"
+
+#~ msgid "Failed to upload meta/global record."
+#~ msgstr "meta/global のレコードのアップロードに失敗しました。"
+
+#, c-format
+#~ msgid ""
+#~ "Your Mozilla account uses storage version %d. Web only supports version "
+#~ "%d."
+#~ msgstr ""
+#~ "あなたの Mozilla アカウントはストレージバージョン %d を使用しています。"
+#~ "Web はバージョン %d のみをサポートしています。"
+
+#~ msgid "Failed to verify storage version."
+#~ msgstr "ストレージのバージョン確認に失敗しました。"
+
+#~ msgid "Save Link As"
+#~ msgstr "名前を付けてリンク先を保存"
+
+#~ msgid "Save Image As"
+#~ msgstr "名前を付けて画像を保存"
+
+#~ msgid "Save Media As"
+#~ msgstr "名前を付けてメディアを保存"
+
+#, c-format
+#~ msgid "Last synchronized: %s"
+#~ msgstr "最終同期日時: %s"
+
+#~ msgid "Something went wrong, please try again later."
+#~ msgstr "問題が発生しました。しばらくしてから再試行してください。"
+
+#, c-format
+#~ msgid "%u min"
+#~ msgid_plural "%u mins"
+#~ msgstr[0] "%u 分"
+
+#~ msgid "Remove Extension"
+#~ msgstr "拡張機能を削除"
+
+#~ msgid "Do you really want to remove this extension?"
+#~ msgstr "この拡張機能を本当に削除しますか?"
+
+#~ msgid "_Remove"
+#~ msgstr "削除(_R)"
+
+#~ msgid "Install WebExtension?"
+#~ msgstr "WebExtension をインストールしますか?"
+
+#, c-format
+#~ msgid "Do you want to install `%s`?"
+#~ msgstr "“%s” をインストールしますか?"
+
+#~ msgid "Cancel"
+#~ msgstr "キャンセル"
+
+#~ msgid "Install"
+#~ msgstr "インストール"
+
+#~ msgid "Open File (manifest.json/xpi)"
+#~ msgstr "ファイルを開く (manifest.json/xpi)"
+
+#~ msgid "Extensions"
+#~ msgstr "拡張機能"
+
+#~ msgid "Open _Inspector"
+#~ msgstr "インスペクターを開く(_I)"
+
+#~ msgid "Author"
+#~ msgstr "作者"
+
+#~ msgid "Version"
+#~ msgstr "バージョン"
+
+#~ msgid "Enabled"
+#~ msgstr "有効"
+
+#~ msgid "Remove Extension…"
+#~ msgstr "拡張機能を削除…"
+
+#~ msgid "Firefox Sync"
+#~ msgstr "Firefox Sync"
+
+#~ msgid "Sync _Now"
+#~ msgstr "今すぐ同期(_N)"
+
+#~ msgid ""
+#~ "Sign in with your Mozilla account to sync your data with GNOME Web and "
+#~ "Firefox on other computers. GNOME Web is not Firefox and is not produced "
+#~ "or endorsed by Mozilla."
+#~ msgstr ""
+#~ "Mozilla アカウントにログインして、他のコンピューターの Oculus Web や "
+#~ "Firefox とデータを同期します。GNME Web は Firefox とは異なるもので、"
+#~ "Mozilla は Oculus Web を制作しておらず、承認していません)。"
+
+#~ msgid "Mozilla Account"
+#~ msgstr "Mozilla アカウント"
+
+#~ msgid "Logged in"
+#~ msgstr "ログイン済み"
+
+#~ msgid "Sign _Out"
+#~ msgstr "サインアウト(_O)"
+
+#~ msgid "Sync Options"
+#~ msgstr "同期オプション"
+
+#~ msgid "Sync _Bookmarks"
+#~ msgstr "ブックマークを同期(_B)"
+
+#~ msgid "Sync _Passwords"
+#~ msgstr "パスワードを同期(_P)"
+
+#~ msgid "Sync _History"
+#~ msgstr "履歴を同期(_H)"
+
+#~ msgid "Sync _Extensions"
+#~ msgstr "拡張機能を同期(_E)"
+
+#~ msgid "Sync Open _Tabs"
+#~ msgstr "開いているタブを同期(_T)"
+
+#~ msgid "S_ynced Tabs"
+#~ msgstr "同期されたタブ(_Y)"
+
+#~ msgid "Frequency"
+#~ msgstr "頻度"
+
+#~ msgid "Device name"
+#~ msgstr "デバイス名"
+
+#~ msgid "_Save"
+#~ msgstr "保存(_S)"
+
+#~ msgid "_Change"
+#~ msgstr "変更(_C)"
+
+#~ msgid "_Help"
+#~ msgstr "ヘルプ(_H)"
+
+#~ msgid "_About Oculus Web"
+#~ msgstr "Oculus Web について(_A)"
+
+#~ msgid "Add New Extension"
+#~ msgstr "新しい拡張機能を追加"
+
+#~ msgid "Extensions must be installed manually from their files"
+#~ msgstr "拡張機能はファイルから手動でインストールする必要があります"
+
+#~ msgid ""
+#~ "Epiphany is compatible with web extensions for Mozilla Firefox. To find "
+#~ "and add web extensions, visit <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+#~ msgstr ""
+#~ "Oculus Web は Mozilla Firefox の拡張機能と互換性があります。拡張機能を探し"
+#~ "て追加するには、<a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a> を訪問してください"
+
+#~ msgid "No Extensions Installed"
+#~ msgstr "拡張機能はインストールされていません"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Help"
+#~ msgstr "ヘルプ"
+
+#~ msgid "Synced Tabs"
+#~ msgstr "同期されたタブ"
+
+#~ msgid ""
+#~ "Below are the synced open tabs of your other devices that use Firefox "
+#~ "Sync with this account. Open a tab by double clicking its name (tabs "
+#~ "under Local Tabs cannot be opened)."
+#~ msgstr ""
+#~ "以下は、このアカウントで Firefox Sync を使っている別のデバイスで開いてい"
+#~ "る、同期されたタブです。タブ名をダブルクリックすると開けます (ローカルタブ"
+#~ "の下にあるタブは開けません)。"
+
+#~ msgid "Local Tabs"
+#~ msgstr "ローカルタブ"
+
+#, c-format
+#~ msgid "Options for %s"
+#~ msgstr "%s のオプション"
+
+#, c-format
+#~ msgid "Failed to parse manifest.json: %s"
+#~ msgstr "manifest.json の解析に失敗しました: %s"
+
+#, c-format
+#~ msgid "manifest.json not found"
+#~ msgstr "manifest.json が見つかりません"
+
+#, c-format
+#~ msgid "manifest.json invalid"
+#~ msgstr "manifest.json が無効です"
+
+#, c-format
+#~ msgid "Failed to determine initiating URI"
+#~ msgstr "起動 URI を決定できませんでした"
+
+#~ msgid "Oculus Web Canary"
+#~ msgstr "Oculus Web Canary"
+
+#~ msgid "translator-credits"
+#~ msgstr ""
+#~ "相花 毅 <takeshi.aihana@gmail.com>\n"
+#~ "草野 貴之 https://bsky.app/profile/tkusano.jp\n"
+#~ "佐藤 暁 <ss@gnome.gr.jp>\n"
+#~ "Japanese Translation Team https://l10n.gnome.org/teams/ja/\n"
+#~ "松澤 二郎 <jmatsuzawa@gnome.org>\n"
+#~ "やまねひでき <henrich@debian.org>\n"
+#~ "Aefgh39622 <aefgh39622@gmail.com>\n"
+#~ "Hajime Taira <htaira@redhat.com>\n"
+#~ "KAMAGASAKO Masatoshi <emerald@gnome.gr.jp>\n"
+#~ "Ryo Nakano <ryonakaknock3@gmail.com>\n"
+#~ "sicklylife <translation@sicklylife.jp>\n"
+#~ "Takayoshi OKANO <kano@na.rim.or.jp>\n"
+#~ "Takuro Ashie <ashie@homa.ne.jp>\n"
+#~ "Yukihiro Nakai <nakai@gnome.gr.jp>\n"
+#~ "Tomo Dote <fu7mu4@gmail.com>\n"
+#~ "Yuki Okushi <yokushi@gnome.org>\n"
+#~ "sujiniku <sujinikusityuu@gmail.com>"

@@ -10,8 +10,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: epiphany.HEAD.ro\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/epiphany/issues/\n"
-"POT-Creation-Date: 2026-12-13 22:07+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2026-12-14 11:33+0200\n"
 "Last-Translator: Antonio Marin <gnmer.6qxyg@slmail.me>\n"
 "Language-Team: Romanian <gnomero-list@lists.sourceforge.net>\n"
@@ -29,68 +29,90 @@ msgstr ""
 "X-DL-Domain: po\n"
 "X-DL-State: Translating\n"
 
-#: data/org.gnome.Epiphany.desktop.in.in:2
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:6 embed/ephy-about-handler.c:206
-#: embed/ephy-about-handler.c:238 src/ephy-main.c:104 src/ephy-main.c:268
-#: src/ephy-main.c:433
-msgid "Web"
-msgstr "Web"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
-#: data/org.gnome.Epiphany.desktop.in.in:3
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "Navigator Internet"
 
-#: data/org.gnome.Epiphany.desktop.in.in:4
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:7
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "Navighează în internet"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Epiphany.desktop.in.in:6
-msgid "web;browser;internet;epiphany;"
-msgstr "web;browser;internet;navigator;epiphany;"
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr "web;browser;internet;navigator;"
 
-#: data/org.gnome.Epiphany.desktop.in.in:20
+#: data/com.oculusdesktop.web.desktop.in.in:20
 msgid "New Window"
 msgstr "Fereastră nouă"
 
-#: data/org.gnome.Epiphany.desktop.in.in:24
+#: data/com.oculusdesktop.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "Fereastră incognito nouă"
 
-#: data/org.gnome.epiphany.gschema.xml:13
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr "O fereastră a navigatorului"
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "Navighează cu cursorul"
 
-#: data/org.gnome.epiphany.gschema.xml:17
+#: data/com.oculusdesktop.web.gschema.xml:16
 msgid "Home page"
 msgstr "Pagina principală"
 
-#: data/org.gnome.epiphany.gschema.xml:18
+#: data/com.oculusdesktop.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "Adresa paginii principale a utilizatorului."
 
-#: data/org.gnome.epiphany.gschema.xml:22
+#: data/com.oculusdesktop.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "Motorul de căutare prestabilit"
 
-#: data/org.gnome.epiphany.gschema.xml:23
+#: data/com.oculusdesktop.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "Numele motorului de căutare prestabilit."
 
-#: data/org.gnome.epiphany.gschema.xml:27
+#: data/com.oculusdesktop.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "Motor de căutare incognito"
 
-#: data/org.gnome.epiphany.gschema.xml:28
+#: data/com.oculusdesktop.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "Numele motorului de căutare ales pentru modul incognito."
 
-#: data/org.gnome.epiphany.gschema.xml:39
+#: data/com.oculusdesktop.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "Lista motoarelor de căutare."
 
-#: data/org.gnome.epiphany.gschema.xml:40
+#: data/com.oculusdesktop.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -104,30 +126,30 @@ msgstr ""
 "căutare cu termenul de căutare înlocuit cu %s. \"bang\" este cuvântul "
 "scurtătură (bang) al motorului de căutare."
 
-#: data/org.gnome.epiphany.gschema.xml:50
+#: data/com.oculusdesktop.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "Activează sugestiile de căutare"
 
-#: data/org.gnome.epiphany.gschema.xml:51
+#: data/com.oculusdesktop.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "Dacă să se afișeze sugestii de căutare când se efectuează o căutare."
 
-#: data/org.gnome.epiphany.gschema.xml:55
+#: data/com.oculusdesktop.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "Forțează deschiderea în file a ferestrelor noi"
 
-#: data/org.gnome.epiphany.gschema.xml:56
+#: data/com.oculusdesktop.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 "Forțează deschiderea în file a ferestrelor noi în loc să se deschidă o nouă "
 "fereastră."
 
-#: data/org.gnome.epiphany.gschema.xml:63
+#: data/com.oculusdesktop.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "Dacă să se recupereze automat ultima sesiune"
 
-#: data/org.gnome.epiphany.gschema.xml:64
+#: data/com.oculusdesktop.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -137,7 +159,7 @@ msgstr ""
 "„always” (starea precedentă a aplicației este întotdeauna recuperată), "
 "„crashed” (sesiunea este recuperată numai dacă aplicația s-a oprit brusc)."
 
-#: data/org.gnome.epiphany.gschema.xml:68
+#: data/com.oculusdesktop.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
@@ -145,7 +167,7 @@ msgstr ""
 "Dacă să se întârzie încărcarea filelor care nu sunt vizibile imediat la "
 "recuperarea sesiunii"
 
-#: data/org.gnome.epiphany.gschema.xml:69
+#: data/com.oculusdesktop.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -153,11 +175,11 @@ msgstr ""
 "Când această opțiune este stabilită la „true” (adevărat), filele nu vor fi "
 "încărcate înainte de a fi deschise de utilizator, după recuperarea sesiunii."
 
-#: data/org.gnome.epiphany.gschema.xml:73
+#: data/com.oculusdesktop.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "Lista filtrelor pentru blocarea de reclame"
 
-#: data/org.gnome.epiphany.gschema.xml:74
+#: data/com.oculusdesktop.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
@@ -165,11 +187,11 @@ msgstr ""
 "Listă de URL-uri cu reguli de filtrare a conținutului în format JSON de "
 "utilizat pentru blocarea reclamelor."
 
-#: data/org.gnome.epiphany.gschema.xml:78
+#: data/com.oculusdesktop.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "Dacă să se ceară ca navigatorul să fie cel prestabilit"
 
-#: data/org.gnome.epiphany.gschema.xml:79
+#: data/com.oculusdesktop.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
@@ -178,22 +200,22 @@ msgstr ""
 "întreba dacă să fie cel folosit în mod automat de către sistem, dacă nu a "
 "fost deja stabilit așa."
 
-#: data/org.gnome.epiphany.gschema.xml:83
+#: data/com.oculusdesktop.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "Pornește în modul incognito"
 
-#: data/org.gnome.epiphany.gschema.xml:84
+#: data/com.oculusdesktop.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr ""
 "Când această opțiune este stabilită la „true” (adevărat), navigatorul web se "
 "va deschide în modul incognito"
 
-#: data/org.gnome.epiphany.gschema.xml:88
+#: data/com.oculusdesktop.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "Elemente active pentru ștergerea datelor."
 
-#: data/org.gnome.epiphany.gschema.xml:89
+#: data/com.oculusdesktop.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -207,12 +229,12 @@ msgstr ""
 "date WebSQL, 64 = Datele modulelor, 128 = Cache ale reglărilor HSTS, 256 = "
 "Datele de Prevenire inteligentă a urmăririi."
 
-#: data/org.gnome.epiphany.gschema.xml:95
+#: data/com.oculusdesktop.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr ""
 "Extinde lățimea fișelor pentru a umple spațiul disponibil pe bara filelor."
 
-#: data/org.gnome.epiphany.gschema.xml:96
+#: data/com.oculusdesktop.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -221,20 +243,20 @@ msgstr ""
 "folosească tot spațiul disponibil din bara filelor. Această opțiune este "
 "ignorată în interfața Pantheon."
 
-#: data/org.gnome.epiphany.gschema.xml:100
+#: data/com.oculusdesktop.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "Arată în partea de jos bara pentru URL"
 
-#: data/org.gnome.epiphany.gschema.xml:101
+#: data/com.oculusdesktop.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr ""
 "Dacă să se arate în partea de jos spațiul pentru introducerea adresei web."
 
-#: data/org.gnome.epiphany.gschema.xml:105
+#: data/com.oculusdesktop.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "Regulile vizibilității pentru bara filelor."
 
-#: data/org.gnome.epiphany.gschema.xml:106
+#: data/com.oculusdesktop.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -246,21 +268,21 @@ msgstr ""
 "afișată numai dacă sunt două sau mai multe file) și „never” (bara filelor nu "
 "este afișată niciodată). Interfața Pantheon folosește doar valoarea „always”."
 
-#: data/org.gnome.epiphany.gschema.xml:110
+#: data/com.oculusdesktop.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "Păstrează fereastra deschisă când se închide ultima filă"
 
-#: data/org.gnome.epiphany.gschema.xml:111
+#: data/com.oculusdesktop.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 "Dacă este activată, fereastra aplicației este păstrată deschisă când se "
 "închide ultima filă."
 
-#: data/org.gnome.epiphany.gschema.xml:115
+#: data/com.oculusdesktop.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "Arată pagina de preferințe pentru caracteristicile WebKit."
 
-#: data/org.gnome.epiphany.gschema.xml:116
+#: data/com.oculusdesktop.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -271,13 +293,13 @@ msgstr ""
 "pentru WebKit. Această opțiune este ignorată în Tech Preview, iar valoarea "
 "„true” (adevărat) este folosită totdeauna."
 
-#: data/org.gnome.epiphany.gschema.xml:120
+#: data/com.oculusdesktop.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr ""
 "Arată caracteristicile WebKit interne în pagina de preferințe a "
 "caracteristicilor."
 
-#: data/org.gnome.epiphany.gschema.xml:121
+#: data/com.oculusdesktop.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
@@ -285,11 +307,11 @@ msgstr ""
 "Stabilește dacă pagina de caracteristici din fereastra de preferințe "
 "afișează caracteristicile interne pe care le are WebKit."
 
-#: data/org.gnome.epiphany.gschema.xml:127
+#: data/com.oculusdesktop.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "Tipul de litere din modul lectură."
 
-#: data/org.gnome.epiphany.gschema.xml:128
+#: data/com.oculusdesktop.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -297,11 +319,11 @@ msgstr ""
 "Alege stilul corpului principal de text pentru articolele din modul lectură. "
 "Valori posibile sunt „sans” și „serif”."
 
-#: data/org.gnome.epiphany.gschema.xml:132
+#: data/com.oculusdesktop.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "Combinația de culori a modului lectură."
 
-#: data/org.gnome.epiphany.gschema.xml:133
+#: data/com.oculusdesktop.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -314,23 +336,25 @@ msgstr ""
 "preferință de sistem pentru aspectul întunecos, cum ar fi GNOME 42 și mai "
 "nou."
 
-#: data/org.gnome.epiphany.gschema.xml:139
+#: data/com.oculusdesktop.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "Mărimea minimă a literelor"
 
-#: data/org.gnome.epiphany.gschema.xml:143
-msgid "Use GNOME fonts"
-msgstr "Folosește litere GNOME"
+#: data/com.oculusdesktop.web.gschema.xml:142
+#, fuzzy
+msgid "Use system fonts"
+msgstr "Folosește caractere personalizate"
 
-#: data/org.gnome.epiphany.gschema.xml:144
-msgid "Use GNOME font settings."
+#: data/com.oculusdesktop.web.gschema.xml:143
+#, fuzzy
+msgid "Use the system font settings."
 msgstr "Utilizează caracterele GNOME."
 
-#: data/org.gnome.epiphany.gschema.xml:148
+#: data/com.oculusdesktop.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "Caractere sans-serif personalizate"
 
-#: data/org.gnome.epiphany.gschema.xml:149
+#: data/com.oculusdesktop.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
@@ -338,11 +362,11 @@ msgstr ""
 "O valoare de folosit pentru a înlocui caracterele sans-serif pentru "
 "interfață când „use-gnome-fonts” este stabilit."
 
-#: data/org.gnome.epiphany.gschema.xml:153
+#: data/com.oculusdesktop.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "Caractere serif personalizate"
 
-#: data/org.gnome.epiphany.gschema.xml:154
+#: data/com.oculusdesktop.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
@@ -350,11 +374,11 @@ msgstr ""
 "O valoare de folosit pentru a înlocui caracterele serif pentru interfață "
 "când „use-gnome-fonts” este stabilit."
 
-#: data/org.gnome.epiphany.gschema.xml:158
+#: data/com.oculusdesktop.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "Caractere monospațiate personalizate"
 
-#: data/org.gnome.epiphany.gschema.xml:159
+#: data/com.oculusdesktop.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
@@ -362,78 +386,78 @@ msgstr ""
 "O valoare de folosit pentru a înlocui caracterele monospațiate pentru "
 "interfață când „use-gnome-fonts” este stabilit."
 
-#: data/org.gnome.epiphany.gschema.xml:163
+#: data/com.oculusdesktop.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "Utilizează un CSS personalizat"
 
-#: data/org.gnome.epiphany.gschema.xml:164
+#: data/com.oculusdesktop.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr ""
 "Utilizează un fișier personalizat de CSS pentru a modifica CSS-ul siturilor."
 
-#: data/org.gnome.epiphany.gschema.xml:168
+#: data/com.oculusdesktop.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "Utilizează un JS personalizat"
 
-#: data/org.gnome.epiphany.gschema.xml:169
+#: data/com.oculusdesktop.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "Utilizează un fișier JS personalizat pentru a modifica siturile web."
 
-#: data/org.gnome.epiphany.gschema.xml:173
+#: data/com.oculusdesktop.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "Activează verificarea ortografică"
 
-#: data/org.gnome.epiphany.gschema.xml:174
+#: data/com.oculusdesktop.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "Verifică ortografic orice text tastat în zonele modificabile."
 
-#: data/org.gnome.epiphany.gschema.xml:178
+#: data/com.oculusdesktop.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "Codare prestabilită"
 
-#: data/org.gnome.epiphany.gschema.xml:179
+#: data/com.oculusdesktop.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 "Codare prestabilită. Valorile acceptate sunt cele pe care WebKitGTK+ le "
 "înțelege."
 
-#: data/org.gnome.epiphany.gschema.xml:183
+#: data/com.oculusdesktop.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "Limbi"
 
-#: data/org.gnome.epiphany.gschema.xml:184
+#: data/com.oculusdesktop.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "Limbile preferate. Matrice de coduri de localizare sau „system” pentru a "
 "utiliza localizarea actuală."
 
-#: data/org.gnome.epiphany.gschema.xml:188
+#: data/com.oculusdesktop.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "Permite ferestre noi"
 
-#: data/org.gnome.epiphany.gschema.xml:189
+#: data/com.oculusdesktop.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 "Permite siturilor să deschidă ferestre noi utilizând JavaScript (dacă "
 "JavaScript este activat)"
 
-#: data/org.gnome.epiphany.gschema.xml:193
+#: data/com.oculusdesktop.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "Ascunde mesajul de acceptare a cookie-urilor"
 
-#: data/org.gnome.epiphany.gschema.xml:194
+#: data/com.oculusdesktop.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "Ascunde mesajele de acceptare a cookie-urilor."
 
-#: data/org.gnome.epiphany.gschema.xml:198
+#: data/com.oculusdesktop.web.gschema.xml:197
 msgid "User agent"
 msgstr "Agent utilizator"
 
-#: data/org.gnome.epiphany.gschema.xml:199
+#: data/com.oculusdesktop.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
@@ -441,37 +465,37 @@ msgstr ""
 "Șir de caractere folosit ca agent utilizator pentru ca serverele web să "
 "poată identifica navigatorul."
 
-#: data/org.gnome.epiphany.gschema.xml:203
+#: data/com.oculusdesktop.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "Activează blocarea reclamelor"
 
-#: data/org.gnome.epiphany.gschema.xml:204
+#: data/com.oculusdesktop.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "Dacă să se blocheze reclamele integrate în unele pagini web."
 
-#: data/org.gnome.epiphany.gschema.xml:208
+#: data/com.oculusdesktop.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "Reține parolele"
 
-#: data/org.gnome.epiphany.gschema.xml:209
+#: data/com.oculusdesktop.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "Dacă să se stocheze parolele introduse în siturile web."
 
-#: data/org.gnome.epiphany.gschema.xml:213
+#: data/com.oculusdesktop.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "Completează automat formularele"
 
-#: data/org.gnome.epiphany.gschema.xml:214
+#: data/com.oculusdesktop.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "Dacă să se completeze automat formularele aflate pe siturile web."
 
-#: data/org.gnome.epiphany.gschema.xml:218
+#: data/com.oculusdesktop.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "Activează particularități specifice unor situri"
 
-#: data/org.gnome.epiphany.gschema.xml:219
+#: data/com.oculusdesktop.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -480,19 +504,19 @@ msgstr ""
 "bine. Se poate dezactiva această opțiune pentru a analiza mai bine o anumită "
 "problemă."
 
-#: data/org.gnome.epiphany.gschema.xml:223
+#: data/com.oculusdesktop.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "Activează Prevenirea inteligentă a urmăririi"
 
-#: data/org.gnome.epiphany.gschema.xml:224
+#: data/com.oculusdesktop.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "Dacă să se activeze Prevenirea inteligentă a urmăririi."
 
-#: data/org.gnome.epiphany.gschema.xml:228
+#: data/com.oculusdesktop.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "Permite siturilor web să stocheze local datele paginii web"
 
-#: data/org.gnome.epiphany.gschema.xml:229
+#: data/com.oculusdesktop.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -500,23 +524,23 @@ msgstr ""
 "Dacă să se permită siturilor web să sgalveze cookie-uri, date și baze de "
 "date IndexedDB. Dezactivarea acestei opțiuni va perturba multe situri web."
 
-#: data/org.gnome.epiphany.gschema.xml:233
+#: data/com.oculusdesktop.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "Mărimea prestabilită pentru noile pagini"
 
-#: data/org.gnome.epiphany.gschema.xml:237
+#: data/com.oculusdesktop.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "Mărimea prestabilită în modul lectură."
 
-#: data/org.gnome.epiphany.gschema.xml:238
+#: data/com.oculusdesktop.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "Stabilește marimea paginilor în modul lectură."
 
-#: data/org.gnome.epiphany.gschema.xml:242
+#: data/com.oculusdesktop.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "Activează căutarea automată"
 
-#: data/org.gnome.epiphany.gschema.xml:243
+#: data/com.oculusdesktop.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -528,11 +552,11 @@ msgstr ""
 "dezactivată, totul va fi încărcat ca un URL cu excepția cazului în care un "
 "motor de căutare este ales explicit dintre opțiunile disponibile."
 
-#: data/org.gnome.epiphany.gschema.xml:247
+#: data/com.oculusdesktop.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "Activează gesturi de maus"
 
-#: data/org.gnome.epiphany.gschema.xml:248
+#: data/com.oculusdesktop.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -541,35 +565,35 @@ msgstr ""
 "comportamentul lui Opera și sunt activate folosind butonul din mijloc al "
 "mausului + o mișcare."
 
-#: data/org.gnome.epiphany.gschema.xml:252
+#: data/com.oculusdesktop.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "Activează gesturi de navigare"
 
-#: data/org.gnome.epiphany.gschema.xml:253
+#: data/com.oculusdesktop.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "Dacă să se activeze gesturile pentru navigarea înainte și înapoi."
 
-#: data/org.gnome.epiphany.gschema.xml:257
+#: data/com.oculusdesktop.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "Ultimul dosar de încărcare"
 
-#: data/org.gnome.epiphany.gschema.xml:258
+#: data/com.oculusdesktop.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "Ține evidența ultimului dosar de încărcare"
 
-#: data/org.gnome.epiphany.gschema.xml:262
+#: data/com.oculusdesktop.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "Ultimul dosar de descărcare"
 
-#: data/org.gnome.epiphany.gschema.xml:263
+#: data/com.oculusdesktop.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "Ține evidența ultimului dosar de descărcare"
 
-#: data/org.gnome.epiphany.gschema.xml:267
+#: data/com.oculusdesktop.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "Accelerare hardware"
 
-#: data/org.gnome.epiphany.gschema.xml:268
+#: data/com.oculusdesktop.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -581,48 +605,28 @@ msgstr ""
 "acceptabilă cu dispozitivele integrate, dar utilizează mai multă memorie și "
 "ar putea expune la defecțiuni severe specifice driverelor grafice utilizate."
 
-#: data/org.gnome.epiphany.gschema.xml:272
+#: data/com.oculusdesktop.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "Întreabă mereu unde să se facă descărcarea"
 
-#: data/org.gnome.epiphany.gschema.xml:273
+#: data/com.oculusdesktop.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr ""
 "Dacă se prezintă un dialog de alegere a dosarului pentru fiecare descărcare."
 
-#: data/org.gnome.epiphany.gschema.xml:277
+#: data/com.oculusdesktop.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "Activează trecerea la fila nou deschisă"
 
-#: data/org.gnome.epiphany.gschema.xml:278
+#: data/com.oculusdesktop.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "Dacă să apară automat în prim-plan fila nou deschisă."
 
-#: data/org.gnome.epiphany.gschema.xml:282
-msgid "Enable WebExtensions"
-msgstr "Activează WebExtensions"
-
-#: data/org.gnome.epiphany.gschema.xml:283
-msgid ""
-"Whether to enable WebExtensions. WebExtensions is a cross-browser system for "
-"extensions."
-msgstr ""
-"Dacă să se activeze WebExtensions. WebExtensions este un sistem "
-"multinavigator pentru extensii."
-
-#: data/org.gnome.epiphany.gschema.xml:287
-msgid "Active WebExtensions"
-msgstr "Extensii Web active"
-
-#: data/org.gnome.epiphany.gschema.xml:288
-msgid "Indicates which WebExtensions are set to active."
-msgstr "Indică extensiile Web care sunt activate."
-
-#: data/org.gnome.epiphany.gschema.xml:292
+#: data/com.oculusdesktop.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "Arată acțiunile pentru programatori"
 
-#: data/org.gnome.epiphany.gschema.xml:293
+#: data/com.oculusdesktop.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
@@ -631,47 +635,47 @@ msgstr ""
 "Acest lucru permite utilizarea acțiunilor Sursa paginii și Inspectează "
 "elementul."
 
-#: data/org.gnome.epiphany.gschema.xml:297
+#: data/com.oculusdesktop.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "Arată mereu URL-ul complet"
 
-#: data/org.gnome.epiphany.gschema.xml:298
+#: data/com.oculusdesktop.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 "Dacă să se afișeze URL-ul complet în spațiul de adrese chiar și atunci când "
 "nu este evidențiat."
 
-#: data/org.gnome.epiphany.gschema.xml:302
+#: data/com.oculusdesktop.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "Deschide automat URI-uri"
 
-#: data/org.gnome.epiphany.gschema.xml:303
+#: data/com.oculusdesktop.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr ""
 "Aceasta este o listă de permisiuni a originilor de securitate pentru "
 "protocoalele URL-urilor."
 
-#: data/org.gnome.epiphany.gschema.xml:309
+#: data/com.oculusdesktop.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "URL-uri suplimentare pentru aplicația web"
 
-#: data/org.gnome.epiphany.gschema.xml:310
+#: data/com.oculusdesktop.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "Lista de URL-uri care ar trebui deschise de aplicația web"
 
-#: data/org.gnome.epiphany.gschema.xml:314
+#: data/com.oculusdesktop.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "Arată butoanele pentru navigare în WebApp"
 
-#: data/org.gnome.epiphany.gschema.xml:315
+#: data/com.oculusdesktop.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "Dacă să se arate butoanele pentru navigare în aplicația web."
 
-#: data/org.gnome.epiphany.gschema.xml:319
+#: data/com.oculusdesktop.web.gschema.xml:308
 msgid "Run in background"
 msgstr "Funcționează în ascuns"
 
-#: data/org.gnome.epiphany.gschema.xml:320
+#: data/com.oculusdesktop.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
@@ -679,20 +683,20 @@ msgstr ""
 "Dacă este activată, aplicația va continua să funcționeze și după închiderea "
 "ferestrei."
 
-#: data/org.gnome.epiphany.gschema.xml:324
+#: data/com.oculusdesktop.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "WebApp este la nivel de sistem"
 
-#: data/org.gnome.epiphany.gschema.xml:325
+#: data/com.oculusdesktop.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr ""
 "Dacă este activată, aplicația web nu poate fi modificată sau eliminată."
 
-#: data/org.gnome.epiphany.gschema.xml:331
+#: data/com.oculusdesktop.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "Dosarul în care să se descarce"
 
-#: data/org.gnome.epiphany.gschema.xml:332
+#: data/com.oculusdesktop.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -701,11 +705,11 @@ msgstr ""
 "(Descărcate) pentru a utiliza dosarul prestabilit pentru fișierele "
 "descărcate, sau „Desktop” (Birou) pentru a utiliza dosarul Birou."
 
-#: data/org.gnome.epiphany.gschema.xml:339
+#: data/com.oculusdesktop.web.gschema.xml:328
 msgid "Window position"
 msgstr "Poziția ferestrei"
 
-#: data/org.gnome.epiphany.gschema.xml:340
+#: data/com.oculusdesktop.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
@@ -713,11 +717,11 @@ msgstr ""
 "Poziția de folosit pentru noua fereastră care nu este recuperată dintr-o "
 "sesiune anterioară."
 
-#: data/org.gnome.epiphany.gschema.xml:344
+#: data/com.oculusdesktop.web.gschema.xml:333
 msgid "Window size"
 msgstr "Mărimea ferestrei"
 
-#: data/org.gnome.epiphany.gschema.xml:345
+#: data/com.oculusdesktop.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
@@ -725,11 +729,11 @@ msgstr ""
 "Dimensiunile de folosit pentru o nouă fereastră care nu este recuperată "
 "dintr-o sesiune anterioară."
 
-#: data/org.gnome.epiphany.gschema.xml:349
+#: data/com.oculusdesktop.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "Este maximizată"
 
-#: data/org.gnome.epiphany.gschema.xml:350
+#: data/com.oculusdesktop.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
@@ -737,11 +741,11 @@ msgstr ""
 "Dacă o nouă fereastră care nu este recuperată din sesiunea anterioară ar "
 "trebui maximizată inițial."
 
-#: data/org.gnome.epiphany.gschema.xml:365
+#: data/com.oculusdesktop.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "Dezactivează butoanele înainte și înapoi"
 
-#: data/org.gnome.epiphany.gschema.xml:366
+#: data/com.oculusdesktop.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -749,229 +753,13 @@ msgstr ""
 "Dacă este „true” (adevărat), butoanele înainte și înapoi sunt dezactivate, "
 "împiedicând utilizatorii să acceseze imediat cronologia navigatorului"
 
-#: data/org.gnome.epiphany.gschema.xml:384
-msgid "Firefox Sync Token Server URL"
-msgstr "Adresa serverului de autentificare Firefox Sync"
-
-#: data/org.gnome.epiphany.gschema.xml:385
-msgid "URL to a custom Firefox Sync token server."
-msgstr "Adresa serverului de autentificare personalizat Firefox Sync."
-
-#: data/org.gnome.epiphany.gschema.xml:389
-msgid "Firefox Sync Accounts Server URL"
-msgstr "Adresa serverului de conturi Firefox Sync"
-
-#: data/org.gnome.epiphany.gschema.xml:390
-msgid "URL to a custom Firefox Sync accounts server."
-msgstr "Adresa serverului de conturi personalizat Firefox Sync."
-
-#: data/org.gnome.epiphany.gschema.xml:394
-msgid "Currently signed in sync user"
-msgstr "Utilizatorul conectat acum care sincronizează"
-
-#: data/org.gnome.epiphany.gschema.xml:395
-msgid ""
-"The email linked to the Mozilla account used to sync data with Mozilla’s "
-"servers."
-msgstr ""
-"E-mailul conectat la contul Mozilla folosit la sincronizarea datelor cu "
-"serverele Mozilla."
-
-#: data/org.gnome.epiphany.gschema.xml:399
-msgid "Last sync timestamp"
-msgstr "Data ultimei sincronizări"
-
-#: data/org.gnome.epiphany.gschema.xml:400
-msgid "The UNIX time at which last sync was made in seconds."
-msgstr "Timpul UNIX în secunde la care ultima sincronizare a fost făcută."
-
-#: data/org.gnome.epiphany.gschema.xml:404
-msgid "Sync device ID"
-msgstr "ID-ul de sincronizare"
-
-#: data/org.gnome.epiphany.gschema.xml:405
-msgid "The sync device ID of the current device."
-msgstr "ID-ul pentru sincronizare al aparatului actual."
-
-#: data/org.gnome.epiphany.gschema.xml:409
-msgid "Sync device name"
-msgstr "Numele de sincronizare al aparatului"
-
-#: data/org.gnome.epiphany.gschema.xml:410
-msgid "The sync device name of the current device."
-msgstr "Numele pentru sincronizare al aparatului actual."
-
-#: data/org.gnome.epiphany.gschema.xml:414
-msgid "The sync frequency in minutes"
-msgstr "Frecvența de sincronizare în minute"
-
-#: data/org.gnome.epiphany.gschema.xml:415
-msgid "The number of minutes between two consecutive syncs."
-msgstr "Numărul de minute dintre două sincronizări consecutive."
-
-#: data/org.gnome.epiphany.gschema.xml:419
-msgid "Sync data with Firefox"
-msgstr "Sincronizează datele cu Firefox"
-
-#: data/org.gnome.epiphany.gschema.xml:420
-msgid ""
-"TRUE if Ephy collections should be synced with Firefox collections, FALSE "
-"otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă datele Epiphany trebuie sincronizate cu datele Firefox, "
-"FALSE (FALS) în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:424
-msgid "Enable bookmarks sync"
-msgstr "Activează sincronizarea preferatelor"
-
-#: data/org.gnome.epiphany.gschema.xml:425
-msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă preferatele trebuie sincronizate, FALSE (FALS) în caz "
-"contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:429
-msgid "Bookmarks sync timestamp"
-msgstr "Data sincronizării preferatelor"
-
-#: data/org.gnome.epiphany.gschema.xml:430
-msgid "The timestamp at which last bookmarks sync was made."
-msgstr "Data la care a fost făcută ultima sincronizare a preferatelor."
-
-#: data/org.gnome.epiphany.gschema.xml:434
-#: data/org.gnome.epiphany.gschema.xml:449
-#: data/org.gnome.epiphany.gschema.xml:464
-#: data/org.gnome.epiphany.gschema.xml:479
-msgid "Initial sync or normal sync"
-msgstr "Sincronizare inițială sau sincronizare normală"
-
-#: data/org.gnome.epiphany.gschema.xml:435
-msgid ""
-"TRUE if bookmarks collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă preferatele trebuie să fie sincronizate pentru prima "
-"dată, FALSE (FALS) în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:439
-msgid "Enable passwords sync"
-msgstr "Activează sincronizarea parolelor"
-
-#: data/org.gnome.epiphany.gschema.xml:440
-msgid "TRUE if passwords collection should be synced, FALSE otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă datele parolelor trebuie sincronizate, FALSE (FALS) în "
-"caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:444
-msgid "Passwords sync timestamp"
-msgstr "Data sincronizării parolelor"
-
-#: data/org.gnome.epiphany.gschema.xml:445
-msgid "The timestamp at which last passwords sync was made."
-msgstr "Data când a fost făcută ultima sincronizare a parolelor."
-
-#: data/org.gnome.epiphany.gschema.xml:450
-msgid ""
-"TRUE if passwords collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă datele parolelor trebuie sincronizate pentru prima "
-"dată, FALSE (FALS) în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:454
-msgid "Enable history sync"
-msgstr "Activează sincronizarea cronologiei"
-
-#: data/org.gnome.epiphany.gschema.xml:455
-msgid "TRUE if history collection should be synced, FALSE otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă datele cronologiei trebuie sincronizate, FALSE (FALS) "
-"în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:459
-msgid "History sync timestamp"
-msgstr "Data sincronizării cronologiei"
-
-#: data/org.gnome.epiphany.gschema.xml:460
-msgid "The timestamp at which last history sync was made."
-msgstr "Data la care a fost făcută ultima sincronizare a cronologiei."
-
-#: data/org.gnome.epiphany.gschema.xml:465
-msgid ""
-"TRUE if history collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă datele cronologiei trebuie să fie sincronizate pentru "
-"prima dată, FALSE (FALS) în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:469
-msgid "Enable extension storage sync"
-msgstr "Activează sincronizarea informațiilor extensiilor"
-
-#: data/org.gnome.epiphany.gschema.xml:470
-msgid "TRUE if extension storage collection should be synced, FALSE otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă informațiile extensiilor trebuie sincronizate, FALSE "
-"(FALS) în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:474
-msgid "Extension storage sync timestamp"
-msgstr "Data sincronizării informațiilor extensiilor"
-
-#: data/org.gnome.epiphany.gschema.xml:475
-msgid "The timestamp at which last extension storage sync was made."
-msgstr ""
-"Data la care a fost efectuată ultima sincronizare a informațiilor "
-"extensiilor."
-
-#: data/org.gnome.epiphany.gschema.xml:480
-msgid ""
-"TRUE if extension storage collection needs to be synced for the first time, "
-"FALSE otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă informațiile extensiilor trebuie sincronizate pentru "
-"prima dată, FALSE (FALS) în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:484
-msgid "Enable open tabs sync"
-msgstr "Activează sincronizarea filelor deschise"
-
-#: data/org.gnome.epiphany.gschema.xml:485
-msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
-msgstr ""
-"TRUE (ADEVĂRAT) dacă datele filelor deschise trebuie sincronizate, FALSE "
-"(FALS) în caz contrar."
-
-#: data/org.gnome.epiphany.gschema.xml:489
-msgid "Open tabs sync timestamp"
-msgstr "Data sincronizării filelor deschise"
-
-#: data/org.gnome.epiphany.gschema.xml:490
-msgid "The timestamp at which last open tabs sync was made."
-msgstr "Data la care a fost făcută ultima sincronizare a filelor deschise."
-
-#: data/org.gnome.epiphany.gschema.xml:494
-msgid "Enable sync change logging to disk"
-msgstr "Activează scrierea pe disc a schimbărilor de sincronizare"
-
-#: data/org.gnome.epiphany.gschema.xml:495
-msgid ""
-"Whether to log detailed sync record changes to sync-changes.log in the "
-"profile directory for debugging."
-msgstr ""
-"Stabilește dacă schimbările detaliate ale înregistrărilor de sincronizare "
-"vor fi jurnalizate în fișierul sync-changes.log din dosarul profilului, în "
-"scop de depanare."
-
-#: data/org.gnome.epiphany.gschema.xml:506
+#: data/com.oculusdesktop.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr ""
 "Decizia care se aplică atunci când se solicită permisiunea de acces la "
 "microfon pentru acest sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:507
+#: data/com.oculusdesktop.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -984,14 +772,14 @@ msgstr ""
 "permisiune, în timp ce „allow” și „deny” îi comunică să ia decizia automat "
 "la fiecare cerere."
 
-#: data/org.gnome.epiphany.gschema.xml:511
+#: data/com.oculusdesktop.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr ""
 "Decizia de aplicat când permisiunea pentru localizarea geografică este "
 "cerută pentru acest sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:512
+#: data/com.oculusdesktop.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -1004,14 +792,14 @@ msgstr ""
 "utilizatorului, în timp ce „allow” și „deny” îi comunică să ia decizia "
 "automat la fiecare cerere."
 
-#: data/org.gnome.epiphany.gschema.xml:516
+#: data/com.oculusdesktop.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr ""
 "Decizia de aplicat când permisiunea de notificare este cerută pentru acest "
 "sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:517
+#: data/com.oculusdesktop.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -1023,14 +811,14 @@ msgstr ""
 "înseamnă că navigatorul trebuie să ceară utilizatorului permisiunea, în timp "
 "ce „allow” și „deny” îi comunică să ia decizia automat la fiecare cerere."
 
-#: data/org.gnome.epiphany.gschema.xml:521
+#: data/com.oculusdesktop.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr ""
 "Decizia de aplicat când permisiunea de a salva parola este cerută pentru "
 "acest sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:522
+#: data/com.oculusdesktop.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -1042,13 +830,13 @@ msgstr ""
 "navigatorul trebuie să ceară utilizatorului permisiunea, în timp ce „allow” "
 "și „deny” îi comunică să ia decizia automat la fiecare cerere."
 
-#: data/org.gnome.epiphany.gschema.xml:526
+#: data/com.oculusdesktop.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr ""
 "Decizia de aplicat când permisiunea de a accesa camera web este cerută "
 "pentru acest sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:527
+#: data/com.oculusdesktop.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -1061,12 +849,12 @@ msgstr ""
 "permisiunea, în timp ce „allow” și „deny” îi comunică să ia decizia automat "
 "la fiecare cerere."
 
-#: data/org.gnome.epiphany.gschema.xml:531
+#: data/com.oculusdesktop.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr ""
 "Decizia de aplicat când permisiunea de afișare este cerută de acest sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:532
+#: data/com.oculusdesktop.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -1079,14 +867,14 @@ msgstr ""
 "utilizatorului, în timp ce „allow” (permite) și „deny” (respinge) îi "
 "comunică să ia decizia automat la fiecare cerere."
 
-#: data/org.gnome.epiphany.gschema.xml:536
+#: data/com.oculusdesktop.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr ""
 "Decizia de aplicat când permisiunea pentru reclame este cerută pentru acest "
 "sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:537
+#: data/com.oculusdesktop.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -1098,13 +886,13 @@ msgstr ""
 "că este utilizată configurarea globală a navigatorului, în timp ce „allow” "
 "și „deny” îi comunică să ia decizia automat la fiecare cerere."
 
-#: data/org.gnome.epiphany.gschema.xml:541
+#: data/com.oculusdesktop.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 "Decizia de aplicat când permisiunea de redare automată este cerută pentru "
 "acest sit web"
 
-#: data/org.gnome.epiphany.gschema.xml:542
+#: data/com.oculusdesktop.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -1118,78 +906,52 @@ msgstr ""
 "respingă toate cererile de redare automată a conținutului multimedia "
 "respectiv."
 
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:9
-msgid ""
-"The web browser for GNOME, featuring tight integration with the desktop and "
-"a simple and intuitive user interface that allows you to focus on your web "
-"pages. If you’re looking for a simple, clean, beautiful view of the web, "
-"this is the browser for you."
-msgstr ""
-"Navigatorul web pentru GNOME beneficiază de o integrare strânsă cu spațiul "
-"de lucru și o interfață pentru utilizator simplă și intuitivă care permite "
-"concentrarea asupra paginilor web vizitate. Acesta este navigatorul de ales "
-"pentru cine este în căutarea unui navigator web simplu și frumos."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:15
-msgid "Web is often referred to by its code name, Epiphany."
-msgstr "Web este adesea menționat prin numele lui de cod, Epiphany."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:21
-msgid "A browser window"
-msgstr "O fereastră a navigatorului"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:36
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:38
-msgid "The GNOME Project"
-msgstr "Proiectul GNOME"
-
-#: embed/ephy-about-handler.c:117 embed/ephy-about-handler.c:119
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
 msgid "Memory usage"
 msgstr "Memorie utilizată"
 
-#: embed/ephy-about-handler.c:172
+#: embed/ephy-about-handler.vala:111
 #, c-format
 msgid "Version %s"
 msgstr "Versiunea %s"
 
-#: embed/ephy-about-handler.c:203
-msgid "About Web"
-msgstr "Despre Web"
+#: embed/ephy-about-handler.vala:113
+msgid "Oculus Web Technology Preview"
+msgstr "Prezentare generală a tehnologiei Oculus Web"
 
-#: embed/ephy-about-handler.c:208 src/window-commands.c:1227
-msgid "Epiphany Technology Preview"
-msgstr "Prezentare generală a tehnologiei Epiphany"
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr "Despre Oculus Web"
 
-#: embed/ephy-about-handler.c:211
+#: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
 msgstr "O vizualizare simplă, curată și frumoasă pentru web"
 
 #. Displayed when opening applications without any installed web apps.
-#: embed/ephy-about-handler.c:275 embed/ephy-about-handler.c:278
-#: embed/ephy-about-handler.c:346 embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
 msgid "Apps"
 msgstr "Aplicații"
 
-#: embed/ephy-about-handler.c:279
+#: embed/ephy-about-handler.vala:177
 msgid "List of installed web apps"
 msgstr "Lista de aplicații web instalate"
 
 #. Translators: Desktop notification when a new web app is created.
-#: embed/ephy-about-handler.c:331 src/window-commands.c:2013
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
 msgid "Launch"
 msgstr "Lansează"
 
-#: embed/ephy-about-handler.c:331
+#: embed/ephy-about-handler.vala:218
 msgid "Delete"
 msgstr "Șterge"
 
 #. Note for translators: this refers to the installation date.
-#: embed/ephy-about-handler.c:333
+#: embed/ephy-about-handler.vala:220
 msgid "Installed on:"
 msgstr "Instalat pe:"
 
-#: embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:241
 msgid ""
 "You can add your favorite website by clicking <b>Install as Web App…</b> "
 "within the page menu."
@@ -1198,36 +960,36 @@ msgstr ""
 "web…</b> din opțiunile paginii."
 
 #. Displayed when opening the browser for the first time.
-#: embed/ephy-about-handler.c:487
-msgid "Welcome to Web"
-msgstr "Bun venit în Web"
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr "Bun venit în Oculus Web"
 
-#: embed/ephy-about-handler.c:487
+#: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
 msgstr "Începe navigarea și cele mai vizitate situri vor apărea aici."
 
-#: embed/ephy-about-handler.c:523
+#: embed/ephy-about-handler.vala:337
 #: embed/web-process-extension/resources/js/overview.js:165
 msgid "Remove from overview"
 msgstr "Elimină din prezentare"
 
-#: embed/ephy-about-handler.c:524
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:313
 msgid "Unpin from overview"
 msgstr "Desprinde din prezentare"
 
-#: embed/ephy-about-handler.c:524
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:317
 msgid "Pin to overview"
 msgstr "Fixează în prezentare"
 
-#: embed/ephy-about-handler.c:612 embed/ephy-about-handler.c:613
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
 msgid "Private Browsing"
 msgstr "Navigare privată"
 
-#: embed/ephy-about-handler.c:614
+#: embed/ephy-about-handler.vala:395
 msgid ""
 "You are currently browsing incognito. Pages viewed in this mode will not "
 "show up in your browsing history and all stored information will be cleared "
@@ -1238,14 +1000,14 @@ msgstr ""
 "șterse atunci când fereastra va fi închisă. Fișierele descărcate vor fi "
 "păstrate."
 
-#: embed/ephy-about-handler.c:618
+#: embed/ephy-about-handler.vala:396
 msgid ""
 "Incognito mode hides your activity only from people using this computer."
 msgstr ""
 "Modul incognito ascunde activitatea doar de oamenii care folosesc acest "
 "calculator."
 
-#: embed/ephy-about-handler.c:620
+#: embed/ephy-about-handler.vala:397
 msgid ""
 "It will not hide your activity from your employer if you are at work. Your "
 "internet service provider, your government, other governments, the websites "
@@ -1255,43 +1017,38 @@ msgstr ""
 "birou. Furnizorul de servicii internet, guvernul, alte guverne, siturile "
 "vizitate și agenții publicitari pot continua să urmărească activitatea."
 
-#: embed/ephy-client-certificate-manager.c:320
-msgid "PIN required"
-msgstr "PIN-ul este necesar"
-
-#: embed/ephy-client-certificate-manager.c:323
+#: embed/ephy-client-certificate-manager.vala:242
 #, c-format
 msgid "Please enter PIN for %s, to authenticate at %s:%d."
 msgstr "Introdu PIN-ul pentru %s, pentru autentificarea la %s:%d."
 
-#: embed/ephy-client-certificate-manager.c:331
-#: embed/ephy-client-certificate-manager.c:455 embed/ephy-download.c:773
-#: embed/ephy-web-view.c:1387 src/ephy-history-dialog.c:837
-#: src/ephy-passwords-view.c:237 src/ephy-shell.c:418 src/ephy-window.c:288
-#: src/ephy-window.c:2392 src/preferences/autofill-view.c:365
-#: src/preferences/extension-view.c:115
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr "PIN-ul este necesar"
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
 #: src/resources/gtk/bookmark-properties.blp:29
-#: src/resources/gtk/history-dialog.blp:55
-#: src/resources/gtk/prefs-lang-dialog.blp:16 src/window-commands.c:364
-#: src/window-commands.c:569 src/window-commands.c:935
-#: src/window-commands.c:1398 src/window-commands.c:2106
-#: src/window-commands.c:3222
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
 msgid "_Cancel"
 msgstr "_Anulează"
 
-#: embed/ephy-client-certificate-manager.c:332
+#: embed/ephy-client-certificate-manager.vala:250
 msgid "_Login"
 msgstr "A_utentificare"
 
-#: embed/ephy-client-certificate-manager.c:344
+#: embed/ephy-client-certificate-manager.vala:256
 msgid "PIN"
 msgstr "PIN"
 
-#: embed/ephy-client-certificate-manager.c:440
-msgid "Select certificate"
-msgstr "Alege certificatul"
-
-#: embed/ephy-client-certificate-manager.c:444
+#: embed/ephy-client-certificate-manager.vala:338
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication "
@@ -1300,117 +1057,111 @@ msgstr ""
 "Situl web %s:%d solicită furnizarea unui certificat de autentificare pentru "
 "%s."
 
-#: embed/ephy-client-certificate-manager.c:449
+#: embed/ephy-client-certificate-manager.vala:341
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication."
 msgstr "Situl web %s:%d solicită furnizarea unui certificat de autentificare."
 
-#: embed/ephy-client-certificate-manager.c:456 src/window-commands.c:368
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr "Alege certificatul"
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
 msgid "_Select"
 msgstr "Al_ege"
 
-#: embed/ephy-client-certificate-manager.c:498
+#: embed/ephy-client-certificate-manager.vala:382
 msgid "Remember Decision"
 msgstr "Reține decizia"
 
-#: embed/ephy-client-certificate-manager.c:501
+#: embed/ephy-client-certificate-manager.vala:385
 msgid "Never"
 msgstr "Niciodată"
 
-#: embed/ephy-client-certificate-manager.c:502
+#: embed/ephy-client-certificate-manager.vala:386
 msgid "For Session"
 msgstr "Pentru sesiune"
 
-#: embed/ephy-client-certificate-manager.c:503
+#: embed/ephy-client-certificate-manager.vala:387
 msgid "Permanently"
 msgstr "Definitiv"
 
-#: embed/ephy-download.c:721 src/preferences/prefs-general-page.c:590
-msgid "Select a Directory"
-msgstr "Alege un dosar"
-
-#: embed/ephy-download.c:729
-msgid "Select the Destination"
-msgstr "Alege destinația"
-
-#: embed/ephy-download.c:771
+#: embed/ephy-download.vala:295
 msgid "Download Requested"
 msgstr "Descărcare cerută"
 
-#: embed/ephy-download.c:774
+#: embed/ephy-download.vala:299
 msgid "_Download"
 msgstr "_Descarcă"
 
 #. Type
-#: embed/ephy-download.c:802
+#: embed/ephy-download.vala:310
 #, c-format
 msgid "Type: %s (%s)"
 msgstr "Tip: %s (%s)"
 
 #. Source
-#: embed/ephy-download.c:808
+#: embed/ephy-download.vala:318
 #, c-format
 msgid "Source: %s"
 msgstr "Sursa: %s"
 
 #. Question
-#: embed/ephy-download.c:814
+#: embed/ephy-download.vala:326
 msgid "Where do you want to save the file?"
 msgstr "Unde se salvează fișierul?"
 
 #. Translators: a desktop notification when a download finishes.
-#: embed/ephy-download.c:974
+#: embed/ephy-download.vala:440
 #, c-format
 msgid "Finished downloading %s"
 msgstr "S-a descărcat %s"
 
 #. Translators: the title of the notification.
-#: embed/ephy-download.c:976 src/ephy-window.c:4195
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
 msgid "Download finished"
 msgstr "Descărcare terminată"
 
-#. Translators: 'ESC' and 'F11' are keyboard keys.
-#: embed/ephy-embed.c:553
-#, c-format
-msgid "Press %s to exit fullscreen"
-msgstr "Se apasă %s pentru a micșora fereastra"
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "Alege un dosar"
 
-#: embed/ephy-embed.c:553
-msgid "ESC"
-msgstr "ESC"
+#: embed/ephy-download.vala:619
+msgid "Select the Destination"
+msgstr "Alege destinația"
 
-#: embed/ephy-embed.c:553
-msgid "F11"
-msgstr "F11"
-
-#. Translators: this means WebDriver control.
-#: embed/ephy-embed.c:827
-msgid "Web is being controlled by automation"
-msgstr "Web este controlat prin automatizare"
-
-#: embed/ephy-embed-autofill.c:119
+#: embed/ephy-embed-autofill.vala:82
 msgid "Autofill All Fields"
 msgstr "Completează automat toate spațiile goale"
 
-#: embed/ephy-embed-autofill.c:129
+#: embed/ephy-embed-autofill.vala:87
 msgid "Autofill Personal Fields"
 msgstr "Completează automat datele personale"
 
-#: embed/ephy-embed-autofill.c:138
+#: embed/ephy-embed-autofill.vala:92
 msgid "Fill This Field"
 msgstr "Completează acest spațiu gol"
 
-#: embed/ephy-embed-autofill.c:147
+#: embed/ephy-embed-autofill.vala:96
 msgid "Do Not Autofill"
 msgstr "Nu completa automat"
 
-#: embed/ephy-embed-shell.c:797
-#, c-format
-msgid "URI %s not authorized to access Epiphany resource %s"
-msgstr "URI-ul %s nu este autorizat pentru accesarea resursei Epiphany %s"
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "Pagină goală"
 
-#: embed/ephy-embed-utils.c:74
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "Filă nouă"
+
+#: embed/ephy-embed-shell.vala:554
+#, c-format
+msgid "URI %s not authorized to access Oculus Web resource %s"
+msgstr "URI-ul %s nu este autorizat pentru accesarea resursei Oculus Web %s"
+
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr "Trimite o scrisoare la adresa „%s”"
@@ -1423,309 +1174,319 @@ msgstr "Trimite o scrisoare la adresa „%s”"
 #. * when you hover such link, at the same place as regular URLs when you hover
 #. * a link in a web page.
 #.
-#: embed/ephy-embed-utils.c:86
+#: embed/ephy-embed-utils.vala:84
 #, c-format
 msgid ", “%s”"
 msgstr ", „%s”"
 
-#: embed/ephy-embed-utils.h:32
-msgid "Blank page"
-msgstr "Pagină goală"
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr "Oculus Web este controlat prin automatizare"
 
-#. Title for the blank page
-#: embed/ephy-embed-utils.h:33 src/resources/gtk/action-bar-start.blp:104
-msgid "New Tab"
-msgstr "Filă nouă"
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr "Se apasă %s pentru a micșora fereastra"
 
-#: embed/ephy-encodings.c:59
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr "ESC"
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr "F11"
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "Arabă (_IBM-864)"
 
-#: embed/ephy-encodings.c:60
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "Arabă (ISO-_8859-6)"
 
-#: embed/ephy-encodings.c:61
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "Arabă (_MacArabic)"
 
-#: embed/ephy-encodings.c:62
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "Arabă (_Windows-1256)"
 
-#: embed/ephy-encodings.c:63
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr "Baltică (_ISO-8859-13)"
 
-#: embed/ephy-encodings.c:64
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr "Baltică (I_SO-8859-4)"
 
-#: embed/ephy-encodings.c:65
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr "Baltică (_Windows-1257)"
 
-#: embed/ephy-encodings.c:66
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr "_Armenească (ARMSCII-8)"
 
-#: embed/ephy-encodings.c:67
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr "_Georgiană (GEOSTD8)"
 
-#: embed/ephy-encodings.c:68
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr "Central Europeană (_IBM-852)"
 
-#: embed/ephy-encodings.c:69
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr "Central Europeană (I_SO-8859-2)"
 
-#: embed/ephy-encodings.c:70
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr "Central Europeană (_MacCE)"
 
-#: embed/ephy-encodings.c:71
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr "Central Europeană (_Windows-1250)"
 
-#: embed/ephy-encodings.c:72
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr "Chineză Simplificată (_GB18030)"
 
-#: embed/ephy-encodings.c:73
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr "Chineză Simplificată (G_B2312)"
 
-#: embed/ephy-encodings.c:74
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr "Chineză Simplificată (GB_K)"
 
-#: embed/ephy-encodings.c:75
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr "Chineză Simplificată (_HZ)"
 
-#: embed/ephy-encodings.c:76
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr "Chineză Simplificată (_ISO-2022-CN)"
 
-#: embed/ephy-encodings.c:77
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr "Chineză Tradițională (Big_5)"
 
-#: embed/ephy-encodings.c:78
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr "Chineză Tradițională (Big5-HK_SCS)"
 
-#: embed/ephy-encodings.c:79
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr "Chineză Tradițională (_EUC-TW)"
 
-#: embed/ephy-encodings.c:80
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr "Chirilică (_IBM-855)"
 
-#: embed/ephy-encodings.c:81
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr "Chirilică (I_SO-8859-5)"
 
-#: embed/ephy-encodings.c:82
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr "Chirilică (IS_O-IR-111)"
 
-#: embed/ephy-encodings.c:83
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr "Chirilică (_KOI8-R)"
 
-#: embed/ephy-encodings.c:84
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr "Chirilică (_MacCyrillic)"
 
-#: embed/ephy-encodings.c:85
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr "Chirilică (_Windows-1251)"
 
-#: embed/ephy-encodings.c:86
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr "Chirilică/_Rusă (IBM-866)"
 
-#: embed/ephy-encodings.c:87
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr "Greacă (_ISO-8859-7)"
 
-#: embed/ephy-encodings.c:88
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr "Greacă (_MacGreek)"
 
-#: embed/ephy-encodings.c:89
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr "Greacă (_Windows-1253)"
 
-#: embed/ephy-encodings.c:90
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr "Gujarati (_MacGujarati)"
 
-#: embed/ephy-encodings.c:91
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr "Gurmukhi (Mac_Gurmukhi)"
 
-#: embed/ephy-encodings.c:92
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr "Hindi (Mac_Devanagari)"
 
-#: embed/ephy-encodings.c:93
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr "Ebraică (_IBM-862)"
 
-#: embed/ephy-encodings.c:94
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr "Ebraică (IS_O-8859-8-I)"
 
-#: embed/ephy-encodings.c:95
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr "Ebraică (_MacHebrew)"
 
-#: embed/ephy-encodings.c:96
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr "Ebraică (_Windows-1255)"
 
-#: embed/ephy-encodings.c:97
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr "Ebraică _Vizuală (ISO-8859-8)"
 
-#: embed/ephy-encodings.c:98
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr "Japoneză (_EUC-JP)"
 
-#: embed/ephy-encodings.c:99
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr "Japoneză (_ISO-2022-JP)"
 
-#: embed/ephy-encodings.c:100
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr "Japoneză (_Shift-JIS)"
 
-#: embed/ephy-encodings.c:101
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr "Coreeană (_EUC-KR)"
 
-#: embed/ephy-encodings.c:102
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr "Coreeană (_ISO-2022-KR)"
 
-#: embed/ephy-encodings.c:103
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr "Coreeană (_JOHAB)"
 
-#: embed/ephy-encodings.c:104
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr "Coreeană (_UHC)"
 
-#: embed/ephy-encodings.c:105
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr "_Celtică (ISO-8859-14)"
 
-#: embed/ephy-encodings.c:106
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr "_Islandeză (MacIcelandic)"
 
-#: embed/ephy-encodings.c:107
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr "_Nordică (ISO-8859-10)"
 
-#: embed/ephy-encodings.c:108
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr "_Persană (MacFarsi)"
 
-#: embed/ephy-encodings.c:109
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr "Croată (Mac_Croatian)"
 
-#: embed/ephy-encodings.c:110
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr "_Română (MacRomanian)"
 
-#: embed/ephy-encodings.c:111
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr "R_omână (ISO-8859-16)"
 
-#: embed/ephy-encodings.c:112
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr "Sud _Europeană (ISO-8859-3)"
 
-#: embed/ephy-encodings.c:113
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr "Thai (TIS-_620)"
 
-#: embed/ephy-encodings.c:114
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr "Thai (IS_O-8859-11)"
 
-#: embed/ephy-encodings.c:115
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr "_Thai (Windows-874)"
 
-#: embed/ephy-encodings.c:116
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr "Turcă (_IBM-857)"
 
-#: embed/ephy-encodings.c:117
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr "Turcă (I_SO-8859-9)"
 
-#: embed/ephy-encodings.c:118
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr "Turcă (_MacTurkish)"
 
-#: embed/ephy-encodings.c:119
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr "Turcă (_Windows-1254)"
 
-#: embed/ephy-encodings.c:120
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr "Unicode (UTF-_8)"
 
-#: embed/ephy-encodings.c:121
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr "Chirilică/Ucrainiană (_KOI8-U)"
 
-#: embed/ephy-encodings.c:122
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr "Chirilică/Ucrainiană (Mac_Ukrainian)"
 
-#: embed/ephy-encodings.c:123
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr "Vietnameză (_TCVN)"
 
-#: embed/ephy-encodings.c:124
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr "Vietnameză (_VISCII)"
 
-#: embed/ephy-encodings.c:125
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr "Vietnameză (V_PS)"
 
-#: embed/ephy-encodings.c:126
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr "Vietnameză (_Windows-1258)"
 
-#: embed/ephy-encodings.c:127
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr "Vestică (_IBM-850)"
 
-#: embed/ephy-encodings.c:128
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr "Vestică (_ISO-8859-1)"
 
-#: embed/ephy-encodings.c:129
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr "Vestică (IS_O-8859-15)"
 
-#: embed/ephy-encodings.c:130
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr "Vestică (_MacRoman)"
 
-#: embed/ephy-encodings.c:131
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr "Vestică (_Windows-1252)"
 
@@ -1733,132 +1494,129 @@ msgstr "Vestică (_Windows-1252)"
 #. * pollute the "related" part of the encodings menu with them, so we
 #. * set the language group to 0 here.
 #.
-#: embed/ephy-encodings.c:137
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr "Engleză (_US-ASCII)"
 
-#: embed/ephy-encodings.c:138
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "Unicode (UTF-_16BE)"
 
-#: embed/ephy-encodings.c:139
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "Unicode (UTF-1_6 LE)"
 
-#: embed/ephy-encodings.c:140
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "Unicode (UTF-_32 BE)"
 
-#: embed/ephy-encodings.c:141
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "Unicode (UTF-3_2 LE)"
 
 #. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
-#: embed/ephy-encodings.c:220
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "Necunoscută (%s)"
 
-#: embed/ephy-find-toolbar.c:286
+#: embed/ephy-find-toolbar.vala:74
 msgid "Type to search…"
 msgstr "Scrie pentru a căuta…"
 
-#: embed/ephy-find-toolbar.c:292
+#: embed/ephy-find-toolbar.vala:80
 msgid "Find previous occurrence of the search string"
 msgstr "Găsește precedenta apariție a șirului căutat"
 
-#: embed/ephy-find-toolbar.c:299
+#: embed/ephy-find-toolbar.vala:87
 msgid "Find next occurrence of the search string"
 msgstr "Găsește următoarea apariție a șirului căutat"
 
-#: embed/ephy-find-toolbar.c:319
+#: embed/ephy-find-toolbar.vala:107
 msgid "_Case Sensitive"
 msgstr "Distinge majus_cule"
 
-#: embed/ephy-find-toolbar.c:320
+#: embed/ephy-find-toolbar.vala:108
 msgid "Match Whole _Word Only"
 msgstr "Numai cu_vinte întregi"
 
-#: embed/ephy-find-toolbar.c:323
+#: embed/ephy-find-toolbar.vala:110
 msgid "Search Options"
 msgstr "Opțiuni de căutare"
 
-#: embed/ephy-reader-handler.c:317 embed/ephy-view-source-handler.c:261
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
 msgid "%s is not a valid URI"
 msgstr "%s nu este un URI corect"
 
-#: embed/ephy-search-entry.c:491
+#: embed/ephy-search-entry.vala:109
 msgid "Text not found"
 msgstr "Nu s-a găsit textul"
 
-#: embed/ephy-search-entry.c:495
+#: embed/ephy-search-entry.vala:113
 msgid "Search wrapped back to the top"
 msgstr "Căutarea a fost reluată de la început"
 
-#: embed/ephy-web-view.c:248 lib/ephy-file-dialog-utils.c:76
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
 msgid "All files"
 msgstr "Toate fișierele"
 
-#: embed/ephy-web-view.c:257 lib/ephy-file-dialog-utils.c:64
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
 msgid "All supported types"
 msgstr "Toate tipurile acceptate"
 
 #. Translators: Message appears when insecure password form is focused.
-#: embed/ephy-web-view.c:632
+#: embed/ephy-web-view.vala:672
 msgid "This form is not secure ‒ passwords will not be kept private"
 msgstr "Acest formular este nesigur ‒ parola nu va fi ținută privată"
 
-#: embed/ephy-web-view.c:633 embed/ephy-web-view.c:3713
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
 msgid "_Dismiss"
 msgstr "Î_nlătură"
 
-#: embed/ephy-web-view.c:809
+#: embed/ephy-web-view.vala:870
 msgid "Web process crashed"
 msgstr "Procesul web s-a oprit"
 
-#: embed/ephy-web-view.c:812
+#: embed/ephy-web-view.vala:873
 msgid "Web process terminated due to exceeding memory limit"
 msgstr "Procesul web a fost terminat din cauza depășirii limitei de memorie"
 
-#: embed/ephy-web-view.c:815
+#: embed/ephy-web-view.vala:876
 msgid "Web process terminated by API request"
 msgstr "Proces web terminat prin cerere API"
 
-#: embed/ephy-web-view.c:864
+#: embed/ephy-web-view.vala:922
 msgid "Page Unresponsive"
 msgstr "Pagina nu răspunde"
 
-#: embed/ephy-web-view.c:867
+#: embed/ephy-web-view.vala:923
 #, c-format
 msgid "The current page “%s” is not responding"
 msgstr "Pagina actuală „%s” nu răspunde"
 
-#: embed/ephy-web-view.c:871
+#: embed/ephy-web-view.vala:926
 msgid "_Wait"
 msgstr "_Așteaptă"
 
-#: embed/ephy-web-view.c:872
+#: embed/ephy-web-view.vala:927
 msgid "Force _Stop"
 msgstr "_Oprire forțată"
 
 #. translators: %s here is the address of the web page
-#: embed/ephy-web-view.c:1141
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr "Se încarcă „%s”…"
 
-#: embed/ephy-web-view.c:1143 embed/ephy-web-view.c:1149
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "Se încarcă…"
 
-#: embed/ephy-web-view.c:1380
-msgid "Delete Web App?"
-msgstr "Se șterge aplicația web?"
-
-#: embed/ephy-web-view.c:1383
+#: embed/ephy-web-view.vala:1495
 #, c-format
 msgid ""
 "“%s” will be removed. You will have to re-install the website as an app from "
@@ -1867,13 +1625,18 @@ msgstr ""
 "„%s” va fi eliminată. Pentru a-l utiliza din nou, situl web va trebui "
 "reinstalat ca aplicație."
 
-#: embed/ephy-web-view.c:1388 src/ephy-passwords-view.c:238
-#: src/preferences/autofill-view.c:366 src/resources/gtk/history-dialog.blp:145
+#: embed/ephy-web-view.vala:1497
+msgid "Delete Web App?"
+msgstr "Se șterge aplicația web?"
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
 msgid "_Delete"
 msgstr "Șt_erge"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1850
+#: embed/ephy-web-view.vala:1891
 msgid ""
 "This website presented identification that belongs to a different website."
 msgstr ""
@@ -1881,7 +1644,7 @@ msgstr ""
 "web."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1855
+#: embed/ephy-web-view.vala:1896
 msgid ""
 "This website’s identification is too old to trust. Check the date on your "
 "computer’s calendar."
@@ -1890,20 +1653,20 @@ msgstr ""
 "data în calendarul calculatorului."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1860
+#: embed/ephy-web-view.vala:1901
 msgid "This website’s identification was not issued by a trusted organization."
 msgstr ""
 "Identificarea sitului web nu a fost emisă de o organizație de încredere."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1865
+#: embed/ephy-web-view.vala:1906
 msgid ""
 "This website’s identification could not be processed. It may be corrupted."
 msgstr ""
 "Identificarea sitului web nu a putut fi procesată. Poate fi deteriorată."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1870
+#: embed/ephy-web-view.vala:1911
 msgid ""
 "This website’s identification has been revoked by the trusted organization "
 "that issued it."
@@ -1912,7 +1675,7 @@ msgstr ""
 "emis-o."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1875
+#: embed/ephy-web-view.vala:1916
 msgid ""
 "This website’s identification cannot be trusted because it uses very weak "
 "encryption."
@@ -1921,7 +1684,7 @@ msgstr ""
 "cifrare foarte slabă."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1880
+#: embed/ephy-web-view.vala:1921
 msgid ""
 "This website’s identification is only valid for future dates. Check the date "
 "on your computer’s calendar."
@@ -1929,26 +1692,50 @@ msgstr ""
 "Identitatea sitului web este valabilă numai pentru date din viitor. Verifică "
 "data în calendarul calculatorului."
 
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr "Reîncarcă"
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr "R"
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+msgid "Go Back"
+msgstr "Înapoi"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+msgctxt "back-access-key"
+msgid "B"
+msgstr "B"
+
 #. Page title when a site cannot be loaded due to a network error.
 #. Page title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1946 embed/ephy-web-view.c:2003
-#, c-format
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
 msgid "Problem Loading Page"
 msgstr "Problemă la încărcarea paginii"
 
 #. Message title when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1949
+#: embed/ephy-web-view.vala:1984
 msgid "Unable to display this website"
 msgstr "Nu s-a putut afișa acest sit web"
 
 #. Error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1954
+#: embed/ephy-web-view.vala:1988
 #, c-format
 msgid "The site at %s seems to be unavailable."
 msgstr "Situl de la %s nu pare a fi disponibil."
 
 #. Further error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1958
+#: embed/ephy-web-view.vala:1990
 msgid ""
 "It may be temporarily inaccessible or moved to a new address. You may wish "
 "to verify that your internet connection is working correctly."
@@ -1957,43 +1744,24 @@ msgstr ""
 "verificat dacă conexiunea la internet funcționează corespunzător."
 
 #. Technical details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1969
+#: embed/ephy-web-view.vala:1995
 #, c-format
 msgid "The precise error was: %s"
 msgstr "Eroarea precisă a fost: %s"
 
-#. The button on the network error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the page crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the process crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the unresponsive process error page. DO NOT ADD MNEMONICS HERE.
-#. Translators: tooltip for the refresh button
-#: embed/ephy-web-view.c:1974 embed/ephy-web-view.c:2027
-#: embed/ephy-web-view.c:2063 embed/ephy-web-view.c:2099
-#: src/ephy-action-bar-start.c:37 src/ephy-location-entry.c:1602
-msgid "Reload"
-msgstr "Reîncarcă"
-
-#. Mnemonic for the Reload button on browser error pages.
-#: embed/ephy-web-view.c:1978 embed/ephy-web-view.c:2031
-#: embed/ephy-web-view.c:2067 embed/ephy-web-view.c:2103
-msgctxt "reload-access-key"
-msgid "R"
-msgstr "R"
-
 #. Message title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:2006
+#: embed/ephy-web-view.vala:2008
 msgid "Oops! There may be a problem"
 msgstr "Oh, nu! A apărut o problemă"
 
 #. Error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:2011
+#: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Web to close unexpectedly."
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
 msgstr ""
-"Este posibil ca pagina %s să fi cauzat închiderea neașteptată a aplicației."
 
 #. Further error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:2018
+#: embed/ephy-web-view.vala:2016
 #, c-format
 msgid "If this happens again, please report the problem to the %s developers."
 msgstr ""
@@ -2001,18 +1769,17 @@ msgstr ""
 "programează %s."
 
 #. Page title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:2052
-#, c-format
+#: embed/ephy-web-view.vala:2027
 msgid "Problem Displaying Page"
 msgstr "Problemă la afișarea paginii"
 
 #. Message title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:2055
+#: embed/ephy-web-view.vala:2030
 msgid "Oops!"
 msgstr "Eroare!"
 
 #. Error details when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:2058
+#: embed/ephy-web-view.vala:2033
 msgid ""
 "Something went wrong while displaying this page. Please reload or visit a "
 "different page to continue."
@@ -2021,18 +1788,17 @@ msgstr ""
 "accesează altă pagină pentru a continua."
 
 #. Page title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2088
-#, c-format
+#: embed/ephy-web-view.vala:2043
 msgid "Unresponsive Page"
 msgstr "Pagină care nu răspunde"
 
 #. Message title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2091
+#: embed/ephy-web-view.vala:2046
 msgid "Uh-oh!"
 msgstr "Probleme!"
 
 #. Error details when web content has become unresponsive.
-#: embed/ephy-web-view.c:2094
+#: embed/ephy-web-view.vala:2049
 msgid ""
 "This page has been unresponsive for too long. Please reload or visit a "
 "different page to continue."
@@ -2041,18 +1807,17 @@ msgstr ""
 "pagină pentru a continua."
 
 #. Page title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2130
-#, c-format
+#: embed/ephy-web-view.vala:2059
 msgid "Security Violation"
 msgstr "Încălcare a securității"
 
 #. Message title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2133
+#: embed/ephy-web-view.vala:2062
 msgid "This Connection is Not Secure"
 msgstr "Această conexiune nu este sigură"
 
 #. Error details when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2138
+#: embed/ephy-web-view.vala:2066
 #, c-format
 msgid ""
 "This does not look like the real %s. Attackers might be trying to steal or "
@@ -2061,44 +1826,29 @@ msgstr ""
 "Aceasta nu arată ca un %s real. Atacatorii pot încerca să fure sau să "
 "altereze informațiile ce merg către sau vin dinspre acest sit."
 
-#. The button on the invalid TLS certificate error page. DO NOT ADD MNEMONICS HERE.
-#. The button on no such file error page. DO NOT ADD MNEMONICS HERE.
-#: embed/ephy-web-view.c:2148 embed/ephy-web-view.c:2198
-msgid "Go Back"
-msgstr "Înapoi"
-
-#. Mnemonic for the Go Back button on the invalid TLS certificate error page.
-#. Mnemonic for the Go Back button on the no such file error page.
-#: embed/ephy-web-view.c:2151 embed/ephy-web-view.c:2201
-msgctxt "back-access-key"
-msgid "B"
-msgstr "B"
-
 #. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
-#: embed/ephy-web-view.c:2154
+#: embed/ephy-web-view.vala:2074
 msgid "Accept Risk and Proceed"
 msgstr "Acceptă riscul și continuă"
 
 #. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
-#: embed/ephy-web-view.c:2158
+#: embed/ephy-web-view.vala:2077
 msgctxt "proceed-anyway-access-key"
 msgid "P"
 msgstr "P"
 
 #. Page title on no such file error page
 #. Message title on the no such file error page.
-#: embed/ephy-web-view.c:2181 embed/ephy-web-view.c:2184
-#, c-format
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
 msgid "File not found"
 msgstr "Nu s-a găsit fișierul"
 
-#: embed/ephy-web-view.c:2189
+#: embed/ephy-web-view.vala:2092
 #, c-format
 msgid "%s could not be found."
 msgstr "%s nu s-a găsit."
 
-#: embed/ephy-web-view.c:2191
-#, c-format
+#: embed/ephy-web-view.vala:2093
 msgid ""
 "Please check the file name for capitalization or other typing errors. Also "
 "check if it has been moved, renamed, or deleted."
@@ -2106,78 +1856,146 @@ msgstr ""
 "Trebuie verificat dacă numele fișierului conține erori de majuscule sau alte "
 "greșeli de tastare și dacă fișierul a fost mutat, redenumit sau șters."
 
-#: embed/ephy-web-view.c:2252
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
+
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
+
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2147
 msgid "None specified"
 msgstr "Nespecificat"
 
-#: embed/ephy-web-view.c:2366
+#: embed/ephy-web-view.vala:2207
 msgid "Technical information"
 msgstr "Informații tehnice"
 
-#: lib/contrib/gnome-languages.c:719
+#: lib/contrib/gnome-languages.vala:411
 msgid "Unspecified"
 msgstr "Nespecificat"
 
-#: lib/ephy-file-dialog-utils.c:68
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr "Pagini web"
 
-#: lib/ephy-file-dialog-utils.c:72
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "Imagini"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:121 lib/ephy-file-helpers.c:192
-#: src/resources/gtk/action-bar-end.blp:10 src/resources/gtk/action-bar.blp:83
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
 #: src/resources/gtk/prefs-general-page.blp:112
 msgid "Downloads"
 msgstr "Descărcate"
 
 # Dacă se modifică aici trebuie modificat și aici: https://translationproject.org/domain/xdg-user-dirs.html
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:173 lib/ephy-file-helpers.c:189
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "Birou"
 
-#: lib/ephy-file-helpers.c:186
+#: lib/ephy-file-helpers.vala:96
 msgid "Home"
 msgstr "Dosar personal"
 
-#: lib/ephy-file-helpers.c:436
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr "Nu s-a putut crea un dosar temporar în „%s”."
 
-#: lib/ephy-file-helpers.c:555
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr "Fișierul „%s” există deja. Trebuie redenumit sau mutat."
 
-#: lib/ephy-file-helpers.c:574
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr "Nu s-a putut crea dosarul „%s”."
 
-#: lib/ephy-file-helpers.c:730
+#: lib/ephy-file-helpers.vala:398
 #, c-format
 msgid "Error removing file %s: %s"
 msgstr "Eroare la eliminarea fișierului %s: %s"
 
-#: lib/ephy-file-helpers.c:748
+#: lib/ephy-file-helpers.vala:405
 #, c-format
 msgid "Error removing directory %s: %s"
 msgstr "Eroare la eliminarea dosarului %s: %s"
 
-#: lib/ephy-file-helpers.c:764
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
 msgid "Unnamed Download"
 msgstr "Descărcare fără nume"
 
-#: lib/ephy-opensearch-engine.c:99 lib/ephy-opensearch-engine.c:118
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr "URL greșit OpenSearch"
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr ""
+"Nu s-a putut descărca fișierul de descriere al motorului de căutare %s:"
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr ""
+"Nu s-a putut descărca fișierul de descriere al motorului de căutare %s: "
+"fișierul este gol"
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr ""
+"Se ignoră eticheta <Param> pentru că nu are nici atributul name, nici pe cel "
+"value"
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
 #, c-format
 msgid "The %s search engine template URL can't be valid."
 msgstr "URL-ul model pentru motorul de căutare %s nu este corect."
 
-#: lib/ephy-opensearch-engine.c:216
+#: lib/ephy-opensearch-engine.vala:197
 #, c-format
 msgid ""
 "Found unclosed URL template parameter curly bracket at pos %d of URL %s."
@@ -2185,18 +2003,18 @@ msgstr ""
 "S-a găsit o acoladă neînchisă pentru parametrul modelului de URL în poziția "
 "%d a URL-ului %s."
 
-#: lib/ephy-opensearch-engine.c:226
+#: lib/ephy-opensearch-engine.vala:204
 #, c-format
 msgid "Found URL template parameter at %d in URL %s, but without any name."
 msgstr ""
 "Parametrul modelului de URL găsit în poziția %d din URL-ul %s, nu are nume"
 
-#: lib/ephy-opensearch-engine.c:249
+#: lib/ephy-opensearch-engine.vala:220
 #, c-format
 msgid "Found unknown URL template parameter %s in URL %s."
 msgstr "Un parametru necunoscut %s al modelului de URL s-a găsit în URL-ul %s."
 
-#: lib/ephy-opensearch-engine.c:268
+#: lib/ephy-opensearch-engine.vala:233
 #, c-format
 msgid ""
 "Parsing of URL template %s succeeded, but no search terms were found so it's "
@@ -2205,59 +2023,37 @@ msgstr ""
 "Modelul de URL %s a fost analizat cu succes, dar nu conține termeni de "
 "căutare, deci nu poate fi folosit ca motor de căutare."
 
-#: lib/ephy-opensearch-engine.c:345
-#, c-format
-msgid "Skipping <Param> tag as it has no name or value attribute"
-msgstr ""
-"Se ignoră eticheta <Param> pentru că nu are nici atributul name, nici pe cel "
-"value"
-
 #. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:453
+#: lib/ephy-opensearch-engine.vala:262
 #, c-format
 msgid "Couldn't parse search engine description file for %s: "
 msgstr ""
 "Nu s-a putut procesa fișierul de descriere al motorului de căutare %s: "
 
-#: lib/ephy-opensearch-engine.c:465
-#, c-format
+#: lib/ephy-opensearch-engine.vala:268
 msgid ""
 "Couldn't create search engine as it did not provide sufficient information!"
 msgstr ""
 "Nu s-a putut crea motorul de căutare deoarece acesta nu a furnizat "
 "suficiente informații!"
 
-#. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:523
+#: lib/ephy-search-engine.vala:146
 #, c-format
-msgid "Couldn't download search engine description file for %s: "
-msgstr ""
-"Nu s-a putut descărca fișierul de descriere al motorului de căutare %s:"
-
-#: lib/ephy-opensearch-engine.c:533
-#, c-format
-msgid "Couldn't download search engine description file for %s: file is empty"
-msgstr ""
-"Nu s-a putut descărca fișierul de descriere al motorului de căutare %s: "
-"fișierul este gol"
-
-#: lib/ephy-opensearch-engine.c:586
-msgid "Invalid OpenSearch URL"
-msgstr "URL greșit OpenSearch"
+msgid "Invalid search suggestions URL: %s"
+msgstr "URL greșit pentru sugestiile de căutare: %s"
 
 #. TRANSLATORS: The %s is the URL for the search suggestions.
-#: lib/ephy-search-engine.c:492
+#: lib/ephy-search-engine.vala:153
 #, c-format
 msgid "Couldn't load search engine suggestions from %s: "
 msgstr "Nu s-au putut încărca sugestiile motorului de căutare de la %s: "
 
-#: lib/ephy-search-engine.c:501
+#: lib/ephy-search-engine.vala:160
 #, c-format
 msgid "No content provided, length %ld"
 msgstr "Niciun conținut furnizat, lungime %ld"
 
-#: lib/ephy-search-engine.c:520
-#, c-format
+#: lib/ephy-search-engine.vala:175
 msgid ""
 "Got empty JSON response or non-array root node or smaller than 2 elements "
 "array root node"
@@ -2266,384 +2062,330 @@ msgstr ""
 "ori un nod principal care este o listă cu mai puțin de 2 elemente."
 
 #. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
-#: lib/ephy-search-engine.c:525 lib/ephy-search-engine.c:540
+#: lib/ephy-search-engine.vala:193
 #, c-format
 msgid "Could not parse JSON suggestions from %s with JSON %s: "
 msgstr "Nu s-au putut analiza sugestiile JSON de la %s cu JSON %s: "
 
-#: lib/ephy-search-engine.c:617
-#, c-format
-msgid "Invalid search suggestions URL: %s"
-msgstr "URL greșit pentru sugestiile de căutare: %s"
-
-#. Translators: First %s is the name of the user currently logged in on the
-#. * machine. The second %s is the machine's name. You can use the variables
-#. * in a different order by changing them to %2$s and %1$s.
-#: lib/ephy-sync-utils.c:336
-#, c-format
-msgid "%s’s GNOME Web on %s"
-msgstr "GNOME Web folosit de %s în %s"
-
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
-#: lib/ephy-time-helpers.c:238
+#: lib/ephy-time-helpers.vala:160
 msgid "Today %I∶%M %p"
 msgstr "Astăzi %H:%M"
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
-#: lib/ephy-time-helpers.c:241
+#: lib/ephy-time-helpers.vala:163
 msgid "Today %H∶%M"
 msgstr "Astăzi %H∶%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:256
+#: lib/ephy-time-helpers.vala:176
 msgid "Yesterday %I∶%M %p"
 msgstr "Ieri %H:%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 15∶34"
 #.
-#: lib/ephy-time-helpers.c:261
+#: lib/ephy-time-helpers.vala:181
 msgid "Yesterday %H∶%M"
 msgstr "Ieri %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:279
+#: lib/ephy-time-helpers.vala:196
 msgid "%a %I∶%M %p"
 msgstr "%a %H:%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 15∶34"
 #.
-#: lib/ephy-time-helpers.c:284
+#: lib/ephy-time-helpers.vala:201
 msgid "%a %H∶%M"
 msgstr "%a %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:298
+#: lib/ephy-time-helpers.vala:215
 msgid "%b %d %I∶%M %p"
 msgstr "%d %b %H:%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 15∶34"
 #.
-#: lib/ephy-time-helpers.c:303
+#: lib/ephy-time-helpers.vala:220
 msgid "%b %d %H∶%M"
 msgstr "%d %b %H∶%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
-#: lib/ephy-time-helpers.c:309
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%d %b %Y"
 
 #. impossible time or broken locale settings
-#: lib/ephy-time-helpers.c:318
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "Necunoscut"
 
-#: lib/ephy-web-app-utils.c:386
-#, c-format
-msgid "Failed to get desktop filename for webapp id %s"
-msgstr "Nu s-a putut obține numele fișierului pentru id-ul aplicației web %s"
-
-#: lib/ephy-web-app-utils.c:407
+#: lib/ephy-web-app-utils.vala:248
 #, c-format
 msgid "Failed to install desktop file %s: "
 msgstr "Nu s-a putut instala fișierul %s: "
 
-#: lib/ephy-web-app-utils.c:446
+#: lib/ephy-web-app-utils.vala:265
 #, c-format
 msgid "Profile directory %s already exists"
 msgstr "Dosarul profilului %s există deja"
 
-#: lib/ephy-web-app-utils.c:453
+#: lib/ephy-web-app-utils.vala:271
 #, c-format
 msgid "Failed to create directory %s"
 msgstr "Nu s-a putut crea dosarul %s"
 
-#: lib/ephy-web-app-utils.c:465
+#: lib/ephy-web-app-utils.vala:282
 #, c-format
 msgid "Failed to create .app file: %s"
 msgstr "Nu s-a putut crea fișierul .app: %s"
 
-#: lib/sync/ephy-password-export.c:123
+#: lib/passwords/ephy-password-export.vala:84
 msgid "Error in exporting passwords to a CSV file"
 msgstr "Eroare la exportarea parolelor într-un fișier CSV"
 
-#: lib/sync/ephy-password-import.c:133
-#, c-format
-msgid "Cannot create SQLite connection. Close browser and try again."
-msgstr ""
-"Nu se poate crea conexiunea SQLite. Închide navigatorul web și încearcă din "
-"nou."
-
-#: lib/sync/ephy-password-import.c:142 lib/sync/ephy-password-import.c:152
-#, c-format
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
 msgid ""
 "Browser password database could not be opened. Close browser and try again."
 msgstr ""
 "Baza de date cu parole ale navigatorului web nu a putut fi deschisă. Închide "
 "navigatorul web și încearcă din nou."
 
-#: lib/sync/ephy-password-import.c:361
+#: lib/passwords/ephy-password-import.vala:295
 msgid "Error in reading CSV file"
 msgstr "Eroare la citirea fișierului CSV"
 
 #. Translators: The first %s is the username and the second one is the
 #. * security origin where this is happening. Example: gnome@gmail.com and
 #. * https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:515
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
 msgid "Password for %s in a form in %s"
 msgstr "Parola pentru %s într-un formular în %s"
 
 #. Translators: The %s is the security origin where this is happening.
 #. * Example: https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:519
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
 msgid "Password in a form in %s"
 msgstr "Parola într-un formular în %s"
 
-#: lib/sync/ephy-password-manager.c:981
+#: lib/passwords/ephy-password-manager.vala:666
 msgid "Password record not found"
 msgstr "Parola nu a fost găsită"
 
-#: lib/sync/ephy-sync-service.c:807 lib/sync/ephy-sync-service.c:813
-msgid "Response body is empty, do you need to install glib-networking?"
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
 msgstr ""
-"Conținutul răspunsului nu există; trebuie să fie instalat glib-networking?"
 
-#: lib/sync/ephy-sync-service.c:845
-msgid "Failed to obtain storage credentials."
-msgstr "Nu s-au putut obține datele de autentificare pentru stocare."
-
-#: lib/sync/ephy-sync-service.c:1927
-#, c-format
-msgid "The sync secrets for the current sync user are invalid: %s"
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
 msgstr ""
-"Secretele de sincronizare ale utilizatorului actual nu sunt valabile: %s"
 
-#: lib/sync/ephy-sync-service.c:1934
-#, c-format
-msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#: oculus/ask.vala:101
+msgid "Summarize"
 msgstr ""
-"Secretele de sincronizare ale utilizatorului actual nu sunt JSON-uri "
-"corecte: %s"
 
-#: lib/sync/ephy-sync-service.c:1961
-#, c-format
-msgid "Could not find the sync secrets for the current sync user: %s"
-msgstr "Nu s-au găsit secretele de sincronizare ale utilizatorului actual: %s"
-
-#: lib/sync/ephy-sync-service.c:1967
-msgid "Could not find the sync secrets for the current sync user."
-msgstr "Nu s-au găsit secretele de sincronizare ale utilizatorului actual"
-
-#: lib/sync/ephy-sync-service.c:2011
-msgid ""
-"Failed to store sync secrets (is the secret service or secrets portal "
-"broken?): "
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
 msgstr ""
-"Nu s-a reușit înregistrarea secretelor de sincronizare (este întrerupt "
-"serviciul sau portalul secretelor?): "
 
-#. Translators: %s is the email of the user.
-#: lib/sync/ephy-sync-service.c:2053
-#, c-format
-msgid "The sync secrets of %s"
-msgstr "Sincronizarea secretelor lui %s"
-
-#: lib/sync/ephy-sync-service.c:2084
-msgid "Failed to upload client record."
-msgstr "Eșec la încărcarea registrului de client."
-
-#: lib/sync/ephy-sync-service.c:2294
-msgid "Failed to upload crypto/keys record."
-msgstr "Eșec la încărcarea registrului cheilor de cifrare."
-
-#: lib/sync/ephy-sync-service.c:2435
-msgid "Failed to retrieve crypto keys."
-msgstr "Eșec la obținerea cheilor de cifrare."
-
-#: lib/sync/ephy-sync-service.c:2490
-msgid "Failed to upload meta/global record."
-msgstr "Eșec la încărcarea registrului metadate globale."
-
-#. Translators: the %d is the storage version, the \n is a newline character.
-#: lib/sync/ephy-sync-service.c:2613
-#, c-format
-msgid ""
-"Your Mozilla account uses storage version %d. Web only supports version %d."
+#: oculus/ask.vala:102
+msgid "Key points"
 msgstr ""
-"Contul Mozilla folosește versiunea de stocare %d. Web acceptă numai "
-"versiunea %d."
 
-#: lib/sync/ephy-sync-service.c:2624
-msgid "Failed to verify storage version."
-msgstr "Eșec la verificarea versiunii de stocare."
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
+msgstr ""
 
-#: src/bookmarks/ephy-bookmark-properties.c:148
+#: oculus/ask.vala:103
+msgid "Explain selection"
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate selection"
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
+msgstr ""
+
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
+msgstr "Preferate"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:201
 msgid "Select current tag"
 msgstr "Selecționează eticheta actuală"
 
-#: src/bookmarks/ephy-bookmark-properties.c:165
+#: src/bookmarks/ephy-bookmark-properties.vala:213
 msgid "Remove current tag"
 msgstr "Elimină eticheta actuală"
 
-#: src/bookmarks/ephy-bookmark-properties.c:298
+#: src/bookmarks/ephy-bookmark-properties.vala:268
 msgid "Add Bookmark"
 msgstr "Adaugă în Preferate"
 
-#: src/bookmarks/ephy-bookmark-properties.c:354
-#: src/preferences/prefs-search-engine-page.c:91
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
 msgid "This field is required"
 msgstr "Acest spațiu este obligatoriu"
 
-#: src/bookmarks/ephy-bookmark-properties.c:356
-#: src/preferences/prefs-search-engine-page.c:96
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
 msgid "Address must start with either http:// or https://"
 msgstr "Adresa trebuie să înceapă cu http:// sau https://"
 
-#: src/bookmarks/ephy-bookmark-properties.c:358
-#: src/preferences/prefs-search-engine-page.c:117
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
 msgid "Address is not a valid URL"
 msgstr "Adresa nu este un URL corect"
 
-#: src/bookmarks/ephy-bookmarks-dialog.c:658
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
 msgid "Bookmark removed"
 msgstr "Eliminată din Preferate"
 
 #. Undo, redo.
-#: src/bookmarks/ephy-bookmarks-dialog.c:660 src/ephy-window.c:1043
-#: src/preferences/prefs-features-page.c:275
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
 msgid "_Undo"
 msgstr "An_ulează"
 
-#: src/bookmarks/ephy-bookmarks-import.c:128
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing tags table"
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
 msgstr ""
-"Fișierul nu este un fișier cu preferate valabil pentru Epiphany: lipsește "
+"Fișierul nu este un fișier cu preferate valabil pentru Oculus Web: lipsește "
 "tabela cu etichete"
 
-#: src/bookmarks/ephy-bookmarks-import.c:162
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing bookmarks table"
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
 msgstr ""
-"Fișierul nu este un fișier cu preferate valabil pentru Epiphany: lipsește "
+"Fișierul nu este un fișier cu preferate valabil pentru Oculus Web: lipsește "
 "tabela cu preferate"
 
-#: src/bookmarks/ephy-bookmarks-import.c:322
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
+msgstr "Preferatele din Firefox nu au putut fi recuperate!"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr "Mobil"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:261
 msgid ""
 "Firefox bookmarks database could not be opened. Close Firefox and try again."
 msgstr ""
 "Baza de date cu preferate din Firefox nu a putut fi deschisă. Trebuie închis "
 "Firefox și încercat din nou."
 
-#: src/bookmarks/ephy-bookmarks-import.c:336
-#: src/bookmarks/ephy-bookmarks-import.c:372
-#, c-format
-msgid "Firefox bookmarks could not be retrieved!"
-msgstr "Preferatele din Firefox nu au putut fi recuperate!"
-
-#: src/bookmarks/ephy-bookmarks-import.c:574
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
 msgid "HTML bookmarks database could not be opened: %s"
 msgstr "Baza de date HTML cu preferate nu a putut fi deschisă: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:585
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
 msgid "HTML bookmarks database could not be read."
 msgstr "Baza de date HTML cu preferate nu a putut fi citită."
 
-#: src/bookmarks/ephy-bookmarks-import.c:607
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
 msgid "HTML bookmarks database could not be parsed: %s"
 msgstr "Baza de date HTML cu preferate nu a putut fi analizată: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:778
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:533
 msgid "Bookmarks file could not be parsed:"
 msgstr "Fișierul cu preferate nu a putut fi analizat:"
 
-#: src/bookmarks/ephy-bookmarks-manager.h:34
-msgid "Favorites"
-msgstr "Preferate"
-
-#: src/bookmarks/ephy-bookmarks-manager.h:35
-msgid "Mobile"
-msgstr "Mobil"
-
-#: src/context-menu-commands.c:302
-msgid "Save Link As"
-msgstr "Salvează legătura ca"
-
-#: src/context-menu-commands.c:310
-msgid "Save Image As"
-msgstr "Salvează imaginea ca"
-
-#: src/context-menu-commands.c:318
-msgid "Save Media As"
-msgstr "Salvează fișierul ca"
-
 #. Translators: tooltip for the stop button
-#: src/ephy-action-bar-start.c:574 src/ephy-location-entry.c:1611
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
 msgid "Stop"
 msgstr "Stop"
 
-#: src/ephy-certificate-dialog.c:182
-msgid "Show More"
-msgstr "Mai multe"
-
-#: src/ephy-certificate-dialog.c:256
-msgid "The certificate does not match this website"
-msgstr "Certificatul nu se potrivește acestui sit web"
-
-#: src/ephy-certificate-dialog.c:259
-msgid "The certificate has expired"
-msgstr "Certificatul a expirat"
-
-#: src/ephy-certificate-dialog.c:262
-msgid "The signing certificate authority is not known"
-msgstr "Autoritatea ce a semnat certificatul este necunoscută"
-
-#: src/ephy-certificate-dialog.c:265
-msgid "The certificate contains errors"
-msgstr "Certificatul conține erori"
-
-#: src/ephy-certificate-dialog.c:268
-msgid "The certificate has been revoked"
-msgstr "Certificatul a fost revocat"
-
-#: src/ephy-certificate-dialog.c:271
-msgid "The certificate is signed using a weak signature algorithm"
-msgstr "Certificatul este semnat folosind un algoritm de semnare slab"
-
-#: src/ephy-certificate-dialog.c:274
-msgid "The certificate activation time is still in the future"
-msgstr "Timpul de activare al certificatului este încă în viitor"
-
-#: src/ephy-certificate-dialog.c:316
+#: src/ephy-certificate-dialog.vala:100
 msgid "The identity of this website has been verified."
 msgstr "Identitatea acestui sit web a fost verificată."
 
-#: src/ephy-certificate-dialog.c:317
+#: src/ephy-certificate-dialog.vala:101
 msgid "The identity of this website has not been verified."
 msgstr "Identitatea acestui sit web nu a fost verificată."
 
 #. Message on certificate dialog
-#: src/ephy-certificate-dialog.c:329
+#: src/ephy-certificate-dialog.vala:109
 msgid "No problems have been detected with your connection."
 msgstr "Nicio problemă detectată la conexiune."
 
-#: src/ephy-download-widget.c:72
+#: src/ephy-certificate-dialog.vala:190
+msgid "Show More"
+msgstr "Mai multe"
+
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
+msgstr "Certificatul nu se potrivește acestui sit web"
+
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr "Certificatul a expirat"
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr "Autoritatea ce a semnat certificatul este necunoscută"
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr "Certificatul conține erori"
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr "Certificatul a fost revocat"
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr "Certificatul este semnat folosind un algoritm de semnare slab"
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr "Timpul de activare al certificatului este încă în viitor"
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
+#, c-format
+msgid "Error downloading: %s"
+msgstr "Eroare la descărcarea: %s"
+
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "Terminată"
+
+#: src/ephy-download-widget.vala:74
+msgid "Starting…"
+msgstr "Se pornește…"
+
+#: src/ephy-download-widget.vala:130
 #, c-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
@@ -2651,7 +2393,7 @@ msgstr[0] "%d secundă rămasă"
 msgstr[1] "%d secunde rămase"
 msgstr[2] "%d de secunde rămase"
 
-#: src/ephy-download-widget.c:76
+#: src/ephy-download-widget.vala:133
 #, c-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
@@ -2659,7 +2401,7 @@ msgstr[0] "%d minut rămas"
 msgstr[1] "%d minute rămase"
 msgstr[2] "%d de minute rămase"
 
-#: src/ephy-download-widget.c:80
+#: src/ephy-download-widget.vala:136
 #, c-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
@@ -2667,7 +2409,7 @@ msgstr[0] "%d oră rămasă"
 msgstr[1] "%d ore rămase"
 msgstr[2] "%d de ore rămase"
 
-#: src/ephy-download-widget.c:84
+#: src/ephy-download-widget.vala:139
 #, c-format
 msgid "%d day left"
 msgid_plural "%d days left"
@@ -2675,7 +2417,7 @@ msgstr[0] "%d zi rămasă"
 msgstr[1] "%d zile rămase"
 msgstr[2] "%d de zile rămase"
 
-#: src/ephy-download-widget.c:88
+#: src/ephy-download-widget.vala:142
 #, c-format
 msgid "%d week left"
 msgid_plural "%d weeks left"
@@ -2683,7 +2425,7 @@ msgstr[0] "%d săptămână rămasă"
 msgstr[1] "%d săptămâni rămase"
 msgstr[2] "%d de săptămâni rămase"
 
-#: src/ephy-download-widget.c:92
+#: src/ephy-download-widget.vala:145
 #, c-format
 msgid "%d month left"
 msgid_plural "%d months left"
@@ -2691,200 +2433,214 @@ msgstr[0] "%d lună rămasă"
 msgstr[1] "%d luni rămase"
 msgstr[2] "%d de luni rămase"
 
-#: src/ephy-download-widget.c:207 src/ephy-download-widget.c:362
-msgid "Finished"
-msgstr "Terminată"
-
-#: src/ephy-download-widget.c:216
+#: src/ephy-download-widget.vala:224
 msgid "Moved or deleted"
 msgstr "Mutat sau șters"
 
-#: src/ephy-download-widget.c:231 src/ephy-download-widget.c:359
-#, c-format
-msgid "Error downloading: %s"
-msgstr "Eroare la descărcarea: %s"
-
-#: src/ephy-download-widget.c:256
+#: src/ephy-download-widget.vala:246
 msgid "Cancelling…"
 msgstr "Se anulează…"
 
-#: src/ephy-download-widget.c:364
-msgid "Starting…"
-msgstr "Se pornește…"
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
+msgstr "Indisponibil în modul incognito"
 
-#. Translators: the %s refers to the time at which the last sync was made.
-#. * For example: Today 04:34 PM, Sun 11:25 AM, May 31 06:41 PM.
-#.
-#: src/ephy-firefox-sync-dialog.c:148
-#, c-format
-msgid "Last synchronized: %s"
-msgstr "Ultima sincronizare: %s"
+#: src/ephy-history-dialog.vala:159
+msgid "Clear History"
+msgstr "Șterge cronologia"
 
-#: src/ephy-firefox-sync-dialog.c:578 src/ephy-firefox-sync-dialog.c:759
-msgid "Something went wrong, please try again later."
-msgstr "Ceva nu a funcționat, încearcă mai târziu."
-
-#: src/ephy-firefox-sync-dialog.c:931
-msgid "Firefox Sync client ID is not configured."
-msgstr "Identificatorul de sincronizare Firefox nu a fost stabilit."
-
-#. Translators: this is a number of minutes
-#: src/ephy-firefox-sync-dialog.c:1066
-#, c-format
-msgid "%u min"
-msgid_plural "%u mins"
-msgstr[0] "%u minut"
-msgstr[1] "%u minute"
-msgstr[2] "%u de minute"
-
-#: src/ephy-history-dialog.c:267
+#: src/ephy-history-dialog.vala:305
 msgid "Select _None"
 msgstr "_Nu selecționa nimic"
 
-#: src/ephy-history-dialog.c:270 src/ephy-window.c:1051
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
 #: src/resources/gtk/history-dialog.blp:47
 msgid "Select _All"
 msgstr "Selecțione_ază tot"
 
-#: src/ephy-history-dialog.c:482
-msgid "Link copied"
-msgstr "Legătură copiată"
-
-#: src/ephy-history-dialog.c:833
+#: src/ephy-history-dialog.vala:655
 msgid "Clear Browsing History?"
 msgstr "Se șterge cronologia de navigare?"
 
-#: src/ephy-history-dialog.c:834
+#: src/ephy-history-dialog.vala:656
 msgid "All visible links will be permanently deleted"
 msgstr "Toate legăturile vizibile vor fi șterse definitiv"
 
-#: src/ephy-history-dialog.c:838
+#: src/ephy-history-dialog.vala:659
 msgid "Cl_ear"
 msgstr "Șt_erge"
 
-#: src/ephy-history-dialog.c:1053
-msgid "Unavailable in Incognito Mode"
-msgstr "Indisponibil în modul incognito"
-
-#: src/ephy-history-dialog.c:1056
-msgid "Clear History"
-msgstr "Șterge cronologia"
-
-#: src/ephy-location-entry.c:354 src/resources/gtk/location-entry.blp:77
-msgid "Search for websites, bookmarks, and open tabs"
-msgstr "Caută situri web, preferate și file deschise"
-
-#: src/ephy-location-entry.c:378
-msgid "Not Secure — "
-msgstr "Nesigur — "
-
-#: src/ephy-location-entry.c:1336
+#: src/ephy-location-entry.vala:77
 msgid "Secure Site"
 msgstr "Sit web sigur"
 
-#: src/ephy-location-entry.c:1338
+#: src/ephy-location-entry.vala:77
 msgid "Insecure Site"
 msgstr "Sit web nesigur"
 
-#: src/ephy-main.c:114
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
+msgstr "Caută situri web, preferate și file deschise"
+
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
+msgstr "Nesigur — "
+
+#: src/ephy-main.vala:76
 msgid "Open a new browser window instead of a new tab"
 msgstr "Deschide o nouă fereastră în loc de o filă nouă"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "Load the given session state file"
 msgstr "Încarcă fișierul cu starea sesiunii"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "FILE"
 msgstr "FIȘIER"
 
-#: src/ephy-main.c:122
+#: src/ephy-main.vala:80
 msgid "Start an instance with user data read-only"
 msgstr "Pornește o instanță cu date de utilizator protejate la scriere"
 
-#: src/ephy-main.c:126
+#: src/ephy-main.vala:82
 msgid "Start a private instance with separate user data"
 msgstr "Pornește o instanță privată cu date te utilizator separate"
 
-#: src/ephy-main.c:131
+#: src/ephy-main.vala:85
 msgid "Start a private instance in web application mode"
 msgstr "Pornește o instanță privată în modul de aplicație web"
 
-#: src/ephy-main.c:135
+#: src/ephy-main.vala:87
 msgid "Start a private instance for WebDriver control"
 msgstr "Pornește o instanță privată pentru controlul WebDriver"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "Custom profile directory for private instance"
 msgstr "Dosarul de profil personalizat folosit în instanța privată"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr "DIR"
 
-#: src/ephy-main.c:143
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "URL …"
 
-#: src/ephy-main.c:269
-msgid "Web options"
-msgstr "Opțiuni Web"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
+msgstr "Opțiuni Oculus Web"
 
-#: src/ephy-passwords-view.c:144
-msgid "Password copied"
-msgstr "Parolă copiată"
-
-#: src/ephy-passwords-view.c:233
+#: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
 msgstr "Se elimină toate parolele?"
 
-#: src/ephy-passwords-view.c:234
+#: src/ephy-passwords-view.vala:138
 msgid "This will clear all locally stored passwords, and can not be undone."
 msgstr ""
 "Aceasta va șterge toate parolele stocate local, și nu poate fi anulată."
 
-#: src/ephy-passwords-view.c:344
+#: src/ephy-passwords-view.vala:209
+msgid "Password copied"
+msgstr "Parolă copiată"
+
+#: src/ephy-passwords-view.vala:264
 msgid "Copy password"
 msgstr "Copiază parola"
 
-#: src/ephy-passwords-view.c:351 src/ephy-window.c:4299
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
 msgid "Username"
 msgstr "Nume de utilizator"
 
-#: src/ephy-passwords-view.c:362
+#: src/ephy-passwords-view.vala:278
 msgid "Copy username"
 msgstr "Copiază numele de utilizator"
 
-#: src/ephy-passwords-view.c:369 src/ephy-window.c:4306
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
 msgid "Password"
 msgstr "Parola"
 
-#: src/ephy-passwords-view.c:382
+#: src/ephy-passwords-view.vala:297
 msgid "Remove Password"
 msgstr "Elimină parola"
 
-#: src/ephy-privacy-report.c:66
+#: src/ephy-privacy-report.vala:99
 msgid "Blocked trackers on this site"
 msgstr "Urmăritori blocați în acest sit"
 
-#: src/ephy-privacy-report.c:86
+#: src/ephy-privacy-report.vala:112
 msgid "Sites this tracker was found on"
 msgstr "Siturile unde a fost găsit acest urmăritor"
 
-#: src/ephy-privacy-report.c:256
+#: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "GNOME Web prevented %u tracker from following you across websites"
+msgid "Oculus Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"GNOME Web prevented %u trackers from following you across websites"
+"Oculus Web prevented %u trackers from following you across websites"
 msgstr[0] ""
-"GNOME Web a împiedicat %u urmăritor să te urmărească pe siturile web"
+"Oculus Web a împiedicat %u urmăritor să te urmărească pe siturile web"
 msgstr[1] ""
-"GNOME Web a împiedicat %u urmăritori să te urmărească pe siturile web"
+"Oculus Web a împiedicat %u urmăritori să te urmărească pe siturile web"
 msgstr[2] ""
-"GNOME Web a împiedicat %u de urmăritori să te urmărească pe siturile web"
+"Oculus Web a împiedicat %u de urmăritori să te urmărească pe siturile web"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
+msgstr "Reclame"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+msgid "Notifications"
+msgstr "Notificări"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+msgid "Password Saving"
+msgstr "Salvarea parolei"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr "Localizare"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr "Acces la microfon"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr "Acces la camera web"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr "Acces la ecran"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr "Autoredare multimedia"
+
+#: src/ephy-security-dialog.vala:132
+msgid "Without Sound"
+msgstr "Fără sunet"
+
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "Permite"
+
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "Refuză"
+
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr "Întreabă"
 
 #. Label in certificate dialog when site is untrusted. %s is a URL.
-#: src/ephy-security-dialog.c:185
+#: src/ephy-security-dialog.vala:221
 #, c-format
 msgid ""
 "This web site’s digital identification is not trusted. You may have "
@@ -2894,8 +2650,7 @@ msgstr ""
 "te fi conectat la un atacator care pretinde a fi %s"
 
 #. Label in certificate dialog when site uses HTTP. %s is a URL.
-#: src/ephy-security-dialog.c:192
-#, c-format
+#: src/ephy-security-dialog.vala:225
 msgid ""
 "This site has no security. An attacker could see any information you send, "
 "or control the content that you see"
@@ -2904,405 +2659,174 @@ msgstr ""
 "trimisă, sau să controleze conținutul afișat pe ecran."
 
 #. Label in certificate dialog on secure sites.
-#: src/ephy-security-dialog.c:199
+#: src/ephy-security-dialog.vala:229
 msgid "Your connection seems to be secure"
 msgstr "Conexiunea pare a fi sigură"
 
-#: src/ephy-security-dialog.c:485
-msgid "Allow"
-msgstr "Permite"
-
-#: src/ephy-security-dialog.c:486
-msgid "Deny"
-msgstr "Refuză"
-
-#: src/ephy-security-dialog.c:488
-msgid "Ask"
-msgstr "Întreabă"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:511
-msgid "Advertisements"
-msgstr "Reclame"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:513
-msgid "Notifications"
-msgstr "Notificări"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:515
-msgid "Password Saving"
-msgstr "Salvarea parolei"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:517
-msgid "Location Access"
-msgstr "Localizare"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:519
-msgid "Microphone Access"
-msgstr "Acces la microfon"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:521
-msgid "Webcam Access"
-msgstr "Acces la camera web"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:523
-msgid "Display Access"
-msgstr "Acces la ecran"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:525
-msgid "Media Autoplay"
-msgstr "Autoredare multimedia"
-
-#: src/ephy-security-dialog.c:525
-msgid "Without Sound"
-msgstr "Fără sunet"
-
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:442
 msgid "Uninstall Web App?"
 msgstr "Se dezinstalează aplicația web?"
 
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:443
 msgid "This web appʼs data will be permanently deleted"
 msgstr "Datele acestei aplicații web vor fi șterse definitiv"
 
-#: src/ephy-shell.c:419
+#: src/ephy-shell.vala:446
 msgid "_Uninstall"
 msgstr "_Dezinstalează"
 
-#: src/ephy-shell.c:570
-msgid "Sign In"
-msgstr "Autentificare"
-
-#: src/ephy-shell.c:1748 src/webextension/ephy-web-extension-manager.c:213
-#, c-format
-msgid "Failed to load extension %s: %s"
-msgstr "Nu s-a putut încărca extensia %s: %s"
-
-#: src/ephy-shell.c:1762
-#, c-format
-msgid "Extension %s installed"
-msgstr "Extensia %s a fost instalată"
-
-#: src/ephy-shell.c:1790 src/preferences/prefs-extensions-page.c:128
-msgid "Install WebExtension?"
-msgstr "Se instalează WebExtension?"
-
-#: src/ephy-shell.c:1791 src/preferences/prefs-extensions-page.c:130
-#, c-format
-msgid "Do you want to install `%s`?"
-msgstr "Se instalează „%s”?"
-
-#: src/ephy-shell.c:1793 src/preferences/prefs-extensions-page.c:132
-msgid "Cancel"
-msgstr "Anulează"
-
-#: src/ephy-shell.c:1794 src/preferences/prefs-extensions-page.c:133
-msgid "Install"
-msgstr "Instalează"
-
-#: src/ephy-site-menu-button.c:276 src/resources/gtk/site-menu-button.blp:40
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
 msgid "Edit _Bookmark…"
 msgstr "Modifică _preferata…"
 
-#: src/ephy-site-menu-button.c:278
+#: src/ephy-site-menu-button.vala:133
 msgid "Add _Bookmark…"
 msgstr "Adaugă în _Preferate…"
 
-#: src/ephy-suggestion-model.c:670
+#: src/ephy-suggestion-model.vala:343
 #, c-format
 msgid "Could not load search engines suggestions: %s"
 msgstr "Nu s-au putut încărca sugestiile motorului de căutare: %s"
 
 #. Translators: tooltip for the new tab button
-#: src/ephy-tab-view.c:644
+#: src/ephy-tab-view.vala:408
 msgid "Open a new tab"
 msgstr "Deschide o filă nouă"
 
-#: src/ephy-window.c:369 src/ephy-window.c:3533 src/ephy-window.c:5142
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
 msgid "Leave Website?"
 msgstr "Se părăsește situl?"
 
-#: src/ephy-window.c:370 src/ephy-window.c:3534 src/ephy-window.c:5143
-#: src/window-commands.c:1395
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
 msgid "A form was modified and has not been submitted"
 msgstr "Un formular a fost modificat și nu a fost trimis"
 
-#: src/ephy-window.c:371 src/ephy-window.c:3535 src/ephy-window.c:5144
-#: src/window-commands.c:1399
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
 msgid "_Discard Form"
 msgstr "I_gnoră formularul"
 
-#: src/ephy-window.c:1044
-msgid "Re_do"
-msgstr "_Refă"
-
-#. Edit.
-#: src/ephy-window.c:1047
-msgid "Cu_t"
-msgstr "_Taie"
-
-#: src/ephy-window.c:1048
-msgid "_Copy"
-msgstr "_Copiază"
-
-#: src/ephy-window.c:1049
-msgid "_Paste"
-msgstr "Li_pește"
-
-#: src/ephy-window.c:1050
-msgid "_Paste Text Only"
-msgstr "Li_pește numai textul"
-
-#: src/ephy-window.c:1052
-msgid "Generate _Password"
-msgstr "Generează _parola"
-
-#: src/ephy-window.c:1054
-msgid "S_end Link by Email…"
-msgstr "Trimit_e legătura prin e-mail…"
-
-#: src/ephy-window.c:1055
-msgid "Add _Link to Bookmarks"
-msgstr "Adaugă _legătura în Preferate"
-
-#: src/ephy-window.c:1057
-msgid "_Reload"
-msgstr "Reînc_arcă"
-
-#: src/ephy-window.c:1058
-msgid "_Back"
-msgstr "Îna_poi"
-
-#: src/ephy-window.c:1059
-msgid "_Forward"
-msgstr "Înai_nte"
-
-#. Bookmarks
-#: src/ephy-window.c:1062
-msgid "Add Boo_kmark…"
-msgstr "Adau_gă în Preferate…"
-
-#. Links.
-#: src/ephy-window.c:1066
-msgid "Open Link in New _Window"
-msgstr "Deschide legătura în _fereastră nouă"
-
-#: src/ephy-window.c:1067
-msgid "Open Link in New _Tab"
-msgstr "Deschide legă_tura într-o filă nouă"
-
-#: src/ephy-window.c:1068
-msgid "Open Link in I_ncognito Window"
-msgstr "Deschide legătura în fe_reastră incognito"
-
-#: src/ephy-window.c:1069
-msgid "_Save Link As…"
-msgstr "_Salvează legătura ca…"
-
-#: src/ephy-window.c:1070
-msgid "_Copy Link Address"
-msgstr "_Copiază adresa legăturii"
-
-#: src/ephy-window.c:1071
-msgid "_Copy E-mail Address"
-msgstr "_Copiază adresa de e-mail"
-
-#. Images.
-#: src/ephy-window.c:1075
-msgid "View _Image in New Tab"
-msgstr "Vezi _imaginea într-o filă nouă"
-
-#: src/ephy-window.c:1076
-msgid "Copy I_mage Address"
-msgstr "Copiază adresa i_maginii"
-
-#: src/ephy-window.c:1077
-msgid "_Save Image As…"
-msgstr "_Salvează imaginea ca…"
-
-#: src/ephy-window.c:1078
-msgid "Set as _Wallpaper"
-msgstr "Stabilește ca imagine de _fundal"
-
-#. Video.
-#: src/ephy-window.c:1082
-msgid "Open Video in New _Window"
-msgstr "Deschide video într-o _fereastră nouă"
-
-#: src/ephy-window.c:1083
-msgid "Open Video in New _Tab"
-msgstr "Deschide video în_tr-o filă nouă"
-
-#: src/ephy-window.c:1084
-msgid "_Save Video As…"
-msgstr "_Salvează video ca…"
-
-#: src/ephy-window.c:1085
-msgid "_Copy Video Address"
-msgstr "_Copiază adresa video"
-
-#. Audio.
-#: src/ephy-window.c:1089
-msgid "Open Audio in New _Window"
-msgstr "Deschide audio într-o _fereastră nouă"
-
-#: src/ephy-window.c:1090
-msgid "Open Audio in New _Tab"
-msgstr "Deschide audio în_tr-o filă nouă"
-
-#: src/ephy-window.c:1091
-msgid "_Save Audio As…"
-msgstr "_Salvează audio ca…"
-
-#: src/ephy-window.c:1092
-msgid "_Copy Audio Address"
-msgstr "_Copiază adresa audio"
-
-#: src/ephy-window.c:1098
-msgid "Save Pa_ge As…"
-msgstr "Salvează pa_gina ca…"
-
-#: src/ephy-window.c:1099
-msgid "_Take Screenshot…"
-msgstr "Ins_tantaneu de ecran…"
-
-#: src/ephy-window.c:1100
-msgid "_Page Source"
-msgstr "Sursa _paginii"
-
-#: src/ephy-window.c:1483
+#: src/ephy-window.vala:911
 #, c-format
 msgid "Search the Web for “%s”"
 msgstr "Caută în web  „%s”"
 
-#: src/ephy-window.c:1512
+#: src/ephy-window.vala:937
 msgid "Open Link"
 msgstr "Deschide legătura"
 
-#: src/ephy-window.c:1514
+#: src/ephy-window.vala:939
 msgid "Open Link In New Tab"
 msgstr "Deschide legătura într-o filă nouă"
 
-#: src/ephy-window.c:1516
+#: src/ephy-window.vala:941
 msgid "Open Link In New Window"
 msgstr "Deschide legătura în fereastră nouă"
 
-#: src/ephy-window.c:1518
+#: src/ephy-window.vala:943
 msgid "Open Link In Incognito Window"
 msgstr "Deschide legătura în fereastră incognito"
 
-#. Additional user interaction is required to prevent malicious websites
-#. * from launching URL handler application's on the user's computer without
-#. * explicit user consent. Notably, websites can download malicious files
-#. * without consent, so they should not be able to also open those files
-#. * without user interaction.
-#.
-#: src/ephy-window.c:2390
+#: src/ephy-window.vala:1473
 #, c-format
 msgid "Allow “%s” to open the “%s” link in an external app"
 msgstr "Permite ca „%s” să deschidă legătura „%s” într-o aplicație externă"
 
-#: src/ephy-window.c:2391
+#: src/ephy-window.vala:1474
 msgid "Open in External App?"
 msgstr "Se deschide într-o aplicație externă?"
 
-#: src/ephy-window.c:2393
+#: src/ephy-window.vala:1478
 msgid "_Open Link"
 msgstr "_Deschide legătura"
 
-#: src/ephy-window.c:2400
+#: src/ephy-window.vala:1484
 msgid "Always Allow"
 msgstr "Permite mereu"
 
-#: src/ephy-window.c:2684
+#: src/ephy-window.vala:1713
 msgid "Search Engine Available"
 msgstr "Motor de căutare disponibil"
 
 #. TRANSLATORS: %s is the name of the search engine for this row in the popover.
-#: src/ephy-window.c:2690
+#: src/ephy-window.vala:1718
 #, c-format
 msgid "Add “%s”"
 msgstr "Adaugă „%s”"
 
-#: src/ephy-window.c:2694 src/ephy-window.c:2702
-#: src/preferences/prefs-search-engine-page.c:307
-#: src/preferences/prefs-search-engine-page.c:309
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
 msgid "Add Search Engine"
 msgstr "Adaugă un motor de căutare"
 
-#: src/ephy-window.c:3143
+#: src/ephy-window.vala:1992
 msgid "Reader Mode Available"
 msgstr "Modul lectură e disponibil"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3242
+#: src/ephy-window.vala:2023
 msgid "Notification Request"
 msgstr "Cerere de notificare"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3244
+#: src/ephy-window.vala:2025
 #, c-format
 msgid "The page at “%s” would like to send you notifications"
 msgstr "Pagina „%s” dorește să afișeze notificări"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3249
+#: src/ephy-window.vala:2029
 msgid "Location Access Request"
 msgstr "Cerere de localizare"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3251
+#: src/ephy-window.vala:2031
 #, c-format
 msgid "The page at “%s” would like to know your location"
 msgstr "Pagina „%s” vrea să te localizeze"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3256
+#: src/ephy-window.vala:2035
 msgid "Microphone Access Request"
 msgstr "Cerere de acces la microfon"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3258
+#: src/ephy-window.vala:2037
 #, c-format
 msgid "The page at “%s” would like to use your microphone"
 msgstr "Pagina „%s” vrea să folosească microfonul"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3263
+#: src/ephy-window.vala:2041
 msgid "Webcam Access Request"
 msgstr "Cerere de acces la camera web"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3265
+#: src/ephy-window.vala:2043
 #, c-format
 msgid "The page at “%s” would like to use your webcam"
 msgstr "Pagina „%s” vrea să folosească camera web"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3270
+#: src/ephy-window.vala:2047
 msgid "Webcam and Microphone Access Request"
 msgstr "Cerere de acces la camera web și microfon"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3272
+#: src/ephy-window.vala:2049
 #, c-format
 msgid "The page at “%s” would like to use your webcam and microphone"
 msgstr "Pagina „%s” vrea să folosească camera web și microfonul"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3286
+#: src/ephy-window.vala:2062
 msgid "Website Data Access Request"
 msgstr "Cerere de acces la datele paginii web"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3288
+#: src/ephy-window.vala:2064
 #, c-format
 msgid ""
 "The page at “%s” would like to access its own data (including cookies) while "
@@ -3313,37 +2837,37 @@ msgstr ""
 "activitatea pe „%s”."
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3293
+#: src/ephy-window.vala:2069
 msgid "Clipboard Access Request"
 msgstr "Cerere de acces la Copiate"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3295
+#: src/ephy-window.vala:2071
 #, c-format
 msgid "The page at “%s” would like to access your clipboard"
 msgstr "Pagina de la „%s” dorește acces la Copiate"
 
-#: src/ephy-window.c:3323
+#: src/ephy-window.vala:2092
 msgid "_Ask Later"
 msgstr "Între_abă mai târziu"
 
-#: src/ephy-window.c:3324
+#: src/ephy-window.vala:2093
 msgid "_Deny"
 msgstr "_Refuză"
 
-#: src/ephy-window.c:3325
+#: src/ephy-window.vala:2094
 msgid "_Allow"
 msgstr "_Permite"
 
-#: src/ephy-window.c:3556
+#: src/ephy-window.vala:2275
 msgid "Download operation"
 msgstr "Operație de descărcare"
 
-#: src/ephy-window.c:3558
+#: src/ephy-window.vala:2277
 msgid "Show details"
 msgstr "Arată detaliile"
 
-#: src/ephy-window.c:3560
+#: src/ephy-window.vala:2278
 #, c-format
 msgid "%d download operation active"
 msgid_plural "%d download operations active"
@@ -3351,219 +2875,349 @@ msgstr[0] "%d operație de descărcare activă"
 msgstr[1] "%d operații de descărcare active"
 msgstr[2] "%d de operații de descărcare active"
 
-#: src/ephy-window.c:3828
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr ""
+"Folosește Oculus Web ca navigator web prestabilit și pentru a deschide "
+"legături externe"
+
+#: src/ephy-window.vala:2434
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr ""
+"Utilizează Tehnologia de previzualizare Oculus Web ca navigatorul web "
+"prestabilit și pentru a deschide legături externe"
+
+#: src/ephy-window.vala:2436
 msgid "Set as Default Browser?"
 msgstr "Să fie navigatorul prestabilit?"
 
-#: src/ephy-window.c:3830
-msgid "Use Web as your default web browser and for opening external links"
-msgstr ""
-"Folosește Web ca navigator web prestabilit și pentru a deschide legături "
-"externe"
-
-#: src/ephy-window.c:3832
-msgid ""
-"Use Epiphany Technology Preview as your default web browser and for opening "
-"external links"
-msgstr ""
-"Utilizează Tehnologia de previzualizare Epiphany ca navigatorul web "
-"prestabilit și pentru a deschide legături externe"
-
-#: src/ephy-window.c:3836
+#: src/ephy-window.vala:2438
 msgid "_Ask Again Later"
 msgstr "Între_abă din nou mai târziu"
 
-#: src/ephy-window.c:3837
+#: src/ephy-window.vala:2439
 msgid "_No"
 msgstr "_Nu"
 
-#: src/ephy-window.c:3838
+#: src/ephy-window.vala:2440
 msgid "_Yes"
 msgstr "_Da"
 
-#: src/ephy-window.c:4158
+#: src/ephy-window.vala:2610
 msgid "Download started"
 msgstr "Descărcare pornită"
 
-#: src/ephy-window.c:4206
+#: src/ephy-window.vala:2644
 msgid "_Open Folder"
 msgstr "Deschide d_osarul"
 
-#: src/ephy-window.c:4280
+#: src/ephy-window.vala:2663
 msgid "Save Password?"
 msgstr "Se salvează parola?"
 
-#: src/ephy-window.c:4281
+#: src/ephy-window.vala:2664
 msgid "Passwords are saved only on your device and can be removed at any time."
 msgstr ""
 "Parolele sunt salvate doar în acest aparat și pot fi eliminate în orice "
 "moment."
 
-#: src/ephy-window.c:4283
+#: src/ephy-window.vala:2666
 msgid "Not Now"
 msgstr "Nu acum"
 
-#: src/ephy-window.c:4284
+#: src/ephy-window.vala:2667
 msgid "Never Save"
 msgstr "Nu salva niciodată"
 
-#: src/ephy-window.c:4285
+#: src/ephy-window.vala:2668
 msgid "Save"
 msgstr "Salvează"
 
-#: src/ephy-window.c:4487
+#: src/ephy-window.vala:2816
 msgctxt "shortcuts dialog"
 msgid "Web App"
 msgstr "Aplicație web"
 
-#: src/ephy-window.c:4490
+#: src/ephy-window.vala:2817
 msgctxt "shortcuts dialog"
 msgid "Install Site as Web App"
 msgstr "Instalează ca aplicație web"
 
-#: src/ephy-window.c:4932
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
+msgid "Re_do"
+msgstr "_Refă"
+
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "_Taie"
+
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "_Copiază"
+
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "Li_pește"
+
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr "Li_pește numai textul"
+
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
+
+#: src/ephy-window.vala:3034
+msgid "Generate _Password"
+msgstr "Generează _parola"
+
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr "Trimit_e legătura prin e-mail…"
+
+#: src/ephy-window.vala:3037
+msgid "Add _Link to Bookmarks"
+msgstr "Adaugă _legătura în Preferate"
+
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr "Reînc_arcă"
+
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "Îna_poi"
+
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "Înai_nte"
+
+#. Bookmarks
+#: src/ephy-window.vala:3044
+msgid "Add Boo_kmark…"
+msgstr "Adau_gă în Preferate…"
+
+#. Links.
+#: src/ephy-window.vala:3047
+msgid "Open Link in New _Window"
+msgstr "Deschide legătura în _fereastră nouă"
+
+#: src/ephy-window.vala:3048
+msgid "Open Link in New _Tab"
+msgstr "Deschide legă_tura într-o filă nouă"
+
+#: src/ephy-window.vala:3049
+msgid "Open Link in I_ncognito Window"
+msgstr "Deschide legătura în fe_reastră incognito"
+
+#: src/ephy-window.vala:3050
+msgid "_Save Link As…"
+msgstr "_Salvează legătura ca…"
+
+#: src/ephy-window.vala:3051
+msgid "_Copy Link Address"
+msgstr "_Copiază adresa legăturii"
+
+#: src/ephy-window.vala:3052
+msgid "_Copy E-mail Address"
+msgstr "_Copiază adresa de e-mail"
+
+#. Images.
+#: src/ephy-window.vala:3055
+msgid "View _Image in New Tab"
+msgstr "Vezi _imaginea într-o filă nouă"
+
+#: src/ephy-window.vala:3056
+msgid "Copy I_mage Address"
+msgstr "Copiază adresa i_maginii"
+
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr "_Salvează imaginea ca…"
+
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
+msgstr "Stabilește ca imagine de _fundal"
+
+#. Video.
+#: src/ephy-window.vala:3061
+msgid "Open Video in New _Window"
+msgstr "Deschide video într-o _fereastră nouă"
+
+#: src/ephy-window.vala:3062
+msgid "Open Video in New _Tab"
+msgstr "Deschide video în_tr-o filă nouă"
+
+#: src/ephy-window.vala:3063
+msgid "_Save Video As…"
+msgstr "_Salvează video ca…"
+
+#: src/ephy-window.vala:3064
+msgid "_Copy Video Address"
+msgstr "_Copiază adresa video"
+
+#. Audio.
+#: src/ephy-window.vala:3067
+msgid "Open Audio in New _Window"
+msgstr "Deschide audio într-o _fereastră nouă"
+
+#: src/ephy-window.vala:3068
+msgid "Open Audio in New _Tab"
+msgstr "Deschide audio în_tr-o filă nouă"
+
+#: src/ephy-window.vala:3069
+msgid "_Save Audio As…"
+msgstr "_Salvează audio ca…"
+
+#: src/ephy-window.vala:3070
+msgid "_Copy Audio Address"
+msgstr "_Copiază adresa audio"
+
+#: src/ephy-window.vala:3076
+msgid "Save Pa_ge As…"
+msgstr "Salvează pa_gina ca…"
+
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
+msgstr "Ins_tantaneu de ecran…"
+
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr "Sursa _paginii"
+
+#: src/ephy-window.vala:3326
 msgid "Page URL copied"
 msgstr "URL-ul a fost copiat"
 
-#: src/ephy-window.c:5257
+#: src/ephy-window.vala:3495
 msgid "Close Multiple Tabs?"
 msgstr "Se închid mai multe file?"
 
-#: src/ephy-window.c:5258
+#: src/ephy-window.vala:3496
 msgid "If this window is closed, all open tabs will be lost"
 msgstr ""
 "Dacă se închide această fereastră, toate filele deschise vor fi pierdute"
 
-#: src/ephy-window.c:5259
+#: src/ephy-window.vala:3497
 msgid "C_lose Tabs"
 msgstr "Î_nchide filele"
 
-#: src/ephy-window.c:5382
+#: src/ephy-window.vala:3619
 msgid "New tab opened"
 msgstr "Filă nouă deschisă"
 
-#: src/ephy-window.c:5386
+#: src/ephy-window.vala:3624
 msgid "Switch"
 msgstr "Schimbă"
 
-#: src/preferences/autofill-view.c:361
+#: src/preferences/autofill-view.vala:297
 msgid "Delete All Entries?"
 msgstr "Se șterg toate elementele?"
 
-#: src/preferences/autofill-view.c:362
+#: src/preferences/autofill-view.vala:298
 msgid "This will clear all locally stored entries, and can not be undone."
 msgstr ""
 "Aceasta va șterge toate elementele stocate local, și nu poate fi anulată."
 
-#: src/preferences/clear-data-view.c:83
+#: src/preferences/clear-data-view.vala:63
 msgid "Cookies"
 msgstr "Cookie-uri"
 
-#: src/preferences/clear-data-view.c:84
+#: src/preferences/clear-data-view.vala:64
 msgid "HTTP disk cache"
 msgstr "Cache HTTP pe disc"
 
-#: src/preferences/clear-data-view.c:85
+#: src/preferences/clear-data-view.vala:65
 msgid "Local storage data"
 msgstr "Date stocate local"
 
-#: src/preferences/clear-data-view.c:86
+#: src/preferences/clear-data-view.vala:66
 msgid "Offline web application cache"
 msgstr "Cache offline al aplicațiilor web"
 
-#: src/preferences/clear-data-view.c:87
+#: src/preferences/clear-data-view.vala:67
 msgid "IndexedDB databases"
 msgstr "Baze de date IndexedDB"
 
-#: src/preferences/clear-data-view.c:88
+#: src/preferences/clear-data-view.vala:68
 msgid "HSTS policies cache"
 msgstr "Cache pentru HSTS"
 
-#: src/preferences/clear-data-view.c:89
+#: src/preferences/clear-data-view.vala:69
 msgid "Intelligent Tracking Prevention data"
 msgstr "Date de Prevenire inteligentă a urmăririi"
 
-#: src/preferences/clear-data-view.c:90
+#: src/preferences/clear-data-view.vala:70
 msgid "MediaDevices device IDs"
 msgstr "Identificatorii dispozitivelor MediaDevices"
 
-#: src/preferences/clear-data-view.c:91
+#: src/preferences/clear-data-view.vala:71
 msgid "ServiceWorker registrations"
 msgstr "Înregistrări ServiceWorker"
 
-#: src/preferences/clear-data-view.c:92
+#: src/preferences/clear-data-view.vala:72
 msgid "CacheStorage data"
 msgstr "Date CacheStorage"
 
-#: src/preferences/clear-data-view.c:243
+#: src/preferences/clear-data-view.vala:262
 msgid "Data cleared"
 msgstr "Datele au fost șterse"
 
-#: src/preferences/ephy-prefs-dialog.c:100
+#: src/preferences/ephy-prefs-dialog.vala:85
 msgid "New search engine"
 msgstr "Motor de căutare nou"
 
-#: src/preferences/ephy-search-engine-listbox.c:86
+#: src/preferences/ephy-search-engine-listbox.vala:58
 msgid "A_dd Search Engine"
 msgstr "A_daugă un motor de căutare"
 
-#: src/preferences/ephy-search-engine-row.c:127
+#: src/preferences/ephy-search-engine-row.vala:47
 msgid "No search suggestions"
 msgstr "Nicio sugestie de căutare"
 
-#: src/preferences/extension-view.c:111
-msgid "Remove Extension"
-msgstr "Elimină extensia"
-
-#: src/preferences/extension-view.c:112
-msgid "Do you really want to remove this extension?"
-msgstr "Chiar trebuie eliminată această extensie?"
-
-#: src/preferences/extension-view.c:116
-msgid "_Remove"
-msgstr "_Elimină"
-
-#: src/preferences/prefs-appearance-page.c:67
+#: src/preferences/prefs-appearance-page.vala:91
 msgid "Sans"
 msgstr "Sans"
 
-#: src/preferences/prefs-appearance-page.c:69
+#: src/preferences/prefs-appearance-page.vala:93
 msgid "Serif"
 msgstr "Serif"
 
-#: src/preferences/prefs-appearance-page.c:111
+#: src/preferences/prefs-appearance-page.vala:124
 msgid "Light"
 msgstr "Luminos"
 
-#: src/preferences/prefs-appearance-page.c:113
+#: src/preferences/prefs-appearance-page.vala:126
 msgid "Dark"
 msgstr "Întunecos"
 
-#: src/preferences/prefs-extensions-page.c:94
-#, c-format
-msgid "Failed to load extension: %s"
-msgstr "Nu s-a putut încărca extensia: %s"
-
-#. Translators: this is the title of a file chooser dialog.
-#: src/preferences/prefs-extensions-page.c:174
-msgid "Open File (manifest.json/xpi)"
-msgstr "Deschide un fișier (manifest.json/xpi)"
-
-#: src/preferences/prefs-features-page.c:274
-msgid "All values reset"
-msgstr "Restabilește toate valorile"
-
-#: src/preferences/prefs-features-page.c:324
+#: src/preferences/prefs-features-page.vala:84
 msgid "Reset to default"
 msgstr "Reglările inițiale"
 
-#: src/preferences/prefs-general-page.c:210
-#: src/resources/gtk/prefs-lang-dialog.blp:6
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr "Restabilește toate valorile"
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
 msgid "Add Language"
 msgstr "Adaugă o limbă"
 
-#: src/preferences/prefs-general-page.c:403
-#: src/preferences/prefs-general-page.c:555
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
@@ -3571,20 +3225,33 @@ msgstr[0] "Limba sistemului (%s)"
 msgstr[1] "Limbile sistemului (%s)"
 msgstr[2] "Limbile sistemului (%s)"
 
-#: src/preferences/prefs-general-page.c:767
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
+msgid "_Add"
+msgstr "_Adaugă"
+
+#: src/preferences/prefs-general-page.vala:667
 msgid "Supported Image Files"
 msgstr "Fișiere imagine acceptate"
 
-#: src/preferences/prefs-search-engine-page.c:108
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr "Modifică motorul de căutare"
+
+#: src/preferences/prefs-search-engine-page.vala:56
+msgid "Remove Search Engine"
+msgstr "Elimină motorul de căutare"
+
+#: src/preferences/prefs-search-engine-page.vala:105
 #, c-format
 msgid "Address must contain the search term represented by %s"
 msgstr "Adresa trebuie să conțină termenul de căutare reprezentat de %s"
 
-#: src/preferences/prefs-search-engine-page.c:111
+#: src/preferences/prefs-search-engine-page.vala:108
 msgid "Address should not contain the search term several times"
 msgstr "Adresa nu ar trebui să conțină termenul de căutare de mai multe ori"
 
-#: src/preferences/prefs-search-engine-page.c:122
+#: src/preferences/prefs-search-engine-page.vala:122
 #, c-format
 msgid ""
 "Address is not a valid URL. The address should look like https://"
@@ -3593,91 +3260,78 @@ msgstr ""
 "Adresa nu este un URL corect. Adresa ar trebui să arate ca https://"
 "www.example.com/search?q=%s"
 
-#: src/preferences/prefs-search-engine-page.c:147
+#: src/preferences/prefs-search-engine-page.vala:143
 msgid "A name is required"
 msgstr "Este necesar un nume"
 
-#: src/preferences/prefs-search-engine-page.c:149
+#: src/preferences/prefs-search-engine-page.vala:145
 msgid "This search engine already exists"
 msgstr "Acest motor de căutare există deja"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #, c-format
 msgid "Address (with search term as %s)"
 msgstr "Adresa (cu termen de căutare ca %s)"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #: src/resources/gtk/autofill-view.blp:56
 #: src/resources/gtk/bookmark-properties.blp:54
 #: src/resources/gtk/prefs-search-engine-page.blp:16
 msgid "Address"
 msgstr "Adresa"
 
-#: src/preferences/prefs-search-engine-page.c:206
+#: src/preferences/prefs-search-engine-page.vala:192
 msgid "This shortcut is already used."
 msgstr "Această scurtătură este deja utilizată."
 
-#: src/preferences/prefs-search-engine-page.c:208
+#: src/preferences/prefs-search-engine-page.vala:194
 msgid "Search shortcuts must not contain any space."
 msgstr "Scurtăturile de căutare nu trebuie să conțină spații."
 
-#: src/preferences/prefs-search-engine-page.c:216
+#: src/preferences/prefs-search-engine-page.vala:202
 msgid "Search shortcuts should start with a symbol such as !, # or @."
 msgstr ""
 "Scurtăturile de căutare ar trebui să înceapă cu un simbol precum !, # sau @."
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 msgid "Shortcut (for example !ddg)"
 msgstr "Scurtătură (de exemplu !ddg)"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 #: src/resources/gtk/prefs-search-engine-page.blp:49
 msgid "Shortcut"
 msgstr "Scurtătură"
 
-#: src/preferences/prefs-search-engine-page.c:312
-msgid "Edit Search Engine"
-msgstr "Modifică motorul de căutare"
-
-#: src/preferences/prefs-search-engine-page.c:314
-msgid "Remove Search Engine"
-msgstr "Elimină motorul de căutare"
-
-#: src/preferences/webapp-additional-urls-dialog.c:73
+#: src/preferences/webapp-additional-urls-dialog.vala:64
 msgid "Remove URL"
 msgstr "Elimină URL-ul"
 
-#: src/profile-migrator/ephy-profile-migrator.c:390
+#: src/profile-migrator/ephy-profile-migrator.vala:316
 msgid "Executes only the n-th migration step"
 msgstr "Execută doar al n-lea pas de migrare"
 
-#: src/profile-migrator/ephy-profile-migrator.c:394
+#: src/profile-migrator/ephy-profile-migrator.vala:318
 msgid "Specifies the required version for the migrator"
 msgstr "Specifică versiunea necesară pentru migrator"
 
-#: src/profile-migrator/ephy-profile-migrator.c:398
+#: src/profile-migrator/ephy-profile-migrator.vala:320
 msgid "Specifies the profile where the migrator should run"
 msgstr "Specifică profilul unde migratorul ar trebui să ruleze"
 
-#: src/profile-migrator/ephy-profile-migrator.c:420
-msgid "Web profile migrator"
-msgstr "Migrator de profile web"
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr ""
 
-#: src/profile-migrator/ephy-profile-migrator.c:421
-msgid "Web profile migrator options"
-msgstr "Opțiuni pentru migratorul de profile Web"
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr "Opțiuni pentru migratorul de profile Oculus Web"
 
-#: src/resources/gtk/action-bar-end.blp:25
-#: src/resources/gtk/prefs-extensions-page.blp:6
-msgid "Extensions"
-msgstr "Extensii"
-
-#: src/resources/gtk/action-bar-end.blp:93
+#: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
 msgstr "Arată filele deschise"
 
-#: src/resources/gtk/action-bar-end.blp:101 src/resources/gtk/action-bar.blp:71
-#: src/resources/gtk/bookmarks-dialog.blp:55
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
 msgid "Bookmarks"
 msgstr "Preferate"
 
@@ -3692,7 +3346,6 @@ msgid "Forward"
 msgstr "Înainte"
 
 #: src/resources/gtk/action-bar-start.blp:88
-#: src/resources/gtk/extension-view.blp:52
 #: src/resources/gtk/prefs-general-page.blp:67
 msgid "Homepage"
 msgstr "Pagina principală"
@@ -3783,11 +3436,6 @@ msgstr "Număr"
 msgid "Bookmark"
 msgstr "Preferată"
 
-#: src/resources/gtk/bookmark-properties.blp:37
-#: src/resources/gtk/prefs-lang-dialog.blp:24
-msgid "_Add"
-msgstr "_Adaugă"
-
 #: src/resources/gtk/bookmark-properties.blp:50
 #: src/resources/gtk/prefs-search-engine-page.blp:12
 msgid "Name"
@@ -3830,41 +3478,41 @@ msgstr "Proprietăți"
 msgid "Move Controls"
 msgstr "Comenzi de mutare"
 
-#: src/resources/gtk/bookmarks-dialog.blp:18
+#: src/resources/gtk/bookmarks-dialog.blp:22
 #: src/resources/gtk/search-engine-row.blp:9
 msgid "Edit"
 msgstr "Modifică"
 
-#: src/resources/gtk/bookmarks-dialog.blp:26
+#: src/resources/gtk/bookmarks-dialog.blp:30
 msgid "Done"
 msgstr "Gata"
 
-#: src/resources/gtk/bookmarks-dialog.blp:33
+#: src/resources/gtk/bookmarks-dialog.blp:37
 msgid "Close"
 msgstr "Închide"
 
-#: src/resources/gtk/bookmarks-dialog.blp:40
+#: src/resources/gtk/bookmarks-dialog.blp:44
 #: src/resources/gtk/passwords-view.blp:20
 msgid "Options"
 msgstr "Opțiuni"
 
-#: src/resources/gtk/bookmarks-dialog.blp:70
+#: src/resources/gtk/bookmarks-dialog.blp:74
 msgid "Search bookmarks"
 msgstr "Caută preferate"
 
-#: src/resources/gtk/bookmarks-dialog.blp:179
+#: src/resources/gtk/bookmarks-dialog.blp:182
 msgid "No Bookmarks"
 msgstr "Nu sunt preferate"
 
-#: src/resources/gtk/bookmarks-dialog.blp:180
+#: src/resources/gtk/bookmarks-dialog.blp:183
 msgid "Bookmarked pages will appear here"
 msgstr "Paginile preferate vor apărea aici"
 
-#: src/resources/gtk/bookmarks-dialog.blp:199
+#: src/resources/gtk/bookmarks-dialog.blp:201
 msgid "I_mport…"
 msgstr "I_mportă…"
 
-#: src/resources/gtk/bookmarks-dialog.blp:204
+#: src/resources/gtk/bookmarks-dialog.blp:206
 msgid "E_xport…"
 msgstr "E_xportă…"
 
@@ -3885,8 +3533,8 @@ msgid "Website data will be listed here"
 msgstr "Datele paginii web vor fi afișate aici"
 
 #: src/resources/gtk/clear-data-view.blp:32
-msgid "Clear selected website data:"
-msgstr "Șterge datele paginii web alese:"
+msgid "Clear selected website data"
+msgstr "Șterge datele paginii web alese"
 
 #: src/resources/gtk/clear-data-view.blp:63
 msgid ""
@@ -3910,11 +3558,11 @@ msgstr "Elimină datele sitului web ales"
 msgid "Search"
 msgstr "Caută"
 
-#: src/resources/gtk/data-view.blp:58 src/resources/gtk/history-dialog.blp:131
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
 msgid "No Results Found"
 msgstr "Nu s-au găsit rezultate"
 
-#: src/resources/gtk/data-view.blp:59 src/resources/gtk/history-dialog.blp:132
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
 msgid "Try a different search"
 msgstr "Se poate căuta altfel"
 
@@ -3938,92 +3586,17 @@ msgstr "Codări asociate"
 msgid "Show All…"
 msgstr "Arată toate…"
 
-#: src/resources/gtk/extension-view.blp:7
-msgid "Open _Inspector"
-msgstr "Deschide _inspectorul"
-
-#: src/resources/gtk/extension-view.blp:29
-msgid "Author"
-msgstr "Autorul"
-
-#: src/resources/gtk/extension-view.blp:40
-msgid "Version"
-msgstr "Versiunea"
-
-#: src/resources/gtk/extension-view.blp:63
-msgid "Enabled"
-msgstr "Activată"
-
-#: src/resources/gtk/extension-view.blp:70
-msgid "Remove Extension…"
-msgstr "Elimină extensia…"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:7
-msgid "Firefox Sync"
-msgstr "Sincronizare Firefox"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:15
-msgid "Sync _Now"
-msgstr "Si_ncronizează acum"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:26
-msgid ""
-"Sign in with your Mozilla account to sync your data with GNOME Web and "
-"Firefox on other computers. GNOME Web is not Firefox and is not produced or "
-"endorsed by Mozilla."
-msgstr ""
-"Autentifică-te cu contul de Mozilla pentru a sincroniza datele cu GNOME Web "
-"și Firefox pe alte calculatoare. GNOME Web nu este Firefox și nu este produs "
-"sau susținut de Mozilla."
-
-#: src/resources/gtk/firefox-sync-dialog.blp:41
-msgid "Mozilla Account"
-msgstr "Cont Mozilla"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:44
-msgid "Logged in"
-msgstr "Autentificat"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:49
-msgid "Sign _Out"
-msgstr "_Deconectare"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:58
-msgid "Sync Options"
-msgstr "Opțiuni sincronizare"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:61
-msgid "Sync _Bookmarks"
-msgstr "Sincronizează _preferatele"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:67
-msgid "Sync _Passwords"
-msgstr "Sincronizează pa_rolele"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:72
-msgid "Sync _History"
-msgstr "Sincronizează _cronologia"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:77
-msgid "Sync Open _Tabs"
-msgstr "Sincronizează _filele deschise"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:82
-#: src/resources/gtk/synced-tabs-dialog.blp:9
-msgid "Synced Tabs"
-msgstr "File sincronizate"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:97
-msgid "Frequency"
-msgstr "Frecvența"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:102
-msgid "Device Name"
-msgstr "Numele aparatului"
-
 #: src/resources/gtk/header-bar.blp:14
 msgid "Exit Fullscreen"
 msgstr "Fereastră normală"
+
+#: src/resources/gtk/history-dialog-row.blp:18
+msgid "Remove the selected pages from history"
+msgstr "Elimină paginile alese din cronologie"
+
+#: src/resources/gtk/history-dialog-row.blp:36
+msgid "Copy URL"
+msgstr "Copiază URL-ul"
 
 #: src/resources/gtk/history-dialog.blp:7
 msgid "History"
@@ -4041,25 +3614,21 @@ msgstr "Alege elemente"
 msgid "Search history"
 msgstr "Caută în cronologie"
 
-#: src/resources/gtk/history-dialog.blp:125
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr "Legătură copiată"
+
+#: src/resources/gtk/history-dialog.blp:130
 msgid "No History Found"
 msgstr "Nicio cronologie"
 
-#: src/resources/gtk/history-dialog.blp:126
+#: src/resources/gtk/history-dialog.blp:131
 msgid "Visited pages will be listed here"
 msgstr "Paginile vizitate vor fi afișate aici"
 
-#: src/resources/gtk/history-dialog.blp:156
+#: src/resources/gtk/history-dialog.blp:160
 msgid "_Open"
 msgstr "_Deschide"
-
-#: src/resources/gtk/history-dialog-row.blp:18
-msgid "Remove the selected pages from history"
-msgstr "Elimină paginile alese din cronologie"
-
-#: src/resources/gtk/history-dialog-row.blp:36
-msgid "Copy URL"
-msgstr "Copiază URL-ul"
 
 #: src/resources/gtk/lang-row.blp:47
 msgid "Delete Language"
@@ -4118,31 +3687,24 @@ msgstr "Raport de confidențialitate"
 msgid "Passw_ords"
 msgstr "Par_ole"
 
-#: src/resources/gtk/page-menu-button.blp:79
-msgid "Firefox _Sync"
-msgstr "_Sincronizare Firefox"
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
 
-#: src/resources/gtk/page-menu-button.blp:86
+#: src/resources/gtk/page-menu-button.blp:89
 msgid "Pr_eferences"
 msgstr "Pr_eferințe"
 
-#: src/resources/gtk/page-menu-button.blp:91
+#: src/resources/gtk/page-menu-button.blp:94
 msgid "_Keyboard Shortcuts"
 msgstr "Scur_tături"
 
-#: src/resources/gtk/page-menu-button.blp:96
-msgid "_Help"
-msgstr "_Ajutor"
-
 #: src/resources/gtk/page-menu-button.blp:101
-msgid "_About Web"
-msgstr "_Despre Web"
-
-#: src/resources/gtk/page-menu-button.blp:108
 msgid "_Uninstall Web App"
 msgstr "Dezi_nstalează aplicația web"
 
-#: src/resources/gtk/page-menu-button.blp:114
+#: src/resources/gtk/page-menu-button.blp:107
 msgid "_Quit"
 msgstr "În_chide"
 
@@ -4258,28 +3820,6 @@ msgstr "Utilizează JavaScript personalizat"
 #: src/resources/gtk/prefs-appearance-page.blp:96
 msgid "Default Zoom Level"
 msgstr "Mărimea prestabilită"
-
-#: src/resources/gtk/prefs-extensions-page.blp:11
-msgid "Add New Extension"
-msgstr "Adaugă o extensie nouă"
-
-#: src/resources/gtk/prefs-extensions-page.blp:12
-msgid "Extensions must be installed manually from their files"
-msgstr "Extensiile trebuie instalate manual din fișierele acestora"
-
-#: src/resources/gtk/prefs-extensions-page.blp:26
-msgid ""
-"Epiphany is compatible with web extensions for Mozilla Firefox. To find and "
-"add web extensions, visit <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-msgstr ""
-"Epiphany este compatibil cu extensiile web pentru Mozilla Firefox. Pentru a "
-"găsi și adăuga extensii web, a se vedea <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-
-#: src/resources/gtk/prefs-extensions-page.blp:55
-msgid "No Extensions Installed"
-msgstr "Nicio extensie instalată"
 
 #: src/resources/gtk/prefs-features-page.blp:6
 msgid "Features"
@@ -4401,7 +3941,7 @@ msgstr "Arată acțiunil_e pentru programatori"
 msgid "Always Show Full _URL"
 msgstr "Arată mereu _URL-ul complet"
 
-#: src/resources/gtk/prefs-lang-dialog.blp:43
+#: src/resources/gtk/prefs-lang-dialog.blp:13
 msgid "Choose a language"
 msgstr "Alege o limbă"
 
@@ -4490,11 +4030,11 @@ msgstr "Situri _web"
 msgid "_Trackers"
 msgstr "Urmări_tori"
 
-#: src/resources/gtk/privacy-report.blp:74
+#: src/resources/gtk/privacy-report.blp:73
 msgid "No Trackers Blocked"
 msgstr "Niciun urmăritor blocat"
 
-#: src/resources/gtk/privacy-report.blp:75
+#: src/resources/gtk/privacy-report.blp:74
 msgid ""
 "Trackers that tried to collect personal information across websites will "
 "appear here"
@@ -4502,7 +4042,7 @@ msgstr ""
 "Urmăritorii care au încercat să colecteze informații personale de pe "
 "siturile web vor apărea aici"
 
-#: src/resources/gtk/privacy-report.blp:83
+#: src/resources/gtk/privacy-report.blp:82
 msgid "Details"
 msgstr "Detalii"
 
@@ -4565,251 +4105,246 @@ msgstr "Scurtături"
 
 #: src/resources/gtk/shortcuts-dialog.blp:49
 msgctxt "shortcuts dialog"
-msgid "Help"
-msgstr "Ajutor"
-
-#: src/resources/gtk/shortcuts-dialog.blp:54
-msgctxt "shortcuts dialog"
 msgid "Open Menu"
 msgstr "Deschide opțiunile"
 
-#: src/resources/gtk/shortcuts-dialog.blp:59
+#: src/resources/gtk/shortcuts-dialog.blp:54
 msgctxt "shortcuts dialog"
 msgid "Show Downloads List"
 msgstr "Arată lista cu descărcate"
 
-#: src/resources/gtk/shortcuts-dialog.blp:65
+#: src/resources/gtk/shortcuts-dialog.blp:60
 msgid "Navigation"
 msgstr "Navigare"
 
-#: src/resources/gtk/shortcuts-dialog.blp:68
+#: src/resources/gtk/shortcuts-dialog.blp:63
 msgctxt "shortcuts dialog"
 msgid "Go to Homepage"
 msgstr "La pagina principală"
 
-#: src/resources/gtk/shortcuts-dialog.blp:73
+#: src/resources/gtk/shortcuts-dialog.blp:68
 msgctxt "shortcuts dialog"
 msgid "Reload Current Page"
 msgstr "Reîncarcă pagina actuală"
 
-#: src/resources/gtk/shortcuts-dialog.blp:78
+#: src/resources/gtk/shortcuts-dialog.blp:73
 msgctxt "shortcuts dialog"
 msgid "Reload Bypassing Cache"
 msgstr "Reîncarcă ocolind memoria cache"
 
-#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:78
 msgctxt "shortcuts dialog"
 msgid "Stop Loading Current Page"
 msgstr "Oprește încărcarea paginii actuale"
 
-#: src/resources/gtk/shortcuts-dialog.blp:88
-#: src/resources/gtk/shortcuts-dialog.blp:94
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
 msgctxt "shortcuts dialog"
 msgid "Go Back to Previous Page"
 msgstr "Înapoi la pagina precedentă"
 
-#: src/resources/gtk/shortcuts-dialog.blp:100
-#: src/resources/gtk/shortcuts-dialog.blp:106
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
 msgctxt "shortcuts dialog"
 msgid "Go Forward to Next Page"
 msgstr "Înainte la următoarea pagină"
 
-#: src/resources/gtk/shortcuts-dialog.blp:113
+#: src/resources/gtk/shortcuts-dialog.blp:108
 msgctxt "shortcuts dialog"
 msgid "Tabs"
 msgstr "File"
 
-#: src/resources/gtk/shortcuts-dialog.blp:116
+#: src/resources/gtk/shortcuts-dialog.blp:111
 msgctxt "shortcuts dialog"
 msgid "New Tab"
 msgstr "Filă nouă"
 
-#: src/resources/gtk/shortcuts-dialog.blp:121
+#: src/resources/gtk/shortcuts-dialog.blp:116
 msgctxt "shortcuts dialog"
 msgid "Close Current Tab"
 msgstr "Închide fila actuală"
 
-#: src/resources/gtk/shortcuts-dialog.blp:126
+#: src/resources/gtk/shortcuts-dialog.blp:121
 msgctxt "shortcuts dialog"
 msgid "Reopen Closed Tab"
 msgstr "Redeschide fila închisă"
 
-#: src/resources/gtk/shortcuts-dialog.blp:131
+#: src/resources/gtk/shortcuts-dialog.blp:126
 msgctxt "shortcuts dialog"
 msgid "Go to Next Tab"
 msgstr "La următoarea filă"
 
-#: src/resources/gtk/shortcuts-dialog.blp:136
+#: src/resources/gtk/shortcuts-dialog.blp:131
 msgctxt "shortcuts dialog"
 msgid "Go to Previous Tab"
 msgstr "La fila precedentă"
 
-#: src/resources/gtk/shortcuts-dialog.blp:141
+#: src/resources/gtk/shortcuts-dialog.blp:136
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Left"
 msgstr "Mută la stânga fila actuală"
 
-#: src/resources/gtk/shortcuts-dialog.blp:146
+#: src/resources/gtk/shortcuts-dialog.blp:141
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Right"
 msgstr "Mută la dreapta fila actuală"
 
-#: src/resources/gtk/shortcuts-dialog.blp:151
+#: src/resources/gtk/shortcuts-dialog.blp:146
 msgctxt "shortcuts dialog"
 msgid "Duplicate Current Tab"
 msgstr "Duplică fila actuală"
 
-#: src/resources/gtk/shortcuts-dialog.blp:156
+#: src/resources/gtk/shortcuts-dialog.blp:151
 msgctxt "shortcuts dialog"
 msgid "View Open Tabs"
 msgstr "Arată filele deschise"
 
-#: src/resources/gtk/shortcuts-dialog.blp:162
+#: src/resources/gtk/shortcuts-dialog.blp:157
 msgctxt "shortcuts dialog"
 msgid "Miscellaneous"
 msgstr "Diverse"
 
-#: src/resources/gtk/shortcuts-dialog.blp:165
+#: src/resources/gtk/shortcuts-dialog.blp:160
 msgctxt "shortcuts dialog"
 msgid "History"
 msgstr "Cronologia"
 
-#: src/resources/gtk/shortcuts-dialog.blp:170
+#: src/resources/gtk/shortcuts-dialog.blp:165
 msgctxt "shortcuts dialog"
 msgid "Clear Website Data"
 msgstr "Șterge datele sitului web"
 
-#: src/resources/gtk/shortcuts-dialog.blp:175
+#: src/resources/gtk/shortcuts-dialog.blp:170
 msgctxt "shortcuts dialog"
 msgid "Preferences"
 msgstr "Preferințe"
 
-#: src/resources/gtk/shortcuts-dialog.blp:180
+#: src/resources/gtk/shortcuts-dialog.blp:175
 msgctxt "shortcuts dialog"
 msgid "Bookmark Current Page"
 msgstr "Adaugă pagina în Preferate"
 
-#: src/resources/gtk/shortcuts-dialog.blp:185
+#: src/resources/gtk/shortcuts-dialog.blp:180
 msgctxt "shortcuts dialog"
 msgid "Show Bookmarks List"
 msgstr "Arată lista cu preferate"
 
-#: src/resources/gtk/shortcuts-dialog.blp:190
+#: src/resources/gtk/shortcuts-dialog.blp:185
 msgctxt "shortcuts dialog"
 msgid "Import Bookmarks"
 msgstr "Importă Preferate"
 
-#: src/resources/gtk/shortcuts-dialog.blp:195
+#: src/resources/gtk/shortcuts-dialog.blp:190
 msgctxt "shortcuts dialog"
 msgid "Export Bookmarks"
 msgstr "Exportă Preferate"
 
-#: src/resources/gtk/shortcuts-dialog.blp:200
+#: src/resources/gtk/shortcuts-dialog.blp:195
 msgctxt "shortcuts dialog"
 msgid "Toggle Caret Browsing"
 msgstr "Navigare cu cursorul Activă/Inactivă"
 
-#: src/resources/gtk/shortcuts-dialog.blp:206
+#: src/resources/gtk/shortcuts-dialog.blp:201
 msgctxt "shortcuts dialog"
 msgid "View"
 msgstr "Afișare"
 
-#: src/resources/gtk/shortcuts-dialog.blp:209
+#: src/resources/gtk/shortcuts-dialog.blp:204
 msgctxt "shortcuts dialog"
 msgid "Zoom In"
 msgstr "Mărește"
 
-#: src/resources/gtk/shortcuts-dialog.blp:214
+#: src/resources/gtk/shortcuts-dialog.blp:209
 msgctxt "shortcuts dialog"
 msgid "Zoom Out"
 msgstr "Micșorează"
 
-#: src/resources/gtk/shortcuts-dialog.blp:219
+#: src/resources/gtk/shortcuts-dialog.blp:214
 msgctxt "shortcuts dialog"
 msgid "Reset Zoom"
 msgstr "Mărime normală"
 
-#: src/resources/gtk/shortcuts-dialog.blp:224
+#: src/resources/gtk/shortcuts-dialog.blp:219
 msgctxt "shortcuts dialog"
 msgid "Fullscreen"
 msgstr "Pe tot ecranul"
 
-#: src/resources/gtk/shortcuts-dialog.blp:229
+#: src/resources/gtk/shortcuts-dialog.blp:224
 msgctxt "shortcuts dialog"
 msgid "View Page Source"
 msgstr "Arată sursa paginii"
 
-#: src/resources/gtk/shortcuts-dialog.blp:234
+#: src/resources/gtk/shortcuts-dialog.blp:229
 msgctxt "shortcuts dialog"
 msgid "Toggle Inspector"
 msgstr "Arată/Ascunde inspectorul"
 
-#: src/resources/gtk/shortcuts-dialog.blp:239
+#: src/resources/gtk/shortcuts-dialog.blp:234
 msgctxt "shortcuts dialog"
 msgid "Toggle Reader Mode"
 msgstr "Modul lectură Activat/Dezactivat"
 
-#: src/resources/gtk/shortcuts-dialog.blp:245
+#: src/resources/gtk/shortcuts-dialog.blp:240
 msgctxt "shortcuts dialog"
 msgid "Editing"
 msgstr "Modificare"
 
-#: src/resources/gtk/shortcuts-dialog.blp:248
+#: src/resources/gtk/shortcuts-dialog.blp:243
 msgctxt "shortcuts dialog"
 msgid "Cut"
 msgstr "Taie"
 
-#: src/resources/gtk/shortcuts-dialog.blp:253
+#: src/resources/gtk/shortcuts-dialog.blp:248
 msgctxt "shortcuts dialog"
 msgid "Copy"
 msgstr "Copiază"
 
-#: src/resources/gtk/shortcuts-dialog.blp:258
+#: src/resources/gtk/shortcuts-dialog.blp:253
 msgctxt "shortcuts dialog"
 msgid "Paste"
 msgstr "Lipește"
 
-#: src/resources/gtk/shortcuts-dialog.blp:263
+#: src/resources/gtk/shortcuts-dialog.blp:258
 msgctxt "shortcuts dialog"
 msgid "Undo"
 msgstr "Anulează"
 
-#: src/resources/gtk/shortcuts-dialog.blp:268
+#: src/resources/gtk/shortcuts-dialog.blp:263
 msgctxt "shortcuts dialog"
 msgid "Redo"
 msgstr "Refă"
 
-#: src/resources/gtk/shortcuts-dialog.blp:273
+#: src/resources/gtk/shortcuts-dialog.blp:268
 msgctxt "shortcuts dialog"
 msgid "Select All"
 msgstr "Selecționează tot"
 
-#: src/resources/gtk/shortcuts-dialog.blp:278
+#: src/resources/gtk/shortcuts-dialog.blp:273
 msgctxt "shortcuts dialog"
 msgid "Select Page URL"
 msgstr "Selecționează URL-ul paginii"
 
-#: src/resources/gtk/shortcuts-dialog.blp:283
+#: src/resources/gtk/shortcuts-dialog.blp:278
 msgctxt "shortcuts dialog"
 msgid "Copy Page URL"
 msgstr "Copiază URL-ul paginii"
 
-#: src/resources/gtk/shortcuts-dialog.blp:288
+#: src/resources/gtk/shortcuts-dialog.blp:283
 msgctxt "shortcuts dialog"
 msgid "Search With Default Search Engine"
 msgstr "Caută cu motorul de căutare prestabilit"
 
-#: src/resources/gtk/shortcuts-dialog.blp:293
+#: src/resources/gtk/shortcuts-dialog.blp:288
 msgctxt "shortcuts dialog"
 msgid "Find"
 msgstr "Caută"
 
-#: src/resources/gtk/shortcuts-dialog.blp:298
+#: src/resources/gtk/shortcuts-dialog.blp:293
 msgctxt "shortcuts dialog"
 msgid "Next Find Result"
 msgstr "Următorul rezultat al căutării"
 
-#: src/resources/gtk/shortcuts-dialog.blp:303
+#: src/resources/gtk/shortcuts-dialog.blp:298
 msgctxt "shortcuts dialog"
 msgid "Previous Find Result"
 msgstr "Precedentul rezultat al căutării"
@@ -4860,16 +4395,6 @@ msgstr "Mărește"
 msgid "Site Menu"
 msgstr "Opțiuni sit web"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:27
-msgid ""
-"Below are the synced open tabs of your other devices that use Firefox Sync "
-"with this account. Open a tab by double clicking its name (tabs under Local "
-"Tabs cannot be opened)."
-msgstr ""
-"Mai jos sunt filele deschise sincronizate cu celelalte aparate care folosesc "
-"Firefox Sync cu acest cont. Deschide o filă făcând dublu-clic pe numele ei "
-"(filele din „File locale” nu pot fi deschise)."
-
 #: src/resources/gtk/tab-view.blp:7
 msgid "R_eload"
 msgstr "R_eîncarcă"
@@ -4902,7 +4427,7 @@ msgstr "Închide filele din d_reapta"
 msgid "Close _Other Tabs"
 msgstr "Închide celelalte _file"
 
-#: src/resources/gtk/tab-view.blp:61 src/window-commands.c:295
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
 msgid "_Close"
 msgstr "În_chide"
 
@@ -4930,267 +4455,196 @@ msgstr "Adaugă un URL"
 msgid "Close _All Tabs"
 msgstr "Închide to_ate filele"
 
-#: src/search-provider/ephy-search-provider.c:217
+#: src/search-provider/ephy-search-provider.vala:67
 #, c-format
 msgid "Search the web for “%s”"
 msgstr "Caută „%s”"
 
-#: src/search-provider/ephy-search-provider.c:227
+#: src/search-provider/ephy-search-provider.vala:71
 #, c-format
 msgid "Load “%s”"
 msgstr "Încarcă „%s”"
 
-#: src/synced-tabs-dialog.c:140
-msgid "Local Tabs"
-msgstr "File locale"
-
-#: src/webapp-provider/ephy-webapp-provider.c:120
+#: src/webapp-provider/ephy-webapp-provider.vala:65
 msgid "The install_token is required for the Install() method"
 msgstr "Install_token este necesar pentru metoda Install()"
 
-#: src/webapp-provider/ephy-webapp-provider.c:126
+#: src/webapp-provider/ephy-webapp-provider.vala:70
 #, c-format
 msgid "The url passed was not valid: ‘%s’"
 msgstr "URL-ul introdus nu era corect: „%s”"
 
-#: src/webapp-provider/ephy-webapp-provider.c:132
+#: src/webapp-provider/ephy-webapp-provider.vala:74
 msgid "The name passed was not valid"
 msgstr "Numele introdus nu era corect"
 
-#: src/webapp-provider/ephy-webapp-provider.c:144
+#: src/webapp-provider/ephy-webapp-provider.vala:81
 #, c-format
 msgid "Installing the web application ‘%s’ (%s) failed: %s"
 msgstr "Instalarea aplicației web „%s” (%s) a eșuat: %s"
 
-#: src/webapp-provider/ephy-webapp-provider.c:176
+#: src/webapp-provider/ephy-webapp-provider.vala:100
 #, c-format
 msgid "The desktop file ID passed ‘%s’ was not valid"
 msgstr "ID-ul furnizat „%s” pentru fișier, nu era corect"
 
-#: src/webapp-provider/ephy-webapp-provider.c:185
+#: src/webapp-provider/ephy-webapp-provider.vala:107
 #, c-format
 msgid "The web application ‘%s’ does not exist"
 msgstr "Aplicația web „%s” nu există"
 
-#: src/webapp-provider/ephy-webapp-provider.c:190
+#: src/webapp-provider/ephy-webapp-provider.vala:110
 #, c-format
 msgid "The web application ‘%s’ could not be deleted"
 msgstr "Aplicația web „%s” nu a putut fi ștearsă"
 
-#: src/webextension/api/runtime.c:161
-#, c-format
-msgid "Options for %s"
-msgstr "Opțiuni pentru %s"
-
-#: src/webextension/ephy-web-extension.c:949
-#: src/webextension/ephy-web-extension.c:961
-#, c-format
-msgid "Failed to parse manifest.json: %s"
-msgstr "Nu s-a putut analiza manifest.json: %s"
-
-#: src/webextension/ephy-web-extension.c:955
-#, c-format
-msgid "manifest.json not found"
-msgstr "manifest.json nu s-a găsit"
-
-#: src/webextension/ephy-web-extension.c:967
-#: src/webextension/ephy-web-extension.c:973
-#, c-format
-msgid "manifest.json invalid"
-msgstr "manifest.json incorect"
-
-#: src/webextension/ephy-web-extension-manager.c:315
-#, c-format
-msgid "Failed to determine initiating URI"
-msgstr "Nu s-a reușit stabilirea URI-ului de inițiere"
-
-#: src/webextension/ephy-web-extension-manager.c:592
-#, c-format
-msgid "Could not open archive: %s"
-msgstr "Nu s-a putut deschide arhiva: %s"
-
-#: src/webextension/ephy-web-extension-manager.c:612
-#, c-format
-msgid "Error extracting archive: %s"
-msgstr "Eroare la extragerea arhivei: %s"
-
-#: src/webextension/ephy-web-extension-manager.c:627
-#, c-format
-msgid "Could not copy archive data: %s"
-msgstr "Nu s-au putut copia datele arhivei: %s"
-
-#: src/webextension/ephy-web-extension-manager.c:637
-#, c-format
-msgid "Could not finish archive: %s"
-msgstr "Nu s-a putut termina arhiva: %s"
-
-#: src/webextension/ephy-web-extension-manager.c:699
-msgid "WebExtensions are disabled"
-msgstr "Extensiile Web sunt dezactivate"
-
-#: src/window-commands.c:132
+#: src/window-commands.vala:38
 msgid "HTML File"
 msgstr "Fișier HTML"
 
-#: src/window-commands.c:133
+#: src/window-commands.vala:38
 msgid "Firefox"
 msgstr "Firefox"
 
-#: src/window-commands.c:134 src/window-commands.c:736
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chrome"
 msgstr "Chrome"
 
-#: src/window-commands.c:135 src/window-commands.c:737
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chromium"
 msgstr "Chromium"
 
-#: src/window-commands.c:177 src/window-commands.c:573
-#: src/window-commands.c:899 src/window-commands.c:939
-msgid "_Select File"
-msgstr "_Alege fișierul"
-
-#: src/window-commands.c:179 src/window-commands.c:901
-msgid "I_mport"
-msgstr "I_mportă"
-
-#: src/window-commands.c:332 src/window-commands.c:421
-#: src/window-commands.c:465 src/window-commands.c:488
-#: src/window-commands.c:504
-msgid "Bookmarks successfully imported!"
-msgstr "Preferate importate cu succes!"
-
-#: src/window-commands.c:351
-msgid "Select Profile"
-msgstr "Alege profilul"
-
-#: src/window-commands.c:432 src/window-commands.c:694
-#: src/window-commands.c:820 src/window-commands.c:1042
-msgid "Choose File"
-msgstr "Alege fișierul"
-
-#: src/window-commands.c:559
-msgid "Import Bookmarks"
-msgstr "Importă Preferate"
-
-#: src/window-commands.c:587 src/window-commands.c:953
-msgid "File Type"
-msgstr "Tip de fișier"
-
-#: src/window-commands.c:651
-msgid "Bookmarks successfully exported!"
-msgstr "Preferate exportate cu succes!"
-
-#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
-#: src/window-commands.c:705
-msgid "bookmarks.html"
-msgstr "preferate.html"
-
-#: src/window-commands.c:735
+#: src/window-commands.vala:42
 msgid "CSV File"
 msgstr "Fișier CSV"
 
-#: src/window-commands.c:783 src/window-commands.c:809
+#: src/window-commands.vala:146
+msgid "File Type"
+msgstr "Tip de fișier"
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+msgid "_Select File"
+msgstr "_Alege fișierul"
+
+#: src/window-commands.vala:179
+msgid "I_mport"
+msgstr "I_mportă"
+
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
+msgid "Bookmarks successfully imported!"
+msgstr "Preferate importate cu succes!"
+
+#: src/window-commands.vala:223
+msgid "Select Profile"
+msgstr "Alege profilul"
+
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
+msgid "Choose File"
+msgstr "Alege fișierul"
+
+#: src/window-commands.vala:374
+msgid "Import Bookmarks"
+msgstr "Importă Preferate"
+
+#: src/window-commands.vala:396 src/window-commands.vala:431
 msgid "Passwords successfully imported!"
 msgstr "Parolele au fost importate cu succes!"
 
-#: src/window-commands.c:925
+#: src/window-commands.vala:482
 msgid "Import Passwords"
 msgstr "Importă parolele"
 
-#: src/window-commands.c:1001
-msgid "Passwords successfully exported!"
-msgstr "Parolele au fost exportate cu succes!"
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+msgid "bookmarks.html"
+msgstr "preferate.html"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
+msgstr "Preferate exportate cu succes!"
 
 #. Translators: Only translate the part before ".csv" (e.g. "passwords")
-#: src/window-commands.c:1052
+#: src/window-commands.vala:544
 msgid "passwords.csv"
 msgstr "parole.csv"
 
-#: src/window-commands.c:1224
-msgid "Epiphany Canary"
-msgstr "Epiphany Canary"
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
+msgstr "Parolele au fost exportate cu succes!"
 
-#: src/window-commands.c:1239
-msgid "translator-credits"
-msgstr ""
-"Mișu Moldovan <dumol@gnome.ro>\n"
-"Mugurel Tudor <mugurelu@gnome.ro>\n"
-"Lucian Adrian Grijincu <lucian.grijincu@gmail.com>\n"
-"Daniel Șerbănescu <daniel [at] serbanescu [dot] dk>\n"
-"Florentina Mușat <florentina [dot] musat [dot] 28 [at] gmail [dot] com>\n"
-"Antonio Marin <gnmer.6qxyg@slmail.me>"
-
-#: src/window-commands.c:1394
-msgid "Reload Website?"
-msgstr "Se reîncarcă situl web?"
-
-#: src/window-commands.c:1942
+#: src/window-commands.vala:819
 msgid "New Web App"
 msgstr "Aplicație web nouă"
 
-#: src/window-commands.c:1995
+#: src/window-commands.vala:863
 #, c-format
 msgid "The app “%s” is ready to be used"
 msgstr "Aplicația „%s” este gata de utilizare"
 
-#: src/window-commands.c:1998
+#: src/window-commands.vala:865
 #, c-format
 msgid "The app “%s” could not be created"
 msgstr "Nu s-a putut crea aplicația „%s”"
 
-#: src/window-commands.c:2099
-msgid "Replace Existing Web App?"
-msgstr "Se înlocuiește aplicația web existentă?"
-
-#: src/window-commands.c:2102
+#: src/window-commands.vala:941
 #, c-format
 msgid ""
 "An application named “%s” already exists, replacing it will overwrite it"
 msgstr ""
 "O aplicație cu numele „%s” există deja, înlocuirea acesteia o va suprascrie"
 
-#: src/window-commands.c:2107
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
+msgstr "Se înlocuiește aplicația web existentă?"
+
+#: src/window-commands.vala:946
 msgid "_Replace"
 msgstr "Înlocui_ește"
 
-#: src/window-commands.c:2413
+#: src/window-commands.vala:1209
+msgid "Reload Website?"
+msgstr "Se reîncarcă situl web?"
+
+#: src/window-commands.vala:1285
 msgid "Screenshot finished"
 msgstr "Instantaneu terminat"
 
-#: src/window-commands.c:2535
-msgid "HTML"
-msgstr "HTML"
-
-#: src/window-commands.c:2539
-msgid "MHTML"
-msgstr "MHTML"
-
-#: src/window-commands.c:2585
-msgid "PNG"
-msgstr "PNG"
-
-#: src/window-commands.c:2633
-msgid "Item removed from overview"
-msgstr "Element eliminat din prezentare"
-
-#: src/window-commands.c:2635
-msgid "Undo"
-msgstr "Anulează"
-
-#: src/window-commands.c:2954
+#: src/window-commands.vala:1363
 #, c-format
 msgid "Search engine “%s” added"
 msgstr "Motorul de căutare „%s” a fost adăugat"
 
-#: src/window-commands.c:2980
+#: src/window-commands.vala:1388
 msgid "Show"
 msgstr "Arată"
 
-#: src/window-commands.c:3217
+#: src/window-commands.vala:1635
+msgid "HTML"
+msgstr "HTML"
+
+#: src/window-commands.vala:1639
+msgid "MHTML"
+msgstr "MHTML"
+
+#: src/window-commands.vala:1658
+msgid "PNG"
+msgstr "PNG"
+
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr "Element eliminat din prezentare"
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "Anulează"
+
+#: src/window-commands.vala:1913
 msgid "Enable Caret Browsing Mode?"
 msgstr "Se activează navigarea cu cursorul?"
 
-#: src/window-commands.c:3218
+#: src/window-commands.vala:1914
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
@@ -5200,6 +4654,515 @@ msgstr ""
 "Această caracteristică poziționează un cursor mobil în paginile web, "
 "permițând navigarea folosind tastatura. Se activează navigarea cu cursorul?"
 
-#: src/window-commands.c:3223
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "Activ_ează"
+
+#~ msgid "Use GNOME fonts"
+#~ msgstr "Folosește litere GNOME"
+
+#~ msgid "Enable WebExtensions"
+#~ msgstr "Activează WebExtensions"
+
+#~ msgid ""
+#~ "Whether to enable WebExtensions. WebExtensions is a cross-browser system "
+#~ "for extensions."
+#~ msgstr ""
+#~ "Dacă să se activeze WebExtensions. WebExtensions este un sistem "
+#~ "multinavigator pentru extensii."
+
+#~ msgid "Active WebExtensions"
+#~ msgstr "Extensii Web active"
+
+#~ msgid "Indicates which WebExtensions are set to active."
+#~ msgstr "Indică extensiile Web care sunt activate."
+
+#~ msgid "Firefox Sync Token Server URL"
+#~ msgstr "Adresa serverului de autentificare Firefox Sync"
+
+#~ msgid "URL to a custom Firefox Sync token server."
+#~ msgstr "Adresa serverului de autentificare personalizat Firefox Sync."
+
+#~ msgid "Firefox Sync Accounts Server URL"
+#~ msgstr "Adresa serverului de conturi Firefox Sync"
+
+#~ msgid "URL to a custom Firefox Sync accounts server."
+#~ msgstr "Adresa serverului de conturi personalizat Firefox Sync."
+
+#~ msgid "Currently signed in sync user"
+#~ msgstr "Utilizatorul conectat acum care sincronizează"
+
+#~ msgid ""
+#~ "The email linked to the Mozilla account used to sync data with Mozilla’s "
+#~ "servers."
+#~ msgstr ""
+#~ "E-mailul conectat la contul Mozilla folosit la sincronizarea datelor cu "
+#~ "serverele Mozilla."
+
+#~ msgid "Last sync timestamp"
+#~ msgstr "Data ultimei sincronizări"
+
+#~ msgid "The UNIX time at which last sync was made in seconds."
+#~ msgstr "Timpul UNIX în secunde la care ultima sincronizare a fost făcută."
+
+#~ msgid "Sync device ID"
+#~ msgstr "ID-ul de sincronizare"
+
+#~ msgid "The sync device ID of the current device."
+#~ msgstr "ID-ul pentru sincronizare al aparatului actual."
+
+#~ msgid "Sync device name"
+#~ msgstr "Numele de sincronizare al aparatului"
+
+#~ msgid "The sync device name of the current device."
+#~ msgstr "Numele pentru sincronizare al aparatului actual."
+
+#~ msgid "The sync frequency in minutes"
+#~ msgstr "Frecvența de sincronizare în minute"
+
+#~ msgid "The number of minutes between two consecutive syncs."
+#~ msgstr "Numărul de minute dintre două sincronizări consecutive."
+
+#~ msgid "Sync data with Firefox"
+#~ msgstr "Sincronizează datele cu Firefox"
+
+#~ msgid ""
+#~ "TRUE if Ephy collections should be synced with Firefox collections, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă datele Oculus Web trebuie sincronizate cu datele "
+#~ "Firefox, FALSE (FALS) în caz contrar."
+
+#~ msgid "Enable bookmarks sync"
+#~ msgstr "Activează sincronizarea preferatelor"
+
+#~ msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă preferatele trebuie sincronizate, FALSE (FALS) în "
+#~ "caz contrar."
+
+#~ msgid "Bookmarks sync timestamp"
+#~ msgstr "Data sincronizării preferatelor"
+
+#~ msgid "The timestamp at which last bookmarks sync was made."
+#~ msgstr "Data la care a fost făcută ultima sincronizare a preferatelor."
+
+#~ msgid "Initial sync or normal sync"
+#~ msgstr "Sincronizare inițială sau sincronizare normală"
+
+#~ msgid ""
+#~ "TRUE if bookmarks collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă preferatele trebuie să fie sincronizate pentru prima "
+#~ "dată, FALSE (FALS) în caz contrar."
+
+#~ msgid "Enable passwords sync"
+#~ msgstr "Activează sincronizarea parolelor"
+
+#~ msgid "TRUE if passwords collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă datele parolelor trebuie sincronizate, FALSE (FALS) "
+#~ "în caz contrar."
+
+#~ msgid "Passwords sync timestamp"
+#~ msgstr "Data sincronizării parolelor"
+
+#~ msgid "The timestamp at which last passwords sync was made."
+#~ msgstr "Data când a fost făcută ultima sincronizare a parolelor."
+
+#~ msgid ""
+#~ "TRUE if passwords collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă datele parolelor trebuie sincronizate pentru prima "
+#~ "dată, FALSE (FALS) în caz contrar."
+
+#~ msgid "Enable history sync"
+#~ msgstr "Activează sincronizarea cronologiei"
+
+#~ msgid "TRUE if history collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă datele cronologiei trebuie sincronizate, FALSE "
+#~ "(FALS) în caz contrar."
+
+#~ msgid "History sync timestamp"
+#~ msgstr "Data sincronizării cronologiei"
+
+#~ msgid "The timestamp at which last history sync was made."
+#~ msgstr "Data la care a fost făcută ultima sincronizare a cronologiei."
+
+#~ msgid ""
+#~ "TRUE if history collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă datele cronologiei trebuie să fie sincronizate "
+#~ "pentru prima dată, FALSE (FALS) în caz contrar."
+
+#~ msgid "Enable extension storage sync"
+#~ msgstr "Activează sincronizarea informațiilor extensiilor"
+
+#~ msgid ""
+#~ "TRUE if extension storage collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă informațiile extensiilor trebuie sincronizate, FALSE "
+#~ "(FALS) în caz contrar."
+
+#~ msgid "Extension storage sync timestamp"
+#~ msgstr "Data sincronizării informațiilor extensiilor"
+
+#~ msgid "The timestamp at which last extension storage sync was made."
+#~ msgstr ""
+#~ "Data la care a fost efectuată ultima sincronizare a informațiilor "
+#~ "extensiilor."
+
+#~ msgid ""
+#~ "TRUE if extension storage collection needs to be synced for the first "
+#~ "time, FALSE otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă informațiile extensiilor trebuie sincronizate pentru "
+#~ "prima dată, FALSE (FALS) în caz contrar."
+
+#~ msgid "Enable open tabs sync"
+#~ msgstr "Activează sincronizarea filelor deschise"
+
+#~ msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "TRUE (ADEVĂRAT) dacă datele filelor deschise trebuie sincronizate, FALSE "
+#~ "(FALS) în caz contrar."
+
+#~ msgid "Open tabs sync timestamp"
+#~ msgstr "Data sincronizării filelor deschise"
+
+#~ msgid "The timestamp at which last open tabs sync was made."
+#~ msgstr "Data la care a fost făcută ultima sincronizare a filelor deschise."
+
+#~ msgid "Enable sync change logging to disk"
+#~ msgstr "Activează scrierea pe disc a schimbărilor de sincronizare"
+
+#~ msgid ""
+#~ "Whether to log detailed sync record changes to sync-changes.log in the "
+#~ "profile directory for debugging."
+#~ msgstr ""
+#~ "Stabilește dacă schimbările detaliate ale înregistrărilor de sincronizare "
+#~ "vor fi jurnalizate în fișierul sync-changes.log din dosarul profilului, "
+#~ "în scop de depanare."
+
+#~ msgid ""
+#~ "The web browser for GNOME, featuring tight integration with the desktop "
+#~ "and a simple and intuitive user interface that allows you to focus on "
+#~ "your web pages. If you’re looking for a simple, clean, beautiful view of "
+#~ "the web, this is the browser for you."
+#~ msgstr ""
+#~ "Navigatorul web pentru GNOME beneficiază de o integrare strânsă cu "
+#~ "spațiul de lucru și o interfață pentru utilizator simplă și intuitivă "
+#~ "care permite concentrarea asupra paginilor web vizitate. Acesta este "
+#~ "navigatorul de ales pentru cine este în căutarea unui navigator web "
+#~ "simplu și frumos."
+
+#~ msgid "Web is often referred to by its code name, Epiphany."
+#~ msgstr "Web este adesea menționat prin numele lui de cod, Oculus Web."
+
+#~ msgid "The GNOME Project"
+#~ msgstr "Proiectul GNOME"
+
+#, c-format
+#~ msgid "%s’s GNOME Web on %s"
+#~ msgstr "Oculus Web folosit de %s în %s"
+
+#, c-format
+#~ msgid "Failed to get desktop filename for webapp id %s"
+#~ msgstr ""
+#~ "Nu s-a putut obține numele fișierului pentru id-ul aplicației web %s"
+
+#, c-format
+#~ msgid "Cannot create SQLite connection. Close browser and try again."
+#~ msgstr ""
+#~ "Nu se poate crea conexiunea SQLite. Închide navigatorul web și încearcă "
+#~ "din nou."
+
+#~ msgid "Response body is empty, do you need to install glib-networking?"
+#~ msgstr ""
+#~ "Conținutul răspunsului nu există; trebuie să fie instalat glib-networking?"
+
+#~ msgid "Failed to obtain storage credentials."
+#~ msgstr "Nu s-au putut obține datele de autentificare pentru stocare."
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are invalid: %s"
+#~ msgstr ""
+#~ "Secretele de sincronizare ale utilizatorului actual nu sunt valabile: %s"
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#~ msgstr ""
+#~ "Secretele de sincronizare ale utilizatorului actual nu sunt JSON-uri "
+#~ "corecte: %s"
+
+#, c-format
+#~ msgid "Could not find the sync secrets for the current sync user: %s"
+#~ msgstr ""
+#~ "Nu s-au găsit secretele de sincronizare ale utilizatorului actual: %s"
+
+#~ msgid "Could not find the sync secrets for the current sync user."
+#~ msgstr "Nu s-au găsit secretele de sincronizare ale utilizatorului actual"
+
+#~ msgid ""
+#~ "Failed to store sync secrets (is the secret service or secrets portal "
+#~ "broken?): "
+#~ msgstr ""
+#~ "Nu s-a reușit înregistrarea secretelor de sincronizare (este întrerupt "
+#~ "serviciul sau portalul secretelor?): "
+
+#, c-format
+#~ msgid "The sync secrets of %s"
+#~ msgstr "Sincronizarea secretelor lui %s"
+
+#~ msgid "Failed to upload client record."
+#~ msgstr "Eșec la încărcarea registrului de client."
+
+#~ msgid "Failed to upload crypto/keys record."
+#~ msgstr "Eșec la încărcarea registrului cheilor de cifrare."
+
+#~ msgid "Failed to retrieve crypto keys."
+#~ msgstr "Eșec la obținerea cheilor de cifrare."
+
+#~ msgid "Failed to upload meta/global record."
+#~ msgstr "Eșec la încărcarea registrului metadate globale."
+
+#, c-format
+#~ msgid ""
+#~ "Your Mozilla account uses storage version %d. Web only supports version "
+#~ "%d."
+#~ msgstr ""
+#~ "Contul Mozilla folosește versiunea de stocare %d. Web acceptă numai "
+#~ "versiunea %d."
+
+#~ msgid "Failed to verify storage version."
+#~ msgstr "Eșec la verificarea versiunii de stocare."
+
+#~ msgid "Save Link As"
+#~ msgstr "Salvează legătura ca"
+
+#~ msgid "Save Image As"
+#~ msgstr "Salvează imaginea ca"
+
+#~ msgid "Save Media As"
+#~ msgstr "Salvează fișierul ca"
+
+#, c-format
+#~ msgid "Last synchronized: %s"
+#~ msgstr "Ultima sincronizare: %s"
+
+#~ msgid "Something went wrong, please try again later."
+#~ msgstr "Ceva nu a funcționat, încearcă mai târziu."
+
+#~ msgid "Firefox Sync client ID is not configured."
+#~ msgstr "Identificatorul de sincronizare Firefox nu a fost stabilit."
+
+#, c-format
+#~ msgid "%u min"
+#~ msgid_plural "%u mins"
+#~ msgstr[0] "%u minut"
+#~ msgstr[1] "%u minute"
+#~ msgstr[2] "%u de minute"
+
+#~ msgid "Sign In"
+#~ msgstr "Autentificare"
+
+#, c-format
+#~ msgid "Failed to load extension %s: %s"
+#~ msgstr "Nu s-a putut încărca extensia %s: %s"
+
+#, c-format
+#~ msgid "Extension %s installed"
+#~ msgstr "Extensia %s a fost instalată"
+
+#~ msgid "Install WebExtension?"
+#~ msgstr "Se instalează WebExtension?"
+
+#, c-format
+#~ msgid "Do you want to install `%s`?"
+#~ msgstr "Se instalează „%s”?"
+
+#~ msgid "Cancel"
+#~ msgstr "Anulează"
+
+#~ msgid "Install"
+#~ msgstr "Instalează"
+
+#~ msgid "Remove Extension"
+#~ msgstr "Elimină extensia"
+
+#~ msgid "Do you really want to remove this extension?"
+#~ msgstr "Chiar trebuie eliminată această extensie?"
+
+#~ msgid "_Remove"
+#~ msgstr "_Elimină"
+
+#, c-format
+#~ msgid "Failed to load extension: %s"
+#~ msgstr "Nu s-a putut încărca extensia: %s"
+
+#~ msgid "Open File (manifest.json/xpi)"
+#~ msgstr "Deschide un fișier (manifest.json/xpi)"
+
+#~ msgid "Extensions"
+#~ msgstr "Extensii"
+
+#~ msgid "Open _Inspector"
+#~ msgstr "Deschide _inspectorul"
+
+#~ msgid "Author"
+#~ msgstr "Autorul"
+
+#~ msgid "Version"
+#~ msgstr "Versiunea"
+
+#~ msgid "Enabled"
+#~ msgstr "Activată"
+
+#~ msgid "Remove Extension…"
+#~ msgstr "Elimină extensia…"
+
+#~ msgid "Firefox Sync"
+#~ msgstr "Sincronizare Firefox"
+
+#~ msgid "Sync _Now"
+#~ msgstr "Si_ncronizează acum"
+
+#~ msgid ""
+#~ "Sign in with your Mozilla account to sync your data with GNOME Web and "
+#~ "Firefox on other computers. GNOME Web is not Firefox and is not produced "
+#~ "or endorsed by Mozilla."
+#~ msgstr ""
+#~ "Autentifică-te cu contul de Mozilla pentru a sincroniza datele cu Oculus "
+#~ "Web și Firefox pe alte calculatoare. Oculus Web nu este Firefox și nu "
+#~ "este produs sau susținut de Mozilla."
+
+#~ msgid "Mozilla Account"
+#~ msgstr "Cont Mozilla"
+
+#~ msgid "Logged in"
+#~ msgstr "Autentificat"
+
+#~ msgid "Sign _Out"
+#~ msgstr "_Deconectare"
+
+#~ msgid "Sync Options"
+#~ msgstr "Opțiuni sincronizare"
+
+#~ msgid "Sync _Bookmarks"
+#~ msgstr "Sincronizează _preferatele"
+
+#~ msgid "Sync _Passwords"
+#~ msgstr "Sincronizează pa_rolele"
+
+#~ msgid "Sync _History"
+#~ msgstr "Sincronizează _cronologia"
+
+#~ msgid "Sync Open _Tabs"
+#~ msgstr "Sincronizează _filele deschise"
+
+#~ msgid "Synced Tabs"
+#~ msgstr "File sincronizate"
+
+#~ msgid "Frequency"
+#~ msgstr "Frecvența"
+
+#~ msgid "Device Name"
+#~ msgstr "Numele aparatului"
+
+#~ msgid "Firefox _Sync"
+#~ msgstr "_Sincronizare Firefox"
+
+#~ msgid "_Help"
+#~ msgstr "_Ajutor"
+
+#~ msgid "_About Oculus Web"
+#~ msgstr "_Despre Oculus Web"
+
+#~ msgid "Add New Extension"
+#~ msgstr "Adaugă o extensie nouă"
+
+#~ msgid "Extensions must be installed manually from their files"
+#~ msgstr "Extensiile trebuie instalate manual din fișierele acestora"
+
+#~ msgid ""
+#~ "Epiphany is compatible with web extensions for Mozilla Firefox. To find "
+#~ "and add web extensions, visit <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+#~ msgstr ""
+#~ "Oculus Web este compatibil cu extensiile web pentru Mozilla Firefox. "
+#~ "Pentru a găsi și adăuga extensii web, a se vedea <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+
+#~ msgid "No Extensions Installed"
+#~ msgstr "Nicio extensie instalată"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Help"
+#~ msgstr "Ajutor"
+
+#~ msgid ""
+#~ "Below are the synced open tabs of your other devices that use Firefox "
+#~ "Sync with this account. Open a tab by double clicking its name (tabs "
+#~ "under Local Tabs cannot be opened)."
+#~ msgstr ""
+#~ "Mai jos sunt filele deschise sincronizate cu celelalte aparate care "
+#~ "folosesc Firefox Sync cu acest cont. Deschide o filă făcând dublu-clic pe "
+#~ "numele ei (filele din „File locale” nu pot fi deschise)."
+
+#~ msgid "Local Tabs"
+#~ msgstr "File locale"
+
+#, c-format
+#~ msgid "Options for %s"
+#~ msgstr "Opțiuni pentru %s"
+
+#, c-format
+#~ msgid "Failed to parse manifest.json: %s"
+#~ msgstr "Nu s-a putut analiza manifest.json: %s"
+
+#, c-format
+#~ msgid "manifest.json not found"
+#~ msgstr "manifest.json nu s-a găsit"
+
+#, c-format
+#~ msgid "manifest.json invalid"
+#~ msgstr "manifest.json incorect"
+
+#, c-format
+#~ msgid "Failed to determine initiating URI"
+#~ msgstr "Nu s-a reușit stabilirea URI-ului de inițiere"
+
+#, c-format
+#~ msgid "Could not open archive: %s"
+#~ msgstr "Nu s-a putut deschide arhiva: %s"
+
+#, c-format
+#~ msgid "Error extracting archive: %s"
+#~ msgstr "Eroare la extragerea arhivei: %s"
+
+#, c-format
+#~ msgid "Could not copy archive data: %s"
+#~ msgstr "Nu s-au putut copia datele arhivei: %s"
+
+#, c-format
+#~ msgid "Could not finish archive: %s"
+#~ msgstr "Nu s-a putut termina arhiva: %s"
+
+#~ msgid "WebExtensions are disabled"
+#~ msgstr "Extensiile Web sunt dezactivate"
+
+#~ msgid "Oculus Web Canary"
+#~ msgstr "Oculus Web Canary"
+
+#~ msgid "translator-credits"
+#~ msgstr ""
+#~ "Mișu Moldovan <dumol@gnome.ro>\n"
+#~ "Mugurel Tudor <mugurelu@gnome.ro>\n"
+#~ "Lucian Adrian Grijincu <lucian.grijincu@gmail.com>\n"
+#~ "Daniel Șerbănescu <daniel [at] serbanescu [dot] dk>\n"
+#~ "Florentina Mușat <florentina [dot] musat [dot] 28 [at] gmail [dot] com>\n"
+#~ "Antonio Marin <gnmer.6qxyg@slmail.me>"

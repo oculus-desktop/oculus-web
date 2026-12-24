@@ -7,34 +7,40 @@ envs = [
   'PATH=' + join_paths(meson.project_build_root(), 'src') + ':' + run_command('printenv', 'PATH', check: true).stdout().strip(),
 ]
 
-test_cargs = ['-UG_DISABLE_ASSERT']
+test_cargs = vala_c_args + ['-UG_DISABLE_ASSERT']
+# ephy-test-c.vapi binds the few C library calls the tests need
+test_vala_args = helper_vala_args + ['--vapidir=' + meson.current_source_dir(), '--pkg=ephy-test-c', '--pkg=posix']
 
 if get_option('unit_tests').enabled()
-  libephytestutils = static_library('ephytestutils',
-    'ephy-test-utils.c',
-    dependencies: ephymain_dep,
-    c_args: test_cargs,
-  )
-
-  ephytestutils_dep = declare_dependency(
-    link_with: libephytestutils
-  )
-
   # FIXME: https://bugzilla.gnome.org/show_bug.cgi?id=778153
   # download_test = executable('test-ephy-download',
-  #   'ephy-download-test.c',
+  #   'ephy-download-test.vala',
   #   dependencies: ephymain_dep,
   #   c_args: test_cargs,
+  #   vala_args: test_vala_args,
   # )
   # test('Download test',
   #      download_test,
   #      env: envs
   # )
 
-  embed_shell_test = executable('test-ephy-embed-shell',
-    'ephy-embed-shell-test.c',
+  bookmarks_test = executable('test-ephy-bookmarks',
+    'ephy-bookmarks-test.vala',
+    resources,
     dependencies: ephymain_dep,
-    c_args: test_cargs + ['-DTEST_DIR="' + meson.current_source_dir() + '"'],
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Bookmarks test',
+       bookmarks_test,
+       env: envs
+  )
+
+  embed_shell_test = executable('test-ephy-embed-shell',
+    'ephy-embed-shell-test.vala',
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Embed shell test',
        embed_shell_test,
@@ -42,9 +48,10 @@ if get_option('unit_tests').enabled()
   )
 
   embed_utils_test = executable('test-ephy-embed-utils',
-    'ephy-embed-utils-test.c',
+    'ephy-embed-utils-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Embed utils test',
        embed_utils_test,
@@ -52,9 +59,10 @@ if get_option('unit_tests').enabled()
   )
 
   encodings_test = executable('test-ephy-encodings',
-    'ephy-encodings-test.c',
+    'ephy-encodings-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Encodings test',
        encodings_test,
@@ -62,9 +70,10 @@ if get_option('unit_tests').enabled()
   )
 
   file_helpers_test = executable('test-ephy-file-helpers',
-    'ephy-file-helpers-test.c',
+    'ephy-file-helpers-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('File helpers test',
        file_helpers_test,
@@ -72,9 +81,10 @@ if get_option('unit_tests').enabled()
   )
 
   history_test = executable('test-ephy-history',
-    'ephy-history-test.c',
+    'ephy-history-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('History test',
        history_test,
@@ -82,10 +92,11 @@ if get_option('unit_tests').enabled()
   )
 
   location_entry_test = executable('test-location-entry',
-    'ephy-location-entry-test.c',
+    'ephy-location-entry-test.vala',
     resources,
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Location entry test',
        location_entry_test,
@@ -93,9 +104,10 @@ if get_option('unit_tests').enabled()
   )
 
   migration_test = executable('test-ephy-migration',
-    'ephy-migration-test.c',
+    'ephy-migration-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Migration test',
     migration_test,
@@ -104,9 +116,10 @@ if get_option('unit_tests').enabled()
   )
 
   search_engine_manager_test = executable('test-ephy-search-engine-manager',
-    'ephy-search-engine-manager-test.c',
+    'ephy-search-engine-manager-test.vala',
     dependencies: ephymisc_dep,
     c_args: test_cargs,
+    vala_args: vala_args + ['--pkg=posix'],
   )
   test('Search engine manager test',
     search_engine_manager_test,
@@ -115,9 +128,11 @@ if get_option('unit_tests').enabled()
 
   # FIXME: https://bugzilla.gnome.org/show_bug.cgi?id=707220
   # session_test = executable('test-ephy-session',
-  #   'ephy-session-test.c',
-  #   dependencies: ephytestutils_dep,
-  #    c_args: test_cargs,
+  #   'ephy-session-test.vala',
+  #   'ephy-test-utils.vala',
+  #   dependencies: ephymain_dep,
+  #   c_args: test_cargs,
+  #   vala_args: test_vala_args,
   # )
   # test('Session test',
   #      session_test,
@@ -125,11 +140,13 @@ if get_option('unit_tests').enabled()
   # )
 
   shell_test = executable('test-ephy-shell',
-    'ephy-shell-test.c',
+    'ephy-shell-test.vala',
+    'ephy-test-utils.vala',
     resources,
     readability_resources,
-    dependencies: [ephymain_dep, ephytestutils_dep],
+    dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Shell test',
        shell_test,
@@ -137,9 +154,11 @@ if get_option('unit_tests').enabled()
   )
 
   snapshot_service_test = executable('test-ephy-snapshot-service',
-    'ephy-snapshot-service-test.c',
-    dependencies: [ephymain_dep, ephytestutils_dep],
+    'ephy-snapshot-service-test.vala',
+    'ephy-test-utils.vala',
+    dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Snapshot service test',
        snapshot_service_test,
@@ -147,9 +166,10 @@ if get_option('unit_tests').enabled()
   )
 
   sqlite_test = executable('test-ephy-sqlite',
-    'ephy-sqlite-test.c',
+    'ephy-sqlite-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('SQLite test',
        sqlite_test,
@@ -157,9 +177,10 @@ if get_option('unit_tests').enabled()
   )
 
   output_encoding_test = executable('test-ephy-output-encoding',
-    'ephy-output-encoding-test.c',
+    'ephy-output-encoding-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Output encoding test',
        output_encoding_test,
@@ -167,9 +188,10 @@ if get_option('unit_tests').enabled()
   )
 
   string_test = executable('test-ephy-string',
-    'ephy-string-test.c',
+    'ephy-string-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('String test',
        string_test,
@@ -177,9 +199,10 @@ if get_option('unit_tests').enabled()
   )
 
   uri_helpers_test = executable('test-ephy-uri-helpers',
-    'ephy-uri-helpers-test.c',
+    'ephy-uri-helpers-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('URI helpers test',
     uri_helpers_test,
@@ -187,9 +210,10 @@ if get_option('unit_tests').enabled()
   )
 
   web_app_utils_test = executable('test-ephy-web-app-utils',
-    'ephy-web-app-utils-test.c',
+    'ephy-web-app-utils-test.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Web app utils test',
        web_app_utils_test,
@@ -197,33 +221,128 @@ if get_option('unit_tests').enabled()
   )
 
   web_view_test = executable('test-ephy-web-view',
-    'ephy-web-view-test.c',
+    'ephy-web-view-test.vala',
     resources,
     readability_resources,
-    dependencies: ephymain_dep
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
   )
   test('Web view test',
        web_view_test,
        env: envs
   )
 
-  web_extension_test = executable('test-ephy-web-extension',
-    'ephy-web-extension-test.c',
+  # Oculus: the Ask pane (oculus/ask.vala), with a stand-in for the model service
+  ask_test = executable('test-oculus-ask',
+    'oculus-ask-test.vala',
     dependencies: ephymain_dep,
-    c_args: test_cargs
+    c_args: test_cargs,
+    vala_args: test_vala_args,
   )
-  test('Web extension test',
-        web_extension_test,
-        env: envs
+  test('Ask pane test',
+       ask_test,
+       env: envs
   )
 
-  sync_service_test = executable('test-ephy-sync-service',
-    'ephy-sync-service-test.c',
-    dependencies: [ephymain_dep, ephysync_dep],
+  ask_window_test = executable('test-oculus-ask-window',
+    'oculus-ask-window-test.vala',
+    resources,
+    readability_resources,
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Ask window test',
+       ask_window_test,
+       env: envs
+  )
+  test('Ask private window test',
+       ask_window_test,
+       args: ['private'],
+       env: envs
+  )
+
+  autofill_test = executable('test-ephy-autofill',
+    'ephy-autofill-test.vala',
+    dependencies: [gtk_dep, webkitgtk_dep],
     c_args: test_cargs,
   )
-  test('Sync service test',
-       sync_service_test,
+  test('Autofill test',
+       autofill_test,
+       env: envs
+  )
+
+  password_test = executable('test-ephy-password',
+    'ephy-password-test.vala',
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Password test',
+       password_test,
+       env: envs
+  )
+
+  password_manager_test = executable('test-ephy-password-manager',
+    'ephy-password-manager-test.vala',
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Password manager test',
+       password_manager_test,
+       env: envs
+  )
+
+  clear_data_test = executable('test-ephy-clear-data',
+    'ephy-clear-data-test.vala',
+    resources,
+    readability_resources,
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Clear data test',
+       clear_data_test,
+       env: envs,
+       timeout: 120
+  )
+
+  password_roundtrip_test = executable('test-ephy-password-roundtrip',
+    'ephy-password-roundtrip-test.vala',
+    resources,
+    readability_resources,
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Password round trip test',
+       password_roundtrip_test,
+       env: envs,
+       timeout: 120
+  )
+
+  private_data_test = executable('test-ephy-private-data',
+    'ephy-private-data-test.vala',
+    resources,
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Private data test',
+       private_data_test,
+       env: envs
+  )
+
+  web_process_extension_test = executable('test-ephy-web-process-extension',
+    'ephy-web-process-extension-test.vala',
+    dependencies: [gtk_dep, libsoup_dep, webkitgtk_dep],
+    c_args: test_cargs,
+    vala_args: ['--target-glib=2.84'],
+  )
+  test('Web process extension test',
+       web_process_extension_test,
        env: envs
   )
 endif

@@ -16,8 +16,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: epiphany\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/epiphany/issues/\n"
-"POT-Creation-Date: 2026-08-13 15:12+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2026-08-17 19:43+0300\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos+l10n@iki.fi>\n"
 "Language-Team: suomi <lokalisointi-lista@googlegroups.com>\n"
@@ -29,68 +29,90 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 "X-POT-Import-Date: 2012-03-05 15:05:49+0000\n"
 
-#: data/org.gnome.Epiphany.desktop.in.in:2
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:6 embed/ephy-about-handler.c:206
-#: embed/ephy-about-handler.c:238 src/ephy-main.c:104 src/ephy-main.c:268
-#: src/ephy-main.c:429 src/window-commands.c:1231
-msgid "Web"
-msgstr "Verkko"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
-#: data/org.gnome.Epiphany.desktop.in.in:3
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "WWW-selain"
 
-#: data/org.gnome.Epiphany.desktop.in.in:4
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:7
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "Selaa verkkosivuja"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Epiphany.desktop.in.in:6
-msgid "web;browser;internet;epiphany;"
-msgstr "web;browser;internet;epiphany;netti;selain;verkkoselain;"
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr "web;browser;internet;netti;selain;verkkoselain;"
 
-#: data/org.gnome.Epiphany.desktop.in.in:20
+#: data/com.oculusdesktop.web.desktop.in.in:20
 msgid "New Window"
 msgstr "Uusi ikkuna"
 
-#: data/org.gnome.Epiphany.desktop.in.in:24
+#: data/com.oculusdesktop.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "Uusi incognito-ikkuna"
 
-#: data/org.gnome.epiphany.gschema.xml:13
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr "Selainikkuna"
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "Selaa kohdistinselaustilassa"
 
-#: data/org.gnome.epiphany.gschema.xml:17
+#: data/com.oculusdesktop.web.gschema.xml:16
 msgid "Home page"
 msgstr "Kotisivu"
 
-#: data/org.gnome.epiphany.gschema.xml:18
+#: data/com.oculusdesktop.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "Käyttäjän kotisivun osoite."
 
-#: data/org.gnome.epiphany.gschema.xml:22
+#: data/com.oculusdesktop.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "Oletushakukone"
 
-#: data/org.gnome.epiphany.gschema.xml:23
+#: data/com.oculusdesktop.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "Oletuksena käytettävän hakukoneen nimi."
 
-#: data/org.gnome.epiphany.gschema.xml:27
+#: data/com.oculusdesktop.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "Incognito-hakukone"
 
-#: data/org.gnome.epiphany.gschema.xml:28
+#: data/com.oculusdesktop.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "Incognito-tilassa valitun hakukoneen nimi."
 
-#: data/org.gnome.epiphany.gschema.xml:39
+#: data/com.oculusdesktop.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "Luettelo hakukoneista."
 
-#: data/org.gnome.epiphany.gschema.xml:40
+#: data/com.oculusdesktop.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -99,37 +121,37 @@ msgid ""
 "the search engine."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:50
+#: data/com.oculusdesktop.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "Käytä hakuehdotuksia"
 
-#: data/org.gnome.epiphany.gschema.xml:51
+#: data/com.oculusdesktop.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "Näytetäänkö hakuehdotuksia osoiterivillä."
 
-#: data/org.gnome.epiphany.gschema.xml:55
+#: data/com.oculusdesktop.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "Pakota uudet ikkunat avautumaan välilehtiin"
 
-#: data/org.gnome.epiphany.gschema.xml:56
+#: data/com.oculusdesktop.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 "Pakota uusien ikkunoiden avauspyynnöt avaamaan välilehden uuden ikkunan "
 "sijaan."
 
-#: data/org.gnome.epiphany.gschema.xml:63
+#: data/com.oculusdesktop.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "Palautetaanko viimeisin istunto automaattisesti"
 
-#: data/org.gnome.epiphany.gschema.xml:64
+#: data/com.oculusdesktop.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
 "“crashed” (the session is only restored if the application crashes)."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:68
+#: data/com.oculusdesktop.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
@@ -137,7 +159,7 @@ msgstr ""
 "Viivästetäänkö niiden välilehtien lataamista, jotka eivät ole välittömästi "
 "nähtävissä istunnon palautuksen jälkeen"
 
-#: data/org.gnome.epiphany.gschema.xml:69
+#: data/com.oculusdesktop.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -145,21 +167,21 @@ msgstr ""
 "Kun tämä valinta on tosi, välilehtiä ei ladata istunnonpalautuksen "
 "yhteydessä, ennen kuin käyttäjä vaihtaa haluttuun välilehteen."
 
-#: data/org.gnome.epiphany.gschema.xml:73
+#: data/com.oculusdesktop.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "Luettelo AdBlock-suodattimista"
 
-#: data/org.gnome.epiphany.gschema.xml:74
+#: data/com.oculusdesktop.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:78
+#: data/com.oculusdesktop.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "Kysytäänkö oletusselaimeksi asettamista"
 
-#: data/org.gnome.epiphany.gschema.xml:79
+#: data/com.oculusdesktop.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
@@ -167,20 +189,20 @@ msgstr ""
 "Kun tämä valinta on tosi, selain kysyy ollakseen oletus jos ei ole jo "
 "asetettu oletusselaimeksi."
 
-#: data/org.gnome.epiphany.gschema.xml:83
+#: data/com.oculusdesktop.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "Käynnistä incognito-tilassa"
 
-#: data/org.gnome.epiphany.gschema.xml:84
+#: data/com.oculusdesktop.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr "Kun tämä valinta on tosi, selain käynnistyy aina incognito-tilassa"
 
-#: data/org.gnome.epiphany.gschema.xml:88
+#: data/com.oculusdesktop.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:89
+#: data/com.oculusdesktop.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -189,31 +211,31 @@ msgid ""
 "Prevention data."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:95
+#: data/com.oculusdesktop.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr ""
 "Laajenna välilehtien kokoa siten, että ne täyttävät välilehtipalkissa "
 "käytettävissä olevan tilan."
 
-#: data/org.gnome.epiphany.gschema.xml:96
+#: data/com.oculusdesktop.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:100
+#: data/com.oculusdesktop.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "Näytä osoitepalkki alhaalla"
 
-#: data/org.gnome.epiphany.gschema.xml:101
+#: data/com.oculusdesktop.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "Näytetäänkö osoitepalkki alhaalla."
 
-#: data/org.gnome.epiphany.gschema.xml:105
+#: data/com.oculusdesktop.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "Välilehtipalkin näkyvyyskäytäntö."
 
-#: data/org.gnome.epiphany.gschema.xml:106
+#: data/com.oculusdesktop.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -221,42 +243,42 @@ msgid ""
 "ignored in Pantheon desktop, and “always” value is used."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:110
+#: data/com.oculusdesktop.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "Pidä ikkuna avoinna viimeisen välilehden sulkemisen myötä"
 
-#: data/org.gnome.epiphany.gschema.xml:111
+#: data/com.oculusdesktop.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 "Jos käytössä, sovelluksen ikkuna pidetään avoinna kun viimeinen välilehti "
 "suljetaan."
 
-#: data/org.gnome.epiphany.gschema.xml:115
+#: data/com.oculusdesktop.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "Näytä WebKit-ominaisuuksien asetussivu."
 
-#: data/org.gnome.epiphany.gschema.xml:116
+#: data/com.oculusdesktop.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
 "Tech Preview, and true is always used."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:120
+#: data/com.oculusdesktop.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:121
+#: data/com.oculusdesktop.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:127
+#: data/com.oculusdesktop.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "Lukunäkymän artikkelin fonttityyli."
 
-#: data/org.gnome.epiphany.gschema.xml:128
+#: data/com.oculusdesktop.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -264,11 +286,11 @@ msgstr ""
 "Määrittää päärungon tekstin tyylin artikkeleissa lukunäkymää käyttäessä. "
 "Mahdolliset vaihtoehdot ovat “sans” ja “serif”."
 
-#: data/org.gnome.epiphany.gschema.xml:132
+#: data/com.oculusdesktop.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "Lukunäkymän väriteema."
 
-#: data/org.gnome.epiphany.gschema.xml:133
+#: data/com.oculusdesktop.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -276,197 +298,199 @@ msgid ""
 "wide dark style preference, such as GNOME 42 and newer."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:139
+#: data/com.oculusdesktop.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "Fontin vähimmäiskoko"
 
-#: data/org.gnome.epiphany.gschema.xml:143
-msgid "Use GNOME fonts"
-msgstr "Käytä järjestelmän fontteja"
+#: data/com.oculusdesktop.web.gschema.xml:142
+#, fuzzy
+msgid "Use system fonts"
+msgstr "Käytä mukautettuja fontteja"
 
-#: data/org.gnome.epiphany.gschema.xml:144
-msgid "Use GNOME font settings."
+#: data/com.oculusdesktop.web.gschema.xml:143
+#, fuzzy
+msgid "Use the system font settings."
 msgstr "Käytä Gnomen fonttiasetuksia."
 
-#: data/org.gnome.epiphany.gschema.xml:148
+#: data/com.oculusdesktop.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "Omavalintainen pääteviivaton fontti"
 
-#: data/org.gnome.epiphany.gschema.xml:149
+#: data/com.oculusdesktop.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:153
+#: data/com.oculusdesktop.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "Omavalintainen päätteellinen fontti"
 
-#: data/org.gnome.epiphany.gschema.xml:154
+#: data/com.oculusdesktop.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:158
+#: data/com.oculusdesktop.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "Omavalintainen tasalevyinen fontti"
 
-#: data/org.gnome.epiphany.gschema.xml:159
+#: data/com.oculusdesktop.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:163
+#: data/com.oculusdesktop.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "Käytä omavalintaisia tyylejä"
 
-#: data/org.gnome.epiphany.gschema.xml:164
+#: data/com.oculusdesktop.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr ""
 "Käytä omavalintaista CSS-tiedostoa verkkosivuston CSS-tiedoston lisäksi."
 
-#: data/org.gnome.epiphany.gschema.xml:168
+#: data/com.oculusdesktop.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "Käytä omavalintaista JS:iä"
 
-#: data/org.gnome.epiphany.gschema.xml:169
+#: data/com.oculusdesktop.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "Käytä omavalintaista JS-tiedostoa verkkosivuston muokkaamiseksi."
 
-#: data/org.gnome.epiphany.gschema.xml:173
+#: data/com.oculusdesktop.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "Ota oikoluku käyttöön"
 
-#: data/org.gnome.epiphany.gschema.xml:174
+#: data/com.oculusdesktop.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "Oikolue mikä tahansa muokattaville alueille kirjoitettu teksti."
 
-#: data/org.gnome.epiphany.gschema.xml:178
+#: data/com.oculusdesktop.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "Oletusmerkistö"
 
-#: data/org.gnome.epiphany.gschema.xml:179
+#: data/com.oculusdesktop.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 "Oletusmerkistökoodaus. Hyväksytyt arvot ovat ne, joita WebKitGTK ymmärtää."
 
-#: data/org.gnome.epiphany.gschema.xml:183
+#: data/com.oculusdesktop.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "Kielet"
 
-#: data/org.gnome.epiphany.gschema.xml:184
+#: data/com.oculusdesktop.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "Ensisijaiset kielet. Jono maa-asetusten locale-koodeja tai \"system\" "
 "käyttääksesi järjestelmän maa-asetustoa."
 
-#: data/org.gnome.epiphany.gschema.xml:188
+#: data/com.oculusdesktop.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "Salli ponnahdusikkunat"
 
-#: data/org.gnome.epiphany.gschema.xml:189
+#: data/com.oculusdesktop.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 "Salli sivustojen avata ponnahdusikkunoita JavaScriptiä käyttäen (jos "
 "JavaScript on sallittu)"
 
-#: data/org.gnome.epiphany.gschema.xml:193
+#: data/com.oculusdesktop.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "Piilota evästebanneri"
 
-#: data/org.gnome.epiphany.gschema.xml:194
+#: data/com.oculusdesktop.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "Piilota evästebannerit."
 
-#: data/org.gnome.epiphany.gschema.xml:198
+#: data/com.oculusdesktop.web.gschema.xml:197
 msgid "User agent"
 msgstr "Käyttäjätunniste (user-agent)"
 
-#: data/org.gnome.epiphany.gschema.xml:199
+#: data/com.oculusdesktop.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
 msgstr "Selaimen tunniste, jonka avulla verkkopalvelimet tunnistavat selaimen."
 
-#: data/org.gnome.epiphany.gschema.xml:203
+#: data/com.oculusdesktop.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "Käytä mainossuodatusta (Adblock)"
 
-#: data/org.gnome.epiphany.gschema.xml:204
+#: data/com.oculusdesktop.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "Estetäänkö upotetut mainokset, joita verkkosivustot saattavat näyttää."
 
-#: data/org.gnome.epiphany.gschema.xml:208
+#: data/com.oculusdesktop.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "Muista salasanat"
 
-#: data/org.gnome.epiphany.gschema.xml:209
+#: data/com.oculusdesktop.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr ""
 "Tallennetaanko sivustojen salasanat ja käytetäänkö salasanakenttien "
 "automaattitäyttöä."
 
-#: data/org.gnome.epiphany.gschema.xml:213
+#: data/com.oculusdesktop.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "Täytä automaattisesti lomakkeiden tiedot"
 
-#: data/org.gnome.epiphany.gschema.xml:214
+#: data/com.oculusdesktop.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "Täytetäänkö verkkosivustojen lomakekentät automaattisesti."
 
-#: data/org.gnome.epiphany.gschema.xml:218
+#: data/com.oculusdesktop.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "Käytä sivustokohtaisia kikkoja"
 
-#: data/org.gnome.epiphany.gschema.xml:219
+#: data/com.oculusdesktop.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:223
+#: data/com.oculusdesktop.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:224
+#: data/com.oculusdesktop.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "Käytetäänkö älykästä seurannan suojausta (ITP)."
 
-#: data/org.gnome.epiphany.gschema.xml:228
+#: data/com.oculusdesktop.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "Salli verkkosivustojen tallentaa paikallista verkkosivuston dataa"
 
-#: data/org.gnome.epiphany.gschema.xml:229
+#: data/com.oculusdesktop.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:233
+#: data/com.oculusdesktop.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "Uusien sivujen zoomauksen oletustaso"
 
-#: data/org.gnome.epiphany.gschema.xml:237
+#: data/com.oculusdesktop.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "Lukunäkymän zoomauksen oletustaso."
 
-#: data/org.gnome.epiphany.gschema.xml:238
+#: data/com.oculusdesktop.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "Asettaa zoomauksen tason lukunäkymän sivuille."
 
-#: data/org.gnome.epiphany.gschema.xml:242
+#: data/com.oculusdesktop.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "Käytä automaattihakua"
 
-#: data/org.gnome.epiphany.gschema.xml:243
+#: data/com.oculusdesktop.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -474,11 +498,11 @@ msgid ""
 "selected from the dropdown menu."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:247
+#: data/com.oculusdesktop.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "Käytä hiirieleitä"
 
-#: data/org.gnome.epiphany.gschema.xml:248
+#: data/com.oculusdesktop.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -486,35 +510,35 @@ msgstr ""
 "Käytetäänkö hiirieleitä. Hiirieleet pohjautuvat Operan toimintaan, ja eleet "
 "aktivoidaan käyttäen hiiren keskimmäistä painiketta sekä hiirielettä."
 
-#: data/org.gnome.epiphany.gschema.xml:252
+#: data/com.oculusdesktop.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "Käytä eleitä liikkumiseen"
 
-#: data/org.gnome.epiphany.gschema.xml:253
+#: data/com.oculusdesktop.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:257
+#: data/com.oculusdesktop.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "Viimeisin lähetyskansio"
 
-#: data/org.gnome.epiphany.gschema.xml:258
+#: data/com.oculusdesktop.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "Pidä kirjaa viimeisimmästä lähetyskansiosta"
 
-#: data/org.gnome.epiphany.gschema.xml:262
+#: data/com.oculusdesktop.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "Viimeisin latauskansio"
 
-#: data/org.gnome.epiphany.gschema.xml:263
+#: data/com.oculusdesktop.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "Muista viimeisin latauskansio"
 
-#: data/org.gnome.epiphany.gschema.xml:267
+#: data/com.oculusdesktop.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "Laitteistokiihdytyksen käytäntö"
 
-#: data/org.gnome.epiphany.gschema.xml:268
+#: data/com.oculusdesktop.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -522,130 +546,110 @@ msgid ""
 "could expose severe hardware-specific graphics driver bugs."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:272
+#: data/com.oculusdesktop.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "Kysy aina latauskansiota"
 
-#: data/org.gnome.epiphany.gschema.xml:273
+#: data/com.oculusdesktop.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr "Esitetäänkö jokaisen latauksen yhteydessä kansiovalitsin."
 
-#: data/org.gnome.epiphany.gschema.xml:277
+#: data/com.oculusdesktop.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:278
+#: data/com.oculusdesktop.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "Vaihdetaanko automaattisesti uuteen välilehteen."
 
-#: data/org.gnome.epiphany.gschema.xml:282
-msgid "Enable WebExtensions"
-msgstr "Käytä WebExtensionsia"
-
-#: data/org.gnome.epiphany.gschema.xml:283
-msgid ""
-"Whether to enable WebExtensions. WebExtensions is a cross-browser system for "
-"extensions."
-msgstr ""
-"Käytetäänkö WebExtensionsia. WebExtensions on selainten yhteinen järjestelmä "
-"laajennuksille."
-
-#: data/org.gnome.epiphany.gschema.xml:287
-msgid "Active WebExtensions"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:288
-msgid "Indicates which WebExtensions are set to active."
-msgstr "Ilmaisee mitkä WebExtensionsit on asetettu aktiiviseksi."
-
-#: data/org.gnome.epiphany.gschema.xml:292
+#: data/com.oculusdesktop.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "Näytä kehittäjätoiminnot"
 
-#: data/org.gnome.epiphany.gschema.xml:293
+#: data/com.oculusdesktop.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:297
+#: data/com.oculusdesktop.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "Näytä aina koko URL-osoite"
 
-#: data/org.gnome.epiphany.gschema.xml:298
+#: data/com.oculusdesktop.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 "Näytetäänkö koko URL-osoite osoitepalkissa myös silloin, kun kohdistus on "
 "muualla."
 
-#: data/org.gnome.epiphany.gschema.xml:302
+#: data/com.oculusdesktop.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "Avaa URI:t automaattisesti"
 
-#: data/org.gnome.epiphany.gschema.xml:303
+#: data/com.oculusdesktop.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:309
+#: data/com.oculusdesktop.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "Verkkosovelluksen lisäosoitteet"
 
-#: data/org.gnome.epiphany.gschema.xml:310
+#: data/com.oculusdesktop.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "Luettelo osoitteista, jotka tulee avata verkkosovelluksella"
 
-#: data/org.gnome.epiphany.gschema.xml:314
+#: data/com.oculusdesktop.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "Näytä liikkumispainikkeet WebAppissa"
 
-#: data/org.gnome.epiphany.gschema.xml:315
+#: data/com.oculusdesktop.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "Näytetäänkö liikkumispainikkeet WebAppissa."
 
-#: data/org.gnome.epiphany.gschema.xml:319
+#: data/com.oculusdesktop.web.gschema.xml:308
 msgid "Run in background"
 msgstr "Suorita taustalla"
 
-#: data/org.gnome.epiphany.gschema.xml:320
+#: data/com.oculusdesktop.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
 msgstr ""
 "Jos käytössä, sovellus pidetään käynnissä taustalla kun ikkuna suljetaan."
 
-#: data/org.gnome.epiphany.gschema.xml:324
+#: data/com.oculusdesktop.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "WebApp on järjestelmänlaajuinen"
 
-#: data/org.gnome.epiphany.gschema.xml:325
+#: data/com.oculusdesktop.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "Jos käytössä, sovellusta ei voi muokata tai poistaa."
 
-#: data/org.gnome.epiphany.gschema.xml:331
+#: data/com.oculusdesktop.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "Latauskansio"
 
-#: data/org.gnome.epiphany.gschema.xml:332
+#: data/com.oculusdesktop.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:339
+#: data/com.oculusdesktop.web.gschema.xml:328
 msgid "Window position"
 msgstr "Ikkunan sijainti"
 
-#: data/org.gnome.epiphany.gschema.xml:340
+#: data/com.oculusdesktop.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr "Uuden ikkunan, ei aiemmasta istunnosta palautetun, sijainti näytöllä."
 
-#: data/org.gnome.epiphany.gschema.xml:344
+#: data/com.oculusdesktop.web.gschema.xml:333
 msgid "Window size"
 msgstr "Ikkunan koko"
 
-#: data/org.gnome.epiphany.gschema.xml:345
+#: data/com.oculusdesktop.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
@@ -653,187 +657,31 @@ msgstr ""
 "Koko mitä käytetään uudelle ikkunalle, jota ei palauteta edellisestä "
 "istunnosta."
 
-#: data/org.gnome.epiphany.gschema.xml:349
+#: data/com.oculusdesktop.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "On suurennettu"
 
-#: data/org.gnome.epiphany.gschema.xml:350
+#: data/com.oculusdesktop.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:365
+#: data/com.oculusdesktop.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "Poista käytöstä eteen- ja taaksepäinpainikkeet"
 
-#: data/org.gnome.epiphany.gschema.xml:366
+#: data/com.oculusdesktop.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:384
-msgid "Firefox Sync Token Server URL"
-msgstr "Firefox Sync -polettipalvelimen URL"
-
-#: data/org.gnome.epiphany.gschema.xml:385
-msgid "URL to a custom Firefox Sync token server."
-msgstr "Omavalintaisen Firefox Sync -polettipalvelimen URL-osoite."
-
-#: data/org.gnome.epiphany.gschema.xml:389
-msgid "Firefox Sync Accounts Server URL"
-msgstr "Firefox Sync -tilien palvelimen URL"
-
-#: data/org.gnome.epiphany.gschema.xml:390
-msgid "URL to a custom Firefox Sync accounts server."
-msgstr "Omavalintaisen Firefox Sync -tilipalvelimen URL-osoite."
-
-#: data/org.gnome.epiphany.gschema.xml:394
-msgid "Currently signed in sync user"
-msgstr "Parhaillaan sisäänkirjautuneena oleva synkronointikäyttäjä"
-
-#: data/org.gnome.epiphany.gschema.xml:395
-msgid ""
-"The email linked to the Mozilla account used to sync data with Mozilla’s "
-"servers."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:399
-msgid "Last sync timestamp"
-msgstr "Viimeisimmän synkronoinnin aikaleima"
-
-#: data/org.gnome.epiphany.gschema.xml:400
-msgid "The UNIX time at which last sync was made in seconds."
-msgstr "UNIX-aika, jolloin viimeisin synkronointi tehtiin, sekunneissa."
-
-#: data/org.gnome.epiphany.gschema.xml:404
-msgid "Sync device ID"
-msgstr "Synkronointilaitteen tunniste"
-
-#: data/org.gnome.epiphany.gschema.xml:405
-msgid "The sync device ID of the current device."
-msgstr "Nykyisen laitteen synkronointilaitetunniste (sync device ID)."
-
-#: data/org.gnome.epiphany.gschema.xml:409
-msgid "Sync device name"
-msgstr "Synkronointilaitteen nimi"
-
-#: data/org.gnome.epiphany.gschema.xml:410
-msgid "The sync device name of the current device."
-msgstr "Nykyisen laitteen synkronointilaitenimi."
-
-#: data/org.gnome.epiphany.gschema.xml:414
-msgid "The sync frequency in minutes"
-msgstr "Synkronointiväli minuuteissa"
-
-#: data/org.gnome.epiphany.gschema.xml:415
-msgid "The number of minutes between two consecutive syncs."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:419
-msgid "Sync data with Firefox"
-msgstr "Synkronoi tiedot Firefoxin kanssa"
-
-#: data/org.gnome.epiphany.gschema.xml:420
-msgid ""
-"TRUE if Ephy collections should be synced with Firefox collections, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:424
-msgid "Enable bookmarks sync"
-msgstr "Käytä kirjanmerkkien synkronointia"
-
-#: data/org.gnome.epiphany.gschema.xml:425
-msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:429
-msgid "Bookmarks sync timestamp"
-msgstr "Kirjanmerkkien synkronoinnin aikaleima"
-
-#: data/org.gnome.epiphany.gschema.xml:430
-msgid "The timestamp at which last bookmarks sync was made."
-msgstr "Aikaleima milloin kirjanmerkkien viimeisin synkronointi tehtiin."
-
-#: data/org.gnome.epiphany.gschema.xml:434
-#: data/org.gnome.epiphany.gschema.xml:449
-#: data/org.gnome.epiphany.gschema.xml:464
-msgid "Initial sync or normal sync"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:435
-msgid ""
-"TRUE if bookmarks collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:439
-msgid "Enable passwords sync"
-msgstr "Käytä salasanojen synkronointia"
-
-#: data/org.gnome.epiphany.gschema.xml:440
-msgid "TRUE if passwords collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:444
-msgid "Passwords sync timestamp"
-msgstr "Salasanojen synkronoinnin aikaleima"
-
-#: data/org.gnome.epiphany.gschema.xml:445
-msgid "The timestamp at which last passwords sync was made."
-msgstr "Aikaleima milloin salasanojen viimeisin synkronointi tehtiin."
-
-#: data/org.gnome.epiphany.gschema.xml:450
-msgid ""
-"TRUE if passwords collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:454
-msgid "Enable history sync"
-msgstr "Käytä historian synkronointia"
-
-#: data/org.gnome.epiphany.gschema.xml:455
-msgid "TRUE if history collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:459
-msgid "History sync timestamp"
-msgstr "Historian synkronoinnin aikaleima"
-
-#: data/org.gnome.epiphany.gschema.xml:460
-msgid "The timestamp at which last history sync was made."
-msgstr "Aikaleima milloin historian viimeisin synkronointi tehtiin."
-
-#: data/org.gnome.epiphany.gschema.xml:465
-msgid ""
-"TRUE if history collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:469
-msgid "Enable open tabs sync"
-msgstr "Käytä avoimien välilehtien synkronointia"
-
-#: data/org.gnome.epiphany.gschema.xml:470
-msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:474
-msgid "Open tabs sync timestamp"
-msgstr "Avoimien välilehtien synkronoinnin aikaleima"
-
-#: data/org.gnome.epiphany.gschema.xml:475
-msgid "The timestamp at which last open tabs sync was made."
-msgstr "Aikaleima milloin avoimien välilehtien viimeisin synkronointi tehtiin."
-
-#: data/org.gnome.epiphany.gschema.xml:486
+#: data/com.oculusdesktop.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:487
+#: data/com.oculusdesktop.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -841,12 +689,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:491
+#: data/com.oculusdesktop.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:492
+#: data/com.oculusdesktop.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -854,12 +702,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:496
+#: data/com.oculusdesktop.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:497
+#: data/com.oculusdesktop.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -867,12 +715,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:501
+#: data/com.oculusdesktop.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:502
+#: data/com.oculusdesktop.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -880,11 +728,11 @@ msgid ""
 "make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:506
+#: data/com.oculusdesktop.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:507
+#: data/com.oculusdesktop.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -892,11 +740,11 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:511
+#: data/com.oculusdesktop.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:512
+#: data/com.oculusdesktop.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -904,12 +752,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:516
+#: data/com.oculusdesktop.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:517
+#: data/com.oculusdesktop.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -917,11 +765,11 @@ msgid ""
 "decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:521
+#: data/com.oculusdesktop.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:522
+#: data/com.oculusdesktop.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -929,78 +777,53 @@ msgid ""
 "media respectively."
 msgstr ""
 
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:9
-msgid ""
-"The web browser for GNOME, featuring tight integration with the desktop and "
-"a simple and intuitive user interface that allows you to focus on your web "
-"pages. If you’re looking for a simple, clean, beautiful view of the web, "
-"this is the browser for you."
-msgstr ""
-"Selain Gnome-työpöydälle, jonka selkeän käyttöliittymän avustuksella pystyt "
-"keskittyä tärkeimpään, eli sivujen sisältöön. Jos etsit helppokäyttöistä ja "
-"selkeää selainta, löysit sen juuri."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:15
-msgid "Web is often referred to by its code name, Epiphany."
-msgstr ""
-"Gnomen verkkoselaimesta käytetään usein myös sen alkuperäistä nimeä Epiphany."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:21
-msgid "A browser window"
-msgstr "Selainikkuna"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:36
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:38 src/window-commands.c:1241
-msgid "The GNOME Project"
-msgstr "Gnome-projekti"
-
-#: embed/ephy-about-handler.c:117 embed/ephy-about-handler.c:119
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
 msgid "Memory usage"
 msgstr "Muistinkulutus"
 
-#: embed/ephy-about-handler.c:172
+#: embed/ephy-about-handler.vala:111
 #, c-format
 msgid "Version %s"
 msgstr "Versio %s"
 
-#: embed/ephy-about-handler.c:203
-msgid "About Web"
-msgstr "Tietoja"
+#: embed/ephy-about-handler.vala:113
+#, fuzzy
+msgid "Oculus Web Technology Preview"
+msgstr "Oculus Webn teknologiaesiversio"
 
-#: embed/ephy-about-handler.c:208 src/window-commands.c:1233
-msgid "Epiphany Technology Preview"
-msgstr "Epiphanyn teknologiaesiversio"
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr ""
 
-#: embed/ephy-about-handler.c:211
+#: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
 msgstr "Selkeä ja nätti näkymä internetiin"
 
 #. Displayed when opening applications without any installed web apps.
-#: embed/ephy-about-handler.c:275 embed/ephy-about-handler.c:278
-#: embed/ephy-about-handler.c:346 embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
 msgid "Apps"
 msgstr "Sovellukset"
 
-#: embed/ephy-about-handler.c:279
+#: embed/ephy-about-handler.vala:177
 msgid "List of installed web apps"
 msgstr "Luettelo asennetuista web app -sovelluksista"
 
 #. Translators: Desktop notification when a new web app is created.
-#: embed/ephy-about-handler.c:331 src/window-commands.c:2026
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
 msgid "Launch"
 msgstr "Käynnistä"
 
-#: embed/ephy-about-handler.c:331
+#: embed/ephy-about-handler.vala:218
 msgid "Delete"
 msgstr "Poista"
 
 #. Note for translators: this refers to the installation date.
-#: embed/ephy-about-handler.c:333
+#: embed/ephy-about-handler.vala:220
 msgid "Installed on:"
 msgstr "Asennettu:"
 
-#: embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:241
 msgid ""
 "You can add your favorite website by clicking <b>Install as Web App…</b> "
 "within the page menu."
@@ -1009,36 +832,36 @@ msgstr ""
 "web app -sovelluksena…</b>."
 
 #. Displayed when opening the browser for the first time.
-#: embed/ephy-about-handler.c:478
-msgid "Welcome to Web"
-msgstr "Tervetuloa verkkoselaimeen"
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr ""
 
-#: embed/ephy-about-handler.c:478
+#: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
 msgstr "Aloita selaaminen, useimmin vieraillut sivut ilmestyvät tähän."
 
-#: embed/ephy-about-handler.c:514
+#: embed/ephy-about-handler.vala:337
 #: embed/web-process-extension/resources/js/overview.js:165
 msgid "Remove from overview"
 msgstr "Poista yleisnäkymästä"
 
-#: embed/ephy-about-handler.c:515
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:313
 msgid "Unpin from overview"
 msgstr "Poista kiinnitys yleisnäkymästä"
 
-#: embed/ephy-about-handler.c:515
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:317
 msgid "Pin to overview"
 msgstr "Kiinnitä yleisnäkymään"
 
-#: embed/ephy-about-handler.c:604 embed/ephy-about-handler.c:605
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
 msgid "Private Browsing"
 msgstr "Yksityinen selaus"
 
-#: embed/ephy-about-handler.c:606
+#: embed/ephy-about-handler.vala:395
 msgid ""
 "You are currently browsing incognito. Pages viewed in this mode will not "
 "show up in your browsing history and all stored information will be cleared "
@@ -1048,14 +871,14 @@ msgstr ""
 "eivät näy selaushistoriassa, ja kaikki selaukseen liittyvät tiedot katoavat "
 "sulkiessasi selainikkunan. Lataamasi tiedostot säilyvät."
 
-#: embed/ephy-about-handler.c:610
+#: embed/ephy-about-handler.vala:396
 msgid ""
 "Incognito mode hides your activity only from people using this computer."
 msgstr ""
 "Incognito-tila piilottaa tekemisesi vain muilta tämän tietokoneen "
 "käyttäjiltä."
 
-#: embed/ephy-about-handler.c:612
+#: embed/ephy-about-handler.vala:397
 msgid ""
 "It will not hide your activity from your employer if you are at work. Your "
 "internet service provider, your government, other governments, the websites "
@@ -1064,46 +887,39 @@ msgstr ""
 "Se ei piilota tekemiäsi työnantajaltasi, internetpalveluntarjoajaltasi, "
 "hallitukselta tai vierailemiltasi sivustoilta."
 
-#: embed/ephy-client-certificate-manager.c:310
-msgid "PIN required"
-msgstr "PIN-koodi vaaditaan"
-
-#: embed/ephy-client-certificate-manager.c:313
+#: embed/ephy-client-certificate-manager.vala:242
 #, c-format
 msgid "Please enter PIN for %s, to authenticate at %s:%d."
 msgstr "Anna kohteen %s PIN-koodi, jotta voit tunnistautua sivustolle %s:%d."
 
-#: embed/ephy-client-certificate-manager.c:321
-#: embed/ephy-client-certificate-manager.c:445 embed/ephy-download.c:765
-#: embed/ephy-web-view.c:1320 src/ephy-history-dialog.c:860
-#: src/ephy-passwords-view.c:156 src/ephy-shell.c:418 src/ephy-window.c:275
-#: src/ephy-window.c:2348 src/preferences/autofill-view.c:365
-#: src/preferences/extension-view.c:115
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr "PIN-koodi vaaditaan"
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
 #: src/resources/gtk/bookmark-properties.blp:29
-#: src/resources/gtk/firefox-sync-dialog.blp:100
-#: src/resources/gtk/history-dialog.blp:55
-#: src/resources/gtk/prefs-lang-dialog.blp:16 src/window-commands.c:364
-#: src/window-commands.c:569 src/window-commands.c:935
-#: src/window-commands.c:1411 src/window-commands.c:2119
-#: src/window-commands.c:3229
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
 msgid "_Cancel"
 msgstr "_Peru"
 
-#: embed/ephy-client-certificate-manager.c:322
+#: embed/ephy-client-certificate-manager.vala:250
 msgid "_Login"
 msgstr "_Kirjaudu"
 
-#: embed/ephy-client-certificate-manager.c:334
+#: embed/ephy-client-certificate-manager.vala:256
 #, fuzzy
-#| msgid "PNG"
 msgid "PIN"
 msgstr "PNG"
 
-#: embed/ephy-client-certificate-manager.c:430
-msgid "Select certificate"
-msgstr "Valitse varmenne"
-
-#: embed/ephy-client-certificate-manager.c:434
+#: embed/ephy-client-certificate-manager.vala:338
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication "
@@ -1111,118 +927,112 @@ msgid ""
 msgstr ""
 "Verkkosivusto %s:%d vaatii, että annat varmenteen tunnistautumista %s varten."
 
-#: embed/ephy-client-certificate-manager.c:439
+#: embed/ephy-client-certificate-manager.vala:341
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication."
 msgstr ""
 "Verkkosivusto %s:%d vaatii, että annat varmenteen tunnistautumista varten."
 
-#: embed/ephy-client-certificate-manager.c:446 src/window-commands.c:368
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr "Valitse varmenne"
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
 msgid "_Select"
 msgstr "_Valitse"
 
-#: embed/ephy-client-certificate-manager.c:488
+#: embed/ephy-client-certificate-manager.vala:382
 msgid "Remember Decision"
 msgstr "Muista valinta"
 
-#: embed/ephy-client-certificate-manager.c:491
+#: embed/ephy-client-certificate-manager.vala:385
 msgid "Never"
 msgstr "Ei koskaan"
 
-#: embed/ephy-client-certificate-manager.c:492
+#: embed/ephy-client-certificate-manager.vala:386
 msgid "For Session"
 msgstr "Istunnon ajaksi"
 
-#: embed/ephy-client-certificate-manager.c:493
+#: embed/ephy-client-certificate-manager.vala:387
 msgid "Permanently"
 msgstr "Pysyvästi"
 
-#: embed/ephy-download.c:713 src/preferences/prefs-general-page.c:589
-msgid "Select a Directory"
-msgstr "Valitse kansio"
-
-#: embed/ephy-download.c:721
-msgid "Select the Destination"
-msgstr "Valitse sijainti"
-
-#: embed/ephy-download.c:763
+#: embed/ephy-download.vala:295
 msgid "Download Requested"
 msgstr "Lataus pyydetty"
 
-#: embed/ephy-download.c:766
+#: embed/ephy-download.vala:299
 msgid "_Download"
 msgstr "_Lataa"
 
 #. Type
-#: embed/ephy-download.c:794
+#: embed/ephy-download.vala:310
 #, c-format
 msgid "Type: %s (%s)"
 msgstr "Tyyppi: %s (%s)"
 
 #. Source
-#: embed/ephy-download.c:800
+#: embed/ephy-download.vala:318
 #, c-format
 msgid "Source: %s"
 msgstr "Lähde: %s"
 
 #. Question
-#: embed/ephy-download.c:806
+#: embed/ephy-download.vala:326
 msgid "Where do you want to save the file?"
 msgstr "Mihin haluat tallentaa tiedoston?"
 
 #. Translators: a desktop notification when a download finishes.
-#: embed/ephy-download.c:965
+#: embed/ephy-download.vala:440
 #, c-format
 msgid "Finished downloading %s"
 msgstr "Lataus %s valmistui"
 
 #. Translators: the title of the notification.
-#: embed/ephy-download.c:967 src/ephy-window.c:4141
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
 msgid "Download finished"
 msgstr "Lataus valmistui"
 
-#. Translators: 'ESC' and 'F11' are keyboard keys.
-#: embed/ephy-embed.c:554
-#, c-format
-msgid "Press %s to exit fullscreen"
-msgstr "Paina %s poistuaksesi koko näytön tilasta"
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "Valitse kansio"
 
-#: embed/ephy-embed.c:554
-msgid "ESC"
-msgstr "ESC"
+#: embed/ephy-download.vala:619
+msgid "Select the Destination"
+msgstr "Valitse sijainti"
 
-#: embed/ephy-embed.c:554
-msgid "F11"
-msgstr "F11"
-
-#. Translators: this means WebDriver control.
-#: embed/ephy-embed.c:828
-msgid "Web is being controlled by automation"
-msgstr "Verkkoselainta ohjataan automaation toimesta"
-
-#: embed/ephy-embed-autofill.c:116
+#: embed/ephy-embed-autofill.vala:82
 msgid "Autofill All Fields"
 msgstr "Täytä kaikki kentät automaattisesti"
 
-#: embed/ephy-embed-autofill.c:125
+#: embed/ephy-embed-autofill.vala:87
 msgid "Autofill Personal Fields"
 msgstr "Täytä henkilökohtaiset kentät automaattisesti"
 
-#: embed/ephy-embed-autofill.c:133
+#: embed/ephy-embed-autofill.vala:92
 msgid "Fill This Field"
 msgstr "Täytä tämä kenttä"
 
-#: embed/ephy-embed-autofill.c:141
+#: embed/ephy-embed-autofill.vala:96
 msgid "Do Not Autofill"
 msgstr "Älä täytä automaattisesti"
 
-#: embed/ephy-embed-shell.c:708
-#, c-format
-msgid "URI %s not authorized to access Epiphany resource %s"
-msgstr "URI %s ei ole valtuutettu käyttämään Epiphanyn resurssia %s"
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "Tyhjä sivu"
 
-#: embed/ephy-embed-utils.c:74
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "Uusi välilehti"
+
+#: embed/ephy-embed-shell.vala:554
+#, fuzzy, c-format
+msgid "URI %s not authorized to access Oculus Web resource %s"
+msgstr "URI %s ei ole valtuutettu käyttämään Oculus Webn resurssia %s"
+
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr "Lähetä sähköposti osoitteeseen ”%s”"
@@ -1235,309 +1045,319 @@ msgstr "Lähetä sähköposti osoitteeseen ”%s”"
 #. * when you hover such link, at the same place as regular URLs when you hover
 #. * a link in a web page.
 #.
-#: embed/ephy-embed-utils.c:86
+#: embed/ephy-embed-utils.vala:84
 #, c-format
 msgid ", “%s”"
 msgstr ", “%s”"
 
-#: embed/ephy-embed-utils.h:32
-msgid "Blank page"
-msgstr "Tyhjä sivu"
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr ""
 
-#. Title for the blank page
-#: embed/ephy-embed-utils.h:33 src/resources/gtk/action-bar-start.blp:104
-msgid "New Tab"
-msgstr "Uusi välilehti"
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr "Paina %s poistuaksesi koko näytön tilasta"
 
-#: embed/ephy-encodings.c:59
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr "ESC"
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr "F11"
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "Arabialainen (_IBM-864)"
 
-#: embed/ephy-encodings.c:60
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "Arabialainen (ISO-_8859-6)"
 
-#: embed/ephy-encodings.c:61
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "Arabialainen (_MacArabic)"
 
-#: embed/ephy-encodings.c:62
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "Arabialainen (_Windows-1256)"
 
-#: embed/ephy-encodings.c:63
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr "Balttilainen (_ISO-8859-13)"
 
-#: embed/ephy-encodings.c:64
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr "Balttilainen (I_SO-8859-4)"
 
-#: embed/ephy-encodings.c:65
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr "Balttilainen (_Windows-1257)"
 
-#: embed/ephy-encodings.c:66
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr "_Armenialainen (ARMSCII-8)"
 
-#: embed/ephy-encodings.c:67
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr "_Georgialainen (GEOSTD8)"
 
-#: embed/ephy-encodings.c:68
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr "Keskieurooppalainen (_IBM-852)"
 
-#: embed/ephy-encodings.c:69
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr "Keskieurooppalainen (I_SO-8859-2)"
 
-#: embed/ephy-encodings.c:70
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr "Keskieurooppalainen (_MacCE)"
 
-#: embed/ephy-encodings.c:71
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr "Keskieurooppalainen (_Windows-1250)"
 
-#: embed/ephy-encodings.c:72
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr "Kiinalainen, yksinkertaistettu (_GB18030)"
 
-#: embed/ephy-encodings.c:73
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr "Kiinalainen, yksinkertaistettu (G_B2312)"
 
-#: embed/ephy-encodings.c:74
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr "Kiinalainen, yksinkertaistettu (GB_K)"
 
-#: embed/ephy-encodings.c:75
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr "Kiinalainen, yksinkertaistettu (_HZ)"
 
-#: embed/ephy-encodings.c:76
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr "Kiinalainen, yksinkertaistettu (_ISO-2022-CN)"
 
-#: embed/ephy-encodings.c:77
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr "Kiinalainen, perinteinen (Big_5)"
 
-#: embed/ephy-encodings.c:78
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr "Kiinalainen, perinteinen (Big5-HK_SCS)"
 
-#: embed/ephy-encodings.c:79
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr "Kiinalainen, perinteinen (_EUC-TW)"
 
-#: embed/ephy-encodings.c:80
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr "Kyrillinen/Venäläinen (_IBM-855)"
 
-#: embed/ephy-encodings.c:81
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr "Kyrillinen/Venäläinen (I_SO-8859-5)"
 
-#: embed/ephy-encodings.c:82
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr "Kyrillinen/Venäläinen (IS_O-IR-111)"
 
-#: embed/ephy-encodings.c:83
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr "Kyrillinen/Venäläinen (_KOI8-R)"
 
-#: embed/ephy-encodings.c:84
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr "Kyrillinen/Venäläinen (_MacCyrillic)"
 
-#: embed/ephy-encodings.c:85
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr "Kyrillinen/Venäläinen (_Windows-1251)"
 
-#: embed/ephy-encodings.c:86
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr "Kyrillinen/_Venäläinen (IBM-866)"
 
-#: embed/ephy-encodings.c:87
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr "Kreikkalainen (_ISO-8859-7)"
 
-#: embed/ephy-encodings.c:88
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr "Kreikkalainen (_MacGreek)"
 
-#: embed/ephy-encodings.c:89
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr "Kreikkalainen (_Windows-1253)"
 
-#: embed/ephy-encodings.c:90
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr "Gujarati (_MacGujarati)"
 
-#: embed/ephy-encodings.c:91
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr "Gurmukhi (Mac_Gurmukhi)"
 
-#: embed/ephy-encodings.c:92
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr "Hindi (Mac_Devanagari)"
 
-#: embed/ephy-encodings.c:93
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr "Heprealainen (_IBM-862)"
 
-#: embed/ephy-encodings.c:94
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr "Heprealainen (IS_O-8859-8-I)"
 
-#: embed/ephy-encodings.c:95
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr "Heprealainen (_MacHebrew)"
 
-#: embed/ephy-encodings.c:96
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr "Heprealainen (_Windows-1255)"
 
-#: embed/ephy-encodings.c:97
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr "_Visuaalinen heprea (ISO-8859-8)"
 
-#: embed/ephy-encodings.c:98
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr "Japanilainen (_EUC-JP)"
 
-#: embed/ephy-encodings.c:99
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr "Japanilainen (_ISO-2022-JP)"
 
-#: embed/ephy-encodings.c:100
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr "Japanilainen (_Shift-JIS)"
 
-#: embed/ephy-encodings.c:101
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr "Korealainen (_EUC-KR)"
 
-#: embed/ephy-encodings.c:102
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr "Korealainen (_ISO-2022-KR)"
 
-#: embed/ephy-encodings.c:103
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr "Korealainen (_JOHAB)"
 
-#: embed/ephy-encodings.c:104
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr "Korealainen (_UHC)"
 
-#: embed/ephy-encodings.c:105
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr "_Kelttiläinen (ISO-8859-14)"
 
-#: embed/ephy-encodings.c:106
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr "_Islantilainen (MacIcelandic)"
 
-#: embed/ephy-encodings.c:107
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr "Pohjoismaalai_nen (ISO-8859-10)"
 
-#: embed/ephy-encodings.c:108
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr "_Persialainen (MacFarsi)"
 
-#: embed/ephy-encodings.c:109
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr "Kroatialainen (Mac_Croatian)"
 
-#: embed/ephy-encodings.c:110
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr "_Romanialainen (MacRomanian)"
 
-#: embed/ephy-encodings.c:111
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr "R_omanialainen (ISO-8859-16)"
 
-#: embed/ephy-encodings.c:112
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr "Etelä_eurooppalainen (ISO-8859-3)"
 
-#: embed/ephy-encodings.c:113
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr "Thai (TIS-_620)"
 
-#: embed/ephy-encodings.c:114
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr "Balttilainen (IS_O-8859-13)"
 
-#: embed/ephy-encodings.c:115
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr "_Thai (Windows-874)"
 
-#: embed/ephy-encodings.c:116
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr "Turkkilainen (_IBM-857)"
 
-#: embed/ephy-encodings.c:117
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr "Turkkilainen (I_SO-8859-9)"
 
-#: embed/ephy-encodings.c:118
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr "Turkkilainen (_MacTurkish)"
 
-#: embed/ephy-encodings.c:119
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr "Turkkilainen (_Windows-1254)"
 
-#: embed/ephy-encodings.c:120
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr "Unicode (UTF-_8)"
 
-#: embed/ephy-encodings.c:121
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr "Kyrillinen/Ukrainalainen (_KOI8-U)"
 
-#: embed/ephy-encodings.c:122
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr "Kyrillinen/Ukrainalainen (Mac_Ukrainian)"
 
-#: embed/ephy-encodings.c:123
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr "Vietnamilainen (_TCVN)"
 
-#: embed/ephy-encodings.c:124
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr "Vietnamilainen (_VISCII)"
 
-#: embed/ephy-encodings.c:125
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr "Vietnamilainen (V_PS)"
 
-#: embed/ephy-encodings.c:126
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr "Vietnamilainen (_Windows-1258)"
 
-#: embed/ephy-encodings.c:127
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr "Läntinen (_IBM-850)"
 
-#: embed/ephy-encodings.c:128
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr "Läntinen (_ISO-8859-1)"
 
-#: embed/ephy-encodings.c:129
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr "Läntinen (IS_O-8859-15)"
 
-#: embed/ephy-encodings.c:130
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr "Läntinen (_MacRoman)"
 
-#: embed/ephy-encodings.c:131
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr "Läntinen (_Windows-1252)"
 
@@ -1545,134 +1365,131 @@ msgstr "Läntinen (_Windows-1252)"
 #. * pollute the "related" part of the encodings menu with them, so we
 #. * set the language group to 0 here.
 #.
-#: embed/ephy-encodings.c:137
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr "Englantilainen (_US-ASCII)"
 
-#: embed/ephy-encodings.c:138
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "Unicode (UTF-_16 BE)"
 
-#: embed/ephy-encodings.c:139
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "Unicode (UTF-1_6 LE)"
 
-#: embed/ephy-encodings.c:140
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "Unicode (UTF-_32 BE)"
 
-#: embed/ephy-encodings.c:141
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "Unicode (UTF-3_2 LE)"
 
 #. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
-#: embed/ephy-encodings.c:220
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "Tuntematon (%s)"
 
-#: embed/ephy-find-toolbar.c:286
+#: embed/ephy-find-toolbar.vala:74
 msgid "Type to search…"
 msgstr "Kirjoita hakeaksesi…"
 
-#: embed/ephy-find-toolbar.c:292
+#: embed/ephy-find-toolbar.vala:80
 msgid "Find previous occurrence of the search string"
 msgstr "Etsi haettavan merkkijonon edellinen esiintymä"
 
-#: embed/ephy-find-toolbar.c:299
+#: embed/ephy-find-toolbar.vala:87
 msgid "Find next occurrence of the search string"
 msgstr "Etsi haettavan merkkijonon seuraava esiintymä"
 
-#: embed/ephy-find-toolbar.c:319
+#: embed/ephy-find-toolbar.vala:107
 msgid "_Case Sensitive"
 msgstr "_Huomioi kirjainkoko"
 
-#: embed/ephy-find-toolbar.c:320
+#: embed/ephy-find-toolbar.vala:108
 msgid "Match Whole _Word Only"
 msgstr "Täsmää vain kokonaisiin sanoi_hin"
 
-#: embed/ephy-find-toolbar.c:323
+#: embed/ephy-find-toolbar.vala:110
 msgid "Search Options"
 msgstr "Hakuvalinnat"
 
-#: embed/ephy-reader-handler.c:316 embed/ephy-view-source-handler.c:261
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
 msgid "%s is not a valid URI"
 msgstr "%s ei ole kelvollinen URI"
 
-#: embed/ephy-search-entry.c:491
+#: embed/ephy-search-entry.vala:109
 msgid "Text not found"
 msgstr "Tekstiä ei löytynyt"
 
-#: embed/ephy-search-entry.c:495
+#: embed/ephy-search-entry.vala:113
 msgid "Search wrapped back to the top"
 msgstr "Haku palautui takaisin sivun yläosaan"
 
-#: embed/ephy-web-view.c:247 lib/ephy-file-dialog-utils.c:76
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
 msgid "All files"
 msgstr "Kaikki tiedostot"
 
-#: embed/ephy-web-view.c:256 lib/ephy-file-dialog-utils.c:64
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
 msgid "All supported types"
 msgstr "Kaikki tuetut tyypit"
 
 #. Translators: Message appears when insecure password form is focused.
-#: embed/ephy-web-view.c:594
+#: embed/ephy-web-view.vala:672
 msgid "This form is not secure ‒ passwords will not be kept private"
 msgstr ""
 "Tämä lomake ei ole salattu ‒ jos kirjoitat salasanan, se näkyy mahdollisesti "
 "myös muille"
 
-#: embed/ephy-web-view.c:595 embed/ephy-web-view.c:3587
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
 msgid "_Dismiss"
 msgstr "_Hylkää"
 
-#: embed/ephy-web-view.c:770
+#: embed/ephy-web-view.vala:870
 msgid "Web process crashed"
 msgstr "Web-prosessi kaatui"
 
-#: embed/ephy-web-view.c:773
+#: embed/ephy-web-view.vala:873
 msgid "Web process terminated due to exceeding memory limit"
 msgstr "Web-prosessi lopetettiin koska se ylitti muistirajan"
 
-#: embed/ephy-web-view.c:776
+#: embed/ephy-web-view.vala:876
 msgid "Web process terminated by API request"
 msgstr "Web-prosessi lopetettiin rajapintapyynnön toimesta"
 
-#: embed/ephy-web-view.c:821
+#: embed/ephy-web-view.vala:922
 msgid "Page Unresponsive"
 msgstr "Sivu ei vastaa"
 
-#: embed/ephy-web-view.c:824
+#: embed/ephy-web-view.vala:923
 #, c-format
 msgid "The current page “%s” is not responding"
 msgstr "Nykyinen sivu “%s” ei vastaa"
 
-#: embed/ephy-web-view.c:828
+#: embed/ephy-web-view.vala:926
 msgid "_Wait"
 msgstr "_Odota"
 
-#: embed/ephy-web-view.c:829
+#: embed/ephy-web-view.vala:927
 msgid "Force _Stop"
 msgstr "_Pakota pysäytys"
 
 #. translators: %s here is the address of the web page
-#: embed/ephy-web-view.c:1075
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr "Ladataan ”%s”…"
 
-#: embed/ephy-web-view.c:1077 embed/ephy-web-view.c:1083
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "Ladataan…"
 
-#: embed/ephy-web-view.c:1313
-msgid "Delete Web App?"
-msgstr "Poistetaanko Web App -sovellus?"
-
-#: embed/ephy-web-view.c:1316
+#: embed/ephy-web-view.vala:1495
 #, c-format
 msgid ""
 "“%s” will be removed. You will have to re-install the website as an app from "
@@ -1681,19 +1498,24 @@ msgstr ""
 "“%s” poistetaan. Sinun tulee asentaa verkkosivusto uudelleen valikosta "
 "sovelluksena, jotta voit käyttää sitä uudelleen."
 
-#: embed/ephy-web-view.c:1321 src/ephy-passwords-view.c:157
-#: src/preferences/autofill-view.c:366 src/resources/gtk/history-dialog.blp:144
+#: embed/ephy-web-view.vala:1497
+msgid "Delete Web App?"
+msgstr "Poistetaanko Web App -sovellus?"
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
 msgid "_Delete"
 msgstr "_Poista"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1749
+#: embed/ephy-web-view.vala:1891
 msgid ""
 "This website presented identification that belongs to a different website."
 msgstr "Tämä verkkosivusto esitti toiselle sivustolle kuuluvan tunnisteen."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1754
+#: embed/ephy-web-view.vala:1896
 msgid ""
 "This website’s identification is too old to trust. Check the date on your "
 "computer’s calendar."
@@ -1702,20 +1524,20 @@ msgstr ""
 "Varmista, että tietokoneesi aika ja päivä ovat oikein."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1759
+#: embed/ephy-web-view.vala:1901
 msgid "This website’s identification was not issued by a trusted organization."
 msgstr ""
 "Tämän sivuston tunnistetta ei myönnetty luotetun organisaation toimesta."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1764
+#: embed/ephy-web-view.vala:1906
 msgid ""
 "This website’s identification could not be processed. It may be corrupted."
 msgstr ""
 "Tämän sivuston tunnistetta ei voitu käsitellä. Tunniste saattaa olla rikki."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1769
+#: embed/ephy-web-view.vala:1911
 msgid ""
 "This website’s identification has been revoked by the trusted organization "
 "that issued it."
@@ -1723,7 +1545,7 @@ msgstr ""
 "Tämän sivuston tunniste on kumottu tunnisteen myöntäneen tahon toimesta."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1774
+#: embed/ephy-web-view.vala:1916
 msgid ""
 "This website’s identification cannot be trusted because it uses very weak "
 "encryption."
@@ -1732,7 +1554,7 @@ msgstr ""
 "salausta."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1779
+#: embed/ephy-web-view.vala:1921
 msgid ""
 "This website’s identification is only valid for future dates. Check the date "
 "on your computer’s calendar."
@@ -1740,26 +1562,50 @@ msgstr ""
 "Tämän sivuston tunniste on kelvollinen vain tulevaisuudessa. Varmista, että "
 "tietokoneesi aika ja päivä ovat oikein."
 
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr "Päivitä"
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr "L"
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+msgid "Go Back"
+msgstr "Siirry takaisin"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+msgctxt "back-access-key"
+msgid "B"
+msgstr "T"
+
 #. Page title when a site cannot be loaded due to a network error.
 #. Page title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1845 embed/ephy-web-view.c:1902
-#, c-format
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
 msgid "Problem Loading Page"
 msgstr "Ongelma sivua ladatessa"
 
 #. Message title when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1848
+#: embed/ephy-web-view.vala:1984
 msgid "Unable to display this website"
 msgstr "Tämän sivun esittäminen epäonnistui"
 
 #. Error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1853
+#: embed/ephy-web-view.vala:1988
 #, c-format
 msgid "The site at %s seems to be unavailable."
 msgstr "Sivu osoitteessa %s ei vaikuta olevan käytettävissä."
 
 #. Further error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1857
+#: embed/ephy-web-view.vala:1990
 msgid ""
 "It may be temporarily inaccessible or moved to a new address. You may wish "
 "to verify that your internet connection is working correctly."
@@ -1768,59 +1614,40 @@ msgstr ""
 "Varmistathan myös, että internetyhteytesi toimii oikein."
 
 #. Technical details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1868
+#: embed/ephy-web-view.vala:1995
 #, c-format
 msgid "The precise error was: %s"
 msgstr "Tarkka virhe: %s"
 
-#. The button on the network error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the page crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the process crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the unresponsive process error page. DO NOT ADD MNEMONICS HERE.
-#. Translators: tooltip for the refresh button
-#: embed/ephy-web-view.c:1873 embed/ephy-web-view.c:1926
-#: embed/ephy-web-view.c:1962 embed/ephy-web-view.c:1998
-#: src/ephy-action-bar-start.c:37 src/ephy-location-entry.c:1597
-msgid "Reload"
-msgstr "Päivitä"
-
-#. Mnemonic for the Reload button on browser error pages.
-#: embed/ephy-web-view.c:1877 embed/ephy-web-view.c:1930
-#: embed/ephy-web-view.c:1966 embed/ephy-web-view.c:2002
-msgctxt "reload-access-key"
-msgid "R"
-msgstr "L"
-
 #. Message title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1905
+#: embed/ephy-web-view.vala:2008
 msgid "Oops! There may be a problem"
 msgstr "Hups! Mahdollinen ongelma"
 
 #. Error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1910
+#: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Web to close unexpectedly."
-msgstr "Sivu %s saattoi aiheuttaa verkkoselaimen odottamattoman sulkeutumisen."
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
+msgstr ""
 
 #. Further error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1917
+#: embed/ephy-web-view.vala:2016
 #, c-format
 msgid "If this happens again, please report the problem to the %s developers."
 msgstr "Jos tämä tapahtuu uudelleen, ilmoita ongelmasta %s-kehittäjille."
 
 #. Page title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1951
-#, c-format
+#: embed/ephy-web-view.vala:2027
 msgid "Problem Displaying Page"
 msgstr "Ongelma sivua näyttäessä"
 
 #. Message title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1954
+#: embed/ephy-web-view.vala:2030
 msgid "Oops!"
 msgstr "Hups!"
 
 #. Error details when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1957
+#: embed/ephy-web-view.vala:2033
 msgid ""
 "Something went wrong while displaying this page. Please reload or visit a "
 "different page to continue."
@@ -1829,18 +1656,17 @@ msgstr ""
 "toiselle sivulle jatkaaksesi."
 
 #. Page title when web content has become unresponsive.
-#: embed/ephy-web-view.c:1987
-#, c-format
+#: embed/ephy-web-view.vala:2043
 msgid "Unresponsive Page"
 msgstr "Sivu ei vastaa"
 
 #. Message title when web content has become unresponsive.
-#: embed/ephy-web-view.c:1990
+#: embed/ephy-web-view.vala:2046
 msgid "Uh-oh!"
 msgstr "Voihan!"
 
 #. Error details when web content has become unresponsive.
-#: embed/ephy-web-view.c:1993
+#: embed/ephy-web-view.vala:2049
 msgid ""
 "This page has been unresponsive for too long. Please reload or visit a "
 "different page to continue."
@@ -1849,18 +1675,17 @@ msgstr ""
 "toiselle sivulle jatkaaksesi."
 
 #. Page title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2029
-#, c-format
+#: embed/ephy-web-view.vala:2059
 msgid "Security Violation"
 msgstr "Tietoturvaloukkaus"
 
 #. Message title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2032
+#: embed/ephy-web-view.vala:2062
 msgid "This Connection is Not Secure"
 msgstr "Tämä yhteys ei ole turvallinen"
 
 #. Error details when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2037
+#: embed/ephy-web-view.vala:2066
 #, c-format
 msgid ""
 "This does not look like the real %s. Attackers might be trying to steal or "
@@ -1869,44 +1694,29 @@ msgstr ""
 "Tämä ei vaikuta olevan oikea %s. Hyökkääjät saattavat yrittää varastaa tai "
 "muuttaa tälle sivustolle menevää tai sivustolta tulevaa liikennettä."
 
-#. The button on the invalid TLS certificate error page. DO NOT ADD MNEMONICS HERE.
-#. The button on no such file error page. DO NOT ADD MNEMONICS HERE.
-#: embed/ephy-web-view.c:2047 embed/ephy-web-view.c:2097
-msgid "Go Back"
-msgstr "Siirry takaisin"
-
-#. Mnemonic for the Go Back button on the invalid TLS certificate error page.
-#. Mnemonic for the Go Back button on the no such file error page.
-#: embed/ephy-web-view.c:2050 embed/ephy-web-view.c:2100
-msgctxt "back-access-key"
-msgid "B"
-msgstr "T"
-
 #. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
-#: embed/ephy-web-view.c:2053
+#: embed/ephy-web-view.vala:2074
 msgid "Accept Risk and Proceed"
 msgstr "Hyväksy riski ja jatka"
 
 #. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
-#: embed/ephy-web-view.c:2057
+#: embed/ephy-web-view.vala:2077
 msgctxt "proceed-anyway-access-key"
 msgid "P"
 msgstr "J"
 
 #. Page title on no such file error page
 #. Message title on the no such file error page.
-#: embed/ephy-web-view.c:2080 embed/ephy-web-view.c:2083
-#, c-format
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
 msgid "File not found"
 msgstr "Tiedostoa ei löytynyt"
 
-#: embed/ephy-web-view.c:2088
+#: embed/ephy-web-view.vala:2092
 #, c-format
 msgid "%s could not be found."
 msgstr "%s ei löytynyt."
 
-#: embed/ephy-web-view.c:2090
-#, c-format
+#: embed/ephy-web-view.vala:2093
 msgid ""
 "Please check the file name for capitalization or other typing errors. Also "
 "check if it has been moved, renamed, or deleted."
@@ -1914,784 +1724,768 @@ msgstr ""
 "Tarkista tiedoston nimi kirjoitusvirheiden varalta. Tarkista myös, onko "
 "tiedosto siirretty, nimetty uudelleen tai poistettu."
 
-#: embed/ephy-web-view.c:2153
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
+
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
+
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2147
 msgid "None specified"
 msgstr "Ei määritetty"
 
-#: embed/ephy-web-view.c:2267
+#: embed/ephy-web-view.vala:2207
 msgid "Technical information"
 msgstr "Tekniset tiedot"
 
-#: embed/web-process-extension/resources/js/ephy.js:182
-msgid "Use and Save Suggested Password"
-msgstr "Käytä ehdotettua salasanaa ja tallenna se"
-
-#: embed/web-process-extension/resources/js/ephy.js:196
-msgid "Generate new password"
-msgstr "Luo uusi salasana"
-
-#: lib/contrib/gnome-languages.c:719
+#: lib/contrib/gnome-languages.vala:411
 msgid "Unspecified"
 msgstr "Ei määritetty"
 
-#: lib/ephy-file-dialog-utils.c:68
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr "WWW-sivut"
 
-#: lib/ephy-file-dialog-utils.c:72
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "Kuvat"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:121 lib/ephy-file-helpers.c:197
-#: src/resources/gtk/action-bar-end.blp:10 src/resources/gtk/action-bar.blp:83
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
 #: src/resources/gtk/prefs-general-page.blp:112
 msgid "Downloads"
 msgstr "Lataukset"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:178 lib/ephy-file-helpers.c:194
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "Työpöytä"
 
-#: lib/ephy-file-helpers.c:191
+#: lib/ephy-file-helpers.vala:96
 msgid "Home"
 msgstr "Koti"
 
-#: lib/ephy-file-helpers.c:428
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr "Väliaikaiskansiota hakemistoon ”%s” ei voi luoda."
 
-#: lib/ephy-file-helpers.c:547
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr "Tiedosto ”%s” on jo olemassa, siirrä se pois tieltä."
 
-#: lib/ephy-file-helpers.c:566
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr "Kansiota ”%s” ei voi luoda."
 
-#: lib/ephy-file-helpers.c:722
+#: lib/ephy-file-helpers.vala:398
 #, c-format
 msgid "Error removing file %s: %s"
 msgstr "Virhe poistaessa tiedostoa %s: %s"
 
-#: lib/ephy-file-helpers.c:740
+#: lib/ephy-file-helpers.vala:405
 #, c-format
 msgid "Error removing directory %s: %s"
 msgstr "Virhe poistaessa kansiota %s: %s"
 
-#: lib/ephy-opensearch-engine.c:112
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
+#, fuzzy
+msgid "Unnamed Download"
+msgstr "_Lataa"
+
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr "Hakukoneen %s kuvaustiedostoa ei voitu ladata: "
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, fuzzy, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr "Hakukoneen %s kuvaustiedostoa ei voitu ladata: "
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr ""
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
 #, c-format
 msgid "The %s search engine template URL can't be valid."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:210
+#: lib/ephy-opensearch-engine.vala:197
 #, c-format
 msgid ""
 "Found unclosed URL template parameter curly bracket at pos %d of URL %s."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:220
+#: lib/ephy-opensearch-engine.vala:204
 #, c-format
 msgid "Found URL template parameter at %d in URL %s, but without any name."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:243
+#: lib/ephy-opensearch-engine.vala:220
 #, c-format
 msgid "Found unknown URL template parameter %s in URL %s."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:262
+#: lib/ephy-opensearch-engine.vala:233
 #, c-format
 msgid ""
 "Parsing of URL template %s succeeded, but no search terms were found so it's "
 "not useful as a search engine."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:339
-#, c-format
-msgid "Skipping <Param> tag as it has no name or value attribute"
-msgstr ""
-
 #. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:447
+#: lib/ephy-opensearch-engine.vala:262
 #, c-format
 msgid "Couldn't parse search engine description file for %s: "
 msgstr "Hakukoneen %s kuvaustiedostoa ei voitu jäsentää: "
 
-#: lib/ephy-opensearch-engine.c:459
-#, c-format
+#: lib/ephy-opensearch-engine.vala:268
 msgid ""
 "Couldn't create search engine as it did not provide sufficient information!"
 msgstr "Hakukonetta ei voitu luoda, koska se ei tarjonnut riittävästi tietoa!"
 
-#. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:517
-#, c-format
-msgid "Couldn't download search engine description file for %s: "
-msgstr "Hakukoneen %s kuvaustiedostoa ei voitu ladata: "
+#: lib/ephy-search-engine.vala:146
+#, fuzzy, c-format
+msgid "Invalid search suggestions URL: %s"
+msgstr "Ota käyttöön hakuehdotukset osoitekentässä"
 
 #. TRANSLATORS: The %s is the URL for the search suggestions.
-#: lib/ephy-search-engine.c:492
+#: lib/ephy-search-engine.vala:153
 #, c-format
 msgid "Couldn't load search engine suggestions from %s: "
 msgstr ""
 
-#: lib/ephy-search-engine.c:501
+#: lib/ephy-search-engine.vala:160
 #, c-format
 msgid "No content provided, length %ld"
 msgstr ""
 
-#: lib/ephy-search-engine.c:520
-#, c-format
+#: lib/ephy-search-engine.vala:175
 msgid ""
 "Got empty JSON response or non-array root node or smaller than 2 elements "
 "array root node"
 msgstr ""
 
 #. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
-#: lib/ephy-search-engine.c:525 lib/ephy-search-engine.c:540
+#: lib/ephy-search-engine.vala:193
 #, c-format
 msgid "Could not parse JSON suggestions from %s with JSON %s: "
 msgstr ""
 
-#. Translators: First %s is the name of the user currently logged in on the
-#. * machine. The second %s is the machine's name. You can use the variables
-#. * in a different order by changing them to %2$s and %1$s.
-#: lib/ephy-sync-utils.c:324
-#, c-format
-msgid "%s’s GNOME Web on %s"
-msgstr "Käyttäjän %s Gnomen verkkoselain tietokoneella %s"
-
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
-#: lib/ephy-time-helpers.c:238
+#: lib/ephy-time-helpers.vala:160
 msgid "Today %I∶%M %p"
 msgstr "Tänään %I∶%M %p"
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
-#: lib/ephy-time-helpers.c:241
+#: lib/ephy-time-helpers.vala:163
 msgid "Today %H∶%M"
 msgstr "Tänään %H.%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:256
+#: lib/ephy-time-helpers.vala:176
 msgid "Yesterday %I∶%M %p"
 msgstr "Eilen %I∶%M %p"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 15∶34"
 #.
-#: lib/ephy-time-helpers.c:261
+#: lib/ephy-time-helpers.vala:181
 msgid "Yesterday %H∶%M"
 msgstr "Eilen %H.%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:279
+#: lib/ephy-time-helpers.vala:196
 msgid "%a %I∶%M %p"
 msgstr "%a %H.%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 15∶34"
 #.
-#: lib/ephy-time-helpers.c:284
+#: lib/ephy-time-helpers.vala:201
 msgid "%a %H∶%M"
 msgstr "%a %H.%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:298
+#: lib/ephy-time-helpers.vala:215
 msgid "%b %d %I∶%M %p"
 msgstr "%e. %Bta %H.%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 15∶34"
 #.
-#: lib/ephy-time-helpers.c:303
+#: lib/ephy-time-helpers.vala:220
 msgid "%b %d %H∶%M"
 msgstr "%e. %Bta %H.%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
-#: lib/ephy-time-helpers.c:309
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%e. %Bta %Y"
 
 #. impossible time or broken locale settings
-#: lib/ephy-time-helpers.c:318
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "Tuntematon"
 
-#: lib/ephy-web-app-utils.c:372
-#, c-format
-msgid "Failed to get desktop filename for webapp id %s"
-msgstr ""
-
-#: lib/ephy-web-app-utils.c:396
+#: lib/ephy-web-app-utils.vala:248
 #, c-format
 msgid "Failed to install desktop file %s: "
 msgstr "Työpöytätiedoston %s asentaminen epäonnistui: "
 
-#: lib/ephy-web-app-utils.c:435
+#: lib/ephy-web-app-utils.vala:265
 #, c-format
 msgid "Profile directory %s already exists"
 msgstr "Profiilihakemisto %s on jo olemassa"
 
-#: lib/ephy-web-app-utils.c:442
+#: lib/ephy-web-app-utils.vala:271
 #, c-format
 msgid "Failed to create directory %s"
 msgstr "Hakemiston %s luominen epäonnistui"
 
-#: lib/ephy-web-app-utils.c:454
+#: lib/ephy-web-app-utils.vala:282
 #, c-format
 msgid "Failed to create .app file: %s"
 msgstr ".app-tiedoston luominen epäonnistui: %s"
 
-#: lib/sync/ephy-password-export.c:123
+#: lib/passwords/ephy-password-export.vala:84
 msgid "Error in exporting passwords to a CSV file"
 msgstr "Virhe vietäessä salasanoja CSV-tiedostoon"
 
-#: lib/sync/ephy-password-import.c:133
-#, c-format
-msgid "Cannot create SQLite connection. Close browser and try again."
-msgstr "SQLite-yhteyttä ei voi luoda. Sulje selain ja yritä uudelleen."
-
-#: lib/sync/ephy-password-import.c:142 lib/sync/ephy-password-import.c:152
-#, c-format
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
 msgid ""
 "Browser password database could not be opened. Close browser and try again."
 msgstr ""
 "Selaimen salasanatietokantaa ei voitu avata. Sulje selain ja yritä uudelleen."
 
-#: lib/sync/ephy-password-import.c:361
+#: lib/passwords/ephy-password-import.vala:295
 msgid "Error in reading CSV file"
 msgstr "Virhe luettaessa CSV-tiedostoa"
 
 #. Translators: The first %s is the username and the second one is the
 #. * security origin where this is happening. Example: gnome@gmail.com and
 #. * https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:472
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
 msgid "Password for %s in a form in %s"
 msgstr "Käyttäjän %s salasana lomakkeelle sivustolla %s"
 
 #. Translators: The %s is the security origin where this is happening.
 #. * Example: https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:476
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
 msgid "Password in a form in %s"
 msgstr "Salasana lomakkeessa sivustolla %s"
 
-#: lib/sync/ephy-sync-service.c:724
-msgid "Response body is empty, do you need to install glib-networking?"
-msgstr ""
-"Vastauksen sisältö on tyhjä; kenties sinun täytyy asentaa glib-networking."
-
-#: lib/sync/ephy-sync-service.c:782
-msgid "Failed to obtain storage credentials."
-msgstr ""
-
-#: lib/sync/ephy-sync-service.c:783 lib/sync/ephy-sync-service.c:1543
-msgid "Please visit Firefox Sync and sign in again to continue syncing."
-msgstr ""
-"Käy Firefox Syncissa ja kirjaudu sisään uudelleen jatkaaksesi synkronointia."
-
-#: lib/sync/ephy-sync-service.c:1568
-#, c-format
-msgid "The sync secrets for the current sync user are invalid: %s"
-msgstr "Nykyisen käyttäjän synkronointisalaisuudet ovat virheelliset: %s"
-
-#: lib/sync/ephy-sync-service.c:1575
-#, c-format
-msgid "The sync secrets for the current sync user are not valid JSON: %s"
-msgstr ""
-"Nykyisen käyttäjän synkronointisalaisuudet eivät ole kelvollista JSON:ia: %s"
-
-#: lib/sync/ephy-sync-service.c:1602
-#, c-format
-msgid "Could not find the sync secrets for the current sync user: %s"
-msgstr ""
-"Nykyisen synkronointikäyttäjän synkronointisalaisuuksia ei löytynyt: %s"
-
-#: lib/sync/ephy-sync-service.c:1608
-msgid "Could not find the sync secrets for the current sync user."
-msgstr "Nykyisen synkronointikäyttäjän synkronointisalaisuuksia ei löytynyt."
-
-#: lib/sync/ephy-sync-service.c:1652
-msgid ""
-"Failed to store sync secrets (is the secret service or secrets portal "
-"broken?): "
-msgstr ""
-
-#. Translators: %s is the email of the user.
-#: lib/sync/ephy-sync-service.c:1694
-#, c-format
-msgid "The sync secrets of %s"
-msgstr "Käyttäjän %s synkronointisalaisuudet"
-
-#: lib/sync/ephy-sync-service.c:1724
+#: lib/passwords/ephy-password-manager.vala:666
 #, fuzzy
-#| msgid "Failed to upload crypto/keys record."
-msgid "Failed to upload client record."
-msgstr "Tietueen crypto/keys lähettäminen epäonnistui."
+msgid "Password record not found"
+msgstr "%s ei löytynyt."
 
-#: lib/sync/ephy-sync-service.c:1924
-msgid "Failed to upload crypto/keys record."
-msgstr "Tietueen crypto/keys lähettäminen epäonnistui."
-
-#: lib/sync/ephy-sync-service.c:2064
-msgid "Failed to retrieve crypto keys."
-msgstr "Salausavainten noutaminen epäonnistui."
-
-#: lib/sync/ephy-sync-service.c:2118
-msgid "Failed to upload meta/global record."
-msgstr "Tietueen meta/global lähettäminen epäonnistui."
-
-#. Translators: the %d is the storage version, the \n is a newline character.
-#: lib/sync/ephy-sync-service.c:2240
-#, c-format
-msgid ""
-"Your Mozilla account uses storage version %d. Web only supports version %d."
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
 msgstr ""
-"Mozilla-tilisi käyttää tallennustilan versiota %d. Gnomen verkkoselain tukee "
-"ainoastaan versiota %d."
 
-#: lib/sync/ephy-sync-service.c:2251
-msgid "Failed to verify storage version."
-msgstr "Tallennustilan version vahvistaminen epäonnistui."
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
+msgstr ""
 
-#: src/bookmarks/ephy-bookmark-properties.c:148
+#: oculus/ask.vala:101
+msgid "Summarize"
+msgstr ""
+
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
+msgstr ""
+
+#: oculus/ask.vala:102
+msgid "Key points"
+msgstr ""
+
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain selection"
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate selection"
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
+msgstr ""
+
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
+msgstr "Suosikit"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:201
 msgid "Select current tag"
 msgstr "Valitse nykyinen tunniste"
 
-#: src/bookmarks/ephy-bookmark-properties.c:164
+#: src/bookmarks/ephy-bookmark-properties.vala:213
 msgid "Remove current tag"
 msgstr "Poista nykyinen tunniste"
 
-#: src/bookmarks/ephy-bookmark-properties.c:314
+#: src/bookmarks/ephy-bookmark-properties.vala:268
 msgid "Add Bookmark"
 msgstr "Lisää kirjanmerkki"
 
-#: src/bookmarks/ephy-bookmark-properties.c:354
-#: src/preferences/prefs-search-engine-page.c:91
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
 msgid "This field is required"
 msgstr "Tämä kenttä on pakollinen"
 
-#: src/bookmarks/ephy-bookmark-properties.c:356
-#: src/preferences/prefs-search-engine-page.c:96
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
 msgid "Address must start with either http:// or https://"
 msgstr "Osoitteen tulee alkaa joko http:// tai https://"
 
-#: src/bookmarks/ephy-bookmark-properties.c:358
-#: src/preferences/prefs-search-engine-page.c:117
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
 msgid "Address is not a valid URL"
 msgstr "Osoite ei ole kelvollinen URL-osoite"
 
-#: src/bookmarks/ephy-bookmarks-dialog.c:658
-#: src/resources/gtk/bookmark-row.blp:66 src/resources/gtk/lang-row.blp:34
-msgid "Move Controls"
-msgstr "Siirrä ohjaimet"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:663
-#: src/resources/gtk/bookmark-row.blp:7 src/resources/gtk/lang-row.blp:7
-msgid "Move Up"
-msgstr "Siirrä ylös"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:664
-#: src/resources/gtk/bookmark-row.blp:12 src/resources/gtk/lang-row.blp:12
-msgid "Move Down"
-msgstr "Siirrä alas"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:849
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
 msgid "Bookmark removed"
 msgstr "Kirjanmerkki poistettu"
 
 #. Undo, redo.
-#: src/bookmarks/ephy-bookmarks-dialog.c:851 src/ephy-window.c:1014
-#: src/preferences/prefs-features-page.c:277
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
 msgid "_Undo"
 msgstr "_Kumoa"
 
-#: src/bookmarks/ephy-bookmarks-import.c:128
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing tags table"
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
 msgstr ""
-"Tiedosto ei ole kelvollinen Epiphany-kirjanmerkkitiedosto: tunnistetaulu "
+"Tiedosto ei ole kelvollinen Oculus Web -kirjanmerkkitiedosto: tunnistetaulu "
 "puuttuu"
 
-#: src/bookmarks/ephy-bookmarks-import.c:162
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing bookmarks table"
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
 msgstr ""
-"Tiedosto ei ole kelvollinen Epiphany-kirjanmerkkitiedosto: kirjanmerkkitaulu "
-"puuttuu"
+"Tiedosto ei ole kelvollinen Oculus Web -kirjanmerkkitiedosto: "
+"kirjanmerkkitaulu puuttuu"
 
-#: src/bookmarks/ephy-bookmarks-import.c:322
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
+msgstr "Firefox-kirjanmerkkejä ei voitu noutaa!"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr "Mobiili"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:261
 msgid ""
 "Firefox bookmarks database could not be opened. Close Firefox and try again."
 msgstr ""
 "Firefox-kirjanmerkkitietokantaa ei voitu avata. Sulje Firefox ja yritä "
 "uudelleen."
 
-#: src/bookmarks/ephy-bookmarks-import.c:336
-#: src/bookmarks/ephy-bookmarks-import.c:372
-#, c-format
-msgid "Firefox bookmarks could not be retrieved!"
-msgstr "Firefox-kirjanmerkkejä ei voitu noutaa!"
-
-#: src/bookmarks/ephy-bookmarks-import.c:574
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
 msgid "HTML bookmarks database could not be opened: %s"
 msgstr "HTML-kirjanmerkkitietokantaa ei voitu avata: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:585
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
 msgid "HTML bookmarks database could not be read."
 msgstr "HTML-kirjanmerkkitietokantaa ei voitu lukea."
 
-#: src/bookmarks/ephy-bookmarks-import.c:607
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
 msgid "HTML bookmarks database could not be parsed: %s"
 msgstr "HTML-kirjanmerkkitietokantaa ei voitu jäsentää: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:778
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:533
 msgid "Bookmarks file could not be parsed:"
 msgstr "Kirjanmerkkejä ei voitu jäsentää:"
 
-#: src/bookmarks/ephy-bookmarks-manager.h:34
-msgid "Favorites"
-msgstr "Suosikit"
-
-#: src/bookmarks/ephy-bookmarks-manager.h:35
-msgid "Mobile"
-msgstr "Mobiili"
-
-#: src/context-menu-commands.c:302
-msgid "Save Link As"
-msgstr "Tallenna linkki nimellä"
-
-#: src/context-menu-commands.c:310
-msgid "Save Image As"
-msgstr "Tallenna kuva nimellä"
-
-#: src/context-menu-commands.c:318
-msgid "Save Media As"
-msgstr "Tallenna media nimellä"
-
 #. Translators: tooltip for the stop button
-#: src/ephy-action-bar-start.c:581 src/ephy-location-entry.c:1606
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
 msgid "Stop"
 msgstr "Pysäytä"
 
-#: src/ephy-certificate-dialog.c:178
-msgid "Show More"
-msgstr "Näytä lisää"
-
-#: src/ephy-certificate-dialog.c:252
-msgid "The certificate does not match this website"
-msgstr "Varmenne ei vastaa tätä verkkosivustoa"
-
-#: src/ephy-certificate-dialog.c:255
-msgid "The certificate has expired"
-msgstr "Varmenne on vanhentunut"
-
-#: src/ephy-certificate-dialog.c:258
-msgid "The signing certificate authority is not known"
-msgstr "Varmenteen myöntäjä ei ole tunnettu"
-
-#: src/ephy-certificate-dialog.c:261
-msgid "The certificate contains errors"
-msgstr "Varmenne sisältää virheitä"
-
-#: src/ephy-certificate-dialog.c:264
-msgid "The certificate has been revoked"
-msgstr "Varmenne on kumottu"
-
-#: src/ephy-certificate-dialog.c:267
-msgid "The certificate is signed using a weak signature algorithm"
-msgstr "Varmenne on allekirjoitettu käyttäen heikkoa algoritmia"
-
-#: src/ephy-certificate-dialog.c:270
-msgid "The certificate activation time is still in the future"
-msgstr "Varmenteen aktivointiaika on tulevaisuudessa"
-
-#: src/ephy-certificate-dialog.c:312
+#: src/ephy-certificate-dialog.vala:100
 msgid "The identity of this website has been verified."
 msgstr "Tämän sivuston identiteetti on vahvistettu."
 
-#: src/ephy-certificate-dialog.c:313
+#: src/ephy-certificate-dialog.vala:101
 msgid "The identity of this website has not been verified."
 msgstr "Tämän sivuston identiteettiä ei ole vahvistettu."
 
 #. Message on certificate dialog
-#: src/ephy-certificate-dialog.c:325
+#: src/ephy-certificate-dialog.vala:109
 msgid "No problems have been detected with your connection."
 msgstr "Yhteydessä ei ole havaittu ongelmia."
 
-#: src/ephy-certificate-dialog.c:328
-msgid ""
-"This certificate is valid. However, resources on this page were sent "
-"insecurely."
-msgstr ""
-"Varmenne on kelvollinen. Siitä huolimatta sivuston resurssit lähetettiin "
-"turvattomasti."
+#: src/ephy-certificate-dialog.vala:190
+msgid "Show More"
+msgstr "Näytä lisää"
 
-#: src/ephy-downloads-popover.c:214 src/resources/gtk/autofill-view.blp:13
-#: src/resources/gtk/passwords-view.blp:11
-msgid "_Clear All"
-msgstr "Tyhjenn_ä kaikki"
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
+msgstr "Varmenne ei vastaa tätä verkkosivustoa"
 
-#: src/ephy-download-widget.c:72
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr "Varmenne on vanhentunut"
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr "Varmenteen myöntäjä ei ole tunnettu"
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr "Varmenne sisältää virheitä"
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr "Varmenne on kumottu"
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr "Varmenne on allekirjoitettu käyttäen heikkoa algoritmia"
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr "Varmenteen aktivointiaika on tulevaisuudessa"
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
+#, c-format
+msgid "Error downloading: %s"
+msgstr "Virhe ladattaessa: %s"
+
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "Valmis"
+
+#: src/ephy-download-widget.vala:74
+msgid "Starting…"
+msgstr "Käynnistetään…"
+
+#: src/ephy-download-widget.vala:130
 #, c-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] "%d sekunti jäljellä"
 msgstr[1] "%d sekuntia jäljellä"
 
-#: src/ephy-download-widget.c:76
+#: src/ephy-download-widget.vala:133
 #, c-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] "%d minuutti jäljellä"
 msgstr[1] "%d minuuttia jäljellä"
 
-#: src/ephy-download-widget.c:80
+#: src/ephy-download-widget.vala:136
 #, c-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] "%d tunti jäljellä"
 msgstr[1] "%d tuntia jäljellä"
 
-#: src/ephy-download-widget.c:84
+#: src/ephy-download-widget.vala:139
 #, c-format
 msgid "%d day left"
 msgid_plural "%d days left"
 msgstr[0] "%d päivä jäljellä"
 msgstr[1] "%d päivää jäljellä"
 
-#: src/ephy-download-widget.c:88
+#: src/ephy-download-widget.vala:142
 #, c-format
 msgid "%d week left"
 msgid_plural "%d weeks left"
 msgstr[0] "%d viikko jäljellä"
 msgstr[1] "%d viikkoa jäljellä"
 
-#: src/ephy-download-widget.c:92
+#: src/ephy-download-widget.vala:145
 #, c-format
 msgid "%d month left"
 msgid_plural "%d months left"
 msgstr[0] "%d kuukausi jäljellä"
 msgstr[1] "%d kuukautta jäljellä"
 
-#: src/ephy-download-widget.c:207 src/ephy-download-widget.c:393
-msgid "Finished"
-msgstr "Valmis"
-
-#: src/ephy-download-widget.c:216
+#: src/ephy-download-widget.vala:224
 msgid "Moved or deleted"
 msgstr "Siirretty tai poistettu"
 
-#: src/ephy-download-widget.c:231 src/ephy-download-widget.c:390
-#, c-format
-msgid "Error downloading: %s"
-msgstr "Virhe ladattaessa: %s"
-
-#: src/ephy-download-widget.c:256
+#: src/ephy-download-widget.vala:246
 msgid "Cancelling…"
 msgstr "Perutaan…"
 
-#: src/ephy-download-widget.c:395
-msgid "Starting…"
-msgstr "Käynnistetään…"
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
+msgstr "Ei käytettävissä incognito-tilassa"
 
-#. Translators: the %s refers to the time at which the last sync was made.
-#. * For example: Today 04:34 PM, Sun 11:25 AM, May 31 06:41 PM.
-#.
-#: src/ephy-firefox-sync-dialog.c:152
-#, c-format
-msgid "Last synchronized: %s"
-msgstr "Viimeksi synkronoitu: %s"
+#: src/ephy-history-dialog.vala:159
+msgid "Clear History"
+msgstr "Tyhjennä historia"
 
-#: src/ephy-firefox-sync-dialog.c:586 src/ephy-firefox-sync-dialog.c:763
-msgid "Something went wrong, please try again later."
-msgstr "Jokin meni pieleen, yritä myöhemmin uudelleen."
-
-#: src/ephy-firefox-sync-dialog.c:1019
-#, c-format
-msgid "%u min"
-msgid_plural "%u mins"
-msgstr[0] "%u min"
-msgstr[1] "%u min"
-
-#: src/ephy-header-bar.c:200
-msgid "Exit Fullscreen"
-msgstr "Poistu koko näytön tilasta"
-
-#: src/ephy-history-dialog.c:265
+#: src/ephy-history-dialog.vala:305
 msgid "Select _None"
 msgstr "_Älä valitse mitään"
 
-#: src/ephy-history-dialog.c:268 src/ephy-window.c:1022
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
 #: src/resources/gtk/history-dialog.blp:47
 msgid "Select _All"
 msgstr "Valitse k_aikki"
 
-#: src/ephy-history-dialog.c:442
-msgid "Link copied"
-msgstr "Linkki kopioitu"
-
-#: src/ephy-history-dialog.c:531
-msgid "Remove the selected pages from history"
-msgstr "Poista valitut sivut historiasta"
-
-#: src/ephy-history-dialog.c:538
-msgid "Copy URL"
-msgstr "Kopioi osoite"
-
-#: src/ephy-history-dialog.c:856
+#: src/ephy-history-dialog.vala:655
 msgid "Clear Browsing History?"
 msgstr "Tyhjennetäänkö selaushistoria?"
 
-#: src/ephy-history-dialog.c:857
+#: src/ephy-history-dialog.vala:656
 msgid "All visible links will be permanently deleted"
 msgstr "Kaikki näkyvät linkit poistetaan pysyvästi"
 
-#: src/ephy-history-dialog.c:861
+#: src/ephy-history-dialog.vala:659
 msgid "Cl_ear"
 msgstr "T_yhjennä"
 
-#: src/ephy-history-dialog.c:1076
-msgid "Unavailable in Incognito Mode"
-msgstr "Ei käytettävissä incognito-tilassa"
-
-#: src/ephy-history-dialog.c:1079
-msgid "Clear History"
-msgstr "Tyhjennä historia"
-
-#: src/ephy-location-entry.c:352 src/resources/gtk/location-entry.blp:77
-msgid "Search for websites, bookmarks, and open tabs"
-msgstr "Etsi verkkosivustoja, kirjanmerkkejä ja avoimia välilehtiä"
-
-#: src/ephy-location-entry.c:377
-msgid "Not Secure — "
-msgstr "Ei turvallinen — "
-
-#: src/ephy-location-entry.c:1331
+#: src/ephy-location-entry.vala:77
 msgid "Secure Site"
 msgstr "Turvallinen sivusto"
 
-#: src/ephy-location-entry.c:1333
+#: src/ephy-location-entry.vala:77
 msgid "Insecure Site"
 msgstr "Turvaton sivusto"
 
-#: src/ephy-main.c:114
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
+msgstr "Etsi verkkosivustoja, kirjanmerkkejä ja avoimia välilehtiä"
+
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
+msgstr "Ei turvallinen — "
+
+#: src/ephy-main.vala:76
 msgid "Open a new browser window instead of a new tab"
 msgstr "Avaa uusi selainikkuna uuden välilehden sijaan"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "Load the given session state file"
 msgstr "Lataa määritetty istuntotilan tiedosto"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "FILE"
 msgstr "TIEDOSTO"
 
-#: src/ephy-main.c:122
+#: src/ephy-main.vala:80
 msgid "Start an instance with user data read-only"
 msgstr ""
 "Käynnistä yksityisinstanssi käyttäjätietojen ollessa \"vain luku\"-tilassa"
 
-#: src/ephy-main.c:126
+#: src/ephy-main.vala:82
 msgid "Start a private instance with separate user data"
 msgstr "Käynnistä yksityisinstanssi erillisillä käyttäjätiedoilla"
 
-#: src/ephy-main.c:131
+#: src/ephy-main.vala:85
 msgid "Start a private instance in web application mode"
 msgstr "Käynnistä yksityisinstanssi verkkosovellustilassa"
 
-#: src/ephy-main.c:135
+#: src/ephy-main.vala:87
 msgid "Start a private instance for WebDriver control"
 msgstr "Käynnistä yksityisinstanssi WebDriver-ohjausta varten"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "Custom profile directory for private instance"
 msgstr "Yksityistä istuntoa varten käytettävä profiilihakemisto"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr "DIR"
 
-#: src/ephy-main.c:143
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "URL …"
 
-#: src/ephy-main.c:269
-msgid "Web options"
-msgstr "Verkkoasetukset"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
+msgstr ""
 
-#: src/ephy-passwords-view.c:105
-msgid "Password copied"
-msgstr "Salasana kopioitu"
-
-#: src/ephy-passwords-view.c:152
+#: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
 msgstr "Haluatko poistaa kaikki salasanat?"
 
-#: src/ephy-passwords-view.c:153
+#: src/ephy-passwords-view.vala:138
 msgid "This will clear all locally stored passwords, and can not be undone."
 msgstr ""
 "Tämä tyhjentää kaikki paikallisesti tallennetut salasanat. Toimintoa ei voi "
 "perua."
 
-#: src/ephy-passwords-view.c:253
+#: src/ephy-passwords-view.vala:209
+msgid "Password copied"
+msgstr "Salasana kopioitu"
+
+#: src/ephy-passwords-view.vala:264
 msgid "Copy password"
 msgstr "Kopioi salasana"
 
-#: src/ephy-passwords-view.c:260 src/ephy-window.c:4236
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
 msgid "Username"
 msgstr "Käyttäjätunnus"
 
-#: src/ephy-passwords-view.c:271
+#: src/ephy-passwords-view.vala:278
 msgid "Copy username"
 msgstr "Kopioi käyttäjätunnus"
 
-#: src/ephy-passwords-view.c:278 src/ephy-window.c:4243
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
 msgid "Password"
 msgstr "Salasana"
 
-#: src/ephy-passwords-view.c:291
+#: src/ephy-passwords-view.vala:297
 msgid "Remove Password"
 msgstr "Poista salasana"
 
-#: src/ephy-privacy-report.c:65
+#: src/ephy-privacy-report.vala:99
 msgid "Blocked trackers on this site"
 msgstr "Tällä sivustolla estetyt seuraimet"
 
-#: src/ephy-privacy-report.c:85
+#: src/ephy-privacy-report.vala:112
 msgid "Sites this tracker was found on"
 msgstr "Sivustot, joilta tämä seurain löytyi"
 
-#: src/ephy-privacy-report.c:254
+#: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "GNOME Web prevented %u tracker from following you across websites"
+msgid "Oculus Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"GNOME Web prevented %u trackers from following you across websites"
+"Oculus Web prevented %u trackers from following you across websites"
 msgstr[0] ""
-"Verkkoselain esti %u seurainta jäljittämästä sinua verkkosivustojen välillä"
 msgstr[1] ""
-"Verkkoselain esti %u seurainta jäljittämästä sinua verkkosivustojen välillä"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
+msgstr "Mainokset"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+msgid "Notifications"
+msgstr "Ilmoitukset"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+msgid "Password Saving"
+msgstr "Salasanan tallennus"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr "Sijainnin käyttö"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr "Mikrofonin käyttö"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr "Web-kameran käyttö"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr "Näytön käyttö"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr "Median automaattinen toisto"
+
+#: src/ephy-security-dialog.vala:132
+msgid "Without Sound"
+msgstr "Ilman ääntä"
+
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "Salli"
+
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "Kiellä"
+
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr "Kysy"
 
 #. Label in certificate dialog when site is untrusted. %s is a URL.
-#: src/ephy-security-dialog.c:185
+#: src/ephy-security-dialog.vala:221
 #, c-format
 msgid ""
 "This web site’s digital identification is not trusted. You may have "
@@ -2701,8 +2495,7 @@ msgstr ""
 "yhteydessä hyökkääjään, joka uskottelee olevansa %s"
 
 #. Label in certificate dialog when site uses HTTP. %s is a URL.
-#: src/ephy-security-dialog.c:192
-#, c-format
+#: src/ephy-security-dialog.vala:225
 msgid ""
 "This site has no security. An attacker could see any information you send, "
 "or control the content that you see"
@@ -2710,366 +2503,175 @@ msgstr ""
 "Tämä sivusto ei suojaa yhteyttä. Pahantahtoinen osapuoli voi nähdä "
 "lähettämäsi tiedot tai hallita näkemääsi sisältöä"
 
-#. Label in certificate dialog when site sends mixed content.
-#: src/ephy-security-dialog.c:199
-msgid "This web site did not properly secure your connection"
-msgstr "Tämä sivusto ei vaikuta turvaavan yhteyttä kunnollisesti"
-
 #. Label in certificate dialog on secure sites.
-#: src/ephy-security-dialog.c:204
+#: src/ephy-security-dialog.vala:229
 msgid "Your connection seems to be secure"
 msgstr "Yhteys vaikuttaa turvalliselta"
 
-#: src/ephy-security-dialog.c:489
-msgid "Allow"
-msgstr "Salli"
-
-#: src/ephy-security-dialog.c:490
-msgid "Deny"
-msgstr "Kiellä"
-
-#: src/ephy-security-dialog.c:492
-msgid "Ask"
-msgstr "Kysy"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:515
-msgid "Advertisements"
-msgstr "Mainokset"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:517
-msgid "Notifications"
-msgstr "Ilmoitukset"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:519
-msgid "Password Saving"
-msgstr "Salasanan tallennus"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:521
-msgid "Location Access"
-msgstr "Sijainnin käyttö"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:523
-msgid "Microphone Access"
-msgstr "Mikrofonin käyttö"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:525
-msgid "Webcam Access"
-msgstr "Web-kameran käyttö"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:527
-msgid "Display Access"
-msgstr "Näytön käyttö"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:529
-msgid "Media Autoplay"
-msgstr "Median automaattinen toisto"
-
-#: src/ephy-security-dialog.c:529
-msgid "Without Sound"
-msgstr "Ilman ääntä"
-
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:442
 msgid "Uninstall Web App?"
 msgstr "Poistetaanko Web App -sovellus?"
 
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:443
 msgid "This web appʼs data will be permanently deleted"
 msgstr "Tämän web app -sovelluksen data poistetaan pysyvästi"
 
-#: src/ephy-shell.c:419
+#: src/ephy-shell.vala:446
 msgid "_Uninstall"
 msgstr "_Poista"
 
-#: src/ephy-site-menu-button.c:279 src/resources/gtk/site-menu-button.blp:36
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
 msgid "Edit _Bookmark…"
 msgstr "Muokkaa kirjanmerkkiä…"
 
-#: src/ephy-site-menu-button.c:281
+#: src/ephy-site-menu-button.vala:133
 msgid "Add _Bookmark…"
 msgstr "_Lisää kirjanmerkki…"
 
-#: src/ephy-suggestion-model.c:663
+#: src/ephy-suggestion-model.vala:343
 #, c-format
 msgid "Could not load search engines suggestions: %s"
 msgstr "Hakukoneiden ehdotuksia ei voitu ladata: %s"
 
 #. Translators: tooltip for the new tab button
-#: src/ephy-tab-view.c:658
+#: src/ephy-tab-view.vala:408
 msgid "Open a new tab"
 msgstr "Avaa uusi välilehti"
 
-#: src/ephy-window.c:1015
-msgid "Re_do"
-msgstr "_Tee uudelleen"
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
+msgid "Leave Website?"
+msgstr "Poistutaanko sivustolta?"
 
-#. Edit.
-#: src/ephy-window.c:1018
-msgid "Cu_t"
-msgstr "_Leikkaa"
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
+msgid "A form was modified and has not been submitted"
+msgstr "Lomaketta muokattiin, mutta sitä ei ole lähetetty"
 
-#: src/ephy-window.c:1019
-msgid "_Copy"
-msgstr "_Kopioi"
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
+msgid "_Discard Form"
+msgstr "_Hylkää lomake"
 
-#: src/ephy-window.c:1020
-msgid "_Paste"
-msgstr "L_iitä"
-
-#: src/ephy-window.c:1021
-msgid "_Paste Text Only"
-msgstr "Liitä _vain teksti"
-
-#: src/ephy-window.c:1023
-msgid "Generate _Password"
-msgstr "_Luo salasana"
-
-#: src/ephy-window.c:1025
-msgid "S_end Link by Email…"
-msgstr "Lähetä linkki _sähköpostitse…"
-
-#: src/ephy-window.c:1026
-msgid "Add _Link to Bookmarks"
-msgstr "Lisää _linkki kirjanmerkkeihin"
-
-#: src/ephy-window.c:1028
-msgid "_Reload"
-msgstr "Päi_vitä"
-
-#: src/ephy-window.c:1029
-msgid "_Back"
-msgstr "_Edellinen"
-
-#: src/ephy-window.c:1030
-msgid "_Forward"
-msgstr "_Seuraava"
-
-#. Bookmarks
-#: src/ephy-window.c:1033
-msgid "Add Boo_kmark…"
-msgstr "Lisää _kirjanmerkki…"
-
-#. Links.
-#: src/ephy-window.c:1037
-msgid "Open Link in New _Window"
-msgstr "Avaa linkki _uudessa ikkunassa"
-
-#: src/ephy-window.c:1038
-msgid "Open Link in New _Tab"
-msgstr "Avaa linkki uudessa _välilehdessä"
-
-#: src/ephy-window.c:1039
-msgid "Open Link in I_ncognito Window"
-msgstr "Avaa linkki uudessa in_cognito-ikkunassa"
-
-#: src/ephy-window.c:1040
-msgid "_Save Link As…"
-msgstr "Tallenna linkki _nimellä…"
-
-#: src/ephy-window.c:1041
-msgid "_Copy Link Address"
-msgstr "_Kopioi linkin osoite"
-
-#: src/ephy-window.c:1042
-msgid "_Copy E-mail Address"
-msgstr "Kopioi  s_ähköpostiosoite"
-
-#. Images.
-#: src/ephy-window.c:1046
-msgid "View _Image in New Tab"
-msgstr "Näytä _kuva uudessa välilehdessä"
-
-#: src/ephy-window.c:1047
-msgid "Copy I_mage Address"
-msgstr "Kopioi kuvan _osoite"
-
-#: src/ephy-window.c:1048
-msgid "_Save Image As…"
-msgstr "_Tallenna kuva nimellä…"
-
-#: src/ephy-window.c:1049
-msgid "Set as _Wallpaper"
-msgstr "Aseta ta_ustakuvaksi"
-
-#. Video.
-#: src/ephy-window.c:1053
-msgid "Open Video in New _Window"
-msgstr "Avaa video uuteen _ikkunaan"
-
-#: src/ephy-window.c:1054
-msgid "Open Video in New _Tab"
-msgstr "Avaa video uuteen _välilehteen"
-
-#: src/ephy-window.c:1055
-msgid "_Save Video As…"
-msgstr "_Tallenna video nimellä…"
-
-#: src/ephy-window.c:1056
-msgid "_Copy Video Address"
-msgstr "_Kopioi videon osoite"
-
-#. Audio.
-#: src/ephy-window.c:1060
-msgid "Open Audio in New _Window"
-msgstr "Avaa ääni uudessa _ikkunassa"
-
-#: src/ephy-window.c:1061
-msgid "Open Audio in New _Tab"
-msgstr "Avaa ääni uudessa _välilehdessä"
-
-#: src/ephy-window.c:1062
-msgid "_Save Audio As…"
-msgstr "_Tallenna äänitiedosto nimellä…"
-
-#: src/ephy-window.c:1063
-msgid "_Copy Audio Address"
-msgstr "_Kopioi äänen osoite"
-
-#: src/ephy-window.c:1069
-msgid "Save Pa_ge As…"
-msgstr "Tallenna s_ivu nimellä…"
-
-#: src/ephy-window.c:1070
-msgid "_Take Screenshot…"
-msgstr "Ota _kuvakaappaus…"
-
-#: src/ephy-window.c:1071
-msgid "_Page Source"
-msgstr "_Sivun lähdekoodi"
-
-#: src/ephy-window.c:1451
+#: src/ephy-window.vala:911
 #, c-format
 msgid "Search the Web for “%s”"
 msgstr "Etsi internetistä haulla “%s”"
 
-#: src/ephy-window.c:1480
+#: src/ephy-window.vala:937
 msgid "Open Link"
 msgstr "Avaa linkki"
 
-#: src/ephy-window.c:1482
+#: src/ephy-window.vala:939
 msgid "Open Link In New Tab"
 msgstr "Avaa linkki uudessa välilehdessä"
 
-#: src/ephy-window.c:1484
+#: src/ephy-window.vala:941
 msgid "Open Link In New Window"
 msgstr "Avaa linkki uudessa ikkunassa"
 
-#: src/ephy-window.c:1486
+#: src/ephy-window.vala:943
 msgid "Open Link In Incognito Window"
 msgstr "Avaa linkki incognito-ikkunassa"
 
-#. Additional user interaction is required to prevent malicious websites
-#. * from launching URL handler application's on the user's computer without
-#. * explicit user consent. Notably, websites can download malicious files
-#. * without consent, so they should not be able to also open those files
-#. * without user interaction.
-#.
-#: src/ephy-window.c:2346
+#: src/ephy-window.vala:1473
 #, c-format
 msgid "Allow “%s” to open the “%s” link in an external app"
 msgstr "Salli, että “%s” avaa “%s”-linkin erillisessä sovelluksessa"
 
-#: src/ephy-window.c:2347
+#: src/ephy-window.vala:1474
 msgid "Open in External App?"
 msgstr "Avataanko erillisessä sovelluksessa?"
 
-#: src/ephy-window.c:2349
+#: src/ephy-window.vala:1478
 msgid "_Open Link"
 msgstr "_Avaa linkki"
 
-#: src/ephy-window.c:2355
+#: src/ephy-window.vala:1484
 msgid "Always Allow"
 msgstr "Salli aina"
 
-#: src/ephy-window.c:2637
+#: src/ephy-window.vala:1713
 msgid "Search Engine Available"
 msgstr "Hakukone saatavilla"
 
 #. TRANSLATORS: %s is the name of the search engine for this row in the popover.
-#: src/ephy-window.c:2643
+#: src/ephy-window.vala:1718
 #, c-format
 msgid "Add “%s”"
 msgstr "Lisää “%s”"
 
-#: src/ephy-window.c:2647 src/ephy-window.c:2655
-#: src/preferences/prefs-search-engine-page.c:307
-#: src/preferences/prefs-search-engine-page.c:309
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
 msgid "Add Search Engine"
 msgstr "Lisää hakukone"
 
-#: src/ephy-window.c:3096
+#: src/ephy-window.vala:1992
 msgid "Reader Mode Available"
 msgstr "Lukunäkymä saatavilla"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3195
+#: src/ephy-window.vala:2023
 msgid "Notification Request"
 msgstr "Ilmoituspyyntö"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3197
+#: src/ephy-window.vala:2025
 #, c-format
 msgid "The page at “%s” would like to send you notifications"
 msgstr "Sivu “%s” haluaa lähettää sinulle ilmoituksia"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3202
+#: src/ephy-window.vala:2029
 msgid "Location Access Request"
 msgstr "Sijainnin käyttöpyyntö"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3204
+#: src/ephy-window.vala:2031
 #, c-format
 msgid "The page at “%s” would like to know your location"
 msgstr "Sivu “%s” haluaa tietää sijaintisi"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3209
+#: src/ephy-window.vala:2035
 msgid "Microphone Access Request"
 msgstr "Mikrofonin käyttöpyyntö"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3211
+#: src/ephy-window.vala:2037
 #, c-format
 msgid "The page at “%s” would like to use your microphone"
 msgstr "Sivu “%s” haluaa käyttää mikrofoniasi"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3216
+#: src/ephy-window.vala:2041
 msgid "Webcam Access Request"
 msgstr "Web-kameran käyttöpyyntö"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3218
+#: src/ephy-window.vala:2043
 #, c-format
 msgid "The page at “%s” would like to use your webcam"
 msgstr "Sivu “%s” haluaa käyttää web-kameraasi"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3223
+#: src/ephy-window.vala:2047
 msgid "Webcam and Microphone Access Request"
 msgstr "Web-kameran ja mikrofonin käyttöpyyntö"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3225
+#: src/ephy-window.vala:2049
 #, c-format
 msgid "The page at “%s” would like to use your webcam and microphone"
 msgstr "Sivu “%s” haluaa käyttää web-kameraasi ja mikrofoniasi"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3239
+#: src/ephy-window.vala:2062
 msgid "Website Data Access Request"
 msgstr "Verkkosivuston datan käyttöpyyntö"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3241
+#: src/ephy-window.vala:2064
 #, c-format
 msgid ""
 "The page at “%s” would like to access its own data (including cookies) while "
@@ -3080,294 +2682,418 @@ msgstr ""
 "\"%s\"."
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3246
+#: src/ephy-window.vala:2069
 msgid "Clipboard Access Request"
 msgstr "Leikepöydän käyttöpyyntö"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3248
+#: src/ephy-window.vala:2071
 #, c-format
 msgid "The page at “%s” would like to access your clipboard"
 msgstr "Sivu “%s” haluaa käyttää leikepöytääsi"
 
-#: src/ephy-window.c:3276
+#: src/ephy-window.vala:2092
 msgid "_Ask Later"
 msgstr "_Kysy myöhemmin"
 
-#: src/ephy-window.c:3277
+#: src/ephy-window.vala:2093
 msgid "_Deny"
 msgstr "_Estä"
 
-#: src/ephy-window.c:3278
+#: src/ephy-window.vala:2094
 msgid "_Allow"
 msgstr "_Salli"
 
-#: src/ephy-window.c:3484 src/ephy-window.c:5160
-msgid "Leave Website?"
-msgstr "Poistutaanko sivustolta?"
-
-#: src/ephy-window.c:3485 src/ephy-window.c:5161 src/window-commands.c:1408
-msgid "A form was modified and has not been submitted"
-msgstr "Lomaketta muokattiin, mutta sitä ei ole lähetetty"
-
-#: src/ephy-window.c:3486 src/ephy-window.c:5162 src/window-commands.c:1412
-msgid "_Discard Form"
-msgstr "_Hylkää lomake"
-
-#: src/ephy-window.c:3507
+#: src/ephy-window.vala:2275
 msgid "Download operation"
 msgstr "Lataustoimenpide"
 
-#: src/ephy-window.c:3509
+#: src/ephy-window.vala:2277
 msgid "Show details"
 msgstr "Näytä tiedot"
 
-#: src/ephy-window.c:3511
+#: src/ephy-window.vala:2278
 #, c-format
 msgid "%d download operation active"
 msgid_plural "%d download operations active"
 msgstr[0] "%d lataustoimenpide on käynnissä"
 msgstr[1] "%d lataustoimenpidettä on käynnissä"
 
-#: src/ephy-window.c:3789
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2434
+#, fuzzy
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr ""
+"Käytä Oculus Webn teknologiaesiversiota oletusselaimena ja ulkoisten "
+"linkkien avaamiseen"
+
+#: src/ephy-window.vala:2436
 msgid "Set as Default Browser?"
 msgstr "Asetetaanko oletusselaimeksi?"
 
-#: src/ephy-window.c:3791
-msgid "Use Web as your default web browser and for opening external links"
-msgstr ""
-"Käytä Web-verkkoselainta oletusselaimena ja ulkoisten linkkien avaamiseen"
-
-#: src/ephy-window.c:3793
-msgid ""
-"Use Epiphany Technology Preview as your default web browser and for opening "
-"external links"
-msgstr ""
-"Käytä Epiphanyn teknologiaesiversiota oletusselaimena ja ulkoisten linkkien "
-"avaamiseen"
-
-#: src/ephy-window.c:3797
+#: src/ephy-window.vala:2438
 msgid "_Ask Again Later"
 msgstr "_Kysy myöhemmin uudelleen"
 
-#: src/ephy-window.c:3798
+#: src/ephy-window.vala:2439
 msgid "_No"
 msgstr "_Ei"
 
-#: src/ephy-window.c:3799
+#: src/ephy-window.vala:2440
 msgid "_Yes"
 msgstr "_Kyllä"
 
-#: src/ephy-window.c:4129
+#: src/ephy-window.vala:2610
 msgid "Download started"
 msgstr "Lataus alkoi"
 
-#: src/ephy-window.c:4217
+#: src/ephy-window.vala:2644
+#, fuzzy
+msgid "_Open Folder"
+msgstr "Avaa tiedosto"
+
+#: src/ephy-window.vala:2663
 msgid "Save Password?"
 msgstr "Tallennetaanko salasana?"
 
-#: src/ephy-window.c:4218
+#: src/ephy-window.vala:2664
 msgid "Passwords are saved only on your device and can be removed at any time."
 msgstr ""
 "Salasanat tallennetaan vain laitteellesi, ja ne voi poistaa milloin tahansa."
 
-#: src/ephy-window.c:4220
+#: src/ephy-window.vala:2666
 msgid "Not Now"
 msgstr "Ei nyt"
 
-#: src/ephy-window.c:4221
+#: src/ephy-window.vala:2667
 msgid "Never Save"
 msgstr "Älä tallenna koskaan"
 
-#: src/ephy-window.c:4222
+#: src/ephy-window.vala:2668
 msgid "Save"
 msgstr "Tallenna"
 
-#: src/ephy-window.c:4423
+#: src/ephy-window.vala:2816
 msgctxt "shortcuts dialog"
 msgid "Web App"
 msgstr "Web App"
 
-#: src/ephy-window.c:4426
+#: src/ephy-window.vala:2817
 msgctxt "shortcuts dialog"
 msgid "Install Site as Web App"
 msgstr "Asenna sivu Web App -sovelluksena"
 
-#: src/ephy-window.c:4952
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
+msgid "Re_do"
+msgstr "_Tee uudelleen"
+
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "_Leikkaa"
+
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "_Kopioi"
+
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "L_iitä"
+
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr "Liitä _vain teksti"
+
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
+
+#: src/ephy-window.vala:3034
+msgid "Generate _Password"
+msgstr "_Luo salasana"
+
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr "Lähetä linkki _sähköpostitse…"
+
+#: src/ephy-window.vala:3037
+msgid "Add _Link to Bookmarks"
+msgstr "Lisää _linkki kirjanmerkkeihin"
+
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr "Päi_vitä"
+
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "_Edellinen"
+
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "_Seuraava"
+
+#. Bookmarks
+#: src/ephy-window.vala:3044
+msgid "Add Boo_kmark…"
+msgstr "Lisää _kirjanmerkki…"
+
+#. Links.
+#: src/ephy-window.vala:3047
+msgid "Open Link in New _Window"
+msgstr "Avaa linkki _uudessa ikkunassa"
+
+#: src/ephy-window.vala:3048
+msgid "Open Link in New _Tab"
+msgstr "Avaa linkki uudessa _välilehdessä"
+
+#: src/ephy-window.vala:3049
+msgid "Open Link in I_ncognito Window"
+msgstr "Avaa linkki uudessa in_cognito-ikkunassa"
+
+#: src/ephy-window.vala:3050
+msgid "_Save Link As…"
+msgstr "Tallenna linkki _nimellä…"
+
+#: src/ephy-window.vala:3051
+msgid "_Copy Link Address"
+msgstr "_Kopioi linkin osoite"
+
+#: src/ephy-window.vala:3052
+msgid "_Copy E-mail Address"
+msgstr "Kopioi  s_ähköpostiosoite"
+
+#. Images.
+#: src/ephy-window.vala:3055
+msgid "View _Image in New Tab"
+msgstr "Näytä _kuva uudessa välilehdessä"
+
+#: src/ephy-window.vala:3056
+msgid "Copy I_mage Address"
+msgstr "Kopioi kuvan _osoite"
+
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr "_Tallenna kuva nimellä…"
+
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
+msgstr "Aseta ta_ustakuvaksi"
+
+#. Video.
+#: src/ephy-window.vala:3061
+msgid "Open Video in New _Window"
+msgstr "Avaa video uuteen _ikkunaan"
+
+#: src/ephy-window.vala:3062
+msgid "Open Video in New _Tab"
+msgstr "Avaa video uuteen _välilehteen"
+
+#: src/ephy-window.vala:3063
+msgid "_Save Video As…"
+msgstr "_Tallenna video nimellä…"
+
+#: src/ephy-window.vala:3064
+msgid "_Copy Video Address"
+msgstr "_Kopioi videon osoite"
+
+#. Audio.
+#: src/ephy-window.vala:3067
+msgid "Open Audio in New _Window"
+msgstr "Avaa ääni uudessa _ikkunassa"
+
+#: src/ephy-window.vala:3068
+msgid "Open Audio in New _Tab"
+msgstr "Avaa ääni uudessa _välilehdessä"
+
+#: src/ephy-window.vala:3069
+msgid "_Save Audio As…"
+msgstr "_Tallenna äänitiedosto nimellä…"
+
+#: src/ephy-window.vala:3070
+msgid "_Copy Audio Address"
+msgstr "_Kopioi äänen osoite"
+
+#: src/ephy-window.vala:3076
+msgid "Save Pa_ge As…"
+msgstr "Tallenna s_ivu nimellä…"
+
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
+msgstr "Ota _kuvakaappaus…"
+
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr "_Sivun lähdekoodi"
+
+#: src/ephy-window.vala:3326
 msgid "Page URL copied"
 msgstr "Sivun osoite kopioitu"
 
-#: src/ephy-window.c:5275
+#: src/ephy-window.vala:3495
 msgid "Close Multiple Tabs?"
 msgstr "Suljetaanko useita välilehtiä?"
 
-#: src/ephy-window.c:5276
+#: src/ephy-window.vala:3496
 msgid "If this window is closed, all open tabs will be lost"
 msgstr "Jos suljet tämän ikkunan, kaikki välilehdet suljetaan"
 
-#: src/ephy-window.c:5277
+#: src/ephy-window.vala:3497
 msgid "C_lose Tabs"
 msgstr "_Sulje välilehdet"
 
-#: src/ephy-window.c:5393
+#: src/ephy-window.vala:3619
 msgid "New tab opened"
 msgstr "Uusi välilehti avattu"
 
-#: src/ephy-window.c:5397
+#: src/ephy-window.vala:3624
 msgid "Switch"
 msgstr "Vaihda"
 
-#: src/preferences/autofill-view.c:361
+#: src/preferences/autofill-view.vala:297
 msgid "Delete All Entries?"
 msgstr "Poistetaanko kaikki sisältö?"
 
-#: src/preferences/autofill-view.c:362
+#: src/preferences/autofill-view.vala:298
 msgid "This will clear all locally stored entries, and can not be undone."
 msgstr ""
 "Tämä tyhjentää kaikki paikallisesti tallennetut tietueet. Toimintoa ei voi "
 "perua."
 
-#: src/preferences/clear-data-view.c:81
+#: src/preferences/clear-data-view.vala:63
 msgid "Cookies"
 msgstr "Evästeet"
 
-#: src/preferences/clear-data-view.c:82
+#: src/preferences/clear-data-view.vala:64
 msgid "HTTP disk cache"
 msgstr "HTTP-levyvälimuisti"
 
-#: src/preferences/clear-data-view.c:83
+#: src/preferences/clear-data-view.vala:65
 msgid "Local storage data"
 msgstr "Paikallisen tallennustilan tiedot"
 
-#: src/preferences/clear-data-view.c:84
+#: src/preferences/clear-data-view.vala:66
 msgid "Offline web application cache"
 msgstr "Offline-tilan verkkosovellusten välimuisti"
 
-#: src/preferences/clear-data-view.c:85
+#: src/preferences/clear-data-view.vala:67
 msgid "IndexedDB databases"
 msgstr "IndexedDB-tietokannat"
 
-#: src/preferences/clear-data-view.c:86
+#: src/preferences/clear-data-view.vala:68
 msgid "HSTS policies cache"
 msgstr "HSTS-käytäntöjen välimuisti"
 
-#: src/preferences/clear-data-view.c:87
+#: src/preferences/clear-data-view.vala:69
 msgid "Intelligent Tracking Prevention data"
 msgstr "Älykkään seurannan suojauksen tiedot"
 
-#: src/preferences/clear-data-view.c:88
+#: src/preferences/clear-data-view.vala:70
 msgid "MediaDevices device IDs"
 msgstr "MediaDevices-laitetunnisteet"
 
-#: src/preferences/clear-data-view.c:89
+#: src/preferences/clear-data-view.vala:71
 msgid "ServiceWorker registrations"
 msgstr "ServiceWorker-rekisteröinnit"
 
-#: src/preferences/clear-data-view.c:90
+#: src/preferences/clear-data-view.vala:72
 msgid "CacheStorage data"
 msgstr "CacheStoragen data"
 
-#: src/preferences/clear-data-view.c:240
+#: src/preferences/clear-data-view.vala:262
 msgid "Data cleared"
 msgstr "Tiedot poistettu"
 
-#: src/preferences/ephy-prefs-dialog.c:100
+#: src/preferences/ephy-prefs-dialog.vala:85
 msgid "New search engine"
 msgstr "Uusi hakukone"
 
-#: src/preferences/ephy-search-engine-listbox.c:86
+#: src/preferences/ephy-search-engine-listbox.vala:58
 msgid "A_dd Search Engine"
 msgstr "Lisää _hakukone"
 
-#: src/preferences/ephy-search-engine-row.c:126
+#: src/preferences/ephy-search-engine-row.vala:47
 msgid "No search suggestions"
 msgstr "Ei hakuehdotuksia"
 
-#: src/preferences/extension-view.c:111
-msgid "Remove Extension"
-msgstr "Poista laajennus"
-
-#: src/preferences/extension-view.c:112
-msgid "Do you really want to remove this extension?"
-msgstr "Haluatko varmasti poistaa tämän laajennuksen?"
-
-#: src/preferences/extension-view.c:116
-msgid "_Remove"
-msgstr "_Poista"
-
-#: src/preferences/prefs-appearance-page.c:67
+#: src/preferences/prefs-appearance-page.vala:91
 msgid "Sans"
 msgstr "Päätteetön"
 
-#: src/preferences/prefs-appearance-page.c:69
+#: src/preferences/prefs-appearance-page.vala:93
 msgid "Serif"
 msgstr "Päätteellinen"
 
-#: src/preferences/prefs-appearance-page.c:111
+#: src/preferences/prefs-appearance-page.vala:124
 msgid "Light"
 msgstr "Vaalea"
 
-#: src/preferences/prefs-appearance-page.c:113
+#: src/preferences/prefs-appearance-page.vala:126
 msgid "Dark"
 msgstr "Tumma"
 
-#: src/preferences/prefs-extensions-page.c:101
-msgid "Install WebExtension?"
-msgstr "Asennetaanko WebExtension?"
-
-#: src/preferences/prefs-extensions-page.c:103
-#, c-format
-msgid "Do you want to install `%s`?"
-msgstr "Haluatko asentaa `%s`?"
-
-#: src/preferences/prefs-extensions-page.c:105
-msgid "Cancel"
-msgstr "Peru"
-
-#: src/preferences/prefs-extensions-page.c:106
-msgid "Install"
-msgstr "Asenna"
-
-#. Translators: this is the title of a file chooser dialog.
-#: src/preferences/prefs-extensions-page.c:147
-msgid "Open File (manifest.json/xpi)"
-msgstr "Avaa tiedosto (manifest.json/xpi)"
-
-#: src/preferences/prefs-features-page.c:276
-msgid "All values reset"
-msgstr "Kaikki arvot nollattu"
-
-#: src/preferences/prefs-features-page.c:330
+#: src/preferences/prefs-features-page.vala:84
 msgid "Reset to default"
 msgstr "Palauta oletusarvoon"
 
-#: src/preferences/prefs-general-page.c:210
-#: src/resources/gtk/prefs-lang-dialog.blp:6
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr "Kaikki arvot nollattu"
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
 msgid "Add Language"
 msgstr "Lisää kieli"
 
-#: src/preferences/prefs-general-page.c:402
-#: src/preferences/prefs-general-page.c:554
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
 msgstr[0] "Järjestelmän kieli (%s)"
 msgstr[1] "Järjestelmän kielet (%s)"
 
-#: src/preferences/prefs-general-page.c:766
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
+msgid "_Add"
+msgstr "_Lisää"
+
+#: src/preferences/prefs-general-page.vala:667
 msgid "Supported Image Files"
 msgstr "Tuetut kuvatiedostot"
 
-#: src/preferences/prefs-search-engine-page.c:108
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr "Muokkaa hakukonetta"
+
+#: src/preferences/prefs-search-engine-page.vala:56
+msgid "Remove Search Engine"
+msgstr "Poista hakukone"
+
+#: src/preferences/prefs-search-engine-page.vala:105
 #, c-format
 msgid "Address must contain the search term represented by %s"
 msgstr "Osoitteen tulee sisältää hakuehto merkinnällä %s"
 
-#: src/preferences/prefs-search-engine-page.c:111
+#: src/preferences/prefs-search-engine-page.vala:108
 msgid "Address should not contain the search term several times"
 msgstr "Osoitteen ei tule sisältää hakuehtoa useaan kertaan"
 
-#: src/preferences/prefs-search-engine-page.c:122
+#: src/preferences/prefs-search-engine-page.vala:122
 #, c-format
 msgid ""
 "Address is not a valid URL. The address should look like https://"
@@ -3376,90 +3102,77 @@ msgstr ""
 "Osoite ei ole kelvollinen URL-osoite. Osoitteen tulee näyttää "
 "seuraavanlaiselta https://www.example.com/search?q=%s"
 
-#: src/preferences/prefs-search-engine-page.c:147
+#: src/preferences/prefs-search-engine-page.vala:143
 msgid "A name is required"
 msgstr "Nimi vaaditaan"
 
-#: src/preferences/prefs-search-engine-page.c:149
+#: src/preferences/prefs-search-engine-page.vala:145
 msgid "This search engine already exists"
 msgstr "Tämä hakukone on jo olemassa"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #, c-format
 msgid "Address (with search term as %s)"
 msgstr "Osoite (hakuehto on %s)"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #: src/resources/gtk/autofill-view.blp:56
 #: src/resources/gtk/bookmark-properties.blp:54
 #: src/resources/gtk/prefs-search-engine-page.blp:16
 msgid "Address"
 msgstr "Osoite"
 
-#: src/preferences/prefs-search-engine-page.c:206
+#: src/preferences/prefs-search-engine-page.vala:192
 msgid "This shortcut is already used."
 msgstr "Tämä pikanäppäin on jo käytössä."
 
-#: src/preferences/prefs-search-engine-page.c:208
+#: src/preferences/prefs-search-engine-page.vala:194
 msgid "Search shortcuts must not contain any space."
 msgstr "Hakujen pikanäppäimet eivät saa sisältää yhtäkään välilyöntiä."
 
-#: src/preferences/prefs-search-engine-page.c:216
+#: src/preferences/prefs-search-engine-page.vala:202
 msgid "Search shortcuts should start with a symbol such as !, # or @."
 msgstr "Hakujen pikanäppäinten tulee alkaa symbolilla kuten !, # tai @."
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 msgid "Shortcut (for example !ddg)"
 msgstr "Oikotie (esimerkiksi !ddg)"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 #: src/resources/gtk/prefs-search-engine-page.blp:49
 msgid "Shortcut"
 msgstr "Pikanäppäin"
 
-#: src/preferences/prefs-search-engine-page.c:312
-msgid "Edit Search Engine"
-msgstr "Muokkaa hakukonetta"
-
-#: src/preferences/prefs-search-engine-page.c:314
-msgid "Remove Search Engine"
-msgstr "Poista hakukone"
-
-#: src/preferences/webapp-additional-urls-dialog.c:72
+#: src/preferences/webapp-additional-urls-dialog.vala:64
 msgid "Remove URL"
 msgstr "Poista osoite"
 
-#: src/profile-migrator/ephy-profile-migrator.c:366
+#: src/profile-migrator/ephy-profile-migrator.vala:316
 msgid "Executes only the n-th migration step"
 msgstr ""
 
-#: src/profile-migrator/ephy-profile-migrator.c:370
+#: src/profile-migrator/ephy-profile-migrator.vala:318
 msgid "Specifies the required version for the migrator"
 msgstr "Määrittää vaaditun version muuttajalle"
 
-#: src/profile-migrator/ephy-profile-migrator.c:374
+#: src/profile-migrator/ephy-profile-migrator.vala:320
 msgid "Specifies the profile where the migrator should run"
 msgstr ""
 
-#: src/profile-migrator/ephy-profile-migrator.c:396
-msgid "Web profile migrator"
-msgstr "Profiilin muuttaja"
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr ""
 
-#: src/profile-migrator/ephy-profile-migrator.c:397
-msgid "Web profile migrator options"
-msgstr "Profiilin muuttajan valinnat"
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr ""
 
-#: src/resources/gtk/action-bar-end.blp:25
-#: src/resources/gtk/prefs-extensions-page.blp:6
-msgid "Extensions"
-msgstr "Laajennukset"
-
-#: src/resources/gtk/action-bar-end.blp:93
+#: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
 msgstr "Näytä avoimet välilehdet"
 
-#: src/resources/gtk/action-bar-end.blp:101 src/resources/gtk/action-bar.blp:71
-#: src/resources/gtk/bookmarks-dialog.blp:55
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
 msgid "Bookmarks"
 msgstr "Kirjanmerkit"
 
@@ -3474,7 +3187,6 @@ msgid "Forward"
 msgstr "Seuraava"
 
 #: src/resources/gtk/action-bar-start.blp:88
-#: src/resources/gtk/extension-view.blp:52
 #: src/resources/gtk/prefs-general-page.blp:67
 msgid "Homepage"
 msgstr "Kotisivu"
@@ -3482,6 +3194,12 @@ msgstr "Kotisivu"
 #: src/resources/gtk/autofill-view.blp:5
 msgid "Autofill Data"
 msgstr "Automaattisen täydennyksen tiedot"
+
+#: src/resources/gtk/autofill-view.blp:13
+#: src/resources/gtk/downloads-popover.blp:23
+#: src/resources/gtk/passwords-view.blp:112
+msgid "_Clear All"
+msgstr "Tyhjenn_ä kaikki"
 
 #: src/resources/gtk/autofill-view.blp:24
 msgid "Personal"
@@ -3559,11 +3277,6 @@ msgstr "Numero"
 msgid "Bookmark"
 msgstr "Kirjanmerkki"
 
-#: src/resources/gtk/bookmark-properties.blp:37
-#: src/resources/gtk/prefs-lang-dialog.blp:24
-msgid "_Add"
-msgstr "_Lisää"
-
 #: src/resources/gtk/bookmark-properties.blp:50
 #: src/resources/gtk/prefs-search-engine-page.blp:12
 msgid "Name"
@@ -3575,7 +3288,7 @@ msgid "Tags"
 msgstr "Tunnisteet"
 
 #: src/resources/gtk/bookmark-properties.blp:73
-#: src/resources/gtk/bookmark-row.blp:43
+#: src/resources/gtk/bookmark-row.blp:44
 msgid "Remove"
 msgstr "Poista"
 
@@ -3583,58 +3296,70 @@ msgstr "Poista"
 msgid "Add Tag"
 msgstr "Lisää tunniste"
 
-#: src/resources/gtk/bookmark-properties.blp:121
+#: src/resources/gtk/bookmark-properties.blp:122
 msgid "Add new tag"
 msgstr "Lisää uusi tunniste"
 
-#: src/resources/gtk/bookmarks-dialog.blp:18
+#: src/resources/gtk/bookmark-row.blp:7
+#: src/resources/gtk/bookmark-tag-row.blp:7 src/resources/gtk/lang-row.blp:7
+msgid "Move Up"
+msgstr "Siirrä ylös"
+
+#: src/resources/gtk/bookmark-row.blp:12
+#: src/resources/gtk/bookmark-tag-row.blp:12 src/resources/gtk/lang-row.blp:12
+msgid "Move Down"
+msgstr "Siirrä alas"
+
+#: src/resources/gtk/bookmark-row.blp:57
+msgid "Properties"
+msgstr "Ominaisuudet"
+
+#: src/resources/gtk/bookmark-row.blp:70
+#: src/resources/gtk/bookmark-tag-row.blp:49 src/resources/gtk/lang-row.blp:34
+msgid "Move Controls"
+msgstr "Siirrä ohjaimet"
+
+#: src/resources/gtk/bookmarks-dialog.blp:22
 #: src/resources/gtk/search-engine-row.blp:9
 msgid "Edit"
 msgstr "Muokkaa"
 
-#: src/resources/gtk/bookmarks-dialog.blp:26
+#: src/resources/gtk/bookmarks-dialog.blp:30
 msgid "Done"
 msgstr "Valmis"
 
-#: src/resources/gtk/bookmarks-dialog.blp:33
+#: src/resources/gtk/bookmarks-dialog.blp:37
 msgid "Close"
 msgstr "Sulje"
 
-#: src/resources/gtk/bookmarks-dialog.blp:40 src/resources/gtk/data-view.blp:18
+#: src/resources/gtk/bookmarks-dialog.blp:44
+#: src/resources/gtk/passwords-view.blp:20
 msgid "Options"
 msgstr "Valinnat"
 
-#: src/resources/gtk/bookmarks-dialog.blp:70
+#: src/resources/gtk/bookmarks-dialog.blp:74
 msgid "Search bookmarks"
 msgstr "Etsi kirjanmerkkejä"
 
-#: src/resources/gtk/bookmarks-dialog.blp:163
+#: src/resources/gtk/bookmarks-dialog.blp:182
 msgid "No Bookmarks"
 msgstr "Ei kirjanmerkkejä"
 
-#: src/resources/gtk/bookmarks-dialog.blp:164
+#: src/resources/gtk/bookmarks-dialog.blp:183
 msgid "Bookmarked pages will appear here"
 msgstr "Kirjanmerkkeihin lisätyt sivut näkyvät täällä"
 
-#: src/resources/gtk/bookmarks-dialog.blp:183
+#: src/resources/gtk/bookmarks-dialog.blp:201
 msgid "I_mport…"
 msgstr "_Tuo…"
 
-#: src/resources/gtk/bookmarks-dialog.blp:188
+#: src/resources/gtk/bookmarks-dialog.blp:206
 msgid "E_xport…"
 msgstr "_Vie…"
 
 #: src/resources/gtk/clear-data-view.blp:5
 msgid "Website Data"
 msgstr "Verkkosivuston tiedot"
-
-#: src/resources/gtk/clear-data-view.blp:6
-msgid "_Clear Data"
-msgstr "Tyhjennä tie_dot"
-
-#: src/resources/gtk/clear-data-view.blp:7
-msgid "Remove selected website data"
-msgstr "Poista valitut verkkosivuston tiedot"
 
 #: src/resources/gtk/clear-data-view.blp:8
 msgid "Search website data"
@@ -3649,8 +3374,8 @@ msgid "Website data will be listed here"
 msgstr "Verkkosivustojen tiedot tulevat näkyviin tänne"
 
 #: src/resources/gtk/clear-data-view.blp:32
-msgid "Clear selected website data:"
-msgstr "Poista valitut verkkosivustojen tiedot:"
+msgid "Clear selected website data"
+msgstr "Poista valitut verkkosivustojen tiedot"
 
 #: src/resources/gtk/clear-data-view.blp:63
 msgid ""
@@ -3660,17 +3385,25 @@ msgstr ""
 "Et voi perua tätä toimintoa. Tiedot, jotka valitset tyhjennettäväksi, "
 "poistetaan pysyvästi."
 
+#: src/resources/gtk/clear-data-view.blp:78
+msgid "_Clear Data"
+msgstr "Tyhjennä tie_dot"
+
+#: src/resources/gtk/clear-data-view.blp:80
+msgid "Remove Selected Website Data"
+msgstr "Poista valitut verkkosivuston tiedot"
+
 #: src/resources/gtk/data-view.blp:12 src/resources/gtk/history-dialog.blp:37
 #: src/resources/gtk/history-dialog.blp:62
 #: src/resources/gtk/prefs-general-page.blp:158
 msgid "Search"
 msgstr "Haku"
 
-#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:130
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
 msgid "No Results Found"
 msgstr "Tuloksia ei löytynyt"
 
-#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:131
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
 msgid "Try a different search"
 msgstr "Yritä eri hakuehdoilla"
 
@@ -3694,95 +3427,17 @@ msgstr "Liittyvät merkistöt"
 msgid "Show All…"
 msgstr "Näytä kaikki…"
 
-#: src/resources/gtk/extension-view.blp:7
-msgid "Open _Inspector"
-msgstr "Avaa _tarkistin"
+#: src/resources/gtk/header-bar.blp:14
+msgid "Exit Fullscreen"
+msgstr "Poistu koko näytön tilasta"
 
-#: src/resources/gtk/extension-view.blp:29
-msgid "Author"
-msgstr "Tekijä"
+#: src/resources/gtk/history-dialog-row.blp:18
+msgid "Remove the selected pages from history"
+msgstr "Poista valitut sivut historiasta"
 
-#: src/resources/gtk/extension-view.blp:40
-msgid "Version"
-msgstr "Versio"
-
-#: src/resources/gtk/extension-view.blp:63
-msgid "Enabled"
-msgstr "Käytössä"
-
-#: src/resources/gtk/extension-view.blp:70
-msgid "Remove Extension…"
-msgstr "Poista laajennus…"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:9
-msgid "Firefox Sync"
-msgstr "Firefox Sync"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:17
-msgid "Sync _Now"
-msgstr "Synkronoi _nyt"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:28
-msgid ""
-"Sign in with your Mozilla account to sync your data with GNOME Web and "
-"Firefox on other computers. GNOME Web is not Firefox and is not produced or "
-"endorsed by Mozilla."
-msgstr ""
-"Kirjaudu sisään Mozilla-tililläsi synkronoidaksesi tiedot muiden koneiden "
-"Gnomen verkkoselaimen sekä Firefoxin kanssa. Gnomen verkkoselain ei ole "
-"Firefox, eikä myöskään Mozillan valmistama tai tukema."
-
-#: src/resources/gtk/firefox-sync-dialog.blp:43
-msgid "Mozilla Account"
-msgstr "Mozilla-tili"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:46
-msgid "Logged in"
-msgstr "Sisäänkirjautuneena"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:50
-msgid "Sign _Out"
-msgstr "Kirjau_du ulos"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:59
-msgid "Sync Options"
-msgstr "Synkronointivalinnat"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:62
-msgid "Sync _Bookmarks"
-msgstr "Synkronoi _kirjanmerkit"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:68
-msgid "Sync _Passwords"
-msgstr "Synkronoi _salasanat"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:73
-msgid "Sync _History"
-msgstr "Synkronoi _historia"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:78
-msgid "Sync Open _Tabs"
-msgstr "Synkronoi avoimet _välilehdet"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:82
-msgid "S_ynced Tabs"
-msgstr "Synkronoidut _välilehdet"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:90
-msgid "Frequency"
-msgstr "Aikaväli"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:96
-msgid "Device name"
-msgstr "Laitenimi"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:108
-msgid "_Save"
-msgstr "_Tallenna"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:116
-msgid "_Change"
-msgstr "_Muuta"
+#: src/resources/gtk/history-dialog-row.blp:36
+msgid "Copy URL"
+msgstr "Kopioi osoite"
 
 #: src/resources/gtk/history-dialog.blp:7
 msgid "History"
@@ -3800,15 +3455,19 @@ msgstr "Valitse kohteet"
 msgid "Search history"
 msgstr "Etsi historiasta"
 
-#: src/resources/gtk/history-dialog.blp:124
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr "Linkki kopioitu"
+
+#: src/resources/gtk/history-dialog.blp:130
 msgid "No History Found"
 msgstr "Historiaa ei löytynyt"
 
-#: src/resources/gtk/history-dialog.blp:125
+#: src/resources/gtk/history-dialog.blp:131
 msgid "Visited pages will be listed here"
 msgstr "Vieraillut sivut tulevat näkyviin tänne"
 
-#: src/resources/gtk/history-dialog.blp:155
+#: src/resources/gtk/history-dialog.blp:160
 msgid "_Open"
 msgstr "_Avaa"
 
@@ -3820,47 +3479,6 @@ msgstr "Poista kieli"
 msgid "Paste and _Go"
 msgstr "Liitä ja sii_rry"
 
-#: src/resources/gtk/notebook-context-menu.blp:6
-msgid "R_eload"
-msgstr "_Päivitä"
-
-#: src/resources/gtk/notebook-context-menu.blp:11
-msgid "Reload _All Tabs"
-msgstr "Päivitä kaikki vä_lilehdet"
-
-#: src/resources/gtk/notebook-context-menu.blp:16
-msgid "_Duplicate"
-msgstr "_Monista"
-
-#: src/resources/gtk/notebook-context-menu.blp:23
-msgid "P_in Tab"
-msgstr "Kiinnitä _välilehti"
-
-#: src/resources/gtk/notebook-context-menu.blp:29
-msgid "Unp_in Tab"
-msgstr "P_oista välilehden kiinnitys"
-
-#: src/resources/gtk/notebook-context-menu.blp:35
-#: src/resources/gtk/site-menu-button.blp:30
-msgid "_Mute Tab"
-msgstr "M_ykistä välilehti"
-
-#: src/resources/gtk/notebook-context-menu.blp:42
-msgid "Close Tabs to the _Left"
-msgstr "Siirrä _vasemmalla olevat välilehdet"
-
-#: src/resources/gtk/notebook-context-menu.blp:47
-msgid "Close Tabs to the _Right"
-msgstr "Siirrä _oikealla olevat välilehdet"
-
-#: src/resources/gtk/notebook-context-menu.blp:52
-msgid "Close _Other Tabs"
-msgstr "Sulje _muut välilehdet"
-
-#: src/resources/gtk/notebook-context-menu.blp:57 src/window-commands.c:295
-msgid "_Close"
-msgstr "_Sulje"
-
 #: src/resources/gtk/page-menu-button.blp:7
 msgid "Main Menu"
 msgstr "Päävalikko"
@@ -3870,18 +3488,15 @@ msgstr "Päävalikko"
 msgid "_Run in Background"
 msgstr "_Suorita taustalla"
 
-#: src/resources/gtk/page-menu-button.blp:23
-#: src/resources/gtk/tab-overview-menu.blp:6
+#: src/resources/gtk/page-menu-button.blp:23 src/resources/gtk/window.blp:7
 msgid "_New Window"
 msgstr "Uusi _ikkuna"
 
-#: src/resources/gtk/page-menu-button.blp:28
-#: src/resources/gtk/tab-overview-menu.blp:11
+#: src/resources/gtk/page-menu-button.blp:28 src/resources/gtk/window.blp:12
 msgid "New _Incognito Window"
 msgstr "Uusi _incognito-ikkuna"
 
-#: src/resources/gtk/page-menu-button.blp:33
-#: src/resources/gtk/tab-overview-menu.blp:18
+#: src/resources/gtk/page-menu-button.blp:33 src/resources/gtk/window.blp:19
 msgid "Reopen Closed _Tab"
 msgstr "A_vaa uudelleen suljetut välilehdet"
 
@@ -3889,45 +3504,42 @@ msgstr "A_vaa uudelleen suljetut välilehdet"
 msgid "_Fullscreen"
 msgstr "K_oko näyttö"
 
-#: src/resources/gtk/page-menu-button.blp:45
+#: src/resources/gtk/page-menu-button.blp:46
 msgid "Histo_ry"
 msgstr "Histo_ria"
 
-#: src/resources/gtk/page-menu-button.blp:50
+#: src/resources/gtk/page-menu-button.blp:51
 msgid "_Web Apps"
 msgstr "_Web App -sovellukset"
 
-#: src/resources/gtk/page-menu-button.blp:55
+#: src/resources/gtk/page-menu-button.blp:56
 msgid "Install as _Web App…"
 msgstr "Asenna sivu _web app -sovelluksena…"
 
-#: src/resources/gtk/page-menu-button.blp:60
+#: src/resources/gtk/page-menu-button.blp:62
 msgid "Manag_e Web Apps"
 msgstr "Hallits_e Web App -sovelluksia"
 
-#: src/resources/gtk/page-menu-button.blp:67
+#: src/resources/gtk/page-menu-button.blp:69
 msgid "Pri_vacy Report"
 msgstr "_Tietosuojaraportti"
 
-#: src/resources/gtk/page-menu-button.blp:72
+#: src/resources/gtk/page-menu-button.blp:74
 msgid "Passw_ords"
 msgstr "_Salasanat"
 
-#: src/resources/gtk/page-menu-button.blp:79
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:89
 msgid "Pr_eferences"
 msgstr "_Asetukset"
 
-#: src/resources/gtk/page-menu-button.blp:84
+#: src/resources/gtk/page-menu-button.blp:94
 msgid "_Keyboard Shortcuts"
 msgstr "_Pikanäppäimet"
-
-#: src/resources/gtk/page-menu-button.blp:89
-msgid "_Help"
-msgstr "O_hje"
-
-#: src/resources/gtk/page-menu-button.blp:94
-msgid "_About Web"
-msgstr "_Tietoja - Verkko"
 
 #: src/resources/gtk/page-menu-button.blp:101
 msgid "_Uninstall Web App"
@@ -3937,39 +3549,68 @@ msgstr "_Poista Web App"
 msgid "_Quit"
 msgstr "_Lopeta"
 
-#: src/resources/gtk/passwords-view.blp:9
+#: src/resources/gtk/password-popover.blp:22
+#, fuzzy
+msgid "Saved Passwords"
+msgstr "Tallennetaanko salasana?"
+
+#: src/resources/gtk/password-popover.blp:56
+#, fuzzy
+msgid "Manage Passwords…"
+msgstr "Tallennetaanko salasana?"
+
+#: src/resources/gtk/password-popover.blp:95
+msgid "Use and Save Suggested Password"
+msgstr "Käytä ehdotettua salasanaa ja tallenna se"
+
+#: src/resources/gtk/password-popover.blp:119
+msgid "Generate new password"
+msgstr "Luo uusi salasana"
+
+#: src/resources/gtk/passwords-view.blp:7
+#: src/resources/gtk/prefs-privacy-page.blp:52
 msgid "Passwords"
 msgstr "Salasanat"
 
-#: src/resources/gtk/passwords-view.blp:12
-msgid "Remove All Passwords"
-msgstr "Poista kaikki salasanat"
-
-#: src/resources/gtk/passwords-view.blp:13
+#: src/resources/gtk/passwords-view.blp:10
 msgid "Search passwords"
 msgstr "Etsi salasanoja"
 
-#: src/resources/gtk/passwords-view.blp:14
+#: src/resources/gtk/passwords-view.blp:11
 msgid "No Passwords Found"
 msgstr "Salasanoja ei löytynyt"
 
-#: src/resources/gtk/passwords-view.blp:15
+#: src/resources/gtk/passwords-view.blp:12
 msgid "Saved passwords will be listed here"
 msgstr "Tallennetut salasanat tulevat näkyviin tänne"
 
-#: src/resources/gtk/passwords-view.blp:53
+#: src/resources/gtk/passwords-view.blp:50
+#, fuzzy
+msgid "Current Website"
+msgstr "Nykyiset ylläpitäjät"
+
+#: src/resources/gtk/passwords-view.blp:80
+#, fuzzy
+msgid "Other Passwords"
+msgstr "Suodata salasanoja"
+
+#: src/resources/gtk/passwords-view.blp:114
+msgid "Remove All Passwords"
+msgstr "Poista kaikki salasanat"
+
+#: src/resources/gtk/passwords-view.blp:127
 msgid "_Copy Password"
 msgstr "_Kopioi salasana"
 
-#: src/resources/gtk/passwords-view.blp:58
+#: src/resources/gtk/passwords-view.blp:132
 msgid "C_opy Username"
 msgstr "K_opioi käyttäjätunnus"
 
-#: src/resources/gtk/passwords-view.blp:67
+#: src/resources/gtk/passwords-view.blp:141
 msgid "_Import…"
 msgstr "_Tuo…"
 
-#: src/resources/gtk/passwords-view.blp:72
+#: src/resources/gtk/passwords-view.blp:146
 msgid "_Export…"
 msgstr "_Vie…"
 
@@ -4024,28 +3665,6 @@ msgstr "Käytä mukautettua JS:iä"
 #: src/resources/gtk/prefs-appearance-page.blp:96
 msgid "Default Zoom Level"
 msgstr "Lähennyksen oletustaso"
-
-#: src/resources/gtk/prefs-extensions-page.blp:11
-msgid "Add New Extension"
-msgstr "Lisää uusi laajennus"
-
-#: src/resources/gtk/prefs-extensions-page.blp:12
-msgid "Extensions must be installed manually from their files"
-msgstr "Laajennukset tulee asentaa manuaalisesti niiden tiedostoista"
-
-#: src/resources/gtk/prefs-extensions-page.blp:26
-msgid ""
-"Epiphany is compatible with web extensions for Mozilla Firefox. To find and "
-"add web extensions, visit <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-msgstr ""
-"Epiphany on yhteensopiva Mozilla Firefox -laajennusten kanssa. Löydät "
-"laajennuksia osoitteesta <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-
-#: src/resources/gtk/prefs-extensions-page.blp:55
-msgid "No Extensions Installed"
-msgstr "Laajennuksia ei ole asennettu"
 
 #: src/resources/gtk/prefs-features-page.blp:6
 msgid "Features"
@@ -4108,11 +3727,12 @@ msgid "_Custom"
 msgstr "_Omavalintainen"
 
 #: src/resources/gtk/prefs-general-page.blp:115
-msgid "Ask o_n Download"
-msgstr "K_ysy aina latauksen yhteydessä"
+msgid "Ask _Where to Save Files Before Downloading"
+msgstr ""
 
 #: src/resources/gtk/prefs-general-page.blp:121
-msgid "_Download Folder"
+#, fuzzy
+msgid "Default Download _Folder"
 msgstr "_Latauskansio"
 
 #: src/resources/gtk/prefs-general-page.blp:161
@@ -4144,7 +3764,7 @@ msgid "Mouse _Gestures"
 msgstr "_Hiirieleet"
 
 #: src/resources/gtk/prefs-general-page.blp:196
-msgid "S_witch Immediately to New Tabs"
+msgid "Switch Immediately to New _Tabs"
 msgstr "Vaihda v_älittömästi uusiin välilehtiin"
 
 #: src/resources/gtk/prefs-general-page.blp:201
@@ -4167,7 +3787,7 @@ msgstr "Näytä k_ehittäjätoiminnot"
 msgid "Always Show Full _URL"
 msgstr "Näytä aina _koko URL-osoite"
 
-#: src/resources/gtk/prefs-lang-dialog.blp:43
+#: src/resources/gtk/prefs-lang-dialog.blp:13
 msgid "Choose a language"
 msgstr "Valitse kieli"
 
@@ -4216,15 +3836,19 @@ msgstr "Henkilökohtaiset tiedot"
 msgid "Website _Data"
 msgstr "Verkkosivuston tie_dot"
 
-#: src/resources/gtk/prefs-privacy-page.blp:53
+#: src/resources/gtk/prefs-privacy-page.blp:55
+msgid "_Remember Passwords"
+msgstr "_Muista salasanat"
+
+#: src/resources/gtk/prefs-privacy-page.blp:60
 msgid "Forms and Autofill"
 msgstr "Kentät ja automaattinen täyttö"
 
-#: src/resources/gtk/prefs-privacy-page.blp:56
+#: src/resources/gtk/prefs-privacy-page.blp:63
 msgid "_Autofill Forms"
 msgstr "_Täytä lomakkeet automaattisesti"
 
-#: src/resources/gtk/prefs-privacy-page.blp:62
+#: src/resources/gtk/prefs-privacy-page.blp:69
 msgid "Autofill _Data"
 msgstr "Automaattisen täydennyksen _tiedot"
 
@@ -4254,11 +3878,11 @@ msgstr "_Verkkosivustot"
 msgid "_Trackers"
 msgstr "_Seuraimet"
 
-#: src/resources/gtk/privacy-report.blp:74
+#: src/resources/gtk/privacy-report.blp:73
 msgid "No Trackers Blocked"
 msgstr "Ei estettyjä seuraimia"
 
-#: src/resources/gtk/privacy-report.blp:75
+#: src/resources/gtk/privacy-report.blp:74
 msgid ""
 "Trackers that tried to collect personal information across websites will "
 "appear here"
@@ -4266,7 +3890,7 @@ msgstr ""
 "Seuraimet, jotka yrittivät kerätä henkilökohtaista tietoa eri "
 "verkkosivustoilla, ilmestyvät tänne"
 
-#: src/resources/gtk/privacy-report.blp:83
+#: src/resources/gtk/privacy-report.blp:82
 msgid "Details"
 msgstr "Tiedot"
 
@@ -4329,251 +3953,246 @@ msgstr "Pikanäppäimet"
 
 #: src/resources/gtk/shortcuts-dialog.blp:49
 msgctxt "shortcuts dialog"
-msgid "Help"
-msgstr "Ohje"
-
-#: src/resources/gtk/shortcuts-dialog.blp:54
-msgctxt "shortcuts dialog"
 msgid "Open Menu"
 msgstr "Avaa valikko"
 
-#: src/resources/gtk/shortcuts-dialog.blp:59
+#: src/resources/gtk/shortcuts-dialog.blp:54
 msgctxt "shortcuts dialog"
 msgid "Show Downloads List"
 msgstr "Näytä latausluettelo"
 
-#: src/resources/gtk/shortcuts-dialog.blp:65
+#: src/resources/gtk/shortcuts-dialog.blp:60
 msgid "Navigation"
 msgstr "Liikkuminen"
 
-#: src/resources/gtk/shortcuts-dialog.blp:68
+#: src/resources/gtk/shortcuts-dialog.blp:63
 msgctxt "shortcuts dialog"
 msgid "Go to Homepage"
 msgstr "Siirry kotisivulle"
 
-#: src/resources/gtk/shortcuts-dialog.blp:73
+#: src/resources/gtk/shortcuts-dialog.blp:68
 msgctxt "shortcuts dialog"
 msgid "Reload Current Page"
 msgstr "Lataa nykyinen sivu uudelleen"
 
-#: src/resources/gtk/shortcuts-dialog.blp:78
+#: src/resources/gtk/shortcuts-dialog.blp:73
 msgctxt "shortcuts dialog"
 msgid "Reload Bypassing Cache"
 msgstr "Päivitä ohittaen välimuisti"
 
-#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:78
 msgctxt "shortcuts dialog"
 msgid "Stop Loading Current Page"
 msgstr "Lopeta nykyisen sivun lataaminen"
 
-#: src/resources/gtk/shortcuts-dialog.blp:88
-#: src/resources/gtk/shortcuts-dialog.blp:94
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
 msgctxt "shortcuts dialog"
 msgid "Go Back to Previous Page"
 msgstr "Siirry edelliselle sivulle"
 
-#: src/resources/gtk/shortcuts-dialog.blp:100
-#: src/resources/gtk/shortcuts-dialog.blp:106
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
 msgctxt "shortcuts dialog"
 msgid "Go Forward to Next Page"
 msgstr "Siirry seuraavalle sivulle"
 
-#: src/resources/gtk/shortcuts-dialog.blp:113
+#: src/resources/gtk/shortcuts-dialog.blp:108
 msgctxt "shortcuts dialog"
 msgid "Tabs"
 msgstr "Välilehdet"
 
-#: src/resources/gtk/shortcuts-dialog.blp:116
+#: src/resources/gtk/shortcuts-dialog.blp:111
 msgctxt "shortcuts dialog"
 msgid "New Tab"
 msgstr "Uusi välilehti"
 
-#: src/resources/gtk/shortcuts-dialog.blp:121
+#: src/resources/gtk/shortcuts-dialog.blp:116
 msgctxt "shortcuts dialog"
 msgid "Close Current Tab"
 msgstr "Sulje nykyinen välilehti"
 
-#: src/resources/gtk/shortcuts-dialog.blp:126
+#: src/resources/gtk/shortcuts-dialog.blp:121
 msgctxt "shortcuts dialog"
 msgid "Reopen Closed Tab"
 msgstr "Avaa uudelleen suljettu välilehti"
 
-#: src/resources/gtk/shortcuts-dialog.blp:131
+#: src/resources/gtk/shortcuts-dialog.blp:126
 msgctxt "shortcuts dialog"
 msgid "Go to Next Tab"
 msgstr "Siirry seuraavaan välilehteen"
 
-#: src/resources/gtk/shortcuts-dialog.blp:136
+#: src/resources/gtk/shortcuts-dialog.blp:131
 msgctxt "shortcuts dialog"
 msgid "Go to Previous Tab"
 msgstr "Siirry edelliseen välilehteen"
 
-#: src/resources/gtk/shortcuts-dialog.blp:141
+#: src/resources/gtk/shortcuts-dialog.blp:136
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Left"
 msgstr "Siirrä nykyinen välilehti vasemmalle"
 
-#: src/resources/gtk/shortcuts-dialog.blp:146
+#: src/resources/gtk/shortcuts-dialog.blp:141
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Right"
 msgstr "Siirrä nykyinen välilehti oikealle"
 
-#: src/resources/gtk/shortcuts-dialog.blp:151
+#: src/resources/gtk/shortcuts-dialog.blp:146
 msgctxt "shortcuts dialog"
 msgid "Duplicate Current Tab"
 msgstr "Kahdenna nykyinen välilehti"
 
-#: src/resources/gtk/shortcuts-dialog.blp:156
+#: src/resources/gtk/shortcuts-dialog.blp:151
 msgctxt "shortcuts dialog"
 msgid "View Open Tabs"
 msgstr "Näytä avoimet välilehdet"
 
-#: src/resources/gtk/shortcuts-dialog.blp:162
+#: src/resources/gtk/shortcuts-dialog.blp:157
 msgctxt "shortcuts dialog"
 msgid "Miscellaneous"
 msgstr "Sekalaiset"
 
-#: src/resources/gtk/shortcuts-dialog.blp:165
+#: src/resources/gtk/shortcuts-dialog.blp:160
 msgctxt "shortcuts dialog"
 msgid "History"
 msgstr "Historia"
 
-#: src/resources/gtk/shortcuts-dialog.blp:170
+#: src/resources/gtk/shortcuts-dialog.blp:165
 msgctxt "shortcuts dialog"
 msgid "Clear Website Data"
 msgstr "Tyhjennä verkkosivuston tiedot"
 
-#: src/resources/gtk/shortcuts-dialog.blp:175
+#: src/resources/gtk/shortcuts-dialog.blp:170
 msgctxt "shortcuts dialog"
 msgid "Preferences"
 msgstr "Asetukset"
 
-#: src/resources/gtk/shortcuts-dialog.blp:180
+#: src/resources/gtk/shortcuts-dialog.blp:175
 msgctxt "shortcuts dialog"
 msgid "Bookmark Current Page"
 msgstr "Lisää nykyinen sivu kirjanmerkkeihin"
 
-#: src/resources/gtk/shortcuts-dialog.blp:185
+#: src/resources/gtk/shortcuts-dialog.blp:180
 msgctxt "shortcuts dialog"
 msgid "Show Bookmarks List"
 msgstr "Näytä kirjanmerkkiluettelo"
 
-#: src/resources/gtk/shortcuts-dialog.blp:190
+#: src/resources/gtk/shortcuts-dialog.blp:185
 msgctxt "shortcuts dialog"
 msgid "Import Bookmarks"
 msgstr "Tuo kirjanmerkit"
 
-#: src/resources/gtk/shortcuts-dialog.blp:195
+#: src/resources/gtk/shortcuts-dialog.blp:190
 msgctxt "shortcuts dialog"
 msgid "Export Bookmarks"
 msgstr "Vie kirjanmerkit"
 
-#: src/resources/gtk/shortcuts-dialog.blp:200
+#: src/resources/gtk/shortcuts-dialog.blp:195
 msgctxt "shortcuts dialog"
 msgid "Toggle Caret Browsing"
 msgstr "Kohdistinselaustila päällä/pois"
 
-#: src/resources/gtk/shortcuts-dialog.blp:206
+#: src/resources/gtk/shortcuts-dialog.blp:201
 msgctxt "shortcuts dialog"
 msgid "View"
 msgstr "Näkymä"
 
-#: src/resources/gtk/shortcuts-dialog.blp:209
+#: src/resources/gtk/shortcuts-dialog.blp:204
 msgctxt "shortcuts dialog"
 msgid "Zoom In"
 msgstr "Lähennä"
 
-#: src/resources/gtk/shortcuts-dialog.blp:214
+#: src/resources/gtk/shortcuts-dialog.blp:209
 msgctxt "shortcuts dialog"
 msgid "Zoom Out"
 msgstr "Loitonna"
 
-#: src/resources/gtk/shortcuts-dialog.blp:219
+#: src/resources/gtk/shortcuts-dialog.blp:214
 msgctxt "shortcuts dialog"
 msgid "Reset Zoom"
 msgstr "Nollaa lähennys/loitonnus"
 
-#: src/resources/gtk/shortcuts-dialog.blp:224
+#: src/resources/gtk/shortcuts-dialog.blp:219
 msgctxt "shortcuts dialog"
 msgid "Fullscreen"
 msgstr "Koko näyttö"
 
-#: src/resources/gtk/shortcuts-dialog.blp:229
+#: src/resources/gtk/shortcuts-dialog.blp:224
 msgctxt "shortcuts dialog"
 msgid "View Page Source"
 msgstr "Näytä sivun lähdekoodi"
 
-#: src/resources/gtk/shortcuts-dialog.blp:234
+#: src/resources/gtk/shortcuts-dialog.blp:229
 msgctxt "shortcuts dialog"
 msgid "Toggle Inspector"
 msgstr "Näytä/piilota tarkistin"
 
-#: src/resources/gtk/shortcuts-dialog.blp:239
+#: src/resources/gtk/shortcuts-dialog.blp:234
 msgctxt "shortcuts dialog"
 msgid "Toggle Reader Mode"
 msgstr "Lukunäkymä päällä/pois"
 
-#: src/resources/gtk/shortcuts-dialog.blp:245
+#: src/resources/gtk/shortcuts-dialog.blp:240
 msgctxt "shortcuts dialog"
 msgid "Editing"
 msgstr "Muokkaaminen"
 
-#: src/resources/gtk/shortcuts-dialog.blp:248
+#: src/resources/gtk/shortcuts-dialog.blp:243
 msgctxt "shortcuts dialog"
 msgid "Cut"
 msgstr "Leikkaa"
 
-#: src/resources/gtk/shortcuts-dialog.blp:253
+#: src/resources/gtk/shortcuts-dialog.blp:248
 msgctxt "shortcuts dialog"
 msgid "Copy"
 msgstr "Kopioi"
 
-#: src/resources/gtk/shortcuts-dialog.blp:258
+#: src/resources/gtk/shortcuts-dialog.blp:253
 msgctxt "shortcuts dialog"
 msgid "Paste"
 msgstr "Liitä"
 
-#: src/resources/gtk/shortcuts-dialog.blp:263
+#: src/resources/gtk/shortcuts-dialog.blp:258
 msgctxt "shortcuts dialog"
 msgid "Undo"
 msgstr "Kumoa"
 
-#: src/resources/gtk/shortcuts-dialog.blp:268
+#: src/resources/gtk/shortcuts-dialog.blp:263
 msgctxt "shortcuts dialog"
 msgid "Redo"
 msgstr "Tee uudelleen"
 
-#: src/resources/gtk/shortcuts-dialog.blp:273
+#: src/resources/gtk/shortcuts-dialog.blp:268
 msgctxt "shortcuts dialog"
 msgid "Select All"
 msgstr "Valitse kaikki"
 
-#: src/resources/gtk/shortcuts-dialog.blp:278
+#: src/resources/gtk/shortcuts-dialog.blp:273
 msgctxt "shortcuts dialog"
 msgid "Select Page URL"
 msgstr "Valitse sivun osoite"
 
-#: src/resources/gtk/shortcuts-dialog.blp:283
+#: src/resources/gtk/shortcuts-dialog.blp:278
 msgctxt "shortcuts dialog"
 msgid "Copy Page URL"
 msgstr "Kopioi sivun osoite"
 
-#: src/resources/gtk/shortcuts-dialog.blp:288
+#: src/resources/gtk/shortcuts-dialog.blp:283
 msgctxt "shortcuts dialog"
 msgid "Search With Default Search Engine"
 msgstr "Etsi oletushakukonella"
 
-#: src/resources/gtk/shortcuts-dialog.blp:293
+#: src/resources/gtk/shortcuts-dialog.blp:288
 msgctxt "shortcuts dialog"
 msgid "Find"
 msgstr "Haku"
 
-#: src/resources/gtk/shortcuts-dialog.blp:298
+#: src/resources/gtk/shortcuts-dialog.blp:293
 msgctxt "shortcuts dialog"
 msgid "Next Find Result"
 msgstr "Seuraava hakutulos"
 
-#: src/resources/gtk/shortcuts-dialog.blp:303
+#: src/resources/gtk/shortcuts-dialog.blp:298
 msgctxt "shortcuts dialog"
 msgid "Previous Find Result"
 msgstr "Edellinen hakutulos"
@@ -4582,61 +4201,83 @@ msgstr "Edellinen hakutulos"
 msgid "_Reader Mode"
 msgstr "_Lukunäkymä"
 
-#: src/resources/gtk/site-menu-button.blp:20
+#: src/resources/gtk/site-menu-button.blp:21
 msgid "_Find…"
 msgstr "_Etsi…"
 
-#: src/resources/gtk/site-menu-button.blp:25
+#: src/resources/gtk/site-menu-button.blp:27
 msgid "_Print…"
 msgstr "_Tulosta…"
 
-#: src/resources/gtk/site-menu-button.blp:41
+#: src/resources/gtk/site-menu-button.blp:33 src/resources/gtk/tab-view.blp:38
+msgid "_Mute Tab"
+msgstr "M_ykistä välilehti"
+
+#: src/resources/gtk/site-menu-button.blp:46
 msgid "Add Search _Engine…"
 msgstr "Lisää _hakukone…"
 
-#: src/resources/gtk/site-menu-button.blp:47
+#: src/resources/gtk/site-menu-button.blp:52
 msgid "Text Enco_ding…"
 msgstr "Tekstin _merkistö…"
 
-#: src/resources/gtk/site-menu-button.blp:52
+#: src/resources/gtk/site-menu-button.blp:57
 msgid "_Security & Permissions"
 msgstr "_Turvallisuus ja käyttöoikeudet"
 
-#: src/resources/gtk/site-menu-button.blp:71
+#: src/resources/gtk/site-menu-button.blp:76
 msgctxt "tooltip"
 msgid "Zoom Out"
 msgstr "Loitonna"
 
-#: src/resources/gtk/site-menu-button.blp:77
+#: src/resources/gtk/site-menu-button.blp:82
 msgid "Restore Zoom"
 msgstr "Palauta mittakaava"
 
-#: src/resources/gtk/site-menu-button.blp:86
+#: src/resources/gtk/site-menu-button.blp:91
 msgctxt "tooltip"
 msgid "Zoom In"
 msgstr "Lähennä"
 
-#: src/resources/gtk/site-menu-button.blp:94
+#: src/resources/gtk/site-menu-button.blp:99
 msgid "Site Menu"
 msgstr "Sivustovalikko"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:9
-msgid "Synced Tabs"
-msgstr "Synkronoidut välilehdet"
+#: src/resources/gtk/tab-view.blp:7
+msgid "R_eload"
+msgstr "_Päivitä"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:27
-msgid ""
-"Below are the synced open tabs of your other devices that use Firefox Sync "
-"with this account. Open a tab by double clicking its name (tabs under Local "
-"Tabs cannot be opened)."
-msgstr ""
-"Alla näet synkronoidut avoimet välilehdet muilta samaa Firefox Sync -tiliä "
-"käyttäviltä laitteilta. Avaa välilehti kaksoisnapsauttamalla sen nimeä. "
-"Paikalliset välilehdet -otsakkeen alla olevia välilehtiä ei voi avata."
+#: src/resources/gtk/tab-view.blp:13
+msgid "Reload _All Tabs"
+msgstr "Päivitä kaikki vä_lilehdet"
 
-#: src/resources/gtk/tab-overview-menu.blp:23
-msgid "Close _All Tabs"
-msgstr "Sulje kaikki vä_lilehdet"
+#: src/resources/gtk/tab-view.blp:18
+msgid "_Duplicate"
+msgstr "_Monista"
+
+#: src/resources/gtk/tab-view.blp:26
+msgid "P_in Tab"
+msgstr "Kiinnitä _välilehti"
+
+#: src/resources/gtk/tab-view.blp:32
+msgid "Unp_in Tab"
+msgstr "P_oista välilehden kiinnitys"
+
+#: src/resources/gtk/tab-view.blp:46
+msgid "Close Tabs to the _Left"
+msgstr "Siirrä _vasemmalla olevat välilehdet"
+
+#: src/resources/gtk/tab-view.blp:51
+msgid "Close Tabs to the _Right"
+msgstr "Siirrä _oikealla olevat välilehdet"
+
+#: src/resources/gtk/tab-view.blp:56
+msgid "Close _Other Tabs"
+msgstr "Sulje _muut välilehdet"
+
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
+msgid "_Close"
+msgstr "_Sulje"
 
 #: src/resources/gtk/webapp-additional-urls-dialog.blp:5
 msgid "Additional URLs"
@@ -4658,244 +4299,199 @@ msgstr "Pohjaverkkotunnus"
 msgid "Add URL"
 msgstr "Lisää osoite"
 
-#: src/search-provider/ephy-search-provider.c:217
+#: src/resources/gtk/window.blp:24
+msgid "Close _All Tabs"
+msgstr "Sulje kaikki vä_lilehdet"
+
+#: src/search-provider/ephy-search-provider.vala:67
 #, c-format
 msgid "Search the web for “%s”"
 msgstr "Etsi internetistä haulla “%s”"
 
-#: src/search-provider/ephy-search-provider.c:227
+#: src/search-provider/ephy-search-provider.vala:71
 #, c-format
 msgid "Load “%s”"
 msgstr "Lataa “%s”"
 
-#: src/synced-tabs-dialog.c:136
-msgid "Local Tabs"
-msgstr "Paikalliset välilehdet"
-
-#: src/webapp-provider/ephy-webapp-provider.c:120
+#: src/webapp-provider/ephy-webapp-provider.vala:65
 msgid "The install_token is required for the Install() method"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:126
+#: src/webapp-provider/ephy-webapp-provider.vala:70
 #, c-format
 msgid "The url passed was not valid: ‘%s’"
 msgstr "Välitetty URL-osoite ei ollut kelvollinen: ‘%s’"
 
-#: src/webapp-provider/ephy-webapp-provider.c:132
+#: src/webapp-provider/ephy-webapp-provider.vala:74
 msgid "The name passed was not valid"
 msgstr "Välitetty nimi ei ollut kelvollinen"
 
-#: src/webapp-provider/ephy-webapp-provider.c:144
+#: src/webapp-provider/ephy-webapp-provider.vala:81
 #, c-format
 msgid "Installing the web application ‘%s’ (%s) failed: %s"
 msgstr "Verkkosovelluksen ‘%s’ (%s) asentaminen epäonnistui: %s"
 
-#: src/webapp-provider/ephy-webapp-provider.c:176
+#: src/webapp-provider/ephy-webapp-provider.vala:100
 #, c-format
 msgid "The desktop file ID passed ‘%s’ was not valid"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:185
+#: src/webapp-provider/ephy-webapp-provider.vala:107
 #, c-format
 msgid "The web application ‘%s’ does not exist"
 msgstr "Verkkosovellusta ‘%s’ ei ole olemassa"
 
-#: src/webapp-provider/ephy-webapp-provider.c:190
+#: src/webapp-provider/ephy-webapp-provider.vala:110
 #, c-format
 msgid "The web application ‘%s’ could not be deleted"
 msgstr "Verkkosovellusta ‘%s’ ei voitu poistaa"
 
-#: src/webextension/api/runtime.c:161
-#, c-format
-msgid "Options for %s"
-msgstr "Asetukset - %s"
-
-#: src/webextension/ephy-web-extension.c:888
-#: src/webextension/ephy-web-extension.c:900
-#, c-format
-msgid "Failed to parse manifest.json: %s"
-msgstr "Manifest.json-tiedoston jäsentäminen epäonnistui: %s"
-
-#: src/webextension/ephy-web-extension.c:894
-#, c-format
-msgid "manifest.json not found"
-msgstr "manifest.json-tiedostoa ei löytynyt"
-
-#: src/webextension/ephy-web-extension.c:906
-#: src/webextension/ephy-web-extension.c:912
-#, c-format
-msgid "manifest.json invalid"
-msgstr "manifest.json virheellinen"
-
-#: src/webextension/ephy-web-extension-manager.c:297
-#, c-format
-msgid "Failed to determine initiating URI"
-msgstr ""
-
-#: src/window-commands.c:132
+#: src/window-commands.vala:38
 msgid "HTML File"
 msgstr "HTML-tiedosto"
 
-#: src/window-commands.c:133
+#: src/window-commands.vala:38
 msgid "Firefox"
 msgstr "Firefox"
 
-#: src/window-commands.c:134 src/window-commands.c:736
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chrome"
 msgstr "Chrome"
 
-#: src/window-commands.c:135 src/window-commands.c:737
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chromium"
 msgstr "Chromium"
 
-#: src/window-commands.c:177 src/window-commands.c:573
-#: src/window-commands.c:899 src/window-commands.c:939
-msgid "_Select File"
-msgstr "_Valitse tiedosto"
-
-#: src/window-commands.c:179 src/window-commands.c:901
-msgid "I_mport"
-msgstr "T_uo"
-
-#: src/window-commands.c:332 src/window-commands.c:421
-#: src/window-commands.c:465 src/window-commands.c:488
-#: src/window-commands.c:504
-msgid "Bookmarks successfully imported!"
-msgstr "Kirjanmerkit tuotu onnistuneesti!"
-
-#: src/window-commands.c:351
-msgid "Select Profile"
-msgstr "Valitse profiili"
-
-#: src/window-commands.c:432 src/window-commands.c:694
-#: src/window-commands.c:820 src/window-commands.c:1042
-msgid "Choose File"
-msgstr "Valitse tiedosto"
-
-#: src/window-commands.c:559
-msgid "Import Bookmarks"
-msgstr "Tuo kirjanmerkit"
-
-#: src/window-commands.c:587 src/window-commands.c:953
-msgid "File Type"
-msgstr "Tiedostotyyppi"
-
-#: src/window-commands.c:651
-msgid "Bookmarks successfully exported!"
-msgstr "Kirjanmerkit viety onnistuneesti!"
-
-#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
-#: src/window-commands.c:705
-msgid "bookmarks.html"
-msgstr "kirjanmerkit.html"
-
-#: src/window-commands.c:735
+#: src/window-commands.vala:42
 msgid "CSV File"
 msgstr "CSV-tiedosto"
 
-#: src/window-commands.c:783 src/window-commands.c:809
+#: src/window-commands.vala:146
+msgid "File Type"
+msgstr "Tiedostotyyppi"
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+msgid "_Select File"
+msgstr "_Valitse tiedosto"
+
+#: src/window-commands.vala:179
+msgid "I_mport"
+msgstr "T_uo"
+
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
+msgid "Bookmarks successfully imported!"
+msgstr "Kirjanmerkit tuotu onnistuneesti!"
+
+#: src/window-commands.vala:223
+msgid "Select Profile"
+msgstr "Valitse profiili"
+
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
+msgid "Choose File"
+msgstr "Valitse tiedosto"
+
+#: src/window-commands.vala:374
+msgid "Import Bookmarks"
+msgstr "Tuo kirjanmerkit"
+
+#: src/window-commands.vala:396 src/window-commands.vala:431
 msgid "Passwords successfully imported!"
 msgstr "Salasanat tuotu onnistuneesti!"
 
-#: src/window-commands.c:925
+#: src/window-commands.vala:482
 msgid "Import Passwords"
 msgstr "Tuo salasanat"
 
-#: src/window-commands.c:1001
-msgid "Passwords successfully exported!"
-msgstr "Salasanat viety onnistuneesti!"
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+msgid "bookmarks.html"
+msgstr "kirjanmerkit.html"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
+msgstr "Kirjanmerkit viety onnistuneesti!"
 
 #. Translators: Only translate the part before ".csv" (e.g. "passwords")
-#: src/window-commands.c:1052
+#: src/window-commands.vala:544
 msgid "passwords.csv"
 msgstr "salasanat.csv"
 
-#: src/window-commands.c:1228
-msgid "Epiphany Canary"
-msgstr ""
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
+msgstr "Salasanat viety onnistuneesti!"
 
-#: src/window-commands.c:1251
-msgid "translator-credits"
-msgstr ""
-"Jiri Grönroos, 2012-2026\n"
-"Timo Jyrinki, 2008\n"
-"Ilkka Tuohela, 2005-2008\n"
-"Pauli Virtanen, 2003-2005\n"
-"\n"
-"https://l10n.gnome.org/teams/fi/"
-
-#: src/window-commands.c:1407
-msgid "Reload Website?"
-msgstr "Ladataanko sivu uudelleen?"
-
-#: src/window-commands.c:1955
+#: src/window-commands.vala:819
 msgid "New Web App"
 msgstr "Uusi web-sovellus"
 
-#: src/window-commands.c:2008
+#: src/window-commands.vala:863
 #, c-format
-#| msgid "The application “%s” is ready to be used"
 msgid "The app “%s” is ready to be used"
 msgstr "Sovellus “%s” on valmis käytettäväksi"
 
-#: src/window-commands.c:2011
+#: src/window-commands.vala:865
 #, c-format
-#| msgid "The application “%s” could not be created: %s"
 msgid "The app “%s” could not be created"
 msgstr "Sovellusta “%s” ei voitu luoda"
 
-#: src/window-commands.c:2112
-msgid "Replace Existing Web App?"
-msgstr "Korvataanko olemassa oleva Web App -sovellus?"
-
-#: src/window-commands.c:2115
+#: src/window-commands.vala:941
 #, c-format
 msgid ""
 "An application named “%s” already exists, replacing it will overwrite it"
 msgstr "Sovellus nimeltä “%s” on jo olemassa, korvaaminen ylikirjoittaa sen"
 
-#: src/window-commands.c:2120
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
+msgstr "Korvataanko olemassa oleva Web App -sovellus?"
+
+#: src/window-commands.vala:946
 msgid "_Replace"
 msgstr "_Korvaa"
 
-#: src/window-commands.c:2426
+#: src/window-commands.vala:1209
+msgid "Reload Website?"
+msgstr "Ladataanko sivu uudelleen?"
+
+#: src/window-commands.vala:1285
 msgid "Screenshot finished"
 msgstr "Kuvakaappaus valmistui"
 
-#: src/window-commands.c:2548
-msgid "HTML"
-msgstr "HTML"
-
-#: src/window-commands.c:2552
-msgid "MHTML"
-msgstr "MHTML"
-
-#: src/window-commands.c:2598
-msgid "PNG"
-msgstr "PNG"
-
-#: src/window-commands.c:2646
-msgid "Item removed from overview"
-msgstr "Kohde poistettu yleisnäkymästä"
-
-#: src/window-commands.c:2648
-msgid "Undo"
-msgstr "Kumoa"
-
-#: src/window-commands.c:2961
+#: src/window-commands.vala:1363
 #, c-format
 msgid "Search engine “%s” added"
 msgstr "Hakukone “%s” lisätty"
 
-#: src/window-commands.c:2987
+#: src/window-commands.vala:1388
 msgid "Show"
 msgstr "Näytä"
 
-#: src/window-commands.c:3224
+#: src/window-commands.vala:1635
+msgid "HTML"
+msgstr "HTML"
+
+#: src/window-commands.vala:1639
+msgid "MHTML"
+msgstr "MHTML"
+
+#: src/window-commands.vala:1658
+msgid "PNG"
+msgstr "PNG"
+
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr "Kohde poistettu yleisnäkymästä"
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "Kumoa"
+
+#: src/window-commands.vala:1913
 msgid "Enable Caret Browsing Mode?"
 msgstr "Käytetäänkö kohdistinselaustilaa?"
 
-#: src/window-commands.c:3225
+#: src/window-commands.vala:1914
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
@@ -4905,9 +4501,382 @@ msgstr ""
 "käytöstä. Näin sivuille asetetaan liikuteltava kursori, jonka avulla sivulla "
 "on mahdollista liikkua. Haluatko ottaa nuolilla liikkumisen käyttöön?"
 
-#: src/window-commands.c:3230
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "_Käytä"
+
+#~ msgid "Use GNOME fonts"
+#~ msgstr "Käytä järjestelmän fontteja"
+
+#~ msgid "Enable WebExtensions"
+#~ msgstr "Käytä WebExtensionsia"
+
+#~ msgid ""
+#~ "Whether to enable WebExtensions. WebExtensions is a cross-browser system "
+#~ "for extensions."
+#~ msgstr ""
+#~ "Käytetäänkö WebExtensionsia. WebExtensions on selainten yhteinen "
+#~ "järjestelmä laajennuksille."
+
+#~ msgid "Indicates which WebExtensions are set to active."
+#~ msgstr "Ilmaisee mitkä WebExtensionsit on asetettu aktiiviseksi."
+
+#~ msgid "Firefox Sync Token Server URL"
+#~ msgstr "Firefox Sync -polettipalvelimen URL"
+
+#~ msgid "URL to a custom Firefox Sync token server."
+#~ msgstr "Omavalintaisen Firefox Sync -polettipalvelimen URL-osoite."
+
+#~ msgid "Firefox Sync Accounts Server URL"
+#~ msgstr "Firefox Sync -tilien palvelimen URL"
+
+#~ msgid "URL to a custom Firefox Sync accounts server."
+#~ msgstr "Omavalintaisen Firefox Sync -tilipalvelimen URL-osoite."
+
+#~ msgid "Currently signed in sync user"
+#~ msgstr "Parhaillaan sisäänkirjautuneena oleva synkronointikäyttäjä"
+
+#~ msgid "Last sync timestamp"
+#~ msgstr "Viimeisimmän synkronoinnin aikaleima"
+
+#~ msgid "The UNIX time at which last sync was made in seconds."
+#~ msgstr "UNIX-aika, jolloin viimeisin synkronointi tehtiin, sekunneissa."
+
+#~ msgid "Sync device ID"
+#~ msgstr "Synkronointilaitteen tunniste"
+
+#~ msgid "The sync device ID of the current device."
+#~ msgstr "Nykyisen laitteen synkronointilaitetunniste (sync device ID)."
+
+#~ msgid "Sync device name"
+#~ msgstr "Synkronointilaitteen nimi"
+
+#~ msgid "The sync device name of the current device."
+#~ msgstr "Nykyisen laitteen synkronointilaitenimi."
+
+#~ msgid "The sync frequency in minutes"
+#~ msgstr "Synkronointiväli minuuteissa"
+
+#~ msgid "Sync data with Firefox"
+#~ msgstr "Synkronoi tiedot Firefoxin kanssa"
+
+#~ msgid "Enable bookmarks sync"
+#~ msgstr "Käytä kirjanmerkkien synkronointia"
+
+#~ msgid "Bookmarks sync timestamp"
+#~ msgstr "Kirjanmerkkien synkronoinnin aikaleima"
+
+#~ msgid "The timestamp at which last bookmarks sync was made."
+#~ msgstr "Aikaleima milloin kirjanmerkkien viimeisin synkronointi tehtiin."
+
+#~ msgid "Enable passwords sync"
+#~ msgstr "Käytä salasanojen synkronointia"
+
+#~ msgid "Passwords sync timestamp"
+#~ msgstr "Salasanojen synkronoinnin aikaleima"
+
+#~ msgid "The timestamp at which last passwords sync was made."
+#~ msgstr "Aikaleima milloin salasanojen viimeisin synkronointi tehtiin."
+
+#~ msgid "Enable history sync"
+#~ msgstr "Käytä historian synkronointia"
+
+#~ msgid "History sync timestamp"
+#~ msgstr "Historian synkronoinnin aikaleima"
+
+#~ msgid "The timestamp at which last history sync was made."
+#~ msgstr "Aikaleima milloin historian viimeisin synkronointi tehtiin."
+
+#~ msgid "Enable open tabs sync"
+#~ msgstr "Käytä avoimien välilehtien synkronointia"
+
+#~ msgid "Open tabs sync timestamp"
+#~ msgstr "Avoimien välilehtien synkronoinnin aikaleima"
+
+#~ msgid "The timestamp at which last open tabs sync was made."
+#~ msgstr ""
+#~ "Aikaleima milloin avoimien välilehtien viimeisin synkronointi tehtiin."
+
+#~ msgid ""
+#~ "The web browser for GNOME, featuring tight integration with the desktop "
+#~ "and a simple and intuitive user interface that allows you to focus on "
+#~ "your web pages. If you’re looking for a simple, clean, beautiful view of "
+#~ "the web, this is the browser for you."
+#~ msgstr ""
+#~ "Selain Gnome-työpöydälle, jonka selkeän käyttöliittymän avustuksella "
+#~ "pystyt keskittyä tärkeimpään, eli sivujen sisältöön. Jos etsit "
+#~ "helppokäyttöistä ja selkeää selainta, löysit sen juuri."
+
+#~ msgid "Web is often referred to by its code name, Epiphany."
+#~ msgstr ""
+#~ "Gnomen verkkoselaimesta käytetään usein myös sen alkuperäistä nimeä "
+#~ "Oculus Web."
+
+#~ msgid "The GNOME Project"
+#~ msgstr "Gnome-projekti"
+
+#, c-format
+#~ msgid "%s’s GNOME Web on %s"
+#~ msgstr "Käyttäjän %s Gnomen verkkoselain tietokoneella %s"
+
+#, c-format
+#~ msgid "Cannot create SQLite connection. Close browser and try again."
+#~ msgstr "SQLite-yhteyttä ei voi luoda. Sulje selain ja yritä uudelleen."
+
+#~ msgid "Response body is empty, do you need to install glib-networking?"
+#~ msgstr ""
+#~ "Vastauksen sisältö on tyhjä; kenties sinun täytyy asentaa glib-networking."
+
+#~ msgid "Please visit Firefox Sync and sign in again to continue syncing."
+#~ msgstr ""
+#~ "Käy Firefox Syncissa ja kirjaudu sisään uudelleen jatkaaksesi "
+#~ "synkronointia."
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are invalid: %s"
+#~ msgstr "Nykyisen käyttäjän synkronointisalaisuudet ovat virheelliset: %s"
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#~ msgstr ""
+#~ "Nykyisen käyttäjän synkronointisalaisuudet eivät ole kelvollista JSON:ia: "
+#~ "%s"
+
+#, c-format
+#~ msgid "Could not find the sync secrets for the current sync user: %s"
+#~ msgstr ""
+#~ "Nykyisen synkronointikäyttäjän synkronointisalaisuuksia ei löytynyt: %s"
+
+#~ msgid "Could not find the sync secrets for the current sync user."
+#~ msgstr ""
+#~ "Nykyisen synkronointikäyttäjän synkronointisalaisuuksia ei löytynyt."
+
+#, c-format
+#~ msgid "The sync secrets of %s"
+#~ msgstr "Käyttäjän %s synkronointisalaisuudet"
+
+#, fuzzy
+#~| msgid "Failed to upload crypto/keys record."
+#~ msgid "Failed to upload client record."
+#~ msgstr "Tietueen crypto/keys lähettäminen epäonnistui."
+
+#~ msgid "Failed to upload crypto/keys record."
+#~ msgstr "Tietueen crypto/keys lähettäminen epäonnistui."
+
+#~ msgid "Failed to retrieve crypto keys."
+#~ msgstr "Salausavainten noutaminen epäonnistui."
+
+#~ msgid "Failed to upload meta/global record."
+#~ msgstr "Tietueen meta/global lähettäminen epäonnistui."
+
+#, c-format
+#~ msgid ""
+#~ "Your Mozilla account uses storage version %d. Web only supports version "
+#~ "%d."
+#~ msgstr ""
+#~ "Mozilla-tilisi käyttää tallennustilan versiota %d. Gnomen verkkoselain "
+#~ "tukee ainoastaan versiota %d."
+
+#~ msgid "Failed to verify storage version."
+#~ msgstr "Tallennustilan version vahvistaminen epäonnistui."
+
+#~ msgid "Save Link As"
+#~ msgstr "Tallenna linkki nimellä"
+
+#~ msgid "Save Image As"
+#~ msgstr "Tallenna kuva nimellä"
+
+#~ msgid "Save Media As"
+#~ msgstr "Tallenna media nimellä"
+
+#~ msgid ""
+#~ "This certificate is valid. However, resources on this page were sent "
+#~ "insecurely."
+#~ msgstr ""
+#~ "Varmenne on kelvollinen. Siitä huolimatta sivuston resurssit lähetettiin "
+#~ "turvattomasti."
+
+#, c-format
+#~ msgid "Last synchronized: %s"
+#~ msgstr "Viimeksi synkronoitu: %s"
+
+#~ msgid "Something went wrong, please try again later."
+#~ msgstr "Jokin meni pieleen, yritä myöhemmin uudelleen."
+
+#, c-format
+#~ msgid "%u min"
+#~ msgid_plural "%u mins"
+#~ msgstr[0] "%u min"
+#~ msgstr[1] "%u min"
+
+#~ msgid "This web site did not properly secure your connection"
+#~ msgstr "Tämä sivusto ei vaikuta turvaavan yhteyttä kunnollisesti"
+
+#~ msgid "Remove Extension"
+#~ msgstr "Poista laajennus"
+
+#~ msgid "Do you really want to remove this extension?"
+#~ msgstr "Haluatko varmasti poistaa tämän laajennuksen?"
+
+#~ msgid "_Remove"
+#~ msgstr "_Poista"
+
+#~ msgid "Install WebExtension?"
+#~ msgstr "Asennetaanko WebExtension?"
+
+#, c-format
+#~ msgid "Do you want to install `%s`?"
+#~ msgstr "Haluatko asentaa `%s`?"
+
+#~ msgid "Cancel"
+#~ msgstr "Peru"
+
+#~ msgid "Install"
+#~ msgstr "Asenna"
+
+#~ msgid "Open File (manifest.json/xpi)"
+#~ msgstr "Avaa tiedosto (manifest.json/xpi)"
+
+#~ msgid "Extensions"
+#~ msgstr "Laajennukset"
+
+#~ msgid "Open _Inspector"
+#~ msgstr "Avaa _tarkistin"
+
+#~ msgid "Author"
+#~ msgstr "Tekijä"
+
+#~ msgid "Version"
+#~ msgstr "Versio"
+
+#~ msgid "Enabled"
+#~ msgstr "Käytössä"
+
+#~ msgid "Remove Extension…"
+#~ msgstr "Poista laajennus…"
+
+#~ msgid "Firefox Sync"
+#~ msgstr "Firefox Sync"
+
+#~ msgid "Sync _Now"
+#~ msgstr "Synkronoi _nyt"
+
+#~ msgid ""
+#~ "Sign in with your Mozilla account to sync your data with GNOME Web and "
+#~ "Firefox on other computers. GNOME Web is not Firefox and is not produced "
+#~ "or endorsed by Mozilla."
+#~ msgstr ""
+#~ "Kirjaudu sisään Mozilla-tililläsi synkronoidaksesi tiedot muiden koneiden "
+#~ "Gnomen verkkoselaimen sekä Firefoxin kanssa. Gnomen verkkoselain ei ole "
+#~ "Firefox, eikä myöskään Mozillan valmistama tai tukema."
+
+#~ msgid "Mozilla Account"
+#~ msgstr "Mozilla-tili"
+
+#~ msgid "Logged in"
+#~ msgstr "Sisäänkirjautuneena"
+
+#~ msgid "Sign _Out"
+#~ msgstr "Kirjau_du ulos"
+
+#~ msgid "Sync Options"
+#~ msgstr "Synkronointivalinnat"
+
+#~ msgid "Sync _Bookmarks"
+#~ msgstr "Synkronoi _kirjanmerkit"
+
+#~ msgid "Sync _Passwords"
+#~ msgstr "Synkronoi _salasanat"
+
+#~ msgid "Sync _History"
+#~ msgstr "Synkronoi _historia"
+
+#~ msgid "Sync Open _Tabs"
+#~ msgstr "Synkronoi avoimet _välilehdet"
+
+#~ msgid "S_ynced Tabs"
+#~ msgstr "Synkronoidut _välilehdet"
+
+#~ msgid "Frequency"
+#~ msgstr "Aikaväli"
+
+#~ msgid "Device name"
+#~ msgstr "Laitenimi"
+
+#~ msgid "_Save"
+#~ msgstr "_Tallenna"
+
+#~ msgid "_Change"
+#~ msgstr "_Muuta"
+
+#~ msgid "_Help"
+#~ msgstr "O_hje"
+
+#~ msgid "Add New Extension"
+#~ msgstr "Lisää uusi laajennus"
+
+#~ msgid "Extensions must be installed manually from their files"
+#~ msgstr "Laajennukset tulee asentaa manuaalisesti niiden tiedostoista"
+
+#~ msgid ""
+#~ "Epiphany is compatible with web extensions for Mozilla Firefox. To find "
+#~ "and add web extensions, visit <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+#~ msgstr ""
+#~ "Oculus Web on yhteensopiva Mozilla Firefox -laajennusten kanssa. Löydät "
+#~ "laajennuksia osoitteesta <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+
+#~ msgid "No Extensions Installed"
+#~ msgstr "Laajennuksia ei ole asennettu"
+
+#~ msgid "Ask o_n Download"
+#~ msgstr "K_ysy aina latauksen yhteydessä"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Help"
+#~ msgstr "Ohje"
+
+#~ msgid "Synced Tabs"
+#~ msgstr "Synkronoidut välilehdet"
+
+#~ msgid ""
+#~ "Below are the synced open tabs of your other devices that use Firefox "
+#~ "Sync with this account. Open a tab by double clicking its name (tabs "
+#~ "under Local Tabs cannot be opened)."
+#~ msgstr ""
+#~ "Alla näet synkronoidut avoimet välilehdet muilta samaa Firefox Sync "
+#~ "-tiliä käyttäviltä laitteilta. Avaa välilehti kaksoisnapsauttamalla sen "
+#~ "nimeä. Paikalliset välilehdet -otsakkeen alla olevia välilehtiä ei voi "
+#~ "avata."
+
+#~ msgid "Local Tabs"
+#~ msgstr "Paikalliset välilehdet"
+
+#, c-format
+#~ msgid "Options for %s"
+#~ msgstr "Asetukset - %s"
+
+#, c-format
+#~ msgid "Failed to parse manifest.json: %s"
+#~ msgstr "Manifest.json-tiedoston jäsentäminen epäonnistui: %s"
+
+#, c-format
+#~ msgid "manifest.json not found"
+#~ msgstr "manifest.json-tiedostoa ei löytynyt"
+
+#, c-format
+#~ msgid "manifest.json invalid"
+#~ msgstr "manifest.json virheellinen"
+
+#~ msgid "translator-credits"
+#~ msgstr ""
+#~ "Jiri Grönroos, 2012-2026\n"
+#~ "Timo Jyrinki, 2008\n"
+#~ "Ilkka Tuohela, 2005-2008\n"
+#~ "Pauli Virtanen, 2003-2005\n"
+#~ "\n"
+#~ "https://l10n.gnome.org/teams/fi/"
 
 #~ msgid "The password of your Mozilla account seems to have been changed."
 #~ msgstr "Mozilla-tilisi salasana vaikuttaa olevan muuttunut."
@@ -4977,9 +4946,6 @@ msgstr "_Käytä"
 #~ msgid "Passwords can be removed at any time in Preferences"
 #~ msgstr "Salasanat on mahdollista poistaa milloin tahansa asetuksista"
 
-#~ msgid "Properties"
-#~ msgstr "Ominaisuudet"
-
 #~ msgid "Clear"
 #~ msgstr "Tyhjennä"
 
@@ -5015,9 +4981,6 @@ msgstr "_Käytä"
 
 #~ msgid "_Passwords"
 #~ msgstr "Sa_lasanat"
-
-#~ msgid "_Remember Passwords"
-#~ msgstr "_Muista salasanat"
 
 #~ msgid "Selects Default Search Engine"
 #~ msgstr "Valitsee oletusarvoisen hakukoneen"
@@ -5316,9 +5279,6 @@ msgstr "_Käytä"
 
 #~ msgid "Toggle reader mode"
 #~ msgstr "Lukunäkymä päällä/pois"
-
-#~ msgid "Bookmark this page"
-#~ msgstr "Lisää sivu kirjanmerkkeihin"
 
 #~ msgid "There are multiple tabs open."
 #~ msgstr "Useita välilehtiä on avoinna."
@@ -5634,9 +5594,6 @@ msgstr "_Käytä"
 #~ msgid "No data found"
 #~ msgstr "Tietoja ei löytynyt"
 
-#~ msgid "Filter passwords"
-#~ msgstr "Suodata salasanoja"
-
 #~ msgid "Enable mouse _gesture"
 #~ msgstr "Käytä _hiirieleitä"
 
@@ -5715,9 +5672,6 @@ msgstr "_Käytä"
 #~ msgid "_60 min"
 #~ msgstr "_60 min"
 
-#~ msgid "Current maintainers"
-#~ msgstr "Nykyiset ylläpitäjät"
-
 #~ msgid "Past maintainers"
 #~ msgstr "Aiemmat ylläpitäjät"
 
@@ -5786,9 +5740,6 @@ msgstr "_Käytä"
 
 #~ msgid "Date"
 #~ msgstr "Päiväys"
-
-#~ msgid "Open the selected pages in new tabs"
-#~ msgstr "Avaa valitut sivut uusiin välilehtiin"
 
 #~ msgid "Text _Encoding"
 #~ msgstr "Tekstin _merkistö"
@@ -6130,12 +6081,6 @@ msgstr "_Käytä"
 #~ msgid "Close the bookmarks window"
 #~ msgstr "Sulje kirjanmerkki-ikkuna"
 
-#~ msgid "Cut the selection"
-#~ msgstr "Leikkaa valinta"
-
-#~ msgid "Copy the selection"
-#~ msgstr "Kopioi valinta"
-
 #~ msgid "Paste the clipboard"
 #~ msgstr "Liitä leikepöydän sisältö"
 
@@ -6358,10 +6303,6 @@ msgstr "_Käytä"
 #~ msgstr ""
 #~ "Salasanat aiemmasta versiosta on lukittu pääsalasanalla. Jos tahdot tuoda "
 #~ "ne, syötä tähän pääsalasanasi."
-
-#~| msgid "Try again"
-#~ msgid "Try Again"
-#~ msgstr "Yritä uudelleen"
 
 #~ msgid "Load Anyway"
 #~ msgstr "Lataa silti"

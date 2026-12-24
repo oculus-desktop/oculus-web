@@ -69,8 +69,7 @@ template $EphyPrivacyReport: Adw.Dialog {
           StackPage {
             name: "no-trackers-page";
 
-            child: Adw.StatusPage {
-              icon-name: "ephy-shield-half-symbolic";
+            child: $GranitePlaceholder no_trackers_placeholder {
               title: _("No Trackers Blocked");
               description: _("Trackers that tried to collect personal information across websites will appear here");
             };

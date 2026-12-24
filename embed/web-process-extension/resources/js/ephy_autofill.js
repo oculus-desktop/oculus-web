@@ -1,6 +1,9 @@
 'use strict';
 
 var EphyAutofill = {
+  // Differs in every document, so a fill asked for in one page is not done in
+  // the page that replaced it while the menu was open.
+  documentToken: `${Math.random().toString(36).slice(2)}${Math.random().toString(36).slice(2)}`,
   MAX_ELEMENT_KEY_LENGTH: 64,
   MAX_FORM_LENGTH: 128,
   MAX_SELECT_ELEMENT_LENGTH: 256,
@@ -740,7 +743,7 @@ var EphyAutofill = {
       return false;
     }
 
-    const selector = EphyAutofill.getSelector(element);
+    const selector = `${EphyAutofill.documentToken}\n${EphyAutofill.getSelector(element)}`;
     const { x, y, width, height } = element.getBoundingClientRect();
 
     const pageId = EphyAutofill.pageId;
@@ -752,7 +755,12 @@ var EphyAutofill = {
     return false;
   },
 
-  fill(selector, fillChoice) {
+  fill(request, fillChoice) {
+    const separator = request.indexOf('\n');
+    if (request.slice(0, separator) !== EphyAutofill.documentToken) {
+      return;
+    }
+    const selector = request.slice(separator + 1);
 
     const isValidFillChoice = fillChoice >= 0 && fillChoice <= EphyAutofill.FillChoice.Element;
     const isValidSelector = !!selector;
@@ -763,7 +771,7 @@ var EphyAutofill = {
 
     const element = document.querySelector(selector);
 
-    if (element.tagName.toLowerCase() !== 'input') {
+    if (!element || element.tagName.toLowerCase() !== 'input') {
       return;
     }
 

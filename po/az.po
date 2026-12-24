@@ -8,8 +8,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: epiphany.HEAD.az\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/epiphany/issues/\n"
-"POT-Creation-Date: 2026-10-31 07:57+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2026-11-05 11:49+0400\n"
 "Last-Translator: Mətin Əmirov <metin@karegen.com>\n"
 "Language-Team: Azerbaijani <translation-team-az@lists.sourceforge.net>\n"
@@ -20,68 +20,90 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.Epiphany.desktop.in.in:2
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:6 embed/ephy-about-handler.c:206
-#: embed/ephy-about-handler.c:238 src/ephy-main.c:104 src/ephy-main.c:268
-#: src/ephy-main.c:433
-msgid "Web"
-msgstr "Veb"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
-#: data/org.gnome.Epiphany.desktop.in.in:3
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "Veb səyyah"
 
-#: data/org.gnome.Epiphany.desktop.in.in:4
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:7
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "Vebi gəz"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Epiphany.desktop.in.in:6
-msgid "web;browser;internet;epiphany;"
-msgstr "web;brauzer;internet;epiphany;"
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr "web;brauzer;internet;"
 
-#: data/org.gnome.Epiphany.desktop.in.in:20
+#: data/com.oculusdesktop.web.desktop.in.in:20
 msgid "New Window"
 msgstr "Yeni pəncərə"
 
-#: data/org.gnome.Epiphany.desktop.in.in:24
+#: data/com.oculusdesktop.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "Yeni gizli pəncərə"
 
-#: data/org.gnome.epiphany.gschema.xml:13
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr "Səyyah pəncərəsi"
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "Kursorla gəz"
 
-#: data/org.gnome.epiphany.gschema.xml:17
+#: data/com.oculusdesktop.web.gschema.xml:16
 msgid "Home page"
 msgstr "Ana səhifə"
 
-#: data/org.gnome.epiphany.gschema.xml:18
+#: data/com.oculusdesktop.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "İstifadəçinin ana səhifəsinin ünvan."
 
-#: data/org.gnome.epiphany.gschema.xml:22
+#: data/com.oculusdesktop.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "Var sayılan axtarış mühərriki"
 
-#: data/org.gnome.epiphany.gschema.xml:23
+#: data/com.oculusdesktop.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "Varsayılan olaraq seçilmiş axtarış mühərrikinin adı."
 
-#: data/org.gnome.epiphany.gschema.xml:27
+#: data/com.oculusdesktop.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "Gizli axtarış mühərriki"
 
-#: data/org.gnome.epiphany.gschema.xml:28
+#: data/com.oculusdesktop.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "Gizli rejimdə seçilmiş axtarış mühərrikinin adı."
 
-#: data/org.gnome.epiphany.gschema.xml:39
+#: data/com.oculusdesktop.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "Axtarış mühərriklərinin siyahısı."
 
-#: data/org.gnome.epiphany.gschema.xml:40
+#: data/com.oculusdesktop.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -95,30 +117,30 @@ msgstr ""
 "sözünün %s ilə əvəz olunduğu axtarış URL-dir. \"bang\" axtarış sisteminin "
 "bang (qısayol sözü) dəyəridir."
 
-#: data/org.gnome.epiphany.gschema.xml:50
+#: data/com.oculusdesktop.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "Axtarış təkliflərini aç"
 
-#: data/org.gnome.epiphany.gschema.xml:51
+#: data/com.oculusdesktop.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:55
+#: data/com.oculusdesktop.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "Yeni pəncərələri vərəqələrdə açılmağa məcbur et"
 
-#: data/org.gnome.epiphany.gschema.xml:56
+#: data/com.oculusdesktop.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 "Yeni pəncərə istəklərini yeni pəncərədə açmaq əvəzinə vərəqlərdə açılmağa "
 "məcbur et."
 
-#: data/org.gnome.epiphany.gschema.xml:63
+#: data/com.oculusdesktop.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "Sonuncu oturumun avtomatik bərpa edilib-edilməməsi"
 
-#: data/org.gnome.epiphany.gschema.xml:64
+#: data/com.oculusdesktop.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -128,7 +150,7 @@ msgstr ""
 "qiymətlər \"həmişə\" (tətbiqin əvvəlki vəziyyəti həmişə bərpa olunur) və "
 "\"pozulmuş\" (oturum yalnız tətbiq çökdükdə bərpa olunur) dəyərləridir."
 
-#: data/org.gnome.epiphany.gschema.xml:68
+#: data/com.oculusdesktop.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
@@ -136,7 +158,7 @@ msgstr ""
 "Oturumun bərpası zamanı dərhal görünməyən vərəqələrin yüklənməsinin təxirə "
 "salınıb-salınmaması"
 
-#: data/org.gnome.epiphany.gschema.xml:69
+#: data/com.oculusdesktop.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -145,11 +167,11 @@ msgstr ""
 "istifadəçi həmin vərəqələrə keçid edənədək vərəqələrin yüklənməsi başlamaq "
 "bilməz."
 
-#: data/org.gnome.epiphany.gschema.xml:73
+#: data/com.oculusdesktop.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "Reklam əngəlləyici süzgəclərin siyahısı"
 
-#: data/org.gnome.epiphany.gschema.xml:74
+#: data/com.oculusdesktop.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
@@ -157,30 +179,30 @@ msgstr ""
 "Reklam əngəlləyici tərəfindən istifadə ediləcək JSON formatında məzmun "
 "süzgəcləmə qaydaları olan URL-lərin siyahısı."
 
-#: data/org.gnome.epiphany.gschema.xml:78
+#: data/com.oculusdesktop.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:79
+#: data/com.oculusdesktop.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:83
+#: data/com.oculusdesktop.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "Gizli rejimi başlat"
 
-#: data/org.gnome.epiphany.gschema.xml:84
+#: data/com.oculusdesktop.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:88
+#: data/com.oculusdesktop.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "Aktiv məlumat təmizləmə elementləri."
 
-#: data/org.gnome.epiphany.gschema.xml:89
+#: data/com.oculusdesktop.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -189,13 +211,13 @@ msgid ""
 "Prevention data."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:95
+#: data/com.oculusdesktop.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr ""
 "Vərəqə panelindəki əlçatan sahəni doldurmaq üçün vərəqələrin ölçüsünü "
 "genişləndirin."
 
-#: data/org.gnome.epiphany.gschema.xml:96
+#: data/com.oculusdesktop.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -203,19 +225,19 @@ msgstr ""
 "Aktiv edilərsə, vərəqələr çubuğundakı bütün boş yeri istifadə etmək üçün "
 "vərəqələr genişlənəcək. Bu ayar Pantheon masaüstündə görməzdən gəlinir."
 
-#: data/org.gnome.epiphany.gschema.xml:100
+#: data/com.oculusdesktop.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "URL çubuğunu aşağıda göstər"
 
-#: data/org.gnome.epiphany.gschema.xml:101
+#: data/com.oculusdesktop.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "URL çubuğunun aşağıda göstərilib-göstərilməməsi."
 
-#: data/org.gnome.epiphany.gschema.xml:105
+#: data/com.oculusdesktop.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "Vərəqələr çubuğunun görünəbilənlik siyasəti."
 
-#: data/org.gnome.epiphany.gschema.xml:106
+#: data/com.oculusdesktop.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -228,20 +250,20 @@ msgstr ""
 "vaxt göstərilmir). Bu ayar Pantheon masaüstündə iqnor edilir və \"həmişə\" "
 "dəyəri istifadə olunur."
 
-#: data/org.gnome.epiphany.gschema.xml:110
+#: data/com.oculusdesktop.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "Sonuncu vərəqəni bağlayanda pəncərəni açıq saxla"
 
-#: data/org.gnome.epiphany.gschema.xml:111
+#: data/com.oculusdesktop.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 "Aktiv edilərsə, sonuncu vərəqə bağlandığı zaman tətbiq pəncərəsi açıq qalır."
 
-#: data/org.gnome.epiphany.gschema.xml:115
+#: data/com.oculusdesktop.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "WebKit özəlliklər tərcihləri səhifəsini göstər."
 
-#: data/org.gnome.epiphany.gschema.xml:116
+#: data/com.oculusdesktop.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -252,11 +274,11 @@ msgstr ""
 "Texniki Önizləmədə bu ayar görməzdən gəlinir və həmişə \"doğru\" istifadə "
 "olunur."
 
-#: data/org.gnome.epiphany.gschema.xml:120
+#: data/com.oculusdesktop.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:121
+#: data/com.oculusdesktop.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
@@ -264,11 +286,11 @@ msgstr ""
 "Tərcihlər pəncərəsindəki özəlliklər səhifəsinin daxili WebKit funksiyalarını "
 "göstərib-göstərməməsinə nəzarət edir."
 
-#: data/org.gnome.epiphany.gschema.xml:127
+#: data/com.oculusdesktop.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "Reader mode article font style."
 
-#: data/org.gnome.epiphany.gschema.xml:128
+#: data/com.oculusdesktop.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -276,11 +298,11 @@ msgstr ""
 "Oxucu rejimində məqalələr üçün əsas mətnin üslubunu seçir. Mümkün dəyərlər "
 "\"sans\" və \"serif\"dir."
 
-#: data/org.gnome.epiphany.gschema.xml:132
+#: data/com.oculusdesktop.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "Oxucu rejimi rəng sxemi."
 
-#: data/org.gnome.epiphany.gschema.xml:133
+#: data/com.oculusdesktop.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -288,23 +310,25 @@ msgid ""
 "wide dark style preference, such as GNOME 42 and newer."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:139
+#: data/com.oculusdesktop.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "Minimum şrift ölçüsü"
 
-#: data/org.gnome.epiphany.gschema.xml:143
-msgid "Use GNOME fonts"
-msgstr "GNOME şriftlərindən istifadə et"
+#: data/com.oculusdesktop.web.gschema.xml:142
+#, fuzzy
+msgid "Use system fonts"
+msgstr "Fərdi şriftlərdən istifadə et"
 
-#: data/org.gnome.epiphany.gschema.xml:144
-msgid "Use GNOME font settings."
+#: data/com.oculusdesktop.web.gschema.xml:143
+#, fuzzy
+msgid "Use the system font settings."
 msgstr "GNOME şrift ayarlarını istifadə et."
 
-#: data/org.gnome.epiphany.gschema.xml:148
+#: data/com.oculusdesktop.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "Fərdi sans-serif şrifti"
 
-#: data/org.gnome.epiphany.gschema.xml:149
+#: data/com.oculusdesktop.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
@@ -312,11 +336,11 @@ msgstr ""
 "use-gnome-fonts təyin edildikdə sans-serif masaüstü şriftini əvəz etmək üçün "
 "istifadə olunacaq dəyər."
 
-#: data/org.gnome.epiphany.gschema.xml:153
+#: data/com.oculusdesktop.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "Fərdi serif şrifti"
 
-#: data/org.gnome.epiphany.gschema.xml:154
+#: data/com.oculusdesktop.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
@@ -324,11 +348,11 @@ msgstr ""
 "use-gnome-fonts təyin edildikdə serif masaüstü şriftini əvəz etmək üçün "
 "istifadə olunacaq dəyər."
 
-#: data/org.gnome.epiphany.gschema.xml:158
+#: data/com.oculusdesktop.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "Fərdi monospace şrifti"
 
-#: data/org.gnome.epiphany.gschema.xml:159
+#: data/com.oculusdesktop.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
@@ -336,80 +360,80 @@ msgstr ""
 "use-gnome-fonts təyin edildikdə monospace masaüstü şriftini əvəz etmək üçün "
 "istifadə olunacaq dəyər."
 
-#: data/org.gnome.epiphany.gschema.xml:163
+#: data/com.oculusdesktop.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "Fərdi CSS istifadə et"
 
-#: data/org.gnome.epiphany.gschema.xml:164
+#: data/com.oculusdesktop.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr ""
 "Veb saytların öz CSS-ini dəyişdirmək üçün xüsusi CSS faylından istifadə et."
 
-#: data/org.gnome.epiphany.gschema.xml:168
+#: data/com.oculusdesktop.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "Fərdi JS istifadə et"
 
-#: data/org.gnome.epiphany.gschema.xml:169
+#: data/com.oculusdesktop.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "Veb saytları dəyişmək üçün fərdi JS faylından istifadə et."
 
-#: data/org.gnome.epiphany.gschema.xml:173
+#: data/com.oculusdesktop.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "Orfoqrafiyanı aktivləşdir"
 
-#: data/org.gnome.epiphany.gschema.xml:174
+#: data/com.oculusdesktop.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr ""
 "Düzəliş edilə bilən sahələrdə yazılmış istənilən mətnin orfoqrafiyasını "
 "yoxla."
 
-#: data/org.gnome.epiphany.gschema.xml:178
+#: data/com.oculusdesktop.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "Ön qurğulu kodlama"
 
-#: data/org.gnome.epiphany.gschema.xml:179
+#: data/com.oculusdesktop.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 "Varsayılan kodlaşdırma. Qəbul edilən dəyərlər WebKitGTK-nin anlaya biləcəyi "
 "dəyərlərdir."
 
-#: data/org.gnome.epiphany.gschema.xml:183
+#: data/com.oculusdesktop.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "Dillər"
 
-#: data/org.gnome.epiphany.gschema.xml:184
+#: data/com.oculusdesktop.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 "Üstünlük verilən dillər. Lokallaşdırma kodlarının massivi və ya cari "
 "lokallaşdırmadan istifadə etmək üçün “sistem”."
 
-#: data/org.gnome.epiphany.gschema.xml:188
+#: data/com.oculusdesktop.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "Peyda olan pəncərələrə icazə ver"
 
-#: data/org.gnome.epiphany.gschema.xml:189
+#: data/com.oculusdesktop.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 "Javascript fəal isə saytlara Javascript işlədərək yeni pəncərələr açmasına "
 "icazə ver."
 
-#: data/org.gnome.epiphany.gschema.xml:193
+#: data/com.oculusdesktop.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "Çərəz bannerini gizlə"
 
-#: data/org.gnome.epiphany.gschema.xml:194
+#: data/com.oculusdesktop.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "Çərəz bannerlərini gizlə."
 
-#: data/org.gnome.epiphany.gschema.xml:198
+#: data/com.oculusdesktop.web.gschema.xml:197
 msgid "User agent"
 msgstr "İstifadəçi agenti"
 
-#: data/org.gnome.epiphany.gschema.xml:199
+#: data/com.oculusdesktop.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
@@ -417,11 +441,11 @@ msgstr ""
 "Veb-serverlərə brauzeri tanıtmaq üçün istifadəçi agenti kimi istifadə "
 "olunacaq sətir."
 
-#: data/org.gnome.epiphany.gschema.xml:203
+#: data/com.oculusdesktop.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "Reklam əngəlləyicini aç"
 
-#: data/org.gnome.epiphany.gschema.xml:204
+#: data/com.oculusdesktop.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
@@ -429,28 +453,28 @@ msgstr ""
 "Veb-səhifələrin göstərmək istəyə biləcəyi daxil edilmiş reklamların "
 "əngəllənib-əngəllənməməsi."
 
-#: data/org.gnome.epiphany.gschema.xml:208
+#: data/com.oculusdesktop.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "Şifrələri xatırla"
 
-#: data/org.gnome.epiphany.gschema.xml:209
+#: data/com.oculusdesktop.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "Saytlarda şifrələrin saxlanılması və öncədən doldurulması."
 
-#: data/org.gnome.epiphany.gschema.xml:213
+#: data/com.oculusdesktop.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "Forma məlumatlarını avtomatik doldu"
 
-#: data/org.gnome.epiphany.gschema.xml:214
+#: data/com.oculusdesktop.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr ""
 "Veb saytlarda forma məlumatlarının avtomatik doldurulub-doldurulmayacağı."
 
-#: data/org.gnome.epiphany.gschema.xml:218
+#: data/com.oculusdesktop.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "Veb sayt xüsusiyyətlərini aktiv et"
 
-#: data/org.gnome.epiphany.gschema.xml:219
+#: data/com.oculusdesktop.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -458,19 +482,19 @@ msgstr ""
 "Müəyyən saytların daha yaxşı işləməsi üçün xüsusi xüsusiyyətləri aktiv edin. "
 "Xüsusi problemi həll edirsinizsə, bu ayarı deaktiv edə bilərsiniz."
 
-#: data/org.gnome.epiphany.gschema.xml:223
+#: data/com.oculusdesktop.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:224
+#: data/com.oculusdesktop.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:228
+#: data/com.oculusdesktop.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "Veb saytlara lokal veb sayt məlumatlarını saxlamağa icazə ver"
 
-#: data/org.gnome.epiphany.gschema.xml:229
+#: data/com.oculusdesktop.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -479,23 +503,23 @@ msgstr ""
 "bazasını saxlamasına icazə verilib-verilməməsi. Bunu deaktiv etmək bir çox "
 "veb saytın işinə maneə olacaq."
 
-#: data/org.gnome.epiphany.gschema.xml:233
+#: data/com.oculusdesktop.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "Yeni səhifələr üçün varsayılan miqyas səviyyəsi"
 
-#: data/org.gnome.epiphany.gschema.xml:237
+#: data/com.oculusdesktop.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "Varsayılan oxucu rejimi miqyas səviyyəsi."
 
-#: data/org.gnome.epiphany.gschema.xml:238
+#: data/com.oculusdesktop.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "Oxucu rejimi səhifələri üçün miqyas səviyyəsini təyin edir."
 
-#: data/org.gnome.epiphany.gschema.xml:242
+#: data/com.oculusdesktop.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "Avtomatik axtarışı aç"
 
-#: data/org.gnome.epiphany.gschema.xml:243
+#: data/com.oculusdesktop.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -507,45 +531,45 @@ msgstr ""
 "açılan menyudan açıq şəkildə seçilmədiyi halda hər şey URL kimi "
 "yüklənəcəkdir."
 
-#: data/org.gnome.epiphany.gschema.xml:247
+#: data/com.oculusdesktop.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "Siçan jestlərini aç"
 
-#: data/org.gnome.epiphany.gschema.xml:248
+#: data/com.oculusdesktop.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:252
+#: data/com.oculusdesktop.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "Naviqasiya jestlərini aç"
 
-#: data/org.gnome.epiphany.gschema.xml:253
+#: data/com.oculusdesktop.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:257
+#: data/com.oculusdesktop.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "Son yükləmə kataloqu"
 
-#: data/org.gnome.epiphany.gschema.xml:258
+#: data/com.oculusdesktop.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "Son yükləmə kataloqunun qeydini saxla"
 
-#: data/org.gnome.epiphany.gschema.xml:262
+#: data/com.oculusdesktop.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "Son endirmə qovluğu"
 
-#: data/org.gnome.epiphany.gschema.xml:263
+#: data/com.oculusdesktop.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "Son endirmə kataloqunun qeydini saxla"
 
-#: data/org.gnome.epiphany.gschema.xml:267
+#: data/com.oculusdesktop.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "Avadanlıq sürətləndirmə siyasəti"
 
-#: data/org.gnome.epiphany.gschema.xml:268
+#: data/com.oculusdesktop.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -553,87 +577,69 @@ msgid ""
 "could expose severe hardware-specific graphics driver bugs."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:272
+#: data/com.oculusdesktop.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "Həmişə endirmə kataloqunu soruş"
 
-#: data/org.gnome.epiphany.gschema.xml:273
+#: data/com.oculusdesktop.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:277
+#: data/com.oculusdesktop.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:278
+#: data/com.oculusdesktop.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:282
-msgid "Enable WebExtensions"
-msgstr "VebUzantıları fəallaşdır"
-
-#: data/org.gnome.epiphany.gschema.xml:283
-msgid ""
-"Whether to enable WebExtensions. WebExtensions is a cross-browser system for "
-"extensions."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:287
-msgid "Active WebExtensions"
-msgstr "VebUzantıları fəallaşdır"
-
-#: data/org.gnome.epiphany.gschema.xml:288
-msgid "Indicates which WebExtensions are set to active."
-msgstr "Hansı VebUzantıların aktiv olaraq ayarlandığını göstərir."
-
-#: data/org.gnome.epiphany.gschema.xml:292
+#: data/com.oculusdesktop.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "Tərtibatçı əməliyyatlarını göstər"
 
-#: data/org.gnome.epiphany.gschema.xml:293
+#: data/com.oculusdesktop.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:297
+#: data/com.oculusdesktop.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "Həmişə bütöv URL-i göstər"
 
-#: data/org.gnome.epiphany.gschema.xml:298
+#: data/com.oculusdesktop.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:302
+#: data/com.oculusdesktop.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "URL-ləri avtomatik aç"
 
-#: data/org.gnome.epiphany.gschema.xml:303
+#: data/com.oculusdesktop.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:309
+#: data/com.oculusdesktop.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "Veb tətbiqinin əlavə URL-ləri"
 
-#: data/org.gnome.epiphany.gschema.xml:310
+#: data/com.oculusdesktop.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "Veb tətbiqi tərəfindən açılmalı olan URL-lərin siyahısı"
 
-#: data/org.gnome.epiphany.gschema.xml:314
+#: data/com.oculusdesktop.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "VebTətbiqdə naviqasiya düymələrini göstər"
 
-#: data/org.gnome.epiphany.gschema.xml:315
+#: data/com.oculusdesktop.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:319
+#: data/com.oculusdesktop.web.gschema.xml:308
 msgid "Run in background"
 msgstr "Arxa planda icra et"
 
-#: data/org.gnome.epiphany.gschema.xml:320
+#: data/com.oculusdesktop.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
@@ -641,19 +647,19 @@ msgstr ""
 "Aktiv edilərsə, tətbiq pəncərə bağlandıqdan sonra arxa planda çalışmağa "
 "davam edir."
 
-#: data/org.gnome.epiphany.gschema.xml:324
+#: data/com.oculusdesktop.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "VebTətbiq sistem səviyyəsindədir"
 
-#: data/org.gnome.epiphany.gschema.xml:325
+#: data/com.oculusdesktop.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "Aktiv edilərsə, tətbiq redaktə edilə və ya yığışdırıla bilməz."
 
-#: data/org.gnome.epiphany.gschema.xml:331
+#: data/com.oculusdesktop.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "Endirilən fayllar qovluğu"
 
-#: data/org.gnome.epiphany.gschema.xml:332
+#: data/com.oculusdesktop.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -662,33 +668,33 @@ msgstr ""
 "istifadə etmək üçün “Endirmələr”, masaüstü qovluğunu istifadə etmək üçün "
 "“Masaüstü”."
 
-#: data/org.gnome.epiphany.gschema.xml:339
+#: data/com.oculusdesktop.web.gschema.xml:328
 msgid "Window position"
 msgstr "Pəncərə mövqeyi"
 
-#: data/org.gnome.epiphany.gschema.xml:340
+#: data/com.oculusdesktop.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 "Əvvəlki oturumda bərpa olunmayan yeni pəncərə üçün istifadə ediləcək mövqe."
 
-#: data/org.gnome.epiphany.gschema.xml:344
+#: data/com.oculusdesktop.web.gschema.xml:333
 msgid "Window size"
 msgstr "Pəncərə ölçüsü"
 
-#: data/org.gnome.epiphany.gschema.xml:345
+#: data/com.oculusdesktop.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 "Əvvəlki oturumdan bərpa olunmayan yeni pəncərə üçün istifadə ediləcək ölçü."
 
-#: data/org.gnome.epiphany.gschema.xml:349
+#: data/com.oculusdesktop.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "Tam ekran"
 
-#: data/org.gnome.epiphany.gschema.xml:350
+#: data/com.oculusdesktop.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
@@ -696,11 +702,11 @@ msgstr ""
 "Əvvəlki oturumdan bərpa olunmayan yeni pəncərənin başlanğıcda tam ekrana "
 "açılıb-açılmaması."
 
-#: data/org.gnome.epiphany.gschema.xml:365
+#: data/com.oculusdesktop.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "İrəli və geri düymələrini deaktiv et"
 
-#: data/org.gnome.epiphany.gschema.xml:366
+#: data/com.oculusdesktop.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -708,213 +714,11 @@ msgstr ""
 "Əgər \"doğru\" olaraq təyin edilərsə, irəli və geri düymələri söndürülür və "
 "istifadəçilərin son səyahət tarixçəsinə keçid etməsinin qarşısı alınır"
 
-#: data/org.gnome.epiphany.gschema.xml:384
-msgid "Firefox Sync Token Server URL"
-msgstr "Firefox Sync token server URL-i"
-
-#: data/org.gnome.epiphany.gschema.xml:385
-msgid "URL to a custom Firefox Sync token server."
-msgstr "Fərdi Firefox Sync token serverinin URL-i."
-
-#: data/org.gnome.epiphany.gschema.xml:389
-msgid "Firefox Sync Accounts Server URL"
-msgstr "Firefox Sync hesabları server URL-i"
-
-#: data/org.gnome.epiphany.gschema.xml:390
-msgid "URL to a custom Firefox Sync accounts server."
-msgstr "Fərdi Firefox Sync hesab serveri URL-i."
-
-#: data/org.gnome.epiphany.gschema.xml:394
-msgid "Currently signed in sync user"
-msgstr "Hazırda daxil olmuş sinxronlaşdırma istifadəçisi"
-
-#: data/org.gnome.epiphany.gschema.xml:395
-msgid ""
-"The email linked to the Mozilla account used to sync data with Mozilla’s "
-"servers."
-msgstr ""
-"Mozilla serverləri ilə məlumatları sinxronlaşdırmaq üçün istifadə olunan "
-"Mozilla hesabı ilə əlaqələndirilmiş e-poçt."
-
-#: data/org.gnome.epiphany.gschema.xml:399
-msgid "Last sync timestamp"
-msgstr "Son sinxronlaşdırma vaxt möhürü"
-
-#: data/org.gnome.epiphany.gschema.xml:400
-msgid "The UNIX time at which last sync was made in seconds."
-msgstr "Sonuncu sinxronlaşdırmanın saniyə ilə UNIX vaxtı."
-
-#: data/org.gnome.epiphany.gschema.xml:404
-msgid "Sync device ID"
-msgstr "Cihaz ID-sini sinxronlaşdır"
-
-#: data/org.gnome.epiphany.gschema.xml:405
-msgid "The sync device ID of the current device."
-msgstr "Hazırkı cihazın sinxronlaşdırma cihaz ID-si."
-
-#: data/org.gnome.epiphany.gschema.xml:409
-msgid "Sync device name"
-msgstr "Cihaz adını sinxronlaşdır"
-
-#: data/org.gnome.epiphany.gschema.xml:410
-msgid "The sync device name of the current device."
-msgstr "Hazırkı cihazın sinxronlaşdırma cihaz adı."
-
-#: data/org.gnome.epiphany.gschema.xml:414
-msgid "The sync frequency in minutes"
-msgstr "Dəqiqələrlə sinxronlaşma tezliyi"
-
-#: data/org.gnome.epiphany.gschema.xml:415
-msgid "The number of minutes between two consecutive syncs."
-msgstr "İki ardıcıl sinxronlaşma arasındakı dəqiqələrin sayı."
-
-#: data/org.gnome.epiphany.gschema.xml:419
-msgid "Sync data with Firefox"
-msgstr "Məlumatları Firefox ilə sinxronlaşdır"
-
-#: data/org.gnome.epiphany.gschema.xml:420
-msgid ""
-"TRUE if Ephy collections should be synced with Firefox collections, FALSE "
-"otherwise."
-msgstr ""
-"Əgər Ephy kolleksiyaları Firefox kolleksiyaları ilə sinxronlaşdırılmalıdırsa "
-"DOĞRU, əks halda YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:424
-msgid "Enable bookmarks sync"
-msgstr "Əlfəcin sinxronlaşdırmasını aç"
-
-#: data/org.gnome.epiphany.gschema.xml:425
-msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
-msgstr ""
-"Əgər əlfəcinlər toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:429
-msgid "Bookmarks sync timestamp"
-msgstr "Əlfəcinlərin sinxronlaşdırma vaxt möhürü"
-
-#: data/org.gnome.epiphany.gschema.xml:430
-msgid "The timestamp at which last bookmarks sync was made."
-msgstr "Son əlfəcin sinxronlaşdırılmasının aparıldığı vaxt möhürü."
-
-#: data/org.gnome.epiphany.gschema.xml:434
-#: data/org.gnome.epiphany.gschema.xml:449
-#: data/org.gnome.epiphany.gschema.xml:464
-#: data/org.gnome.epiphany.gschema.xml:479
-msgid "Initial sync or normal sync"
-msgstr "İlkin sinxronlaşdırma və ya normal sinxronlaşdırma"
-
-#: data/org.gnome.epiphany.gschema.xml:435
-msgid ""
-"TRUE if bookmarks collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"Əgər əlfəcinlər kolleksiyası ilk dəfə sinxronlaşdırılmalıdırsa DOĞRU, əks "
-"halda YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:439
-msgid "Enable passwords sync"
-msgstr "Şifrə sinxronlaşdırmasını aktiv et"
-
-#: data/org.gnome.epiphany.gschema.xml:440
-msgid "TRUE if passwords collection should be synced, FALSE otherwise."
-msgstr ""
-"Əgər şifrələr toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:444
-msgid "Passwords sync timestamp"
-msgstr "Şifrələrin sinxronlaşdırılması vaxt möhürü"
-
-#: data/org.gnome.epiphany.gschema.xml:445
-msgid "The timestamp at which last passwords sync was made."
-msgstr "Son şifrə sinxronlaşdırılmasının aparıldığı vaxt möhürü."
-
-#: data/org.gnome.epiphany.gschema.xml:450
-msgid ""
-"TRUE if passwords collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"Əgər şifrələr toplusu ilk dəfə sinxronlaşdırılmalıdırsa DOĞRU, əks halda "
-"YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:454
-msgid "Enable history sync"
-msgstr "Tarixçə sinxronlaşdırmasını aç"
-
-#: data/org.gnome.epiphany.gschema.xml:455
-msgid "TRUE if history collection should be synced, FALSE otherwise."
-msgstr "Əgər tarixçə toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:459
-msgid "History sync timestamp"
-msgstr "Tarixçə sinxronlaşdırması vaxt möhürü"
-
-#: data/org.gnome.epiphany.gschema.xml:460
-msgid "The timestamp at which last history sync was made."
-msgstr "Son tarixçə sinxronlaşdırılmasının aparıldığı vaxt möhürü."
-
-#: data/org.gnome.epiphany.gschema.xml:465
-msgid ""
-"TRUE if history collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-"Əgər tarixçə toplusu ilk dəfə sinxronlaşdırılmalıdırsa DOĞRU, əks halda "
-"YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:469
-msgid "Enable extension storage sync"
-msgstr "Uzantı saxlanc sinxronlaşdırmasını fəallaşdır"
-
-#: data/org.gnome.epiphany.gschema.xml:470
-msgid "TRUE if extension storage collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:474
-msgid "Extension storage sync timestamp"
-msgstr "Uzantı saxlanc sinxronlaşdırması vaxt möhürü"
-
-#: data/org.gnome.epiphany.gschema.xml:475
-msgid "The timestamp at which last extension storage sync was made."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:480
-msgid ""
-"TRUE if extension storage collection needs to be synced for the first time, "
-"FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:484
-msgid "Enable open tabs sync"
-msgstr "Açıq vərəqələrin sinxronlaşdırmasını aktiv et"
-
-#: data/org.gnome.epiphany.gschema.xml:485
-msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
-msgstr ""
-"Əgər açıq vərəqlər toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
-
-#: data/org.gnome.epiphany.gschema.xml:489
-msgid "Open tabs sync timestamp"
-msgstr "Açıq vərəqələrin sinxronlaşdırma vaxt möhürü"
-
-#: data/org.gnome.epiphany.gschema.xml:490
-msgid "The timestamp at which last open tabs sync was made."
-msgstr "Son açıq vərəq sinxronlaşdırılmasının aparıldığı vaxt möhürü."
-
-#: data/org.gnome.epiphany.gschema.xml:494
-msgid "Enable sync change logging to disk"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:495
-msgid ""
-"Whether to log detailed sync record changes to sync-changes.log in the "
-"profile directory for debugging."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:506
+#: data/com.oculusdesktop.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr "Bu host üçün mikrofon icazəsi istənildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:507
+#: data/com.oculusdesktop.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -927,12 +731,12 @@ msgstr ""
 "istəməlidir, \"icazə ver\" və \"rədd et\" seçimləri isə sorğu olduqda "
 "avtomatik olaraq qərar qəbul edilməsini bildirir."
 
-#: data/org.gnome.epiphany.gschema.xml:511
+#: data/com.oculusdesktop.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr "Bu host üçün coğrafi mövqe icazəsi istənildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:512
+#: data/com.oculusdesktop.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -945,12 +749,12 @@ msgstr ""
 "istəməlidir, \"icazə ver\" və \"rədd et\" seçimləri isə sorğu olduqda "
 "avtomatik olaraq qərar qəbul edilməsini bildirir."
 
-#: data/org.gnome.epiphany.gschema.xml:516
+#: data/com.oculusdesktop.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr "Bu host üçün bildiriş icazəsi istənildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:517
+#: data/com.oculusdesktop.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -963,13 +767,13 @@ msgstr ""
 "\"rədd et\" seçimləri isə sorğu olduqda avtomatik olaraq qərar qəbul "
 "edilməsini bildirir."
 
-#: data/org.gnome.epiphany.gschema.xml:521
+#: data/com.oculusdesktop.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr ""
 "Bu host üçün şifrəni saxlama icazəsi istənildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:522
+#: data/com.oculusdesktop.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -982,11 +786,11 @@ msgstr ""
 "\"rədd et\" seçimləri isə sorğu olduqda avtomatik olaraq qərar qəbul "
 "edilməsini bildirir."
 
-#: data/org.gnome.epiphany.gschema.xml:526
+#: data/com.oculusdesktop.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr "Bu host üçün veb-kamera icazəsi istənildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:527
+#: data/com.oculusdesktop.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -999,11 +803,11 @@ msgstr ""
 "istəməlidir, \"icazə ver\" və \"rədd et\" seçimləri isə sorğu olduqda "
 "avtomatik olaraq qərar qəbul edilməsini bildirir."
 
-#: data/org.gnome.epiphany.gschema.xml:531
+#: data/com.oculusdesktop.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr "Bu host üçün ekran icazəsi tələb edildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:532
+#: data/com.oculusdesktop.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -1011,12 +815,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:536
+#: data/com.oculusdesktop.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr "Bu host üçün reklam icazəsi tələb edildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:537
+#: data/com.oculusdesktop.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -1024,12 +828,12 @@ msgid ""
 "decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:541
+#: data/com.oculusdesktop.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 "Bu host üçün avtomatik oxutma siyasəti tələb edildikdə tətbiq ediləcək qərar"
 
-#: data/org.gnome.epiphany.gschema.xml:542
+#: data/com.oculusdesktop.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -1037,78 +841,52 @@ msgid ""
 "media respectively."
 msgstr ""
 
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:9
-msgid ""
-"The web browser for GNOME, featuring tight integration with the desktop and "
-"a simple and intuitive user interface that allows you to focus on your web "
-"pages. If you’re looking for a simple, clean, beautiful view of the web, "
-"this is the browser for you."
-msgstr ""
-"Masaüstü ilə sıx inteqrasiya, həmçinin veb-səhifələrə diqqət yetirməyə imkan "
-"verən sadə və intuitiv istifadəçi interfeysi təqdim edən GNOME üçün veb-"
-"səyahətçi. Əgər vebin sadə, təmiz və gözəl görünüşünü axtarırsınızsa, bu tam "
-"sizin üçün olan brauzerdir."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:15
-msgid "Web is often referred to by its code name, Epiphany."
-msgstr "Veb adətən kod adı ilə Epiphany adlandırılır."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:21
-msgid "A browser window"
-msgstr "Səyyah pəncərəsi"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:36
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:38
-msgid "The GNOME Project"
-msgstr "GNOME layihəsi"
-
-#: embed/ephy-about-handler.c:117 embed/ephy-about-handler.c:119
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
 msgid "Memory usage"
 msgstr "Yaddaş istifadəsi"
 
-#: embed/ephy-about-handler.c:172
+#: embed/ephy-about-handler.vala:111
 #, c-format
 msgid "Version %s"
 msgstr "%s versiyası"
 
-#: embed/ephy-about-handler.c:203
-msgid "About Web"
-msgstr "Veb haqqında"
+#: embed/ephy-about-handler.vala:113
+msgid "Oculus Web Technology Preview"
+msgstr "Oculus Web Texnologiya Önbaxışı"
 
-#: embed/ephy-about-handler.c:208 src/window-commands.c:1231
-msgid "Epiphany Technology Preview"
-msgstr "Epiphany Texnologiya Önbaxışı"
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr "Oculus Web haqqında"
 
-#: embed/ephy-about-handler.c:211
+#: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
 msgstr "Vebin sadə, təmiz və gözəl görünüşü"
 
 #. Displayed when opening applications without any installed web apps.
-#: embed/ephy-about-handler.c:275 embed/ephy-about-handler.c:278
-#: embed/ephy-about-handler.c:346 embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
 msgid "Apps"
 msgstr "Tətbiqlər"
 
-#: embed/ephy-about-handler.c:279
+#: embed/ephy-about-handler.vala:177
 msgid "List of installed web apps"
 msgstr "Quraşdırılmış veb tətbiqlər"
 
 #. Translators: Desktop notification when a new web app is created.
-#: embed/ephy-about-handler.c:331 src/window-commands.c:2017
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
 msgid "Launch"
 msgstr "Başlat"
 
-#: embed/ephy-about-handler.c:331
+#: embed/ephy-about-handler.vala:218
 msgid "Delete"
 msgstr "Sil"
 
 #. Note for translators: this refers to the installation date.
-#: embed/ephy-about-handler.c:333
+#: embed/ephy-about-handler.vala:220
 msgid "Installed on:"
 msgstr "Quraşdırılma tarixi:"
 
-#: embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:241
 msgid ""
 "You can add your favorite website by clicking <b>Install as Web App…</b> "
 "within the page menu."
@@ -1117,36 +895,36 @@ msgstr ""
 "sevimli veb saytınızı əlavə edə bilərsiniz."
 
 #. Displayed when opening the browser for the first time.
-#: embed/ephy-about-handler.c:487
-msgid "Welcome to Web"
-msgstr "Vebə xoş gəldiniz"
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr ""
 
-#: embed/ephy-about-handler.c:487
+#: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
 msgstr "Səyahətə başlayın və ən çox baş çəkdiyiniz saytlar burada görünəcək."
 
-#: embed/ephy-about-handler.c:523
+#: embed/ephy-about-handler.vala:337
 #: embed/web-process-extension/resources/js/overview.js:165
 msgid "Remove from overview"
 msgstr "Önbaxışdan yığışdır"
 
-#: embed/ephy-about-handler.c:524
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:313
 msgid "Unpin from overview"
 msgstr "İcmaldan çıxart"
 
-#: embed/ephy-about-handler.c:524
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:317
 msgid "Pin to overview"
 msgstr "İcmal üçün bərkit"
 
-#: embed/ephy-about-handler.c:612 embed/ephy-about-handler.c:613
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
 msgid "Private Browsing"
 msgstr "Məxfi səyahət"
 
-#: embed/ephy-about-handler.c:614
+#: embed/ephy-about-handler.vala:395
 msgid ""
 "You are currently browsing incognito. Pages viewed in this mode will not "
 "show up in your browsing history and all stored information will be cleared "
@@ -1156,14 +934,14 @@ msgstr ""
 "səyahət tarixçənizdə görünməyəcək və pəncərəni bağladıqda saxlanılan bütün "
 "məlumatlar təmizlənəcək. Endirdiyiniz fayllar isə saxlanılacaq."
 
-#: embed/ephy-about-handler.c:618
+#: embed/ephy-about-handler.vala:396
 msgid ""
 "Incognito mode hides your activity only from people using this computer."
 msgstr ""
 "Gizli rejim fəaliyyətinizi yalnız bu kompüterdən istifadə edən şəxslərdən "
 "gizlədir."
 
-#: embed/ephy-about-handler.c:620
+#: embed/ephy-about-handler.vala:397
 msgid ""
 "It will not hide your activity from your employer if you are at work. Your "
 "internet service provider, your government, other governments, the websites "
@@ -1173,160 +951,150 @@ msgstr ""
 "İnternet xidmət təminatçınız, hökumətiniz, digər hökumətlər, baş çəkdiyiniz "
 "veb saytlar və bu saytlardakı reklamçılar sizi hələ də izləyə bilər."
 
-#: embed/ephy-client-certificate-manager.c:310
-msgid "PIN required"
-msgstr "PIN tələb olunur"
-
-#: embed/ephy-client-certificate-manager.c:313
+#: embed/ephy-client-certificate-manager.vala:242
 #, c-format
 msgid "Please enter PIN for %s, to authenticate at %s:%d."
 msgstr "%s üçün PIN kodu daxil edin (%s:%d ünvanında doğrulama üçün)."
 
-#: embed/ephy-client-certificate-manager.c:321
-#: embed/ephy-client-certificate-manager.c:445 embed/ephy-download.c:780
-#: embed/ephy-web-view.c:1359 src/ephy-history-dialog.c:837
-#: src/ephy-passwords-view.c:156 src/ephy-shell.c:418 src/ephy-window.c:276
-#: src/ephy-window.c:2441 src/preferences/autofill-view.c:365
-#: src/preferences/extension-view.c:115
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr "PIN tələb olunur"
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
 #: src/resources/gtk/bookmark-properties.blp:29
-#: src/resources/gtk/history-dialog.blp:55
-#: src/resources/gtk/prefs-lang-dialog.blp:16 src/window-commands.c:364
-#: src/window-commands.c:569 src/window-commands.c:935
-#: src/window-commands.c:1402 src/window-commands.c:2110
-#: src/window-commands.c:3226
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
 msgid "_Cancel"
 msgstr "_İmtina"
 
-#: embed/ephy-client-certificate-manager.c:322
+#: embed/ephy-client-certificate-manager.vala:250
 msgid "_Login"
 msgstr "_Daxil ol"
 
-#: embed/ephy-client-certificate-manager.c:334
+#: embed/ephy-client-certificate-manager.vala:256
 msgid "PIN"
 msgstr "PIN"
 
-#: embed/ephy-client-certificate-manager.c:430
-msgid "Select certificate"
-msgstr "Sertifikat seç"
-
-#: embed/ephy-client-certificate-manager.c:434
+#: embed/ephy-client-certificate-manager.vala:338
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication "
 "for %s."
 msgstr ""
 
-#: embed/ephy-client-certificate-manager.c:439
+#: embed/ephy-client-certificate-manager.vala:341
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication."
 msgstr ""
 
-#: embed/ephy-client-certificate-manager.c:446 src/window-commands.c:368
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr "Sertifikat seç"
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
 msgid "_Select"
 msgstr "_Seç"
 
-#: embed/ephy-client-certificate-manager.c:488
+#: embed/ephy-client-certificate-manager.vala:382
 msgid "Remember Decision"
 msgstr "Seçimi yadda saxla"
 
-#: embed/ephy-client-certificate-manager.c:491
+#: embed/ephy-client-certificate-manager.vala:385
 msgid "Never"
 msgstr "Heç vaxt"
 
-#: embed/ephy-client-certificate-manager.c:492
+#: embed/ephy-client-certificate-manager.vala:386
 msgid "For Session"
 msgstr "Oturum üçün"
 
-#: embed/ephy-client-certificate-manager.c:493
+#: embed/ephy-client-certificate-manager.vala:387
 msgid "Permanently"
 msgstr "Həmişəlik"
 
-#: embed/ephy-download.c:728 src/preferences/prefs-general-page.c:590
-msgid "Select a Directory"
-msgstr "Kataloq seç"
-
-#: embed/ephy-download.c:736
-msgid "Select the Destination"
-msgstr "Təyinat seç"
-
-#: embed/ephy-download.c:778
+#: embed/ephy-download.vala:295
 msgid "Download Requested"
 msgstr "Endirmə sorğulandı"
 
-#: embed/ephy-download.c:781
+#: embed/ephy-download.vala:299
 msgid "_Download"
 msgstr "_Endir"
 
 #. Type
-#: embed/ephy-download.c:809
+#: embed/ephy-download.vala:310
 #, c-format
 msgid "Type: %s (%s)"
 msgstr "Yaz: %s (%s)"
 
 #. Source
-#: embed/ephy-download.c:815
+#: embed/ephy-download.vala:318
 #, c-format
 msgid "Source: %s"
 msgstr "Mənbə: %s"
 
 #. Question
-#: embed/ephy-download.c:821
+#: embed/ephy-download.vala:326
 msgid "Where do you want to save the file?"
 msgstr "Faylı hara saxlamaq istəyirsiniz?"
 
 #. Translators: a desktop notification when a download finishes.
-#: embed/ephy-download.c:981
+#: embed/ephy-download.vala:440
 #, c-format
 msgid "Finished downloading %s"
 msgstr "%s endirilməsi tamamlandı"
 
 #. Translators: the title of the notification.
-#: embed/ephy-download.c:983 src/ephy-window.c:4250
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
 msgid "Download finished"
 msgstr "Endirmə tamamlandı"
 
-#. Translators: 'ESC' and 'F11' are keyboard keys.
-#: embed/ephy-embed.c:553
-#, c-format
-msgid "Press %s to exit fullscreen"
-msgstr "Tam ekrandan çıxmaq üçün %s düyməsini sıxın"
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "Kataloq seç"
 
-#: embed/ephy-embed.c:553
-msgid "ESC"
-msgstr "ESC"
+#: embed/ephy-download.vala:619
+msgid "Select the Destination"
+msgstr "Təyinat seç"
 
-#: embed/ephy-embed.c:553
-msgid "F11"
-msgstr "F11"
-
-#. Translators: this means WebDriver control.
-#: embed/ephy-embed.c:827
-msgid "Web is being controlled by automation"
-msgstr "Veb avtomatlaşdırma tərəfindən idarə olunur"
-
-#: embed/ephy-embed-autofill.c:119
+#: embed/ephy-embed-autofill.vala:82
 msgid "Autofill All Fields"
 msgstr "Bütün sahələri avtomatik doldur"
 
-#: embed/ephy-embed-autofill.c:129
+#: embed/ephy-embed-autofill.vala:87
 msgid "Autofill Personal Fields"
 msgstr "Şəxsi sahələri avtomatik doldur"
 
-#: embed/ephy-embed-autofill.c:138
+#: embed/ephy-embed-autofill.vala:92
 msgid "Fill This Field"
 msgstr "Bu sahəni doldur"
 
-#: embed/ephy-embed-autofill.c:147
+#: embed/ephy-embed-autofill.vala:96
 msgid "Do Not Autofill"
 msgstr "Avtomatik doldurma"
 
-#: embed/ephy-embed-shell.c:722
-#, c-format
-msgid "URI %s not authorized to access Epiphany resource %s"
-msgstr "%s URI-ı Epiphany-nin %s resursuna çıxışı üçün səlahiyyətləndirilmədi"
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "Boş səhifə"
 
-#: embed/ephy-embed-utils.c:74
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "Yeni vərəqə"
+
+#: embed/ephy-embed-shell.vala:554
+#, c-format
+msgid "URI %s not authorized to access Oculus Web resource %s"
+msgstr ""
+"%s URI-ı Oculus Web-nin %s resursuna çıxışı üçün səlahiyyətləndirilmədi"
+
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr "\"%s\" ünvanına e-poçt ismarıcı yolla"
@@ -1339,309 +1107,319 @@ msgstr "\"%s\" ünvanına e-poçt ismarıcı yolla"
 #. * when you hover such link, at the same place as regular URLs when you hover
 #. * a link in a web page.
 #.
-#: embed/ephy-embed-utils.c:86
+#: embed/ephy-embed-utils.vala:84
 #, c-format
 msgid ", “%s”"
 msgstr ", “%s”"
 
-#: embed/ephy-embed-utils.h:32
-msgid "Blank page"
-msgstr "Boş səhifə"
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr "Oculus Web avtomatlaşdırma tərəfindən idarə olunur"
 
-#. Title for the blank page
-#: embed/ephy-embed-utils.h:33 src/resources/gtk/action-bar-start.blp:104
-msgid "New Tab"
-msgstr "Yeni vərəqə"
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr "Tam ekrandan çıxmaq üçün %s düyməsini sıxın"
 
-#: embed/ephy-encodings.c:59
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr "ESC"
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr "F11"
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "Ərəbcə (_IBM-864)"
 
-#: embed/ephy-encodings.c:60
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "Ərəbcə (ISO-_8859-6)"
 
-#: embed/ephy-encodings.c:61
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "Ərəbcə (_MacArabic)"
 
-#: embed/ephy-encodings.c:62
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "Ərəbcə (_Windows-1256)"
 
-#: embed/ephy-encodings.c:63
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr "Baltik dillər (_ISO-8859-13)"
 
-#: embed/ephy-encodings.c:64
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr "Baltik dillər (I_SO-8859-4)"
 
-#: embed/ephy-encodings.c:65
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr "Baltik dillər (_Windows-1257)"
 
-#: embed/ephy-encodings.c:66
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr "_Ermənicə (ARMSCII-8)"
 
-#: embed/ephy-encodings.c:67
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr "_Gürcücə (GEOSTD8)"
 
-#: embed/ephy-encodings.c:68
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr "Mərkəzi Avropa dilləri (_IBM-852)"
 
-#: embed/ephy-encodings.c:69
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr "Mərkəzi Avropa dilləri (I_SO-8859-2)"
 
-#: embed/ephy-encodings.c:70
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr "Mərkəzi Avropa dilləri (_MacCE)"
 
-#: embed/ephy-encodings.c:71
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr "Mərkəzi Avropa dilləri (_Windows-1250)"
 
-#: embed/ephy-encodings.c:72
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr "Bəsidləşdirilmiş Çincə (_GB18030)"
 
-#: embed/ephy-encodings.c:73
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr "Bəsidləşdirilmiş Çincə (G_B2312)"
 
-#: embed/ephy-encodings.c:74
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr "Bəsidləşdirilmiş Çincə (GB_K)"
 
-#: embed/ephy-encodings.c:75
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr "Bəsidləşdirilmiş Çincə (_HZ)"
 
-#: embed/ephy-encodings.c:76
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr "Bəsidləşdirilmiş Çincə (_ISO-2022-CN)"
 
-#: embed/ephy-encodings.c:77
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr "Ənənəvi Çincə (Big_5)"
 
-#: embed/ephy-encodings.c:78
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr "Ənənəvi Çincə (Big5-HK_SCS)"
 
-#: embed/ephy-encodings.c:79
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr "Ənənəvi Çincə (_EUC-TW)"
 
-#: embed/ephy-encodings.c:80
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr "Kiril (_IBM-855)"
 
-#: embed/ephy-encodings.c:81
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr "Kiril (I_SO-8859-5)"
 
-#: embed/ephy-encodings.c:82
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr "Kiril (IS_O-IR-111)"
 
-#: embed/ephy-encodings.c:83
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr "Kiril (_KOI8-R)"
 
-#: embed/ephy-encodings.c:84
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr "Kiril (_MacCyrillic)"
 
-#: embed/ephy-encodings.c:85
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr "Kiril (_Windows-1251)"
 
-#: embed/ephy-encodings.c:86
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr "Kiril/_Rus dili (IBM-866)"
 
-#: embed/ephy-encodings.c:87
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr "Yunan (_ISO-8859-7)"
 
-#: embed/ephy-encodings.c:88
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr "Yunan (_MacGreek)"
 
-#: embed/ephy-encodings.c:89
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr "Yunan (_Windows-1253)"
 
-#: embed/ephy-encodings.c:90
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr "Qucarati (_MacGujarati)"
 
-#: embed/ephy-encodings.c:91
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr "Qurmuxi (Mac_Gurmukhi)"
 
-#: embed/ephy-encodings.c:92
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr "Hind (Mac_Devanagari)"
 
-#: embed/ephy-encodings.c:93
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr "İvrit (_IBM-862)"
 
-#: embed/ephy-encodings.c:94
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr "İvrit (IS_O-8859-8-I)"
 
-#: embed/ephy-encodings.c:95
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr "İvrit (_MacHebrew)"
 
-#: embed/ephy-encodings.c:96
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr "İvrit (_Windows-1255)"
 
-#: embed/ephy-encodings.c:97
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr "_Əyani ivrit (ISO-8859-8)"
 
-#: embed/ephy-encodings.c:98
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr "Yapon (_EUC-JP)"
 
-#: embed/ephy-encodings.c:99
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr "Yapon (_ISO-2022-JP)"
 
-#: embed/ephy-encodings.c:100
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr "Yapon (_Shift-JIS)"
 
-#: embed/ephy-encodings.c:101
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr "Koreya (_EUC-KR)"
 
-#: embed/ephy-encodings.c:102
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr "Koreya (_ISO-2022-KR)"
 
-#: embed/ephy-encodings.c:103
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr "Koreya (_JOHAB)"
 
-#: embed/ephy-encodings.c:104
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr "Koreya (_UHC)"
 
-#: embed/ephy-encodings.c:105
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr "K_elt (ISO-8859-14)"
 
-#: embed/ephy-encodings.c:106
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr "_İslandiya (MacIcelandic)"
 
-#: embed/ephy-encodings.c:107
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr "_Nordik (ISO-8859-10)"
 
-#: embed/ephy-encodings.c:108
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr "_Fars (MacFarsi)"
 
-#: embed/ephy-encodings.c:109
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr "Xorvat (Mac_Croatian)"
 
-#: embed/ephy-encodings.c:110
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr "_Rumın (MacRomanian)"
 
-#: embed/ephy-encodings.c:111
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr "R_umın (ISO-8859-16)"
 
-#: embed/ephy-encodings.c:112
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr "Cənubi _Avropa dilləri (ISO-8859-3)"
 
-#: embed/ephy-encodings.c:113
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr "Tay (TIS-_620)"
 
-#: embed/ephy-encodings.c:114
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr "Tay (IS_O-8859-11)"
 
-#: embed/ephy-encodings.c:115
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr "_Tay (Windows-1257)"
 
-#: embed/ephy-encodings.c:116
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr "Türkcə (_IBM-857)"
 
-#: embed/ephy-encodings.c:117
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr "Türkcə (I_SO-8859-9)"
 
-#: embed/ephy-encodings.c:118
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr "Türkcə (_MacTurkish)"
 
-#: embed/ephy-encodings.c:119
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr "Türkcə (_Windows-1254)"
 
-#: embed/ephy-encodings.c:120
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr "Yunikod (UTF-_8)"
 
-#: embed/ephy-encodings.c:121
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr "Kiril/Ukrayna (_KOI8-U)"
 
-#: embed/ephy-encodings.c:122
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr "Kiril/Ukrayna (Mac_Ukrainian)"
 
-#: embed/ephy-encodings.c:123
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr "Vyetnam (_TCVN)"
 
-#: embed/ephy-encodings.c:124
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr "Vyetnam (_VISCII)"
 
-#: embed/ephy-encodings.c:125
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr "Vyetnam (V_PS)"
 
-#: embed/ephy-encodings.c:126
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr "Vyetnam (_Windows-1258)"
 
-#: embed/ephy-encodings.c:127
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr "Qərb dilləri (_IBM-850)"
 
-#: embed/ephy-encodings.c:128
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr "Qərb dilləri (_ISO-8859-1)"
 
-#: embed/ephy-encodings.c:129
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr "Qərb dilləri (IS_O-8859-15)"
 
-#: embed/ephy-encodings.c:130
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr "Qərb dilləri (_MacRoman)"
 
-#: embed/ephy-encodings.c:131
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr "Qərb dilləri (_Windows-1252)"
 
@@ -1649,132 +1427,129 @@ msgstr "Qərb dilləri (_Windows-1252)"
 #. * pollute the "related" part of the encodings menu with them, so we
 #. * set the language group to 0 here.
 #.
-#: embed/ephy-encodings.c:137
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr "İngiliscə (_US-ASCII)"
 
-#: embed/ephy-encodings.c:138
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "Yunikod (UTF-_16 BE)"
 
-#: embed/ephy-encodings.c:139
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "Yunikod (UTF-1_6 LE)"
 
-#: embed/ephy-encodings.c:140
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "Yunikod (UTF-_32 BE)"
 
-#: embed/ephy-encodings.c:141
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "Yunikod (UTF-3_2 LE)"
 
 #. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
-#: embed/ephy-encodings.c:220
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "Naməlum (%s)"
 
-#: embed/ephy-find-toolbar.c:286
+#: embed/ephy-find-toolbar.vala:74
 msgid "Type to search…"
 msgstr "Axtarmaq üçün yazın…"
 
-#: embed/ephy-find-toolbar.c:292
+#: embed/ephy-find-toolbar.vala:80
 msgid "Find previous occurrence of the search string"
 msgstr "Axtarış mətninin öncəki rast gəlinməsini tap"
 
-#: embed/ephy-find-toolbar.c:299
+#: embed/ephy-find-toolbar.vala:87
 msgid "Find next occurrence of the search string"
 msgstr "Axtarış mətninin növbəti rast gəlinməsini tap"
 
-#: embed/ephy-find-toolbar.c:319
+#: embed/ephy-find-toolbar.vala:107
 msgid "_Case Sensitive"
 msgstr "Böyük-kiçik hərfə _həssas"
 
-#: embed/ephy-find-toolbar.c:320
+#: embed/ephy-find-toolbar.vala:108
 msgid "Match Whole _Word Only"
 msgstr "Yalnız _bütöv sözü uyğunlaşdır"
 
-#: embed/ephy-find-toolbar.c:323
+#: embed/ephy-find-toolbar.vala:110
 msgid "Search Options"
 msgstr "Axtarış seçimləri"
 
-#: embed/ephy-reader-handler.c:317 embed/ephy-view-source-handler.c:261
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
 msgid "%s is not a valid URI"
 msgstr "%s düzgün URI deyil"
 
-#: embed/ephy-search-entry.c:491
+#: embed/ephy-search-entry.vala:109
 msgid "Text not found"
 msgstr "Mətn tapılmadı"
 
-#: embed/ephy-search-entry.c:495
+#: embed/ephy-search-entry.vala:113
 msgid "Search wrapped back to the top"
 msgstr "Axtarış əvvələ qayıtdı"
 
-#: embed/ephy-web-view.c:248 lib/ephy-file-dialog-utils.c:76
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
 msgid "All files"
 msgstr "Bütün fayllar"
 
-#: embed/ephy-web-view.c:257 lib/ephy-file-dialog-utils.c:64
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
 msgid "All supported types"
 msgstr "Dəstəklənən bütün növlər"
 
 #. Translators: Message appears when insecure password form is focused.
-#: embed/ephy-web-view.c:604
+#: embed/ephy-web-view.vala:672
 msgid "This form is not secure ‒ passwords will not be kept private"
 msgstr "Bu forma təhlükəsiz deyil. Şifrələr məxfi saxlanılmayacaq"
 
-#: embed/ephy-web-view.c:605 embed/ephy-web-view.c:3651
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
 msgid "_Dismiss"
 msgstr "_Burax"
 
-#: embed/ephy-web-view.c:781
+#: embed/ephy-web-view.vala:870
 msgid "Web process crashed"
 msgstr "Veb proses çökdü"
 
-#: embed/ephy-web-view.c:784
+#: embed/ephy-web-view.vala:873
 msgid "Web process terminated due to exceeding memory limit"
 msgstr "Yaddaş həddi aşıldığı üçün veb prosesi sonlandırıldı"
 
-#: embed/ephy-web-view.c:787
+#: embed/ephy-web-view.vala:876
 msgid "Web process terminated by API request"
 msgstr "Veb proses API sorğusu tərəfindən da"
 
-#: embed/ephy-web-view.c:836
+#: embed/ephy-web-view.vala:922
 msgid "Page Unresponsive"
 msgstr "Səhifə cavam vermir"
 
-#: embed/ephy-web-view.c:839
+#: embed/ephy-web-view.vala:923
 #, c-format
 msgid "The current page “%s” is not responding"
 msgstr "Hazırki \"%s\" səhifəsi cavab vermir"
 
-#: embed/ephy-web-view.c:843
+#: embed/ephy-web-view.vala:926
 msgid "_Wait"
 msgstr "_Gözlə"
 
-#: embed/ephy-web-view.c:844
+#: embed/ephy-web-view.vala:927
 msgid "Force _Stop"
 msgstr "Məcburi _dayandır"
 
 #. translators: %s here is the address of the web page
-#: embed/ephy-web-view.c:1113
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr "“%s:” yüklənir…"
 
-#: embed/ephy-web-view.c:1115 embed/ephy-web-view.c:1121
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "Yüklənir…"
 
-#: embed/ephy-web-view.c:1352
-msgid "Delete Web App?"
-msgstr "Veb tətbiq silinsin?"
-
-#: embed/ephy-web-view.c:1355
+#: embed/ephy-web-view.vala:1495
 #, c-format
 msgid ""
 "“%s” will be removed. You will have to re-install the website as an app from "
@@ -1783,19 +1558,24 @@ msgstr ""
 "\"%s\" yığışdırılacaq. Veb saytı yenidən istifadə etmək üçün menyudan tətbiq "
 "kimi yenidən quraşdırmalı olacaqsınız."
 
-#: embed/ephy-web-view.c:1360 src/ephy-passwords-view.c:157
-#: src/preferences/autofill-view.c:366 src/resources/gtk/history-dialog.blp:144
+#: embed/ephy-web-view.vala:1497
+msgid "Delete Web App?"
+msgstr "Veb tətbiq silinsin?"
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
 msgid "_Delete"
 msgstr "_Sil"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1822
+#: embed/ephy-web-view.vala:1891
 msgid ""
 "This website presented identification that belongs to a different website."
 msgstr "Bu veb sayt başqa bir veb sayta aid eyniləşdirmə təqdim etdi."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1827
+#: embed/ephy-web-view.vala:1896
 msgid ""
 "This website’s identification is too old to trust. Check the date on your "
 "computer’s calendar."
@@ -1804,18 +1584,18 @@ msgstr ""
 "təqvimindəki tarixi yoxlayın."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1832
+#: embed/ephy-web-view.vala:1901
 msgid "This website’s identification was not issued by a trusted organization."
 msgstr "Bu veb saytın eyniləşdirməsi etibarlı təşkilat tərəfindən verilməyib."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1837
+#: embed/ephy-web-view.vala:1906
 msgid ""
 "This website’s identification could not be processed. It may be corrupted."
 msgstr "Bu veb saytın eyniləşdirməsi emal edilə bilmədi. Zədələnmiş ola bilər."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1842
+#: embed/ephy-web-view.vala:1911
 msgid ""
 "This website’s identification has been revoked by the trusted organization "
 "that issued it."
@@ -1824,7 +1604,7 @@ msgstr ""
 "edilib."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1847
+#: embed/ephy-web-view.vala:1916
 msgid ""
 "This website’s identification cannot be trusted because it uses very weak "
 "encryption."
@@ -1833,7 +1613,7 @@ msgstr ""
 "şifrələmədən istifadə edir."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1852
+#: embed/ephy-web-view.vala:1921
 msgid ""
 "This website’s identification is only valid for future dates. Check the date "
 "on your computer’s calendar."
@@ -1841,26 +1621,50 @@ msgstr ""
 "Bu veb saytın eyniləşdirməsi yalnız gələcək tarixlər üçün etibarlıdır. "
 "Kompüterinizin təqvimindəki tarixi yoxlayın."
 
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr "Yenidən yüklə"
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr "Y"
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+msgid "Go Back"
+msgstr "Geri qayıt"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+msgctxt "back-access-key"
+msgid "B"
+msgstr "G"
+
 #. Page title when a site cannot be loaded due to a network error.
 #. Page title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1918 embed/ephy-web-view.c:1975
-#, c-format
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
 msgid "Problem Loading Page"
 msgstr "Səhifənin yüklənməsində problem"
 
 #. Message title when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1921
+#: embed/ephy-web-view.vala:1984
 msgid "Unable to display this website"
 msgstr "Veb sayt göstərilə bilmir"
 
 #. Error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1926
+#: embed/ephy-web-view.vala:1988
 #, c-format
 msgid "The site at %s seems to be unavailable."
 msgstr "%s ünvanındakı sayt əlçatmaz görünür."
 
 #. Further error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1930
+#: embed/ephy-web-view.vala:1990
 msgid ""
 "It may be temporarily inaccessible or moved to a new address. You may wish "
 "to verify that your internet connection is working correctly."
@@ -1869,43 +1673,26 @@ msgstr ""
 "İnternet bağlantınızın düzgün işlədiyini yoxlamaq istəyə bilərsiniz."
 
 #. Technical details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1941
+#: embed/ephy-web-view.vala:1995
 #, c-format
 msgid "The precise error was: %s"
 msgstr "Dəqiq xəta belə idi: %s"
 
-#. The button on the network error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the page crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the process crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the unresponsive process error page. DO NOT ADD MNEMONICS HERE.
-#. Translators: tooltip for the refresh button
-#: embed/ephy-web-view.c:1946 embed/ephy-web-view.c:1999
-#: embed/ephy-web-view.c:2035 embed/ephy-web-view.c:2071
-#: src/ephy-action-bar-start.c:37 src/ephy-location-entry.c:1602
-msgid "Reload"
-msgstr "Yenidən yüklə"
-
-#. Mnemonic for the Reload button on browser error pages.
-#: embed/ephy-web-view.c:1950 embed/ephy-web-view.c:2003
-#: embed/ephy-web-view.c:2039 embed/ephy-web-view.c:2075
-msgctxt "reload-access-key"
-msgid "R"
-msgstr "Y"
-
 #. Message title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1978
+#: embed/ephy-web-view.vala:2008
 msgid "Oops! There may be a problem"
 msgstr "Oy! Problem ola bilər"
 
 #. Error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1983
+#: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Web to close unexpectedly."
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
 msgstr ""
-"%s səhifəsi \"Veb\"in gözlənilmədən bağlanmasına səbəb olmuş ola bilər."
+"%s səhifəsi \"Oculus Web\"in gözlənilmədən bağlanmasına səbəb olmuş ola "
+"bilər."
 
 #. Further error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1990
+#: embed/ephy-web-view.vala:2016
 #, c-format
 msgid "If this happens again, please report the problem to the %s developers."
 msgstr ""
@@ -1913,18 +1700,17 @@ msgstr ""
 "tərtibatçılarına məlumat verəsiniz."
 
 #. Page title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:2024
-#, c-format
+#: embed/ephy-web-view.vala:2027
 msgid "Problem Displaying Page"
 msgstr "Səhifənin göstərilməsində problem"
 
 #. Message title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:2027
+#: embed/ephy-web-view.vala:2030
 msgid "Oops!"
 msgstr "Oy!"
 
 #. Error details when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:2030
+#: embed/ephy-web-view.vala:2033
 msgid ""
 "Something went wrong while displaying this page. Please reload or visit a "
 "different page to continue."
@@ -1933,18 +1719,17 @@ msgstr ""
 "səhifəni yenidən yükləyin və ya başqa səhifəyə daxil olun."
 
 #. Page title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2060
-#, c-format
+#: embed/ephy-web-view.vala:2043
 msgid "Unresponsive Page"
 msgstr "Cavab verməyən səhifə"
 
 #. Message title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2063
+#: embed/ephy-web-view.vala:2046
 msgid "Uh-oh!"
 msgstr "Vay-vay!"
 
 #. Error details when web content has become unresponsive.
-#: embed/ephy-web-view.c:2066
+#: embed/ephy-web-view.vala:2049
 msgid ""
 "This page has been unresponsive for too long. Please reload or visit a "
 "different page to continue."
@@ -1953,18 +1738,17 @@ msgstr ""
 "yükləyin və ya başqa səhifəyə daxil olun."
 
 #. Page title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2102
-#, c-format
+#: embed/ephy-web-view.vala:2059
 msgid "Security Violation"
 msgstr "Təhlükəsizlik pozuntusu"
 
 #. Message title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2105
+#: embed/ephy-web-view.vala:2062
 msgid "This Connection is Not Secure"
 msgstr "Bağlantı təhlükəsiz deyil"
 
 #. Error details when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2110
+#: embed/ephy-web-view.vala:2066
 #, c-format
 msgid ""
 "This does not look like the real %s. Attackers might be trying to steal or "
@@ -1973,44 +1757,29 @@ msgstr ""
 "Bu real %s saytına bənzəmir. Hücumçular bu sayta daxil olan və ya buradan "
 "göndərilən məlumatları oğurlamağa və ya dəyişdirməyə cəhd edə bilərlər."
 
-#. The button on the invalid TLS certificate error page. DO NOT ADD MNEMONICS HERE.
-#. The button on no such file error page. DO NOT ADD MNEMONICS HERE.
-#: embed/ephy-web-view.c:2120 embed/ephy-web-view.c:2170
-msgid "Go Back"
-msgstr "Geri qayıt"
-
-#. Mnemonic for the Go Back button on the invalid TLS certificate error page.
-#. Mnemonic for the Go Back button on the no such file error page.
-#: embed/ephy-web-view.c:2123 embed/ephy-web-view.c:2173
-msgctxt "back-access-key"
-msgid "B"
-msgstr "G"
-
 #. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
-#: embed/ephy-web-view.c:2126
+#: embed/ephy-web-view.vala:2074
 msgid "Accept Risk and Proceed"
 msgstr "Riski gözə al və davam et"
 
 #. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
-#: embed/ephy-web-view.c:2130
+#: embed/ephy-web-view.vala:2077
 msgctxt "proceed-anyway-access-key"
 msgid "P"
 msgstr "D"
 
 #. Page title on no such file error page
 #. Message title on the no such file error page.
-#: embed/ephy-web-view.c:2153 embed/ephy-web-view.c:2156
-#, c-format
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
 msgid "File not found"
 msgstr "Fayl tapılmadı"
 
-#: embed/ephy-web-view.c:2161
+#: embed/ephy-web-view.vala:2092
 #, c-format
 msgid "%s could not be found."
 msgstr "%s tapılmadı."
 
-#: embed/ephy-web-view.c:2163
-#, c-format
+#: embed/ephy-web-view.vala:2093
 msgid ""
 "Please check the file name for capitalization or other typing errors. Also "
 "check if it has been moved, renamed, or deleted."
@@ -2019,97 +1788,160 @@ msgstr ""
 "səhvlərini yoxlayın. Həmçinin faylın yerinin dəyişdirildiyini, adının "
 "yenidən adlandırıldığını və ya silindiyini yoxlayın."
 
-#: embed/ephy-web-view.c:2224
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
+
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
+
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2147
 msgid "None specified"
 msgstr "Heç nə qeyd edilməyib"
 
-#: embed/ephy-web-view.c:2338
+#: embed/ephy-web-view.vala:2207
 msgid "Technical information"
 msgstr "Texniki məlumat"
 
-#: embed/web-process-extension/resources/js/ephy.js:182
-msgid "Use and Save Suggested Password"
-msgstr "Təklif olunan şifrələrdən istifadə et və onları saxla"
-
-#: embed/web-process-extension/resources/js/ephy.js:196
-msgid "Generate new password"
-msgstr "Yeni şifrə yarat"
-
-#: lib/contrib/gnome-languages.c:719
+#: lib/contrib/gnome-languages.vala:411
 msgid "Unspecified"
 msgstr "Müəyyən edilməyib"
 
-#: lib/ephy-file-dialog-utils.c:68
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr "Veb səhifələri"
 
-#: lib/ephy-file-dialog-utils.c:72
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "Rəsmlər"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:121 lib/ephy-file-helpers.c:192
-#: src/resources/gtk/action-bar-end.blp:10 src/resources/gtk/action-bar.blp:83
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
 #: src/resources/gtk/prefs-general-page.blp:112
 msgid "Downloads"
 msgstr "Endirilənlər"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:173 lib/ephy-file-helpers.c:189
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "Masa Üstü"
 
-#: lib/ephy-file-helpers.c:186
+#: lib/ephy-file-helpers.vala:96
 msgid "Home"
 msgstr "Ev"
 
-#: lib/ephy-file-helpers.c:436
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr "“%s” ünvanında müvəqqəti kataloq yaradıla bilmədi."
 
-#: lib/ephy-file-helpers.c:555
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr "%s mövcuddur, xahiş edirik onu yoldan çıxardın."
 
-#: lib/ephy-file-helpers.c:574
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr "“%s” kataloqu yaradıla bilmədi."
 
-#: lib/ephy-file-helpers.c:730
+#: lib/ephy-file-helpers.vala:398
 #, c-format
 msgid "Error removing file %s: %s"
 msgstr "%s faylı yığışdırılarkən xəta: %s"
 
-#: lib/ephy-file-helpers.c:748
+#: lib/ephy-file-helpers.vala:405
 #, c-format
 msgid "Error removing directory %s: %s"
 msgstr "%s kataloqu yığışdırılarkən xəta: %s"
 
-#: lib/ephy-opensearch-engine.c:99 lib/ephy-opensearch-engine.c:118
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
+#, fuzzy
+msgid "Unnamed Download"
+msgstr "%d endirilən fayl"
+
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr "Etibarsız OpenSearch URL-i"
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr ""
+"%s üçün axtarış mühərriki təfərrüatları faylını endirmək mümkün olmadı: "
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr ""
+"%s üçün axtarış mühərriki təfərrüatları faylını endirmək mümkün olmadı: fayl "
+"boşdur"
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr "<Param> etiketi ad və ya dəyər atributu olmadığı üçün ötürülür"
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
 #, c-format
 msgid "The %s search engine template URL can't be valid."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:216
+#: lib/ephy-opensearch-engine.vala:197
 #, c-format
 msgid ""
 "Found unclosed URL template parameter curly bracket at pos %d of URL %s."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:226
+#: lib/ephy-opensearch-engine.vala:204
 #, c-format
 msgid "Found URL template parameter at %d in URL %s, but without any name."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:249
+#: lib/ephy-opensearch-engine.vala:220
 #, c-format
 msgid "Found unknown URL template parameter %s in URL %s."
 msgstr ""
 
-#: lib/ephy-opensearch-engine.c:268
+#: lib/ephy-opensearch-engine.vala:233
 #, c-format
 msgid ""
 "Parsing of URL template %s succeeded, but no search terms were found so it's "
@@ -2118,689 +1950,615 @@ msgstr ""
 "\"%s\" URL şablonunun təhlili uğurla başa çatdı, lakin heç bir axtarış sözü "
 "tapılmadığı üçün axtarış sistemi kimi istifadəyə yararlı deyil."
 
-#: lib/ephy-opensearch-engine.c:345
-#, c-format
-msgid "Skipping <Param> tag as it has no name or value attribute"
-msgstr "<Param> etiketi ad və ya dəyər atributu olmadığı üçün ötürülür"
-
 #. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:453
+#: lib/ephy-opensearch-engine.vala:262
 #, c-format
 msgid "Couldn't parse search engine description file for %s: "
 msgstr ""
 "%s üçün axtarış mühərriki təfərrüatları faylını təhlil etmək mümkün olmadı: "
 
-#: lib/ephy-opensearch-engine.c:465
-#, c-format
+#: lib/ephy-opensearch-engine.vala:268
 msgid ""
 "Couldn't create search engine as it did not provide sufficient information!"
 msgstr ""
 "Kifayət qədər məlumat təqdim edilmədiyi üçün axtarış mühərriki yaratmaq "
 "mümkün olmadı!"
 
-#. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:523
+#: lib/ephy-search-engine.vala:146
 #, c-format
-msgid "Couldn't download search engine description file for %s: "
-msgstr ""
-"%s üçün axtarış mühərriki təfərrüatları faylını endirmək mümkün olmadı: "
-
-#: lib/ephy-opensearch-engine.c:533
-#, c-format
-msgid "Couldn't download search engine description file for %s: file is empty"
-msgstr ""
-"%s üçün axtarış mühərriki təfərrüatları faylını endirmək mümkün olmadı: fayl "
-"boşdur"
-
-#: lib/ephy-opensearch-engine.c:586
-msgid "Invalid OpenSearch URL"
-msgstr "Etibarsız OpenSearch URL-i"
+msgid "Invalid search suggestions URL: %s"
+msgstr "Etibarsız axtarış təklifləri URL-i: %s"
 
 #. TRANSLATORS: The %s is the URL for the search suggestions.
-#: lib/ephy-search-engine.c:492
+#: lib/ephy-search-engine.vala:153
 #, c-format
 msgid "Couldn't load search engine suggestions from %s: "
 msgstr "%s axtarış mühərriki təkliflərini yükləmək mümkün olmadı: "
 
-#: lib/ephy-search-engine.c:501
+#: lib/ephy-search-engine.vala:160
 #, c-format
 msgid "No content provided, length %ld"
 msgstr "Məzmun təmin edilmədi. Uzunluq %ld"
 
-#: lib/ephy-search-engine.c:520
-#, c-format
+#: lib/ephy-search-engine.vala:175
 msgid ""
 "Got empty JSON response or non-array root node or smaller than 2 elements "
 "array root node"
 msgstr ""
 
 #. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
-#: lib/ephy-search-engine.c:525 lib/ephy-search-engine.c:540
+#: lib/ephy-search-engine.vala:193
 #, c-format
 msgid "Could not parse JSON suggestions from %s with JSON %s: "
 msgstr ""
 "%s vasitəsilə alınan JSON %s daxilindəki JSON təklifləri təhlil edilə "
 "bilmədi: "
 
-#: lib/ephy-search-engine.c:617
-#, c-format
-msgid "Invalid search suggestions URL: %s"
-msgstr "Etibarsız axtarış təklifləri URL-i: %s"
-
-#. Translators: First %s is the name of the user currently logged in on the
-#. * machine. The second %s is the machine's name. You can use the variables
-#. * in a different order by changing them to %2$s and %1$s.
-#: lib/ephy-sync-utils.c:336
-#, c-format
-msgid "%s’s GNOME Web on %s"
-msgstr "%s istifadəçisinin %s cihazındakı GNOME Veb tətbiqi"
-
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
-#: lib/ephy-time-helpers.c:238
+#: lib/ephy-time-helpers.vala:160
 msgid "Today %I∶%M %p"
 msgstr "Bu gün %I∶%M %p"
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
-#: lib/ephy-time-helpers.c:241
+#: lib/ephy-time-helpers.vala:163
 msgid "Today %H∶%M"
 msgstr "Bu gün %H∶%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:256
+#: lib/ephy-time-helpers.vala:176
 msgid "Yesterday %I∶%M %p"
 msgstr "Dünən %I∶%M %p"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 15∶34"
 #.
-#: lib/ephy-time-helpers.c:261
+#: lib/ephy-time-helpers.vala:181
 msgid "Yesterday %H∶%M"
 msgstr "Dünən %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:279
+#: lib/ephy-time-helpers.vala:196
 msgid "%a %I∶%M %p"
 msgstr "%a %I∶%M %p"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 15∶34"
 #.
-#: lib/ephy-time-helpers.c:284
+#: lib/ephy-time-helpers.vala:201
 msgid "%a %H∶%M"
 msgstr "%a %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:298
+#: lib/ephy-time-helpers.vala:215
 msgid "%b %d %I∶%M %p"
 msgstr "%d %b %I∶%M %p"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 15∶34"
 #.
-#: lib/ephy-time-helpers.c:303
+#: lib/ephy-time-helpers.vala:220
 msgid "%b %d %H∶%M"
 msgstr "%b %d %H∶%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
-#: lib/ephy-time-helpers.c:309
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%b %d %Y"
 
 #. impossible time or broken locale settings
-#: lib/ephy-time-helpers.c:318
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "Naməlum"
 
-#: lib/ephy-web-app-utils.c:374
-#, c-format
-msgid "Failed to get desktop filename for webapp id %s"
-msgstr ""
-"\"%s\" veb-tətbiq İD-si üçün masaüstü fayl adı əldə etmək mümkün olmadı"
-
-#: lib/ephy-web-app-utils.c:401
+#: lib/ephy-web-app-utils.vala:248
 #, c-format
 msgid "Failed to install desktop file %s: "
 msgstr "%s masaüstü faylı quraşdırıla bilmədi: "
 
-#: lib/ephy-web-app-utils.c:440
+#: lib/ephy-web-app-utils.vala:265
 #, c-format
 msgid "Profile directory %s already exists"
 msgstr "%s profil kataloqu artıq mövcuddur"
 
-#: lib/ephy-web-app-utils.c:447
+#: lib/ephy-web-app-utils.vala:271
 #, c-format
 msgid "Failed to create directory %s"
 msgstr "%s kataloqu yaradıla bilmədi"
 
-#: lib/ephy-web-app-utils.c:459
+#: lib/ephy-web-app-utils.vala:282
 #, c-format
 msgid "Failed to create .app file: %s"
 msgstr ".app faylı yaradıla bilmədi: %s"
 
-#: lib/sync/ephy-password-export.c:123
+#: lib/passwords/ephy-password-export.vala:84
 msgid "Error in exporting passwords to a CSV file"
 msgstr "Şifrələr CSV faylına ixrac edilərkən xəta baş verdi"
 
-#: lib/sync/ephy-password-import.c:133
-#, c-format
-msgid "Cannot create SQLite connection. Close browser and try again."
-msgstr ""
-"SQLite bağlantısı yaratmaq olmur. Səyyahı bağlayın və yenidən cəhd edin."
-
-#: lib/sync/ephy-password-import.c:142 lib/sync/ephy-password-import.c:152
-#, c-format
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
 msgid ""
 "Browser password database could not be opened. Close browser and try again."
 msgstr ""
 "Səyyah şifrə verilənlər bazası açıla bilmədi. Səyyahı bağlayın və yenidən "
 "cəhd edin."
 
-#: lib/sync/ephy-password-import.c:361
+#: lib/passwords/ephy-password-import.vala:295
 msgid "Error in reading CSV file"
 msgstr "CSV fayl oxunarkən xəta"
 
 #. Translators: The first %s is the username and the second one is the
 #. * security origin where this is happening. Example: gnome@gmail.com and
 #. * https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:501
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
 msgid "Password for %s in a form in %s"
 msgstr "%s istifadəçisinin %s formasındakı şifrəsi"
 
 #. Translators: The %s is the security origin where this is happening.
 #. * Example: https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:505
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
 msgid "Password in a form in %s"
 msgstr "%s ünvanındakı formadakı şifrə"
 
-#: lib/sync/ephy-sync-service.c:807 lib/sync/ephy-sync-service.c:813
-msgid "Response body is empty, do you need to install glib-networking?"
-msgstr ""
-"Cavab hissəsi boşdur, \"glib-networking\" quraşdırmağınıza ehtiyac var?"
+#: lib/passwords/ephy-password-manager.vala:666
+#, fuzzy
+msgid "Password record not found"
+msgstr "%s tapılmadı."
 
-#: lib/sync/ephy-sync-service.c:845
-msgid "Failed to obtain storage credentials."
-msgstr "Saxlanc giriş məlumatları əldə edilə bilmədi."
-
-#: lib/sync/ephy-sync-service.c:1927
-#, c-format
-msgid "The sync secrets for the current sync user are invalid: %s"
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1934
-#, c-format
-msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1961
-#, c-format
-msgid "Could not find the sync secrets for the current sync user: %s"
+#: oculus/ask.vala:101
+msgid "Summarize"
 msgstr ""
-"Hazırki sinxronizasiya istifadəçisi üçün sinxronizasiya sirləri tapılmadı: %s"
 
-#: lib/sync/ephy-sync-service.c:1967
-msgid "Could not find the sync secrets for the current sync user."
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
 msgstr ""
-"Hazırkı sinxronlaşdırma istifadəçisi üçün sinxronlaşdırma məxfi açarları "
-"tapıla bilmədi."
 
-#: lib/sync/ephy-sync-service.c:2011
-msgid ""
-"Failed to store sync secrets (is the secret service or secrets portal "
-"broken?): "
+#: oculus/ask.vala:102
+msgid "Key points"
 msgstr ""
-"Sinxronlaşdırma məxfi məlumatlarını saxlanılması mümkün olmadı (bəlkə məfxi "
-"məlumat xidməti və ya portalı sıradan çıxıb?):"
 
-#. Translators: %s is the email of the user.
-#: lib/sync/ephy-sync-service.c:2053
-#, c-format
-msgid "The sync secrets of %s"
-msgstr "%s adlı istifadəçinin sinxronlaşdırma gizlinləri"
-
-#: lib/sync/ephy-sync-service.c:2084
-msgid "Failed to upload client record."
-msgstr "Müştəri qeydini yükləmək mümkün olmadı."
-
-#: lib/sync/ephy-sync-service.c:2294
-msgid "Failed to upload crypto/keys record."
-msgstr "Kriptoqrafik/açar yazısını yükləmək mümkün olmadı."
-
-#: lib/sync/ephy-sync-service.c:2435
-msgid "Failed to retrieve crypto keys."
-msgstr "Kriptoqrafik açarlar gətirilə bilmədi."
-
-#: lib/sync/ephy-sync-service.c:2490
-msgid "Failed to upload meta/global record."
-msgstr "meta/global qeydini yükləmək alınmadı."
-
-#. Translators: the %d is the storage version, the \n is a newline character.
-#: lib/sync/ephy-sync-service.c:2613
-#, c-format
-msgid ""
-"Your Mozilla account uses storage version %d. Web only supports version %d."
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
 msgstr ""
-"Mozilla hesabınız %d yaddaş versiyasından istifadə edir. Veb yalnız %d "
-"versiyasını dəstəkləyir."
 
-#: lib/sync/ephy-sync-service.c:2624
-msgid "Failed to verify storage version."
-msgstr "Saxlanc versiyası təsdiqlənə bilmədi."
+#: oculus/ask.vala:103
+msgid "Explain selection"
+msgstr ""
 
-#: src/bookmarks/ephy-bookmark-properties.c:148
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate selection"
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
+msgstr ""
+
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
+msgstr "Sevimlilər"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:201
 msgid "Select current tag"
 msgstr "Hazırki etiketi seç"
 
-#: src/bookmarks/ephy-bookmark-properties.c:165
+#: src/bookmarks/ephy-bookmark-properties.vala:213
 msgid "Remove current tag"
 msgstr "Hazırki etiketi yığışdır"
 
-#: src/bookmarks/ephy-bookmark-properties.c:298
+#: src/bookmarks/ephy-bookmark-properties.vala:268
 msgid "Add Bookmark"
 msgstr "Əlfəcin əlavə et"
 
-#: src/bookmarks/ephy-bookmark-properties.c:354
-#: src/preferences/prefs-search-engine-page.c:91
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
 msgid "This field is required"
 msgstr "Bu sahə tələb edilir"
 
-#: src/bookmarks/ephy-bookmark-properties.c:356
-#: src/preferences/prefs-search-engine-page.c:96
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
 msgid "Address must start with either http:// or https://"
 msgstr "Ünvan http:// və ya https:// ilə başlamalıdır"
 
-#: src/bookmarks/ephy-bookmark-properties.c:358
-#: src/preferences/prefs-search-engine-page.c:117
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
 msgid "Address is not a valid URL"
 msgstr "Ünvan etibarlı URL deyil"
 
-#: src/bookmarks/ephy-bookmarks-dialog.c:660
-#: src/resources/gtk/bookmark-row.blp:67 src/resources/gtk/lang-row.blp:34
-msgid "Move Controls"
-msgstr "Daşıma idarə etmələri"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:665
-#: src/resources/gtk/bookmark-row.blp:7 src/resources/gtk/lang-row.blp:7
-msgid "Move Up"
-msgstr "Yuxarı daşı"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:666
-#: src/resources/gtk/bookmark-row.blp:12 src/resources/gtk/lang-row.blp:12
-msgid "Move Down"
-msgstr "Aşağı daşı"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:841
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
 msgid "Bookmark removed"
 msgstr "Əlfəcin yığışdırıldı"
 
 #. Undo, redo.
-#: src/bookmarks/ephy-bookmarks-dialog.c:843 src/ephy-window.c:1108
-#: src/preferences/prefs-features-page.c:275
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
 msgid "_Undo"
 msgstr "_Geri Al"
 
-#: src/bookmarks/ephy-bookmarks-import.c:128
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing tags table"
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
 msgstr ""
-"Fayl keçərli Epiphany əlfəcinlər faylı deyil: etiketlər cədvəli çatışmır"
+"Fayl keçərli Oculus Web əlfəcinlər faylı deyil: etiketlər cədvəli çatışmır"
 
-#: src/bookmarks/ephy-bookmarks-import.c:162
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing bookmarks table"
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
 msgstr ""
-"Fayl keçərli Epiphany əlfəcinlər faylı deyil: əlfəcinlər cədvəli çatışmır"
+"Fayl keçərli Oculus Web əlfəcinlər faylı deyil: əlfəcinlər cədvəli çatışmır"
 
-#: src/bookmarks/ephy-bookmarks-import.c:322
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
+msgstr "Firefox əlfəcinləri gətirilə bilmədi!"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr "Mobil"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:261
 msgid ""
 "Firefox bookmarks database could not be opened. Close Firefox and try again."
 msgstr ""
 "Firefox əlfəcin verilənlər bazası açıla bilmədi. Firefox-u bağlayın və bir "
 "də sınayın."
 
-#: src/bookmarks/ephy-bookmarks-import.c:336
-#: src/bookmarks/ephy-bookmarks-import.c:372
-#, c-format
-msgid "Firefox bookmarks could not be retrieved!"
-msgstr "Firefox əlfəcinləri gətirilə bilmədi!"
-
-#: src/bookmarks/ephy-bookmarks-import.c:574
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
 msgid "HTML bookmarks database could not be opened: %s"
 msgstr "HTML əlfəcinlər verilənlər bazası açıla bilmədi: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:585
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
 msgid "HTML bookmarks database could not be read."
 msgstr "HTML əlfəcinlər verilənlər bazası oxuna bilmədi."
 
-#: src/bookmarks/ephy-bookmarks-import.c:607
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
 msgid "HTML bookmarks database could not be parsed: %s"
 msgstr "HTML əlfəcinlər verilənlər bazası emal oluna bilmədi: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:778
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:533
 msgid "Bookmarks file could not be parsed:"
 msgstr "Əlfəcin faylı təhlil edilə bilmədi:"
 
-#: src/bookmarks/ephy-bookmarks-manager.h:34
-msgid "Favorites"
-msgstr "Sevimlilər"
-
-#: src/bookmarks/ephy-bookmarks-manager.h:35
-msgid "Mobile"
-msgstr "Mobil"
-
-#: src/context-menu-commands.c:302
-msgid "Save Link As"
-msgstr "Keçidi fərqli saxla"
-
-#: src/context-menu-commands.c:310
-msgid "Save Image As"
-msgstr "Təsviri fərqli saxla"
-
-#: src/context-menu-commands.c:318
-msgid "Save Media As"
-msgstr "Medianı fərqli saxla"
-
 #. Translators: tooltip for the stop button
-#: src/ephy-action-bar-start.c:581 src/ephy-location-entry.c:1611
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
 msgid "Stop"
 msgstr "Dayan"
 
-#: src/ephy-certificate-dialog.c:182
-msgid "Show More"
-msgstr "Daha çox göstər"
-
-#: src/ephy-certificate-dialog.c:256
-msgid "The certificate does not match this website"
-msgstr "Sertifikat bu veb sayta uyğun gəlmir"
-
-#: src/ephy-certificate-dialog.c:259
-msgid "The certificate has expired"
-msgstr "Sertifikatın vaxtı bitib"
-
-#: src/ephy-certificate-dialog.c:262
-msgid "The signing certificate authority is not known"
-msgstr "İmzalayan sertifikat mərkəzi məlum deyil"
-
-#: src/ephy-certificate-dialog.c:265
-msgid "The certificate contains errors"
-msgstr "Sertifikatda xətalar mövcuddur"
-
-#: src/ephy-certificate-dialog.c:268
-msgid "The certificate has been revoked"
-msgstr "Sertifikat ləğv edilib"
-
-#: src/ephy-certificate-dialog.c:271
-msgid "The certificate is signed using a weak signature algorithm"
-msgstr "Sertifikat zəif imza alqoritmi ilə imzalanıb"
-
-#: src/ephy-certificate-dialog.c:274
-msgid "The certificate activation time is still in the future"
-msgstr "Sertifikatın aktivləşdirilmə vaxtı hələ gələcəkdədir"
-
-#: src/ephy-certificate-dialog.c:316
+#: src/ephy-certificate-dialog.vala:100
 msgid "The identity of this website has been verified."
 msgstr "Bu veb saytın kimliyi doğrulanıb."
 
-#: src/ephy-certificate-dialog.c:317
+#: src/ephy-certificate-dialog.vala:101
 msgid "The identity of this website has not been verified."
 msgstr "Bu veb saytın kimliyi doğrulanmayıb."
 
 #. Message on certificate dialog
-#: src/ephy-certificate-dialog.c:329
+#: src/ephy-certificate-dialog.vala:109
 msgid "No problems have been detected with your connection."
 msgstr "Bağlantınızla bağlı heç bir problem aşkarlanmayıb."
 
-#: src/ephy-downloads-popover.c:214 src/resources/gtk/autofill-view.blp:13
-#: src/resources/gtk/passwords-view.blp:11
-msgid "_Clear All"
-msgstr "Hamısını _təmizlə"
+#: src/ephy-certificate-dialog.vala:190
+msgid "Show More"
+msgstr "Daha çox göstər"
 
-#: src/ephy-download-widget.c:72
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
+msgstr "Sertifikat bu veb sayta uyğun gəlmir"
+
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr "Sertifikatın vaxtı bitib"
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr "İmzalayan sertifikat mərkəzi məlum deyil"
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr "Sertifikatda xətalar mövcuddur"
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr "Sertifikat ləğv edilib"
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr "Sertifikat zəif imza alqoritmi ilə imzalanıb"
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr "Sertifikatın aktivləşdirilmə vaxtı hələ gələcəkdədir"
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
+#, c-format
+msgid "Error downloading: %s"
+msgstr "Endirilərkən xəta baş verdi: %s"
+
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "Tamamlandı"
+
+#: src/ephy-download-widget.vala:74
+msgid "Starting…"
+msgstr "Başlayır…"
+
+#: src/ephy-download-widget.vala:130
 #, c-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] "%d saniyə qalıb"
 msgstr[1] "%d saniyə qalıb"
 
-#: src/ephy-download-widget.c:76
+#: src/ephy-download-widget.vala:133
 #, c-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] "%d dəqiqə qalıb"
 msgstr[1] "%d dəqiqə qalıb"
 
-#: src/ephy-download-widget.c:80
+#: src/ephy-download-widget.vala:136
 #, c-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] "%d saat qalıb"
 msgstr[1] "%d saat qalıb"
 
-#: src/ephy-download-widget.c:84
+#: src/ephy-download-widget.vala:139
 #, c-format
 msgid "%d day left"
 msgid_plural "%d days left"
 msgstr[0] "%d gün qalıb"
 msgstr[1] "%d gün qalıb"
 
-#: src/ephy-download-widget.c:88
+#: src/ephy-download-widget.vala:142
 #, c-format
 msgid "%d week left"
 msgid_plural "%d weeks left"
 msgstr[0] "%d həftə qalıb"
 msgstr[1] "%d həftə qalıb"
 
-#: src/ephy-download-widget.c:92
+#: src/ephy-download-widget.vala:145
 #, c-format
 msgid "%d month left"
 msgid_plural "%d months left"
 msgstr[0] "%d ay qalıb"
 msgstr[1] "%d ay qalıb"
 
-#: src/ephy-download-widget.c:207 src/ephy-download-widget.c:393
-msgid "Finished"
-msgstr "Tamamlandı"
-
-#: src/ephy-download-widget.c:216
+#: src/ephy-download-widget.vala:224
 msgid "Moved or deleted"
 msgstr "Yeri dəyişdirilib və ya silinib"
 
-#: src/ephy-download-widget.c:231 src/ephy-download-widget.c:390
-#, c-format
-msgid "Error downloading: %s"
-msgstr "Endirilərkən xəta baş verdi: %s"
-
-#: src/ephy-download-widget.c:256
+#: src/ephy-download-widget.vala:246
 msgid "Cancelling…"
 msgstr "İmtina edilir…"
 
-#: src/ephy-download-widget.c:395
-msgid "Starting…"
-msgstr "Başlayır…"
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
+msgstr "Gizli rejimdə mövcud deyil"
 
-#. Translators: the %s refers to the time at which the last sync was made.
-#. * For example: Today 04:34 PM, Sun 11:25 AM, May 31 06:41 PM.
-#.
-#: src/ephy-firefox-sync-dialog.c:148
-#, c-format
-msgid "Last synchronized: %s"
-msgstr "Son sinxronlaşdırma: %s"
+#: src/ephy-history-dialog.vala:159
+msgid "Clear History"
+msgstr "Keçmişi Təmizlə"
 
-#: src/ephy-firefox-sync-dialog.c:578 src/ephy-firefox-sync-dialog.c:759
-msgid "Something went wrong, please try again later."
-msgstr "Nəsə düz getmədi. Zəhmət olmasa, bir də yoxlayın."
-
-#: src/ephy-firefox-sync-dialog.c:931
-msgid "Firefox Sync client ID is not configured."
-msgstr "Firefox Sync müştəri ID-si konfiqurasiya edilməyib."
-
-#. Translators: this is a number of minutes
-#: src/ephy-firefox-sync-dialog.c:1066
-#, c-format
-msgid "%u min"
-msgid_plural "%u mins"
-msgstr[0] "%u dəq"
-msgstr[1] "%u dəq"
-
-#: src/ephy-history-dialog.c:267
+#: src/ephy-history-dialog.vala:305
 msgid "Select _None"
 msgstr "_Heç birini seçmə"
 
-#: src/ephy-history-dialog.c:270 src/ephy-window.c:1116
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
 #: src/resources/gtk/history-dialog.blp:47
 msgid "Select _All"
 msgstr "_Hamısını Seç"
 
-#: src/ephy-history-dialog.c:482
-msgid "Link copied"
-msgstr "Keçid köçürüldü"
-
-#: src/ephy-history-dialog.c:833
+#: src/ephy-history-dialog.vala:655
 msgid "Clear Browsing History?"
 msgstr "Səyahət tarixçəsi təmizlənsin?"
 
-#: src/ephy-history-dialog.c:834
+#: src/ephy-history-dialog.vala:656
 msgid "All visible links will be permanently deleted"
 msgstr "Bütün görünən keçidlər birdəfəlik silinəcək"
 
-#: src/ephy-history-dialog.c:838
+#: src/ephy-history-dialog.vala:659
 msgid "Cl_ear"
 msgstr "_Təmizlə"
 
-#: src/ephy-history-dialog.c:1053
-msgid "Unavailable in Incognito Mode"
-msgstr "Gizli rejimdə mövcud deyil"
-
-#: src/ephy-history-dialog.c:1056
-msgid "Clear History"
-msgstr "Keçmişi Təmizlə"
-
-#: src/ephy-location-entry.c:354 src/resources/gtk/location-entry.blp:77
-msgid "Search for websites, bookmarks, and open tabs"
-msgstr "Veb sayt, əlfəcin və açıq vərəqə axtar"
-
-#: src/ephy-location-entry.c:378
-msgid "Not Secure — "
-msgstr "Təhlükəsiz deyil — "
-
-#: src/ephy-location-entry.c:1336
+#: src/ephy-location-entry.vala:77
 msgid "Secure Site"
 msgstr "Təhlükəsiz sayt"
 
-#: src/ephy-location-entry.c:1338
+#: src/ephy-location-entry.vala:77
 msgid "Insecure Site"
 msgstr "Təhlükəsiz olmayan sayt"
 
-#: src/ephy-main.c:114
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
+msgstr "Veb sayt, əlfəcin və açıq vərəqə axtar"
+
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
+msgstr "Təhlükəsiz deyil — "
+
+#: src/ephy-main.vala:76
 msgid "Open a new browser window instead of a new tab"
 msgstr "Yeni vərəqə əvəzinə yeni səyyah pəncərəsi aç"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "Load the given session state file"
 msgstr "Verilmiş oturum statusu faylını yüklə"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "FILE"
 msgstr "FAYL"
 
-#: src/ephy-main.c:122
+#: src/ephy-main.vala:80
 msgid "Start an instance with user data read-only"
 msgstr "Yalnız oxunabilən istifadəçi məlumatları ilə nüsxə başlat"
 
-#: src/ephy-main.c:126
+#: src/ephy-main.vala:82
 msgid "Start a private instance with separate user data"
 msgstr "Fərqli istifadəçi məlumatları ilə məxfi nüsxəni başlat"
 
-#: src/ephy-main.c:131
+#: src/ephy-main.vala:85
 msgid "Start a private instance in web application mode"
 msgstr "Veb tətbiqetmə rejimində məxfi nüsxəni başlat"
 
-#: src/ephy-main.c:135
+#: src/ephy-main.vala:87
 msgid "Start a private instance for WebDriver control"
 msgstr "VebSürücü idarəsi üçün məxfi nüsxəni başlat"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "Custom profile directory for private instance"
 msgstr "Məxfi nüsxə üçün fərdi profil kataloqu"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr "QOVLUQ"
 
-#: src/ephy-main.c:143
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "URL …"
 
-#: src/ephy-main.c:269
-msgid "Web options"
-msgstr "Veb seçimlər"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
+msgstr "Oculus Web seçimlər"
 
-#: src/ephy-passwords-view.c:105
-msgid "Password copied"
-msgstr "Şifrə köçürüldü"
-
-#: src/ephy-passwords-view.c:152
+#: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
 msgstr "Bütün şifrələr silinsin?"
 
-#: src/ephy-passwords-view.c:153
+#: src/ephy-passwords-view.vala:138
 msgid "This will clear all locally stored passwords, and can not be undone."
 msgstr ""
 "Bu, lokal olaraq saxlanılan bütün şifrələri siləcək və geri qaytarıla bilməz."
 
-#: src/ephy-passwords-view.c:254
+#: src/ephy-passwords-view.vala:209
+msgid "Password copied"
+msgstr "Şifrə köçürüldü"
+
+#: src/ephy-passwords-view.vala:264
 msgid "Copy password"
 msgstr "Şifrəni köçür"
 
-#: src/ephy-passwords-view.c:261 src/ephy-window.c:4354
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
 msgid "Username"
 msgstr "İstifadəçi adı"
 
-#: src/ephy-passwords-view.c:272
+#: src/ephy-passwords-view.vala:278
 msgid "Copy username"
 msgstr "İstifadəçi adını köçür"
 
-#: src/ephy-passwords-view.c:279 src/ephy-window.c:4361
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
 msgid "Password"
 msgstr "Şifrə"
 
-#: src/ephy-passwords-view.c:292
+#: src/ephy-passwords-view.vala:297
 msgid "Remove Password"
 msgstr "Şifrəni yığışdır"
 
-#: src/ephy-privacy-report.c:66
+#: src/ephy-privacy-report.vala:99
 msgid "Blocked trackers on this site"
 msgstr "Bu saytda əngəllənən izləyicilər"
 
-#: src/ephy-privacy-report.c:86
+#: src/ephy-privacy-report.vala:112
 msgid "Sites this tracker was found on"
 msgstr "Bu izləyicinin aşkar olunduğu saytlar"
 
-#: src/ephy-privacy-report.c:256
+#: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "GNOME Web prevented %u tracker from following you across websites"
+msgid "Oculus Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"GNOME Web prevented %u trackers from following you across websites"
+"Oculus Web prevented %u trackers from following you across websites"
 msgstr[0] ""
-"GNOME Veb %u izləyicinin sizi veb saytlarda izləməsinin qarşısını aldı"
+"Oculus Web %u izləyicinin sizi veb saytlarda izləməsinin qarşısını aldı"
 msgstr[1] ""
-"GNOME Veb %u izləyicinin sizi veb saytlarda izləməsinin qarşısını aldı"
+"Oculus Web %u izləyicinin sizi veb saytlarda izləməsinin qarşısını aldı"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
+msgstr "Reklamlar"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+msgid "Notifications"
+msgstr "Bildirişlər"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+msgid "Password Saving"
+msgstr "Şifrə saxlanılır"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr "Məkan icazəsi"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr "Mikrofon icazəsi"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr "Veb kamera icazəsi"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr "Ekran girişi"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr "Medianın avtomatik oxudulması"
+
+#: src/ephy-security-dialog.vala:132
+msgid "Without Sound"
+msgstr "Səs olmadan"
+
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "İcazə ver"
+
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "Rədd et"
+
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr "Soruş"
 
 #. Label in certificate dialog when site is untrusted. %s is a URL.
-#: src/ephy-security-dialog.c:185
+#: src/ephy-security-dialog.vala:221
 #, c-format
 msgid ""
 "This web site’s digital identification is not trusted. You may have "
@@ -2808,8 +2566,7 @@ msgid ""
 msgstr ""
 
 #. Label in certificate dialog when site uses HTTP. %s is a URL.
-#: src/ephy-security-dialog.c:192
-#, c-format
+#: src/ephy-security-dialog.vala:225
 msgid ""
 "This site has no security. An attacker could see any information you send, "
 "or control the content that you see"
@@ -2818,367 +2575,163 @@ msgstr ""
 "görə və ya gördüyünüz məzmunu idarə edə bilər"
 
 #. Label in certificate dialog on secure sites.
-#: src/ephy-security-dialog.c:199
+#: src/ephy-security-dialog.vala:229
 msgid "Your connection seems to be secure"
 msgstr "Bağlantınız təhlükəsiz görünür"
 
-#: src/ephy-security-dialog.c:485
-msgid "Allow"
-msgstr "İcazə ver"
-
-#: src/ephy-security-dialog.c:486
-msgid "Deny"
-msgstr "Rədd et"
-
-#: src/ephy-security-dialog.c:488
-msgid "Ask"
-msgstr "Soruş"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:511
-msgid "Advertisements"
-msgstr "Reklamlar"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:513
-msgid "Notifications"
-msgstr "Bildirişlər"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:515
-msgid "Password Saving"
-msgstr "Şifrə saxlanılır"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:517
-msgid "Location Access"
-msgstr "Məkan icazəsi"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:519
-msgid "Microphone Access"
-msgstr "Mikrofon icazəsi"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:521
-msgid "Webcam Access"
-msgstr "Veb kamera icazəsi"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:523
-msgid "Display Access"
-msgstr "Ekran girişi"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:525
-msgid "Media Autoplay"
-msgstr "Medianın avtomatik oxudulması"
-
-#: src/ephy-security-dialog.c:525
-msgid "Without Sound"
-msgstr "Səs olmadan"
-
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:442
 msgid "Uninstall Web App?"
 msgstr "Veb tətbiq yığışdırılsın?"
 
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:443
 msgid "This web appʼs data will be permanently deleted"
 msgstr "Bu veb tətbiqin məlumatları birdəfəlik silinəcək"
 
-#: src/ephy-shell.c:419
+#: src/ephy-shell.vala:446
 msgid "_Uninstall"
 msgstr "_Yığışdır"
 
-#: src/ephy-shell.c:570
-msgid "Sign In"
-msgstr "Daxil ol"
-
-#: src/ephy-site-menu-button.c:282 src/resources/gtk/site-menu-button.blp:36
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
 msgid "Edit _Bookmark…"
 msgstr "_Əlfəcinlərə düzəliş et…"
 
-#: src/ephy-site-menu-button.c:284
+#: src/ephy-site-menu-button.vala:133
 msgid "Add _Bookmark…"
 msgstr "_Əlfəcin əlavə et…"
 
-#: src/ephy-suggestion-model.c:670
+#: src/ephy-suggestion-model.vala:343
 #, c-format
 msgid "Could not load search engines suggestions: %s"
 msgstr "Axtarış mühərriki təklifləri yüklənə bilmədi: %s"
 
 #. Translators: tooltip for the new tab button
-#: src/ephy-tab-view.c:650
+#: src/ephy-tab-view.vala:408
 msgid "Open a new tab"
 msgstr "Yeni vərəqə aç"
 
-#: src/ephy-window.c:357 src/ephy-window.c:3575 src/ephy-window.c:5218
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
 msgid "Leave Website?"
 msgstr "Veb sayt tərk edilsin?"
 
-#: src/ephy-window.c:358 src/ephy-window.c:3576 src/ephy-window.c:5219
-#: src/window-commands.c:1399
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
 msgid "A form was modified and has not been submitted"
 msgstr "Forma korlanıb və təqdim edilmədi"
 
-#: src/ephy-window.c:359 src/ephy-window.c:3577 src/ephy-window.c:5220
-#: src/window-commands.c:1403
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
 msgid "_Discard Form"
 msgstr "Formanı _ləğv et"
 
-#: src/ephy-window.c:1109
-msgid "Re_do"
-msgstr "_Təkrarla"
-
-#. Edit.
-#: src/ephy-window.c:1112
-msgid "Cu_t"
-msgstr "_Kəs"
-
-#: src/ephy-window.c:1113
-msgid "_Copy"
-msgstr "_Köçür"
-
-#: src/ephy-window.c:1114
-msgid "_Paste"
-msgstr "_Yapışdır"
-
-#: src/ephy-window.c:1115
-msgid "_Paste Text Only"
-msgstr "Yalnız mətni _əlavə et"
-
-#: src/ephy-window.c:1117
-msgid "Generate _Password"
-msgstr "_Şifrə yarat"
-
-#: src/ephy-window.c:1119
-msgid "S_end Link by Email…"
-msgstr "Keçidi e-poçtla _göndər…"
-
-#: src/ephy-window.c:1120
-msgid "Add _Link to Bookmarks"
-msgstr "_Keçidi əlfəcinlərə əlavə et"
-
-#: src/ephy-window.c:1122
-msgid "_Reload"
-msgstr "_Yenilə"
-
-#: src/ephy-window.c:1123
-msgid "_Back"
-msgstr "_Geri"
-
-#: src/ephy-window.c:1124
-msgid "_Forward"
-msgstr "_İrəli"
-
-#. Bookmarks
-#: src/ephy-window.c:1127
-msgid "Add Boo_kmark…"
-msgstr "Əl_fəcin əlavə et…"
-
-#. Links.
-#: src/ephy-window.c:1131
-msgid "Open Link in New _Window"
-msgstr "Keçidi yeni _pəncərədə aç"
-
-#: src/ephy-window.c:1132
-msgid "Open Link in New _Tab"
-msgstr "Keçidi yeni _vərəqədə aç"
-
-#: src/ephy-window.c:1133
-msgid "Open Link in I_ncognito Window"
-msgstr "Keçidi yeni _gizli pəncərədə aç"
-
-#: src/ephy-window.c:1134
-msgid "_Save Link As…"
-msgstr "Keçidi fərqli _saxla…"
-
-#: src/ephy-window.c:1135
-msgid "_Copy Link Address"
-msgstr "Keçid ünvanını _köçür"
-
-#: src/ephy-window.c:1136
-msgid "_Copy E-mail Address"
-msgstr "E-poçt ünvanını _köçür"
-
-#. Images.
-#: src/ephy-window.c:1140
-msgid "View _Image in New Tab"
-msgstr "_Təsvirə yeni vərəqədə bax"
-
-#: src/ephy-window.c:1141
-msgid "Copy I_mage Address"
-msgstr "_Təsvirin ünvanını köçür"
-
-#: src/ephy-window.c:1142
-msgid "_Save Image As…"
-msgstr "Təsviri fərqli _saxla…"
-
-#: src/ephy-window.c:1143
-msgid "Set as _Wallpaper"
-msgstr "_Divar kağızı kimi təyin et"
-
-#. Video.
-#: src/ephy-window.c:1147
-msgid "Open Video in New _Window"
-msgstr "Videonu yeni _pəncərədə aç"
-
-#: src/ephy-window.c:1148
-msgid "Open Video in New _Tab"
-msgstr "Videonu yeni _vərəqədə aç"
-
-#: src/ephy-window.c:1149
-msgid "_Save Video As…"
-msgstr "Videonu fərqli _saxla…"
-
-#: src/ephy-window.c:1150
-msgid "_Copy Video Address"
-msgstr "Video ünvanını _köçür"
-
-#. Audio.
-#: src/ephy-window.c:1154
-msgid "Open Audio in New _Window"
-msgstr "Səsi yeni _pəncərədə aç"
-
-#: src/ephy-window.c:1155
-msgid "Open Audio in New _Tab"
-msgstr "Səsi yeni _vərəqədə aç"
-
-#: src/ephy-window.c:1156
-msgid "_Save Audio As…"
-msgstr "Səsi fərqli _saxla…"
-
-#: src/ephy-window.c:1157
-msgid "_Copy Audio Address"
-msgstr "Ünvanı _köçür"
-
-#: src/ephy-window.c:1163
-msgid "Save Pa_ge As…"
-msgstr "Sə_hifəni fərqli saxla…"
-
-#: src/ephy-window.c:1164
-msgid "_Take Screenshot…"
-msgstr "Ekran şəkli _götür…"
-
-#: src/ephy-window.c:1165
-msgid "_Page Source"
-msgstr "_Mənbə Kodu"
-
-#: src/ephy-window.c:1544
+#: src/ephy-window.vala:911
 #, c-format
 msgid "Search the Web for “%s”"
 msgstr "Vebdə \"%s\" axtar"
 
-#: src/ephy-window.c:1573
+#: src/ephy-window.vala:937
 msgid "Open Link"
 msgstr "Keçidi aç"
 
-#: src/ephy-window.c:1575
+#: src/ephy-window.vala:939
 msgid "Open Link In New Tab"
 msgstr "Keçidi yeni vərəqədə aç"
 
-#: src/ephy-window.c:1577
+#: src/ephy-window.vala:941
 msgid "Open Link In New Window"
 msgstr "Keçidi yeni pəncərədə aç"
 
-#: src/ephy-window.c:1579
+#: src/ephy-window.vala:943
 msgid "Open Link In Incognito Window"
 msgstr "Keçidi yeni gizli pəncərədə aç"
 
-#. Additional user interaction is required to prevent malicious websites
-#. * from launching URL handler application's on the user's computer without
-#. * explicit user consent. Notably, websites can download malicious files
-#. * without consent, so they should not be able to also open those files
-#. * without user interaction.
-#.
-#: src/ephy-window.c:2439
+#: src/ephy-window.vala:1473
 #, c-format
 msgid "Allow “%s” to open the “%s” link in an external app"
 msgstr "\"%s\" tətbiqinə \"%s\" keçidini xarici tətbiqdə açmağa icazə verin"
 
-#: src/ephy-window.c:2440
+#: src/ephy-window.vala:1474
 msgid "Open in External App?"
 msgstr "Xarici tətbiqdə açılsın?"
 
-#: src/ephy-window.c:2442
+#: src/ephy-window.vala:1478
 msgid "_Open Link"
 msgstr "Keçidi _aç"
 
-#: src/ephy-window.c:2448
+#: src/ephy-window.vala:1484
 msgid "Always Allow"
 msgstr "Həmişə icazə ver"
 
-#: src/ephy-window.c:2730
+#: src/ephy-window.vala:1713
 msgid "Search Engine Available"
 msgstr "Axtarış mühərriki əlçatandır"
 
 #. TRANSLATORS: %s is the name of the search engine for this row in the popover.
-#: src/ephy-window.c:2736
+#: src/ephy-window.vala:1718
 #, c-format
 msgid "Add “%s”"
 msgstr "\"%s\" əlavə et"
 
-#: src/ephy-window.c:2740 src/ephy-window.c:2748
-#: src/preferences/prefs-search-engine-page.c:307
-#: src/preferences/prefs-search-engine-page.c:309
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
 msgid "Add Search Engine"
 msgstr "Axtarış mühərriki əlavə et"
 
-#: src/ephy-window.c:3185
+#: src/ephy-window.vala:1992
 msgid "Reader Mode Available"
 msgstr "Oxucu rejimi əlçatandır"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3284
+#: src/ephy-window.vala:2023
 msgid "Notification Request"
 msgstr "Bildiriş sorğusu"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3286
+#: src/ephy-window.vala:2025
 #, c-format
 msgid "The page at “%s” would like to send you notifications"
 msgstr "\"%s\" ünvanındakı səhifə sizə bildiriş göndərmək istəyir"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3291
+#: src/ephy-window.vala:2029
 msgid "Location Access Request"
 msgstr "Məkan icazəsi sorğusu"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3293
+#: src/ephy-window.vala:2031
 #, c-format
 msgid "The page at “%s” would like to know your location"
 msgstr "\"%s\" ünvanındakı səhifə yerinizi öyrənmək istəyir"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3298
+#: src/ephy-window.vala:2035
 msgid "Microphone Access Request"
 msgstr "Mikrofona giriş icazəsi"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3300
+#: src/ephy-window.vala:2037
 #, c-format
 msgid "The page at “%s” would like to use your microphone"
 msgstr "\"%s\" ünvanındakı səhifə mikrofonunuzdan istifadə etmək istəyir"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3305
+#: src/ephy-window.vala:2041
 msgid "Webcam Access Request"
 msgstr "Veb kameraya giriş sorğusu"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3307
+#: src/ephy-window.vala:2043
 #, c-format
 msgid "The page at “%s” would like to use your webcam"
 msgstr "\"%s\" ünvanındakı səhifə veb kameranızdan istifadə etmək istəyir"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3312
+#: src/ephy-window.vala:2047
 msgid "Webcam and Microphone Access Request"
 msgstr "Veb kamera və mikrofon icazəsi sorğusu"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3314
+#: src/ephy-window.vala:2049
 #, c-format
 msgid "The page at “%s” would like to use your webcam and microphone"
 msgstr ""
@@ -3186,12 +2739,12 @@ msgstr ""
 "istəyir"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3328
+#: src/ephy-window.vala:2062
 msgid "Website Data Access Request"
 msgstr "Veb sayt məlumatları icazəsi sorğusu"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3330
+#: src/ephy-window.vala:2064
 #, c-format
 msgid ""
 "The page at “%s” would like to access its own data (including cookies) while "
@@ -3202,285 +2755,416 @@ msgstr ""
 "\"%s\" üzərindəki fəaliyyətinizi izləməyə imkan verəcək."
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3335
+#: src/ephy-window.vala:2069
 msgid "Clipboard Access Request"
 msgstr "Mübadilə buferinə çıxış soğrusu"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3337
+#: src/ephy-window.vala:2071
 #, c-format
 msgid "The page at “%s” would like to access your clipboard"
 msgstr "\"%s\" ünvanındakı səhifə mübadilə buferinizə çıxış əldə etmək istəyir"
 
-#: src/ephy-window.c:3365
+#: src/ephy-window.vala:2092
 msgid "_Ask Later"
 msgstr "Daha sonra _soruş"
 
-#: src/ephy-window.c:3366
+#: src/ephy-window.vala:2093
 msgid "_Deny"
 msgstr "_Rədd et"
 
-#: src/ephy-window.c:3367
+#: src/ephy-window.vala:2094
 msgid "_Allow"
 msgstr "_İcazə ver"
 
-#: src/ephy-window.c:3598
+#: src/ephy-window.vala:2275
 msgid "Download operation"
 msgstr "Endirmə əməliyyatı"
 
-#: src/ephy-window.c:3600
+#: src/ephy-window.vala:2277
 msgid "Show details"
 msgstr "Təfərruatları göstər"
 
-#: src/ephy-window.c:3602
+#: src/ephy-window.vala:2278
 #, c-format
 msgid "%d download operation active"
 msgid_plural "%d download operations active"
 msgstr[0] "%d endirmə əməliyyatı aktivdir"
 msgstr[1] "%d endirmə əməliyyatı aktivdir"
 
-#: src/ephy-window.c:3873
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2434
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr ""
+"Oculus Web Technology Önizləməsini varsayılan veb səyyah və xarici keçidləri "
+"açmaq üçün istifadə et"
+
+#: src/ephy-window.vala:2436
 msgid "Set as Default Browser?"
 msgstr "Varsayılan səyyah kimi təyin edilsin?"
 
-#: src/ephy-window.c:3875
-msgid "Use Web as your default web browser and for opening external links"
-msgstr "Vebdən varsayılan veb səyyah kimi istifadə et və xarici keçidləri aç"
-
-#: src/ephy-window.c:3877
-msgid ""
-"Use Epiphany Technology Preview as your default web browser and for opening "
-"external links"
-msgstr ""
-"Epiphany Technology Önizləməsini varsayılan veb səyyah və xarici keçidləri "
-"açmaq üçün istifadə et"
-
-#: src/ephy-window.c:3881
+#: src/ephy-window.vala:2438
 msgid "_Ask Again Later"
 msgstr "Daha sonra yenidən _soruş"
 
-#: src/ephy-window.c:3882
+#: src/ephy-window.vala:2439
 msgid "_No"
 msgstr "_Yox"
 
-#: src/ephy-window.c:3883
+#: src/ephy-window.vala:2440
 msgid "_Yes"
 msgstr "_Hə"
 
-#: src/ephy-window.c:4213
+#: src/ephy-window.vala:2610
 msgid "Download started"
 msgstr "Endirmə başladı"
 
-#: src/ephy-window.c:4261
+#: src/ephy-window.vala:2644
 msgid "_Open Folder"
 msgstr "Qovluq _aç"
 
-#: src/ephy-window.c:4335
+#: src/ephy-window.vala:2663
 msgid "Save Password?"
 msgstr "Şifrə saxlanılsın?"
 
-#: src/ephy-window.c:4336
+#: src/ephy-window.vala:2664
 msgid "Passwords are saved only on your device and can be removed at any time."
 msgstr ""
 "Şifrələr yalnız cihazınızda saxlanılır və istənilən vaxt yığışdırıla bilər."
 
-#: src/ephy-window.c:4338
+#: src/ephy-window.vala:2666
 msgid "Not Now"
 msgstr "İndi yox"
 
-#: src/ephy-window.c:4339
+#: src/ephy-window.vala:2667
 msgid "Never Save"
 msgstr "Heç vaxt saxlama"
 
-#: src/ephy-window.c:4340
+#: src/ephy-window.vala:2668
 msgid "Save"
 msgstr "Qeyd Et"
 
-#: src/ephy-window.c:4541
+#: src/ephy-window.vala:2816
 msgctxt "shortcuts dialog"
 msgid "Web App"
 msgstr "Veb tətbiq"
 
-#: src/ephy-window.c:4544
+#: src/ephy-window.vala:2817
 msgctxt "shortcuts dialog"
 msgid "Install Site as Web App"
 msgstr "Saytı veb tətbiq kimi quraşdır"
 
-#: src/ephy-window.c:5010
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
+msgid "Re_do"
+msgstr "_Təkrarla"
+
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "_Kəs"
+
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "_Köçür"
+
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "_Yapışdır"
+
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr "Yalnız mətni _əlavə et"
+
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
+
+#: src/ephy-window.vala:3034
+msgid "Generate _Password"
+msgstr "_Şifrə yarat"
+
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr "Keçidi e-poçtla _göndər…"
+
+#: src/ephy-window.vala:3037
+msgid "Add _Link to Bookmarks"
+msgstr "_Keçidi əlfəcinlərə əlavə et"
+
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr "_Yenilə"
+
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "_Geri"
+
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "_İrəli"
+
+#. Bookmarks
+#: src/ephy-window.vala:3044
+msgid "Add Boo_kmark…"
+msgstr "Əl_fəcin əlavə et…"
+
+#. Links.
+#: src/ephy-window.vala:3047
+msgid "Open Link in New _Window"
+msgstr "Keçidi yeni _pəncərədə aç"
+
+#: src/ephy-window.vala:3048
+msgid "Open Link in New _Tab"
+msgstr "Keçidi yeni _vərəqədə aç"
+
+#: src/ephy-window.vala:3049
+msgid "Open Link in I_ncognito Window"
+msgstr "Keçidi yeni _gizli pəncərədə aç"
+
+#: src/ephy-window.vala:3050
+msgid "_Save Link As…"
+msgstr "Keçidi fərqli _saxla…"
+
+#: src/ephy-window.vala:3051
+msgid "_Copy Link Address"
+msgstr "Keçid ünvanını _köçür"
+
+#: src/ephy-window.vala:3052
+msgid "_Copy E-mail Address"
+msgstr "E-poçt ünvanını _köçür"
+
+#. Images.
+#: src/ephy-window.vala:3055
+msgid "View _Image in New Tab"
+msgstr "_Təsvirə yeni vərəqədə bax"
+
+#: src/ephy-window.vala:3056
+msgid "Copy I_mage Address"
+msgstr "_Təsvirin ünvanını köçür"
+
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr "Təsviri fərqli _saxla…"
+
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
+msgstr "_Divar kağızı kimi təyin et"
+
+#. Video.
+#: src/ephy-window.vala:3061
+msgid "Open Video in New _Window"
+msgstr "Videonu yeni _pəncərədə aç"
+
+#: src/ephy-window.vala:3062
+msgid "Open Video in New _Tab"
+msgstr "Videonu yeni _vərəqədə aç"
+
+#: src/ephy-window.vala:3063
+msgid "_Save Video As…"
+msgstr "Videonu fərqli _saxla…"
+
+#: src/ephy-window.vala:3064
+msgid "_Copy Video Address"
+msgstr "Video ünvanını _köçür"
+
+#. Audio.
+#: src/ephy-window.vala:3067
+msgid "Open Audio in New _Window"
+msgstr "Səsi yeni _pəncərədə aç"
+
+#: src/ephy-window.vala:3068
+msgid "Open Audio in New _Tab"
+msgstr "Səsi yeni _vərəqədə aç"
+
+#: src/ephy-window.vala:3069
+msgid "_Save Audio As…"
+msgstr "Səsi fərqli _saxla…"
+
+#: src/ephy-window.vala:3070
+msgid "_Copy Audio Address"
+msgstr "Ünvanı _köçür"
+
+#: src/ephy-window.vala:3076
+msgid "Save Pa_ge As…"
+msgstr "Sə_hifəni fərqli saxla…"
+
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
+msgstr "Ekran şəkli _götür…"
+
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr "_Mənbə Kodu"
+
+#: src/ephy-window.vala:3326
 msgid "Page URL copied"
 msgstr "Səhifə URL-i köçürüldü"
 
-#: src/ephy-window.c:5333
+#: src/ephy-window.vala:3495
 msgid "Close Multiple Tabs?"
 msgstr "Birdən çox vərəqə bağlanılsın?"
 
-#: src/ephy-window.c:5334
+#: src/ephy-window.vala:3496
 msgid "If this window is closed, all open tabs will be lost"
 msgstr "Bu pəncərə bağlanarsa, bütün açıq vərəqələr itəcək"
 
-#: src/ephy-window.c:5335
+#: src/ephy-window.vala:3497
 msgid "C_lose Tabs"
 msgstr "_Vərəqələri bağla"
 
-#: src/ephy-window.c:5458
+#: src/ephy-window.vala:3619
 msgid "New tab opened"
 msgstr "Yeni vərəqə açıldı"
 
-#: src/ephy-window.c:5462
+#: src/ephy-window.vala:3624
 msgid "Switch"
 msgstr "Dəyişmə"
 
-#: src/preferences/autofill-view.c:361
+#: src/preferences/autofill-view.vala:297
 msgid "Delete All Entries?"
 msgstr "Bütün daxiletmələr təmizlənsin?"
 
-#: src/preferences/autofill-view.c:362
+#: src/preferences/autofill-view.vala:298
 msgid "This will clear all locally stored entries, and can not be undone."
 msgstr ""
 "Bu, lokal olaraq saxlanılan bütün daxiletmələri siləcək və geri qaytarıla "
 "bilməz."
 
-#: src/preferences/clear-data-view.c:81
+#: src/preferences/clear-data-view.vala:63
 msgid "Cookies"
 msgstr "Çərəzlər"
 
-#: src/preferences/clear-data-view.c:82
+#: src/preferences/clear-data-view.vala:64
 msgid "HTTP disk cache"
 msgstr "Disk ara yaddaşının böyüklüyü (cache)"
 
-#: src/preferences/clear-data-view.c:83
+#: src/preferences/clear-data-view.vala:65
 msgid "Local storage data"
 msgstr "Yerli saxlanc məlumatları"
 
-#: src/preferences/clear-data-view.c:84
+#: src/preferences/clear-data-view.vala:66
 msgid "Offline web application cache"
 msgstr "Oflayn veb tətbiq keşi"
 
-#: src/preferences/clear-data-view.c:85
+#: src/preferences/clear-data-view.vala:67
 msgid "IndexedDB databases"
 msgstr "IndexedDB verilənlər bazaları"
 
-#: src/preferences/clear-data-view.c:86
+#: src/preferences/clear-data-view.vala:68
 msgid "HSTS policies cache"
 msgstr "HSTS siyasəti keşi"
 
-#: src/preferences/clear-data-view.c:87
+#: src/preferences/clear-data-view.vala:69
 msgid "Intelligent Tracking Prevention data"
 msgstr "Ağıllı izləmə önləməsi məlumatları"
 
-#: src/preferences/clear-data-view.c:88
+#: src/preferences/clear-data-view.vala:70
 msgid "MediaDevices device IDs"
 msgstr "MediaDevices qurğu ID-ləri"
 
-#: src/preferences/clear-data-view.c:89
+#: src/preferences/clear-data-view.vala:71
 msgid "ServiceWorker registrations"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:90
+#: src/preferences/clear-data-view.vala:72
 msgid "CacheStorage data"
 msgstr "KeşSaxlanc məlumatları"
 
-#: src/preferences/clear-data-view.c:240
+#: src/preferences/clear-data-view.vala:262
 msgid "Data cleared"
 msgstr "Məlumatlar təmizləndi"
 
-#: src/preferences/ephy-prefs-dialog.c:100
+#: src/preferences/ephy-prefs-dialog.vala:85
 msgid "New search engine"
 msgstr "Yeni axtarış mühərriki"
 
-#: src/preferences/ephy-search-engine-listbox.c:86
+#: src/preferences/ephy-search-engine-listbox.vala:58
 msgid "A_dd Search Engine"
 msgstr "Axtarış mühərriki ə_lavə et"
 
-#: src/preferences/ephy-search-engine-row.c:127
+#: src/preferences/ephy-search-engine-row.vala:47
 msgid "No search suggestions"
 msgstr "Axtarış təklifi yoxdur"
 
-#: src/preferences/extension-view.c:111
-msgid "Remove Extension"
-msgstr "Uzantını yığışdır"
-
-#: src/preferences/extension-view.c:112
-msgid "Do you really want to remove this extension?"
-msgstr "Bu uzantını silmək istədiyinizdən əminsiniz?"
-
-#: src/preferences/extension-view.c:116
-msgid "_Remove"
-msgstr "_Sil"
-
-#: src/preferences/prefs-appearance-page.c:67
+#: src/preferences/prefs-appearance-page.vala:91
 msgid "Sans"
 msgstr "Sans"
 
-#: src/preferences/prefs-appearance-page.c:69
+#: src/preferences/prefs-appearance-page.vala:93
 msgid "Serif"
 msgstr "Serif"
 
-#: src/preferences/prefs-appearance-page.c:111
+#: src/preferences/prefs-appearance-page.vala:124
 msgid "Light"
 msgstr "Yüngül"
 
-#: src/preferences/prefs-appearance-page.c:113
+#: src/preferences/prefs-appearance-page.vala:126
 msgid "Dark"
 msgstr "Qaranlıq"
 
-#: src/preferences/prefs-extensions-page.c:101
-msgid "Install WebExtension?"
-msgstr "VebUzantı quraşdırılsın?"
-
-#: src/preferences/prefs-extensions-page.c:103
-#, c-format
-msgid "Do you want to install `%s`?"
-msgstr "\"%s\" quraşdırmaq istəyirsiz?"
-
-#: src/preferences/prefs-extensions-page.c:105
-msgid "Cancel"
-msgstr "İmtina"
-
-#: src/preferences/prefs-extensions-page.c:106
-msgid "Install"
-msgstr "Quraşdır"
-
-#. Translators: this is the title of a file chooser dialog.
-#: src/preferences/prefs-extensions-page.c:147
-msgid "Open File (manifest.json/xpi)"
-msgstr "Fayl aç (manifest.json/xpi)"
-
-#: src/preferences/prefs-features-page.c:274
-msgid "All values reset"
-msgstr "Bütün dəyərlər sıfırlandı"
-
-#: src/preferences/prefs-features-page.c:324
+#: src/preferences/prefs-features-page.vala:84
 msgid "Reset to default"
 msgstr "Varsayılana sıfırla"
 
-#: src/preferences/prefs-general-page.c:210
-#: src/resources/gtk/prefs-lang-dialog.blp:6
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr "Bütün dəyərlər sıfırlandı"
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
 msgid "Add Language"
 msgstr "Dil Əlavə Et"
 
-#: src/preferences/prefs-general-page.c:403
-#: src/preferences/prefs-general-page.c:555
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
 msgstr[0] "Sistem dili (%s)"
 msgstr[1] "Sistem dili (%s)"
 
-#: src/preferences/prefs-general-page.c:767
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
+msgid "_Add"
+msgstr "_Əlavə et"
+
+#: src/preferences/prefs-general-page.vala:667
 msgid "Supported Image Files"
 msgstr "Dəstəklənən şəkil faylları"
 
-#: src/preferences/prefs-search-engine-page.c:108
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr "Axtarış mühərrikinə düzəliş et"
+
+#: src/preferences/prefs-search-engine-page.vala:56
+msgid "Remove Search Engine"
+msgstr "Axtarış mühərrikini yığışdır"
+
+#: src/preferences/prefs-search-engine-page.vala:105
 #, c-format
 msgid "Address must contain the search term represented by %s"
 msgstr "Ünvan %s ilə təmsil olunan axtarış sözündən ibarət olmalıdır"
 
-#: src/preferences/prefs-search-engine-page.c:111
+#: src/preferences/prefs-search-engine-page.vala:108
 msgid "Address should not contain the search term several times"
 msgstr "Ünvan axtarış sözünü bir neçə dəfə ehtiva etməməlidir"
 
-#: src/preferences/prefs-search-engine-page.c:122
+#: src/preferences/prefs-search-engine-page.vala:122
 #, c-format
 msgid ""
 "Address is not a valid URL. The address should look like https://"
@@ -3489,90 +3173,77 @@ msgstr ""
 "Ünvan etibarlı URL deyil. Ünvan buna bənzər bir şey olmalıdır: https://"
 "www.example.com/search?q=%s"
 
-#: src/preferences/prefs-search-engine-page.c:147
+#: src/preferences/prefs-search-engine-page.vala:143
 msgid "A name is required"
 msgstr "Ad tələb olunur"
 
-#: src/preferences/prefs-search-engine-page.c:149
+#: src/preferences/prefs-search-engine-page.vala:145
 msgid "This search engine already exists"
 msgstr "Bu axtarış mühərriki artıq mövcuddur"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #, c-format
 msgid "Address (with search term as %s)"
 msgstr "Ünvan (%s axtarış termini ilə)"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #: src/resources/gtk/autofill-view.blp:56
 #: src/resources/gtk/bookmark-properties.blp:54
 #: src/resources/gtk/prefs-search-engine-page.blp:16
 msgid "Address"
 msgstr "Ünvan"
 
-#: src/preferences/prefs-search-engine-page.c:206
+#: src/preferences/prefs-search-engine-page.vala:192
 msgid "This shortcut is already used."
 msgstr "Bu qısayol artıq istifadə olunur."
 
-#: src/preferences/prefs-search-engine-page.c:208
+#: src/preferences/prefs-search-engine-page.vala:194
 msgid "Search shortcuts must not contain any space."
 msgstr "Axtarış qısayollarında boşluq ola bilməz."
 
-#: src/preferences/prefs-search-engine-page.c:216
+#: src/preferences/prefs-search-engine-page.vala:202
 msgid "Search shortcuts should start with a symbol such as !, # or @."
 msgstr "Axtarış qısayolları !, # və ya @ kimi simvolla başlamalıdır."
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 msgid "Shortcut (for example !ddg)"
 msgstr "Qısayol (məsələn, !ddg)"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 #: src/resources/gtk/prefs-search-engine-page.blp:49
 msgid "Shortcut"
 msgstr "Qısayollar"
 
-#: src/preferences/prefs-search-engine-page.c:312
-msgid "Edit Search Engine"
-msgstr "Axtarış mühərrikinə düzəliş et"
-
-#: src/preferences/prefs-search-engine-page.c:314
-msgid "Remove Search Engine"
-msgstr "Axtarış mühərrikini yığışdır"
-
-#: src/preferences/webapp-additional-urls-dialog.c:73
+#: src/preferences/webapp-additional-urls-dialog.vala:64
 msgid "Remove URL"
 msgstr "URL-i yığışdır"
 
-#: src/profile-migrator/ephy-profile-migrator.c:376
+#: src/profile-migrator/ephy-profile-migrator.vala:316
 msgid "Executes only the n-th migration step"
 msgstr "Yalnız n-ci miqrasiya addımını icra edir"
 
-#: src/profile-migrator/ephy-profile-migrator.c:380
+#: src/profile-migrator/ephy-profile-migrator.vala:318
 msgid "Specifies the required version for the migrator"
 msgstr "Miqrasiya vasitəsi üçün tələb olunan versiyanı göstərir"
 
-#: src/profile-migrator/ephy-profile-migrator.c:384
+#: src/profile-migrator/ephy-profile-migrator.vala:320
 msgid "Specifies the profile where the migrator should run"
 msgstr "Miqrasiya vasitəsinin icra olunmalı olduğu profili müəyyənləşdirir"
 
-#: src/profile-migrator/ephy-profile-migrator.c:406
-msgid "Web profile migrator"
-msgstr "Veb profil miqrasiya vasitəsi"
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr "Oculus Web profil miqrasiya vasitəsi"
 
-#: src/profile-migrator/ephy-profile-migrator.c:407
-msgid "Web profile migrator options"
-msgstr "Veb profil miqrasiya vasitəsi seçimləri"
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr "Oculus Web profil miqrasiya vasitəsi seçimləri"
 
-#: src/resources/gtk/action-bar-end.blp:25
-#: src/resources/gtk/prefs-extensions-page.blp:6
-msgid "Extensions"
-msgstr "Uzantılar"
-
-#: src/resources/gtk/action-bar-end.blp:93
+#: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
 msgstr "Açıq vərəqələrə bax"
 
-#: src/resources/gtk/action-bar-end.blp:101 src/resources/gtk/action-bar.blp:71
-#: src/resources/gtk/bookmarks-dialog.blp:55
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
 msgid "Bookmarks"
 msgstr "Əlfəcinlər"
 
@@ -3587,7 +3258,6 @@ msgid "Forward"
 msgstr "İrəli"
 
 #: src/resources/gtk/action-bar-start.blp:88
-#: src/resources/gtk/extension-view.blp:52
 #: src/resources/gtk/prefs-general-page.blp:67
 msgid "Homepage"
 msgstr "Ana səhifə"
@@ -3595,6 +3265,12 @@ msgstr "Ana səhifə"
 #: src/resources/gtk/autofill-view.blp:5
 msgid "Autofill Data"
 msgstr "Məlumatları avtomatik doldur"
+
+#: src/resources/gtk/autofill-view.blp:13
+#: src/resources/gtk/downloads-popover.blp:23
+#: src/resources/gtk/passwords-view.blp:112
+msgid "_Clear All"
+msgstr "Hamısını _təmizlə"
 
 #: src/resources/gtk/autofill-view.blp:24
 msgid "Personal"
@@ -3672,11 +3348,6 @@ msgstr "Nömrə"
 msgid "Bookmark"
 msgstr "Əlfəcin"
 
-#: src/resources/gtk/bookmark-properties.blp:37
-#: src/resources/gtk/prefs-lang-dialog.blp:24
-msgid "_Add"
-msgstr "_Əlavə et"
-
 #: src/resources/gtk/bookmark-properties.blp:50
 #: src/resources/gtk/prefs-search-engine-page.blp:12
 msgid "Name"
@@ -3700,54 +3371,67 @@ msgstr "Etiket əlavə et"
 msgid "Add new tag"
 msgstr "Yeni etiket əlavə et"
 
-#: src/resources/gtk/bookmarks-dialog.blp:18
+#: src/resources/gtk/bookmark-row.blp:7
+#: src/resources/gtk/bookmark-tag-row.blp:7 src/resources/gtk/lang-row.blp:7
+msgid "Move Up"
+msgstr "Yuxarı daşı"
+
+#: src/resources/gtk/bookmark-row.blp:12
+#: src/resources/gtk/bookmark-tag-row.blp:12 src/resources/gtk/lang-row.blp:12
+msgid "Move Down"
+msgstr "Aşağı daşı"
+
+#: src/resources/gtk/bookmark-row.blp:57
+#, fuzzy
+msgid "Properties"
+msgstr "_Xassələr"
+
+#: src/resources/gtk/bookmark-row.blp:70
+#: src/resources/gtk/bookmark-tag-row.blp:49 src/resources/gtk/lang-row.blp:34
+msgid "Move Controls"
+msgstr "Daşıma idarə etmələri"
+
+#: src/resources/gtk/bookmarks-dialog.blp:22
 #: src/resources/gtk/search-engine-row.blp:9
 msgid "Edit"
 msgstr "Redaktə"
 
-#: src/resources/gtk/bookmarks-dialog.blp:26
+#: src/resources/gtk/bookmarks-dialog.blp:30
 msgid "Done"
 msgstr "Hazırdır"
 
-#: src/resources/gtk/bookmarks-dialog.blp:33
+#: src/resources/gtk/bookmarks-dialog.blp:37
 msgid "Close"
 msgstr "Bağla"
 
-#: src/resources/gtk/bookmarks-dialog.blp:40 src/resources/gtk/data-view.blp:18
+#: src/resources/gtk/bookmarks-dialog.blp:44
+#: src/resources/gtk/passwords-view.blp:20
 msgid "Options"
 msgstr "Seçimlər"
 
-#: src/resources/gtk/bookmarks-dialog.blp:70
+#: src/resources/gtk/bookmarks-dialog.blp:74
 msgid "Search bookmarks"
 msgstr "Əlfəcin axtar"
 
-#: src/resources/gtk/bookmarks-dialog.blp:163
+#: src/resources/gtk/bookmarks-dialog.blp:182
 msgid "No Bookmarks"
 msgstr "Əlfəcin yoxdur"
 
-#: src/resources/gtk/bookmarks-dialog.blp:164
+#: src/resources/gtk/bookmarks-dialog.blp:183
 msgid "Bookmarked pages will appear here"
 msgstr "Əlfəcinlənmiş səhifələr burada görünəcək"
 
-#: src/resources/gtk/bookmarks-dialog.blp:183
+#: src/resources/gtk/bookmarks-dialog.blp:201
 msgid "I_mport…"
 msgstr "İ_dxal…"
 
-#: src/resources/gtk/bookmarks-dialog.blp:188
+#: src/resources/gtk/bookmarks-dialog.blp:206
 msgid "E_xport…"
 msgstr "İ_xrac…"
 
 #: src/resources/gtk/clear-data-view.blp:5
 msgid "Website Data"
 msgstr "Veb sayt məlumatları"
-
-#: src/resources/gtk/clear-data-view.blp:6
-msgid "_Clear Data"
-msgstr "Məlumatları _təmizlə"
-
-#: src/resources/gtk/clear-data-view.blp:7
-msgid "Remove selected website data"
-msgstr "Seçilmiş veb sayt məlumatlarını yığışdır"
 
 #: src/resources/gtk/clear-data-view.blp:8
 msgid "Search website data"
@@ -3762,8 +3446,8 @@ msgid "Website data will be listed here"
 msgstr "Veb sayt məlumatları burada siyahılanacaq"
 
 #: src/resources/gtk/clear-data-view.blp:32
-msgid "Clear selected website data:"
-msgstr "Seçilmiş veb sayt məlumatlarını təmizlə:"
+msgid "Clear selected website data"
+msgstr "Seçilmiş veb sayt məlumatlarını təmizlə"
 
 #: src/resources/gtk/clear-data-view.blp:63
 msgid ""
@@ -3773,17 +3457,25 @@ msgstr ""
 "Bu əməliyyatı geri qaytara bilməzsiniz. Təmizləmək üçün seçdiyiniz "
 "məlumatlar həmişəlik silinəcək."
 
+#: src/resources/gtk/clear-data-view.blp:78
+msgid "_Clear Data"
+msgstr "Məlumatları _təmizlə"
+
+#: src/resources/gtk/clear-data-view.blp:80
+msgid "Remove Selected Website Data"
+msgstr "Seçilmiş veb sayt məlumatlarını yığışdır"
+
 #: src/resources/gtk/data-view.blp:12 src/resources/gtk/history-dialog.blp:37
 #: src/resources/gtk/history-dialog.blp:62
 #: src/resources/gtk/prefs-general-page.blp:158
 msgid "Search"
 msgstr "Axtar"
 
-#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:130
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
 msgid "No Results Found"
 msgstr "Nəticə tapılmadı"
 
-#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:131
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
 msgid "Try a different search"
 msgstr "Fərqli axtarış sınayın"
 
@@ -3807,91 +3499,17 @@ msgstr "Əlaqəli kodlamalar"
 msgid "Show All…"
 msgstr "Hamısını göstər…"
 
-#: src/resources/gtk/extension-view.blp:7
-msgid "Open _Inspector"
-msgstr "_Təftişçini aç"
-
-#: src/resources/gtk/extension-view.blp:29
-msgid "Author"
-msgstr "Müəllif"
-
-#: src/resources/gtk/extension-view.blp:40
-msgid "Version"
-msgstr "Versiya"
-
-#: src/resources/gtk/extension-view.blp:63
-msgid "Enabled"
-msgstr "Açıq"
-
-#: src/resources/gtk/extension-view.blp:70
-msgid "Remove Extension…"
-msgstr "Uzantını yığışdır…"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:9
-msgid "Firefox Sync"
-msgstr "Firefox Sync"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:17
-msgid "Sync _Now"
-msgstr "_İndi sinxronlaşdır"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:28
-msgid ""
-"Sign in with your Mozilla account to sync your data with GNOME Web and "
-"Firefox on other computers. GNOME Web is not Firefox and is not produced or "
-"endorsed by Mozilla."
-msgstr ""
-"Məlumatlarınızı digər kompüterlərdə GNOME Veb və Firefox ilə "
-"sinxronlaşdırmaq üçün Mozilla hesabınızla daxil olun. GNOME Veb Firefox "
-"deyil və Mozilla tərəfindən hazırlanmayıb və ya təsdiqlənməyib."
-
-#: src/resources/gtk/firefox-sync-dialog.blp:43
-msgid "Mozilla Account"
-msgstr "Mozilla hesabı"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:46
-msgid "Logged in"
-msgstr "Daxil olunub"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:51
-msgid "Sign _Out"
-msgstr "_Çıxış"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:60
-msgid "Sync Options"
-msgstr "Sinxronlaşdırma seçimləri"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:63
-msgid "Sync _Bookmarks"
-msgstr "_Əlfəcinləri sinxronlaşdır"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:69
-msgid "Sync _Passwords"
-msgstr "_Şifrələri sinxronlaşdır"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:74
-msgid "Sync _History"
-msgstr "_Tarixçəni sinxronlaşdır"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:79
-msgid "Sync Open _Tabs"
-msgstr "Açıq _vərəqələri sinxronlaşdır"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:83
-msgid "S_ynced Tabs"
-msgstr "_Sinxronlaşdırılmış vərəqələr"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:91
-msgid "Frequency"
-msgstr "Tezlik"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:96
-msgid "Device Name"
-msgstr "Qurğu adı"
-
 #: src/resources/gtk/header-bar.blp:14
 msgid "Exit Fullscreen"
 msgstr "Tam ekrandan çıx"
+
+#: src/resources/gtk/history-dialog-row.blp:18
+msgid "Remove the selected pages from history"
+msgstr "Seçilmiş səhifələri tarixçədən yığışdır"
+
+#: src/resources/gtk/history-dialog-row.blp:36
+msgid "Copy URL"
+msgstr "URL-i köçür"
 
 #: src/resources/gtk/history-dialog.blp:7
 msgid "History"
@@ -3909,25 +3527,21 @@ msgstr "Seçilmiş elementlər"
 msgid "Search history"
 msgstr "Tarixçə axtar"
 
-#: src/resources/gtk/history-dialog.blp:124
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr "Keçid köçürüldü"
+
+#: src/resources/gtk/history-dialog.blp:130
 msgid "No History Found"
 msgstr "Tarixçə tapımadı"
 
-#: src/resources/gtk/history-dialog.blp:125
+#: src/resources/gtk/history-dialog.blp:131
 msgid "Visited pages will be listed here"
 msgstr "Ziyarət edilmiş səhifələr burada görünəcək"
 
-#: src/resources/gtk/history-dialog.blp:155
+#: src/resources/gtk/history-dialog.blp:160
 msgid "_Open"
 msgstr "_Aç"
-
-#: src/resources/gtk/history-dialog-row.blp:18
-msgid "Remove the selected pages from history"
-msgstr "Seçilmiş səhifələri tarixçədən yığışdır"
-
-#: src/resources/gtk/history-dialog-row.blp:36
-msgid "Copy URL"
-msgstr "URL-i köçür"
 
 #: src/resources/gtk/lang-row.blp:47
 msgid "Delete Language"
@@ -3962,92 +3576,113 @@ msgstr "Bağlanmış _vərəqəni yenidən aç"
 msgid "_Fullscreen"
 msgstr "_Tam ekran"
 
-#: src/resources/gtk/page-menu-button.blp:45
+#: src/resources/gtk/page-menu-button.blp:46
 msgid "Histo_ry"
 msgstr "_Tarixçə"
 
-#: src/resources/gtk/page-menu-button.blp:50
+#: src/resources/gtk/page-menu-button.blp:51
 msgid "_Web Apps"
 msgstr "_Veb tətbiqlər"
 
-#: src/resources/gtk/page-menu-button.blp:55
+#: src/resources/gtk/page-menu-button.blp:56
 msgid "Install as _Web App…"
 msgstr "_Veb tətbiq kimi quraşdır…"
 
-#: src/resources/gtk/page-menu-button.blp:60
+#: src/resources/gtk/page-menu-button.blp:62
 msgid "Manag_e Web Apps"
 msgstr "Veb tətbiqləri ida_rə et"
 
-#: src/resources/gtk/page-menu-button.blp:67
+#: src/resources/gtk/page-menu-button.blp:69
 msgid "Pri_vacy Report"
 msgstr "_Məxfilik hesabatı"
 
-#: src/resources/gtk/page-menu-button.blp:72
+#: src/resources/gtk/page-menu-button.blp:74
 msgid "Passw_ords"
 msgstr "_Şifrələr"
 
-#: src/resources/gtk/page-menu-button.blp:77
-msgid "Firefox _Sync"
-msgstr "Firefox _Sync"
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
 
-#: src/resources/gtk/page-menu-button.blp:84
+#: src/resources/gtk/page-menu-button.blp:89
 msgid "Pr_eferences"
 msgstr "_Tərcihlər"
 
-#: src/resources/gtk/page-menu-button.blp:89
+#: src/resources/gtk/page-menu-button.blp:94
 msgid "_Keyboard Shortcuts"
 msgstr "_Klaviatura qısayolları"
 
-#: src/resources/gtk/page-menu-button.blp:94
-msgid "_Help"
-msgstr "_Yardım"
-
-#: src/resources/gtk/page-menu-button.blp:99
-msgid "_About Web"
-msgstr "Veb _haqqında"
-
-#: src/resources/gtk/page-menu-button.blp:106
+#: src/resources/gtk/page-menu-button.blp:101
 msgid "_Uninstall Web App"
 msgstr "Veb tətbiqi _yığışdır"
 
-#: src/resources/gtk/page-menu-button.blp:112
+#: src/resources/gtk/page-menu-button.blp:107
 msgid "_Quit"
 msgstr "_Çıx"
 
-#: src/resources/gtk/passwords-view.blp:9
+#: src/resources/gtk/password-popover.blp:22
+#, fuzzy
+msgid "Saved Passwords"
+msgstr "Şifrə saxlanılsın?"
+
+#: src/resources/gtk/password-popover.blp:56
+#, fuzzy
+msgid "Manage Passwords…"
+msgstr "Şifrə saxlanılsın?"
+
+#: src/resources/gtk/password-popover.blp:95
+msgid "Use and Save Suggested Password"
+msgstr "Təklif olunan şifrələrdən istifadə et və onları saxla"
+
+#: src/resources/gtk/password-popover.blp:119
+msgid "Generate new password"
+msgstr "Yeni şifrə yarat"
+
+#: src/resources/gtk/passwords-view.blp:7
 #: src/resources/gtk/prefs-privacy-page.blp:52
 msgid "Passwords"
 msgstr "Şifrələr"
 
-#: src/resources/gtk/passwords-view.blp:12
-msgid "Remove All Passwords"
-msgstr "Bütün şifrələri yığışdır"
-
-#: src/resources/gtk/passwords-view.blp:13
+#: src/resources/gtk/passwords-view.blp:10
 msgid "Search passwords"
 msgstr "Şifrə axtar"
 
-#: src/resources/gtk/passwords-view.blp:14
+#: src/resources/gtk/passwords-view.blp:11
 msgid "No Passwords Found"
 msgstr "Heç bir şifrə tapımadı"
 
-#: src/resources/gtk/passwords-view.blp:15
+#: src/resources/gtk/passwords-view.blp:12
 msgid "Saved passwords will be listed here"
 msgstr "Saxlanılmış şifrələr burada görünəcək"
 
-#: src/resources/gtk/passwords-view.blp:53
+#: src/resources/gtk/passwords-view.blp:50
+#, fuzzy
+msgid "Current Website"
+msgstr "Veb sayt tərk edilsin?"
+
+#: src/resources/gtk/passwords-view.blp:80
+#, fuzzy
+msgid "Other Passwords"
+msgstr "Şifrələr"
+
+#: src/resources/gtk/passwords-view.blp:114
+msgid "Remove All Passwords"
+msgstr "Bütün şifrələri yığışdır"
+
+#: src/resources/gtk/passwords-view.blp:127
 msgid "_Copy Password"
 msgstr "Şifrəni _köçür"
 
-#: src/resources/gtk/passwords-view.blp:58
+#: src/resources/gtk/passwords-view.blp:132
 msgid "C_opy Username"
 msgstr "İstifadəçi adını köçü_r"
 
-#: src/resources/gtk/passwords-view.blp:67
+#: src/resources/gtk/passwords-view.blp:141
 msgid "_Import…"
 msgstr "_İdxal…"
 
-#: src/resources/gtk/passwords-view.blp:72
+#: src/resources/gtk/passwords-view.blp:146
 msgid "_Export…"
 msgstr "_İxrac…"
 
@@ -4102,28 +3737,6 @@ msgstr "Fərdi JavaScript istifadə et"
 #: src/resources/gtk/prefs-appearance-page.blp:96
 msgid "Default Zoom Level"
 msgstr "Varsayılan miqyas səviyyəsi"
-
-#: src/resources/gtk/prefs-extensions-page.blp:11
-msgid "Add New Extension"
-msgstr "Yeni uzantı əlavə et"
-
-#: src/resources/gtk/prefs-extensions-page.blp:12
-msgid "Extensions must be installed manually from their files"
-msgstr "Uzantılar öz fayllarından əllə quraşdırılmalıdır"
-
-#: src/resources/gtk/prefs-extensions-page.blp:26
-msgid ""
-"Epiphany is compatible with web extensions for Mozilla Firefox. To find and "
-"add web extensions, visit <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-msgstr ""
-"Epiphany Mozilla Firefox üçün veb uzantıları ilə uyumludur. Veb uzantıları "
-"tapmaq və əlavə etmək üçün <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a> ünvanına baş çəkin"
-
-#: src/resources/gtk/prefs-extensions-page.blp:55
-msgid "No Extensions Installed"
-msgstr "Heç bir uzantı quraşdırılmayıb"
 
 #: src/resources/gtk/prefs-features-page.blp:6
 msgid "Features"
@@ -4245,7 +3858,7 @@ msgstr "_Tərtibatçı əməliyyatlarını göstər"
 msgid "Always Show Full _URL"
 msgstr "Həmişə bütöv _URL-i gpstər"
 
-#: src/resources/gtk/prefs-lang-dialog.blp:43
+#: src/resources/gtk/prefs-lang-dialog.blp:13
 msgid "Choose a language"
 msgstr "Dil seç"
 
@@ -4333,17 +3946,17 @@ msgstr "_Veb saytlar"
 msgid "_Trackers"
 msgstr "_İzləyicilər"
 
-#: src/resources/gtk/privacy-report.blp:74
+#: src/resources/gtk/privacy-report.blp:73
 msgid "No Trackers Blocked"
 msgstr "Heç bir izləyici əngəllənmədi"
 
-#: src/resources/gtk/privacy-report.blp:75
+#: src/resources/gtk/privacy-report.blp:74
 msgid ""
 "Trackers that tried to collect personal information across websites will "
 "appear here"
 msgstr ""
 
-#: src/resources/gtk/privacy-report.blp:83
+#: src/resources/gtk/privacy-report.blp:82
 msgid "Details"
 msgstr "Təfərruatlar"
 
@@ -4406,251 +4019,246 @@ msgstr "Klaviatura qısayolları"
 
 #: src/resources/gtk/shortcuts-dialog.blp:49
 msgctxt "shortcuts dialog"
-msgid "Help"
-msgstr "Yardım"
-
-#: src/resources/gtk/shortcuts-dialog.blp:54
-msgctxt "shortcuts dialog"
 msgid "Open Menu"
 msgstr "Menyunu aç"
 
-#: src/resources/gtk/shortcuts-dialog.blp:59
+#: src/resources/gtk/shortcuts-dialog.blp:54
 msgctxt "shortcuts dialog"
 msgid "Show Downloads List"
 msgstr "Endirmələr siyahısını göstər"
 
-#: src/resources/gtk/shortcuts-dialog.blp:65
+#: src/resources/gtk/shortcuts-dialog.blp:60
 msgid "Navigation"
 msgstr "Naviqasiya"
 
-#: src/resources/gtk/shortcuts-dialog.blp:68
+#: src/resources/gtk/shortcuts-dialog.blp:63
 msgctxt "shortcuts dialog"
 msgid "Go to Homepage"
 msgstr "Ana səhifəyə get"
 
-#: src/resources/gtk/shortcuts-dialog.blp:73
+#: src/resources/gtk/shortcuts-dialog.blp:68
 msgctxt "shortcuts dialog"
 msgid "Reload Current Page"
 msgstr "Hazırki səhifəni yenidən yüklə"
 
-#: src/resources/gtk/shortcuts-dialog.blp:78
+#: src/resources/gtk/shortcuts-dialog.blp:73
 msgctxt "shortcuts dialog"
 msgid "Reload Bypassing Cache"
 msgstr "Keşdən yan keçməklə yenidən yüklə"
 
-#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:78
 msgctxt "shortcuts dialog"
 msgid "Stop Loading Current Page"
 msgstr "Hazırki səhifəni yükləməyi dayandır"
 
-#: src/resources/gtk/shortcuts-dialog.blp:88
-#: src/resources/gtk/shortcuts-dialog.blp:94
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
 msgctxt "shortcuts dialog"
 msgid "Go Back to Previous Page"
 msgstr "Öncəki səhifəyə qayıt"
 
-#: src/resources/gtk/shortcuts-dialog.blp:100
-#: src/resources/gtk/shortcuts-dialog.blp:106
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
 msgctxt "shortcuts dialog"
 msgid "Go Forward to Next Page"
 msgstr "Növbəti səhifəyə get"
 
-#: src/resources/gtk/shortcuts-dialog.blp:113
+#: src/resources/gtk/shortcuts-dialog.blp:108
 msgctxt "shortcuts dialog"
 msgid "Tabs"
 msgstr "Vərəqələr"
 
-#: src/resources/gtk/shortcuts-dialog.blp:116
+#: src/resources/gtk/shortcuts-dialog.blp:111
 msgctxt "shortcuts dialog"
 msgid "New Tab"
 msgstr "Yeni vərəqə"
 
-#: src/resources/gtk/shortcuts-dialog.blp:121
+#: src/resources/gtk/shortcuts-dialog.blp:116
 msgctxt "shortcuts dialog"
 msgid "Close Current Tab"
 msgstr "Hazırki vərəqəni bağla"
 
-#: src/resources/gtk/shortcuts-dialog.blp:126
+#: src/resources/gtk/shortcuts-dialog.blp:121
 msgctxt "shortcuts dialog"
 msgid "Reopen Closed Tab"
 msgstr "Bağlanmış vərəqəni yenidən aç"
 
-#: src/resources/gtk/shortcuts-dialog.blp:131
+#: src/resources/gtk/shortcuts-dialog.blp:126
 msgctxt "shortcuts dialog"
 msgid "Go to Next Tab"
 msgstr "Növbəti vərəqəyə get"
 
-#: src/resources/gtk/shortcuts-dialog.blp:136
+#: src/resources/gtk/shortcuts-dialog.blp:131
 msgctxt "shortcuts dialog"
 msgid "Go to Previous Tab"
 msgstr "Öncəki vərəqəyə get"
 
-#: src/resources/gtk/shortcuts-dialog.blp:141
+#: src/resources/gtk/shortcuts-dialog.blp:136
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Left"
 msgstr "Hazırki vərəqəni sola daşı"
 
-#: src/resources/gtk/shortcuts-dialog.blp:146
+#: src/resources/gtk/shortcuts-dialog.blp:141
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Right"
 msgstr "Hazırki vərəqəni sağa daşı"
 
-#: src/resources/gtk/shortcuts-dialog.blp:151
+#: src/resources/gtk/shortcuts-dialog.blp:146
 msgctxt "shortcuts dialog"
 msgid "Duplicate Current Tab"
 msgstr "Hazırki vərəqəni dublikatını yarat"
 
-#: src/resources/gtk/shortcuts-dialog.blp:156
+#: src/resources/gtk/shortcuts-dialog.blp:151
 msgctxt "shortcuts dialog"
 msgid "View Open Tabs"
 msgstr "Açılmış vərəqələrə bax"
 
-#: src/resources/gtk/shortcuts-dialog.blp:162
+#: src/resources/gtk/shortcuts-dialog.blp:157
 msgctxt "shortcuts dialog"
 msgid "Miscellaneous"
 msgstr "Müxtəlif"
 
-#: src/resources/gtk/shortcuts-dialog.blp:165
+#: src/resources/gtk/shortcuts-dialog.blp:160
 msgctxt "shortcuts dialog"
 msgid "History"
 msgstr "Tarixçə"
 
-#: src/resources/gtk/shortcuts-dialog.blp:170
+#: src/resources/gtk/shortcuts-dialog.blp:165
 msgctxt "shortcuts dialog"
 msgid "Clear Website Data"
 msgstr "Veb sayt məlumatlarını təmizlə"
 
-#: src/resources/gtk/shortcuts-dialog.blp:175
+#: src/resources/gtk/shortcuts-dialog.blp:170
 msgctxt "shortcuts dialog"
 msgid "Preferences"
 msgstr "Tərcihlər"
 
-#: src/resources/gtk/shortcuts-dialog.blp:180
+#: src/resources/gtk/shortcuts-dialog.blp:175
 msgctxt "shortcuts dialog"
 msgid "Bookmark Current Page"
 msgstr "Hazırki səhifəni əlfəcinlə"
 
-#: src/resources/gtk/shortcuts-dialog.blp:185
+#: src/resources/gtk/shortcuts-dialog.blp:180
 msgctxt "shortcuts dialog"
 msgid "Show Bookmarks List"
 msgstr "Əlfəcin siyahısnı göstər"
 
-#: src/resources/gtk/shortcuts-dialog.blp:190
+#: src/resources/gtk/shortcuts-dialog.blp:185
 msgctxt "shortcuts dialog"
 msgid "Import Bookmarks"
 msgstr "Əlfəcin idxal et"
 
-#: src/resources/gtk/shortcuts-dialog.blp:195
+#: src/resources/gtk/shortcuts-dialog.blp:190
 msgctxt "shortcuts dialog"
 msgid "Export Bookmarks"
 msgstr "Əlfəcin ixrac et"
 
-#: src/resources/gtk/shortcuts-dialog.blp:200
+#: src/resources/gtk/shortcuts-dialog.blp:195
 msgctxt "shortcuts dialog"
 msgid "Toggle Caret Browsing"
 msgstr "Kursorla səyahəti aç-bağla"
 
-#: src/resources/gtk/shortcuts-dialog.blp:206
+#: src/resources/gtk/shortcuts-dialog.blp:201
 msgctxt "shortcuts dialog"
 msgid "View"
 msgstr "Görünüş"
 
-#: src/resources/gtk/shortcuts-dialog.blp:209
+#: src/resources/gtk/shortcuts-dialog.blp:204
 msgctxt "shortcuts dialog"
 msgid "Zoom In"
 msgstr "Yaxınlaşdır"
 
-#: src/resources/gtk/shortcuts-dialog.blp:214
+#: src/resources/gtk/shortcuts-dialog.blp:209
 msgctxt "shortcuts dialog"
 msgid "Zoom Out"
 msgstr "Uzaqlaşdır"
 
-#: src/resources/gtk/shortcuts-dialog.blp:219
+#: src/resources/gtk/shortcuts-dialog.blp:214
 msgctxt "shortcuts dialog"
 msgid "Reset Zoom"
 msgstr "Miqyası sıfırla"
 
-#: src/resources/gtk/shortcuts-dialog.blp:224
+#: src/resources/gtk/shortcuts-dialog.blp:219
 msgctxt "shortcuts dialog"
 msgid "Fullscreen"
 msgstr "Tam ekran"
 
-#: src/resources/gtk/shortcuts-dialog.blp:229
+#: src/resources/gtk/shortcuts-dialog.blp:224
 msgctxt "shortcuts dialog"
 msgid "View Page Source"
 msgstr "Səhifənin mənbəsinə bax"
 
-#: src/resources/gtk/shortcuts-dialog.blp:234
+#: src/resources/gtk/shortcuts-dialog.blp:229
 msgctxt "shortcuts dialog"
 msgid "Toggle Inspector"
 msgstr "Təftişçini aç-bağla"
 
-#: src/resources/gtk/shortcuts-dialog.blp:239
+#: src/resources/gtk/shortcuts-dialog.blp:234
 msgctxt "shortcuts dialog"
 msgid "Toggle Reader Mode"
 msgstr "Oxucu rejimini aç-bağla"
 
-#: src/resources/gtk/shortcuts-dialog.blp:245
+#: src/resources/gtk/shortcuts-dialog.blp:240
 msgctxt "shortcuts dialog"
 msgid "Editing"
 msgstr "Redaktə"
 
-#: src/resources/gtk/shortcuts-dialog.blp:248
+#: src/resources/gtk/shortcuts-dialog.blp:243
 msgctxt "shortcuts dialog"
 msgid "Cut"
 msgstr "Kəs"
 
-#: src/resources/gtk/shortcuts-dialog.blp:253
+#: src/resources/gtk/shortcuts-dialog.blp:248
 msgctxt "shortcuts dialog"
 msgid "Copy"
 msgstr "Köçür"
 
-#: src/resources/gtk/shortcuts-dialog.blp:258
+#: src/resources/gtk/shortcuts-dialog.blp:253
 msgctxt "shortcuts dialog"
 msgid "Paste"
 msgstr "Əlavə et"
 
-#: src/resources/gtk/shortcuts-dialog.blp:263
+#: src/resources/gtk/shortcuts-dialog.blp:258
 msgctxt "shortcuts dialog"
 msgid "Undo"
 msgstr "Geru qaytar"
 
-#: src/resources/gtk/shortcuts-dialog.blp:268
+#: src/resources/gtk/shortcuts-dialog.blp:263
 msgctxt "shortcuts dialog"
 msgid "Redo"
 msgstr "Təkrarla"
 
-#: src/resources/gtk/shortcuts-dialog.blp:273
+#: src/resources/gtk/shortcuts-dialog.blp:268
 msgctxt "shortcuts dialog"
 msgid "Select All"
 msgstr "Hamısını seç"
 
-#: src/resources/gtk/shortcuts-dialog.blp:278
+#: src/resources/gtk/shortcuts-dialog.blp:273
 msgctxt "shortcuts dialog"
 msgid "Select Page URL"
 msgstr "Səhifə URL-ini seç"
 
-#: src/resources/gtk/shortcuts-dialog.blp:283
+#: src/resources/gtk/shortcuts-dialog.blp:278
 msgctxt "shortcuts dialog"
 msgid "Copy Page URL"
 msgstr "Səhifə URL-ini köçür"
 
-#: src/resources/gtk/shortcuts-dialog.blp:288
+#: src/resources/gtk/shortcuts-dialog.blp:283
 msgctxt "shortcuts dialog"
 msgid "Search With Default Search Engine"
 msgstr "Varsayılan axtarış mühərriki ilə axtar"
 
-#: src/resources/gtk/shortcuts-dialog.blp:293
+#: src/resources/gtk/shortcuts-dialog.blp:288
 msgctxt "shortcuts dialog"
 msgid "Find"
 msgstr "Tap"
 
-#: src/resources/gtk/shortcuts-dialog.blp:298
+#: src/resources/gtk/shortcuts-dialog.blp:293
 msgctxt "shortcuts dialog"
 msgid "Next Find Result"
 msgstr "Növbəti axtarış nəticəsi"
 
-#: src/resources/gtk/shortcuts-dialog.blp:303
+#: src/resources/gtk/shortcuts-dialog.blp:298
 msgctxt "shortcuts dialog"
 msgid "Previous Find Result"
 msgstr "Öncəki axtarış nəticəsi"
@@ -4659,95 +4267,81 @@ msgstr "Öncəki axtarış nəticəsi"
 msgid "_Reader Mode"
 msgstr "_Oxucu rejimi"
 
-#: src/resources/gtk/site-menu-button.blp:20
+#: src/resources/gtk/site-menu-button.blp:21
 msgid "_Find…"
 msgstr "_Tap…"
 
-#: src/resources/gtk/site-menu-button.blp:25
+#: src/resources/gtk/site-menu-button.blp:27
 msgid "_Print…"
 msgstr "_Çap et…"
 
-#: src/resources/gtk/site-menu-button.blp:30 src/resources/gtk/tab-view.blp:36
+#: src/resources/gtk/site-menu-button.blp:33 src/resources/gtk/tab-view.blp:38
 msgid "_Mute Tab"
 msgstr "Vərəqəni _səssizə al"
 
-#: src/resources/gtk/site-menu-button.blp:41
+#: src/resources/gtk/site-menu-button.blp:46
 msgid "Add Search _Engine…"
 msgstr "Axtarış _mühərriki əlavə et…"
 
-#: src/resources/gtk/site-menu-button.blp:47
+#: src/resources/gtk/site-menu-button.blp:52
 msgid "Text Enco_ding…"
 msgstr "Mətn ko_dlaşdırması…"
 
-#: src/resources/gtk/site-menu-button.blp:52
+#: src/resources/gtk/site-menu-button.blp:57
 msgid "_Security & Permissions"
 msgstr "_Təhükəsizlik və icazələr"
 
-#: src/resources/gtk/site-menu-button.blp:71
+#: src/resources/gtk/site-menu-button.blp:76
 msgctxt "tooltip"
 msgid "Zoom Out"
 msgstr "Uzaqlaşdır"
 
-#: src/resources/gtk/site-menu-button.blp:77
+#: src/resources/gtk/site-menu-button.blp:82
 msgid "Restore Zoom"
 msgstr "Miqyası bərpa et"
 
-#: src/resources/gtk/site-menu-button.blp:86
+#: src/resources/gtk/site-menu-button.blp:91
 msgctxt "tooltip"
 msgid "Zoom In"
 msgstr "Yaxınlaşdır"
 
-#: src/resources/gtk/site-menu-button.blp:94
+#: src/resources/gtk/site-menu-button.blp:99
 msgid "Site Menu"
 msgstr "Sayt menyusu"
-
-#: src/resources/gtk/synced-tabs-dialog.blp:9
-msgid "Synced Tabs"
-msgstr "Sinxronlaşdırılmış vərəqələr"
-
-#: src/resources/gtk/synced-tabs-dialog.blp:27
-msgid ""
-"Below are the synced open tabs of your other devices that use Firefox Sync "
-"with this account. Open a tab by double clicking its name (tabs under Local "
-"Tabs cannot be opened)."
-msgstr ""
-"Aşağıda bu hesab ilə Firefox Sync istifadə edən digər cihazlarınızın "
-"sinxronlaşdırılmış açıq vərəqələri göstərilib. Adına iki dəfə klikləməklə "
-"vərəqəni açın (\"Lokal vərəqələr\" altındakı vərəqələr açıla bilməz)."
 
 #: src/resources/gtk/tab-view.blp:7
 msgid "R_eload"
 msgstr "Y_enidən yüklə"
 
-#: src/resources/gtk/tab-view.blp:12
+#: src/resources/gtk/tab-view.blp:13
 msgid "Reload _All Tabs"
 msgstr "_Bütün vərəqələri yenidən yüklə"
 
-#: src/resources/gtk/tab-view.blp:17
+#: src/resources/gtk/tab-view.blp:18
 msgid "_Duplicate"
 msgstr "_Dublikatını çıxar"
 
-#: src/resources/gtk/tab-view.blp:24
+#: src/resources/gtk/tab-view.blp:26
 msgid "P_in Tab"
 msgstr "Vərəqəni _bərkit"
 
-#: src/resources/gtk/tab-view.blp:30
+#: src/resources/gtk/tab-view.blp:32
 msgid "Unp_in Tab"
 msgstr "Vərəqəni _çıxar"
 
-#: src/resources/gtk/tab-view.blp:43
+#: src/resources/gtk/tab-view.blp:46
 msgid "Close Tabs to the _Left"
 msgstr "_Soldakı vərəqələri bağla"
 
-#: src/resources/gtk/tab-view.blp:48
+#: src/resources/gtk/tab-view.blp:51
 msgid "Close Tabs to the _Right"
 msgstr "_Sağdakı vərəqələri bağla"
 
-#: src/resources/gtk/tab-view.blp:53
+#: src/resources/gtk/tab-view.blp:56
 msgid "Close _Other Tabs"
 msgstr "_Digər vərəqələri bağla"
 
-#: src/resources/gtk/tab-view.blp:58 src/window-commands.c:295
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
 msgid "_Close"
 msgstr "_Bağla"
 
@@ -4775,214 +4369,140 @@ msgstr "URL əlavə et"
 msgid "Close _All Tabs"
 msgstr "_Bütün vərəqələri bağla"
 
-#: src/search-provider/ephy-search-provider.c:217
+#: src/search-provider/ephy-search-provider.vala:67
 #, c-format
 msgid "Search the web for “%s”"
 msgstr "Vebdə “%s” axtar"
 
-#: src/search-provider/ephy-search-provider.c:227
+#: src/search-provider/ephy-search-provider.vala:71
 #, c-format
 msgid "Load “%s”"
 msgstr "\"%s\" yüklə"
 
-#: src/synced-tabs-dialog.c:140
-msgid "Local Tabs"
-msgstr "Yerli vərəqələr"
-
-#: src/webapp-provider/ephy-webapp-provider.c:120
+#: src/webapp-provider/ephy-webapp-provider.vala:65
 msgid "The install_token is required for the Install() method"
 msgstr "Install() metodu üçün install_token tələb olunur"
 
-#: src/webapp-provider/ephy-webapp-provider.c:126
+#: src/webapp-provider/ephy-webapp-provider.vala:70
 #, c-format
 msgid "The url passed was not valid: ‘%s’"
 msgstr "Təqdim edilmiş url etibarlı deyildi: \"%s\""
 
-#: src/webapp-provider/ephy-webapp-provider.c:132
+#: src/webapp-provider/ephy-webapp-provider.vala:74
 msgid "The name passed was not valid"
 msgstr "Təqdim edilən ad etibarlı deyildi"
 
-#: src/webapp-provider/ephy-webapp-provider.c:144
+#: src/webapp-provider/ephy-webapp-provider.vala:81
 #, c-format
 msgid "Installing the web application ‘%s’ (%s) failed: %s"
 msgstr "\"%s\" (%s) veb tətbiqini quraşdırmaq uğursuz oldu: %s"
 
-#: src/webapp-provider/ephy-webapp-provider.c:176
+#: src/webapp-provider/ephy-webapp-provider.vala:100
 #, c-format
 msgid "The desktop file ID passed ‘%s’ was not valid"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:185
+#: src/webapp-provider/ephy-webapp-provider.vala:107
 #, c-format
 msgid "The web application ‘%s’ does not exist"
 msgstr "\"%s\" veb tətbiqi mövcud deyil"
 
-#: src/webapp-provider/ephy-webapp-provider.c:190
+#: src/webapp-provider/ephy-webapp-provider.vala:110
 #, c-format
 msgid "The web application ‘%s’ could not be deleted"
 msgstr "\"%s\" veb tətbiqi silinə bilmədi"
 
-#: src/webextension/api/runtime.c:161
-#, c-format
-msgid "Options for %s"
-msgstr "%s üçün seçimlər"
-
-#: src/webextension/ephy-web-extension.c:949
-#: src/webextension/ephy-web-extension.c:961
-#, c-format
-msgid "Failed to parse manifest.json: %s"
-msgstr "manifest.json təhlil edilə bilmədi: %s"
-
-#: src/webextension/ephy-web-extension.c:955
-#, c-format
-msgid "manifest.json not found"
-msgstr "manifest.json tapılmadı"
-
-#: src/webextension/ephy-web-extension.c:967
-#: src/webextension/ephy-web-extension.c:973
-#, c-format
-msgid "manifest.json invalid"
-msgstr "manifest.json etibarsızdır"
-
-#: src/webextension/ephy-web-extension-manager.c:299
-#, c-format
-msgid "Failed to determine initiating URI"
-msgstr "Başlanğıc URI-ni müəyyən etmək olmadı"
-
-#: src/webextension/ephy-web-extension-manager.c:562
-#, c-format
-msgid "Could not open archive: %s"
-msgstr "Arxiv açıla bilmədi: %s"
-
-#: src/webextension/ephy-web-extension-manager.c:582
-#, c-format
-msgid "Error extracting archive: %s"
-msgstr "Arxiv çıxarılarkən xəta: %s"
-
-#: src/webextension/ephy-web-extension-manager.c:597
-#, c-format
-msgid "Could not copy archive data: %s"
-msgstr "Arxiv məlumatları köçürülə bilmədi: %s"
-
-#: src/webextension/ephy-web-extension-manager.c:607
-#, c-format
-msgid "Could not finish archive: %s"
-msgstr "Arxiv sonlandırıla bilmədi: %s"
-
-#: src/window-commands.c:132
+#: src/window-commands.vala:38
 msgid "HTML File"
 msgstr "HTML faylı"
 
-#: src/window-commands.c:133
+#: src/window-commands.vala:38
 msgid "Firefox"
 msgstr "Firefox"
 
-#: src/window-commands.c:134 src/window-commands.c:736
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chrome"
 msgstr "Chrome"
 
-#: src/window-commands.c:135 src/window-commands.c:737
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chromium"
 msgstr "Chromium"
 
-#: src/window-commands.c:177 src/window-commands.c:573
-#: src/window-commands.c:899 src/window-commands.c:939
-msgid "_Select File"
-msgstr "Fayl _seç"
-
-#: src/window-commands.c:179 src/window-commands.c:901
-msgid "I_mport"
-msgstr "_İdxal Et"
-
-#: src/window-commands.c:332 src/window-commands.c:421
-#: src/window-commands.c:465 src/window-commands.c:488
-#: src/window-commands.c:504
-msgid "Bookmarks successfully imported!"
-msgstr "Əlfəcinlər uğurla idxal olundu!"
-
-#: src/window-commands.c:351
-msgid "Select Profile"
-msgstr "Profil seç"
-
-#: src/window-commands.c:432 src/window-commands.c:694
-#: src/window-commands.c:820 src/window-commands.c:1042
-msgid "Choose File"
-msgstr "Fayl seç"
-
-#: src/window-commands.c:559
-msgid "Import Bookmarks"
-msgstr "Əlfəcin idxal et"
-
-#: src/window-commands.c:587 src/window-commands.c:953
-msgid "File Type"
-msgstr "Fayl növü"
-
-#: src/window-commands.c:651
-msgid "Bookmarks successfully exported!"
-msgstr "Əlfəcinlər uğurla ixrac olundu!"
-
-#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
-#: src/window-commands.c:705
-msgid "bookmarks.html"
-msgstr "əlfəcinlər.html"
-
-#: src/window-commands.c:735
+#: src/window-commands.vala:42
 msgid "CSV File"
 msgstr "CSV faylı"
 
-#: src/window-commands.c:783 src/window-commands.c:809
+#: src/window-commands.vala:146
+msgid "File Type"
+msgstr "Fayl növü"
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+msgid "_Select File"
+msgstr "Fayl _seç"
+
+#: src/window-commands.vala:179
+msgid "I_mport"
+msgstr "_İdxal Et"
+
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
+msgid "Bookmarks successfully imported!"
+msgstr "Əlfəcinlər uğurla idxal olundu!"
+
+#: src/window-commands.vala:223
+msgid "Select Profile"
+msgstr "Profil seç"
+
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
+msgid "Choose File"
+msgstr "Fayl seç"
+
+#: src/window-commands.vala:374
+msgid "Import Bookmarks"
+msgstr "Əlfəcin idxal et"
+
+#: src/window-commands.vala:396 src/window-commands.vala:431
 msgid "Passwords successfully imported!"
 msgstr "Şifrə uğurla idxal olundu!"
 
-#: src/window-commands.c:925
+#: src/window-commands.vala:482
 msgid "Import Passwords"
 msgstr "Şifrə idxal et"
 
-#: src/window-commands.c:1001
-msgid "Passwords successfully exported!"
-msgstr "Şifrələr uğurla ixrac olundu!"
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+msgid "bookmarks.html"
+msgstr "əlfəcinlər.html"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
+msgstr "Əlfəcinlər uğurla ixrac olundu!"
 
 #. Translators: Only translate the part before ".csv" (e.g. "passwords")
-#: src/window-commands.c:1052
+#: src/window-commands.vala:544
 msgid "passwords.csv"
 msgstr "şifrələr.csv"
 
-#: src/window-commands.c:1228
-msgid "Epiphany Canary"
-msgstr "Epiphany Canary"
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
+msgstr "Şifrələr uğurla ixrac olundu!"
 
-#: src/window-commands.c:1243
-msgid "translator-credits"
-msgstr ""
-"Vasif İsmailoğlu <linuxaz@azerimail.net>\n"
-"Mətin Əmirov <metin@karegen.com>\n"
-"Nicat Xalid <nicat.m@pm.me>\n"
-"Tərcümə işləri üzrə yazışma siyahısı ünvanımız:\n"
-"<translation-team-az@lists.sourceforge.net> "
-
-#: src/window-commands.c:1398
-msgid "Reload Website?"
-msgstr "Veb sayt yenidən yüklənsin?"
-
-#: src/window-commands.c:1946
+#: src/window-commands.vala:819
 msgid "New Web App"
 msgstr "Yeni veb tətbiq"
 
-#: src/window-commands.c:1999
+#: src/window-commands.vala:863
 #, c-format
 msgid "The app “%s” is ready to be used"
 msgstr "\"%s\" tətbiqi artıq istifadə olunur"
 
-#: src/window-commands.c:2002
+#: src/window-commands.vala:865
 #, c-format
 msgid "The app “%s” could not be created"
 msgstr "\"%s\" tətbiqi yaradıla bilmədi"
 
-#: src/window-commands.c:2103
-msgid "Replace Existing Web App?"
-msgstr "Mövcud veb tətbiq əvəz edilsin?"
-
-#: src/window-commands.c:2106
+#: src/window-commands.vala:941
 #, c-format
 msgid ""
 "An application named “%s” already exists, replacing it will overwrite it"
@@ -4990,48 +4510,56 @@ msgstr ""
 "\"%s\" adlı tətbiq artıq mövcuddur və onu əvəz etməklə üzərinə yazmış "
 "olacaqsınız"
 
-#: src/window-commands.c:2111
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
+msgstr "Mövcud veb tətbiq əvəz edilsin?"
+
+#: src/window-commands.vala:946
 msgid "_Replace"
 msgstr "_Əvəz et"
 
-#: src/window-commands.c:2417
+#: src/window-commands.vala:1209
+msgid "Reload Website?"
+msgstr "Veb sayt yenidən yüklənsin?"
+
+#: src/window-commands.vala:1285
 msgid "Screenshot finished"
 msgstr "Ekran görüntüsü tamamlandı"
 
-#: src/window-commands.c:2539
-msgid "HTML"
-msgstr "HTML"
-
-#: src/window-commands.c:2543
-msgid "MHTML"
-msgstr "MHTML"
-
-#: src/window-commands.c:2589
-msgid "PNG"
-msgstr "PNG"
-
-#: src/window-commands.c:2637
-msgid "Item removed from overview"
-msgstr "Element icmaldan yığışdırıldı"
-
-#: src/window-commands.c:2639
-msgid "Undo"
-msgstr "Geri al"
-
-#: src/window-commands.c:2958
+#: src/window-commands.vala:1363
 #, c-format
 msgid "Search engine “%s” added"
 msgstr "\"%s\" axtarış mühərriki əlavə edildi"
 
-#: src/window-commands.c:2984
+#: src/window-commands.vala:1388
 msgid "Show"
 msgstr "Göstər"
 
-#: src/window-commands.c:3221
+#: src/window-commands.vala:1635
+msgid "HTML"
+msgstr "HTML"
+
+#: src/window-commands.vala:1639
+msgid "MHTML"
+msgstr "MHTML"
+
+#: src/window-commands.vala:1658
+msgid "PNG"
+msgstr "PNG"
+
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr "Element icmaldan yığışdırıldı"
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "Geri al"
+
+#: src/window-commands.vala:1913
 msgid "Enable Caret Browsing Mode?"
 msgstr "Kursorla səyaht rejimi açılsın?"
 
-#: src/window-commands.c:3222
+#: src/window-commands.vala:1914
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
@@ -5041,9 +4569,449 @@ msgstr ""
 "özəllik veb səhifələrdə hərəkət edən kursor yerləşdirərək klaviatura ilə "
 "gəzməyə imkan verir. Klaviatura naviqasiyasını aktivləşdirmək istəyirsiniz?"
 
-#: src/window-commands.c:3227
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "_Fəallaşdır"
+
+#~ msgid "Use GNOME fonts"
+#~ msgstr "GNOME şriftlərindən istifadə et"
+
+#~ msgid "Enable WebExtensions"
+#~ msgstr "VebUzantıları fəallaşdır"
+
+#~ msgid "Active WebExtensions"
+#~ msgstr "VebUzantıları fəallaşdır"
+
+#~ msgid "Indicates which WebExtensions are set to active."
+#~ msgstr "Hansı VebUzantıların aktiv olaraq ayarlandığını göstərir."
+
+#~ msgid "Firefox Sync Token Server URL"
+#~ msgstr "Firefox Sync token server URL-i"
+
+#~ msgid "URL to a custom Firefox Sync token server."
+#~ msgstr "Fərdi Firefox Sync token serverinin URL-i."
+
+#~ msgid "Firefox Sync Accounts Server URL"
+#~ msgstr "Firefox Sync hesabları server URL-i"
+
+#~ msgid "URL to a custom Firefox Sync accounts server."
+#~ msgstr "Fərdi Firefox Sync hesab serveri URL-i."
+
+#~ msgid "Currently signed in sync user"
+#~ msgstr "Hazırda daxil olmuş sinxronlaşdırma istifadəçisi"
+
+#~ msgid ""
+#~ "The email linked to the Mozilla account used to sync data with Mozilla’s "
+#~ "servers."
+#~ msgstr ""
+#~ "Mozilla serverləri ilə məlumatları sinxronlaşdırmaq üçün istifadə olunan "
+#~ "Mozilla hesabı ilə əlaqələndirilmiş e-poçt."
+
+#~ msgid "Last sync timestamp"
+#~ msgstr "Son sinxronlaşdırma vaxt möhürü"
+
+#~ msgid "The UNIX time at which last sync was made in seconds."
+#~ msgstr "Sonuncu sinxronlaşdırmanın saniyə ilə UNIX vaxtı."
+
+#~ msgid "Sync device ID"
+#~ msgstr "Cihaz ID-sini sinxronlaşdır"
+
+#~ msgid "The sync device ID of the current device."
+#~ msgstr "Hazırkı cihazın sinxronlaşdırma cihaz ID-si."
+
+#~ msgid "Sync device name"
+#~ msgstr "Cihaz adını sinxronlaşdır"
+
+#~ msgid "The sync device name of the current device."
+#~ msgstr "Hazırkı cihazın sinxronlaşdırma cihaz adı."
+
+#~ msgid "The sync frequency in minutes"
+#~ msgstr "Dəqiqələrlə sinxronlaşma tezliyi"
+
+#~ msgid "The number of minutes between two consecutive syncs."
+#~ msgstr "İki ardıcıl sinxronlaşma arasındakı dəqiqələrin sayı."
+
+#~ msgid "Sync data with Firefox"
+#~ msgstr "Məlumatları Firefox ilə sinxronlaşdır"
+
+#~ msgid ""
+#~ "TRUE if Ephy collections should be synced with Firefox collections, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "Əgər Ephy kolleksiyaları Firefox kolleksiyaları ilə "
+#~ "sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
+
+#~ msgid "Enable bookmarks sync"
+#~ msgstr "Əlfəcin sinxronlaşdırmasını aç"
+
+#~ msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "Əgər əlfəcinlər toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
+
+#~ msgid "Bookmarks sync timestamp"
+#~ msgstr "Əlfəcinlərin sinxronlaşdırma vaxt möhürü"
+
+#~ msgid "The timestamp at which last bookmarks sync was made."
+#~ msgstr "Son əlfəcin sinxronlaşdırılmasının aparıldığı vaxt möhürü."
+
+#~ msgid "Initial sync or normal sync"
+#~ msgstr "İlkin sinxronlaşdırma və ya normal sinxronlaşdırma"
+
+#~ msgid ""
+#~ "TRUE if bookmarks collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "Əgər əlfəcinlər kolleksiyası ilk dəfə sinxronlaşdırılmalıdırsa DOĞRU, əks "
+#~ "halda YANLIŞ."
+
+#~ msgid "Enable passwords sync"
+#~ msgstr "Şifrə sinxronlaşdırmasını aktiv et"
+
+#~ msgid "TRUE if passwords collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "Əgər şifrələr toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
+
+#~ msgid "Passwords sync timestamp"
+#~ msgstr "Şifrələrin sinxronlaşdırılması vaxt möhürü"
+
+#~ msgid "The timestamp at which last passwords sync was made."
+#~ msgstr "Son şifrə sinxronlaşdırılmasının aparıldığı vaxt möhürü."
+
+#~ msgid ""
+#~ "TRUE if passwords collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "Əgər şifrələr toplusu ilk dəfə sinxronlaşdırılmalıdırsa DOĞRU, əks halda "
+#~ "YANLIŞ."
+
+#~ msgid "Enable history sync"
+#~ msgstr "Tarixçə sinxronlaşdırmasını aç"
+
+#~ msgid "TRUE if history collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "Əgər tarixçə toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda YANLIŞ."
+
+#~ msgid "History sync timestamp"
+#~ msgstr "Tarixçə sinxronlaşdırması vaxt möhürü"
+
+#~ msgid "The timestamp at which last history sync was made."
+#~ msgstr "Son tarixçə sinxronlaşdırılmasının aparıldığı vaxt möhürü."
+
+#~ msgid ""
+#~ "TRUE if history collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "Əgər tarixçə toplusu ilk dəfə sinxronlaşdırılmalıdırsa DOĞRU, əks halda "
+#~ "YANLIŞ."
+
+#~ msgid "Enable extension storage sync"
+#~ msgstr "Uzantı saxlanc sinxronlaşdırmasını fəallaşdır"
+
+#~ msgid "Extension storage sync timestamp"
+#~ msgstr "Uzantı saxlanc sinxronlaşdırması vaxt möhürü"
+
+#~ msgid "Enable open tabs sync"
+#~ msgstr "Açıq vərəqələrin sinxronlaşdırmasını aktiv et"
+
+#~ msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
+#~ msgstr ""
+#~ "Əgər açıq vərəqlər toplusu sinxronlaşdırılmalıdırsa DOĞRU, əks halda "
+#~ "YANLIŞ."
+
+#~ msgid "Open tabs sync timestamp"
+#~ msgstr "Açıq vərəqələrin sinxronlaşdırma vaxt möhürü"
+
+#~ msgid "The timestamp at which last open tabs sync was made."
+#~ msgstr "Son açıq vərəq sinxronlaşdırılmasının aparıldığı vaxt möhürü."
+
+#~ msgid ""
+#~ "The web browser for GNOME, featuring tight integration with the desktop "
+#~ "and a simple and intuitive user interface that allows you to focus on "
+#~ "your web pages. If you’re looking for a simple, clean, beautiful view of "
+#~ "the web, this is the browser for you."
+#~ msgstr ""
+#~ "Masaüstü ilə sıx inteqrasiya, həmçinin veb-səhifələrə diqqət yetirməyə "
+#~ "imkan verən sadə və intuitiv istifadəçi interfeysi təqdim edən GNOME üçün "
+#~ "veb-səyahətçi. Əgər vebin sadə, təmiz və gözəl görünüşünü axtarırsınızsa, "
+#~ "bu tam sizin üçün olan brauzerdir."
+
+#~ msgid "Web is often referred to by its code name, Epiphany."
+#~ msgstr "Veb adətən kod adı ilə Oculus Web adlandırılır."
+
+#~ msgid "The GNOME Project"
+#~ msgstr "GNOME layihəsi"
+
+#, c-format
+#~ msgid "%s’s GNOME Web on %s"
+#~ msgstr "%s istifadəçisinin %s cihazındakı GNOME Veb tətbiqi"
+
+#, c-format
+#~ msgid "Failed to get desktop filename for webapp id %s"
+#~ msgstr ""
+#~ "\"%s\" veb-tətbiq İD-si üçün masaüstü fayl adı əldə etmək mümkün olmadı"
+
+#, c-format
+#~ msgid "Cannot create SQLite connection. Close browser and try again."
+#~ msgstr ""
+#~ "SQLite bağlantısı yaratmaq olmur. Səyyahı bağlayın və yenidən cəhd edin."
+
+#~ msgid "Response body is empty, do you need to install glib-networking?"
+#~ msgstr ""
+#~ "Cavab hissəsi boşdur, \"glib-networking\" quraşdırmağınıza ehtiyac var?"
+
+#~ msgid "Failed to obtain storage credentials."
+#~ msgstr "Saxlanc giriş məlumatları əldə edilə bilmədi."
+
+#, c-format
+#~ msgid "Could not find the sync secrets for the current sync user: %s"
+#~ msgstr ""
+#~ "Hazırki sinxronizasiya istifadəçisi üçün sinxronizasiya sirləri "
+#~ "tapılmadı: %s"
+
+#~ msgid "Could not find the sync secrets for the current sync user."
+#~ msgstr ""
+#~ "Hazırkı sinxronlaşdırma istifadəçisi üçün sinxronlaşdırma məxfi açarları "
+#~ "tapıla bilmədi."
+
+#~ msgid ""
+#~ "Failed to store sync secrets (is the secret service or secrets portal "
+#~ "broken?): "
+#~ msgstr ""
+#~ "Sinxronlaşdırma məxfi məlumatlarını saxlanılması mümkün olmadı (bəlkə "
+#~ "məfxi məlumat xidməti və ya portalı sıradan çıxıb?):"
+
+#, c-format
+#~ msgid "The sync secrets of %s"
+#~ msgstr "%s adlı istifadəçinin sinxronlaşdırma gizlinləri"
+
+#~ msgid "Failed to upload client record."
+#~ msgstr "Müştəri qeydini yükləmək mümkün olmadı."
+
+#~ msgid "Failed to upload crypto/keys record."
+#~ msgstr "Kriptoqrafik/açar yazısını yükləmək mümkün olmadı."
+
+#~ msgid "Failed to retrieve crypto keys."
+#~ msgstr "Kriptoqrafik açarlar gətirilə bilmədi."
+
+#~ msgid "Failed to upload meta/global record."
+#~ msgstr "meta/global qeydini yükləmək alınmadı."
+
+#, c-format
+#~ msgid ""
+#~ "Your Mozilla account uses storage version %d. Web only supports version "
+#~ "%d."
+#~ msgstr ""
+#~ "Mozilla hesabınız %d yaddaş versiyasından istifadə edir. Veb yalnız %d "
+#~ "versiyasını dəstəkləyir."
+
+#~ msgid "Failed to verify storage version."
+#~ msgstr "Saxlanc versiyası təsdiqlənə bilmədi."
+
+#~ msgid "Save Link As"
+#~ msgstr "Keçidi fərqli saxla"
+
+#~ msgid "Save Image As"
+#~ msgstr "Təsviri fərqli saxla"
+
+#~ msgid "Save Media As"
+#~ msgstr "Medianı fərqli saxla"
+
+#, c-format
+#~ msgid "Last synchronized: %s"
+#~ msgstr "Son sinxronlaşdırma: %s"
+
+#~ msgid "Something went wrong, please try again later."
+#~ msgstr "Nəsə düz getmədi. Zəhmət olmasa, bir də yoxlayın."
+
+#~ msgid "Firefox Sync client ID is not configured."
+#~ msgstr "Firefox Sync müştəri ID-si konfiqurasiya edilməyib."
+
+#, c-format
+#~ msgid "%u min"
+#~ msgid_plural "%u mins"
+#~ msgstr[0] "%u dəq"
+#~ msgstr[1] "%u dəq"
+
+#~ msgid "Sign In"
+#~ msgstr "Daxil ol"
+
+#~ msgid "Remove Extension"
+#~ msgstr "Uzantını yığışdır"
+
+#~ msgid "Do you really want to remove this extension?"
+#~ msgstr "Bu uzantını silmək istədiyinizdən əminsiniz?"
+
+#~ msgid "_Remove"
+#~ msgstr "_Sil"
+
+#~ msgid "Install WebExtension?"
+#~ msgstr "VebUzantı quraşdırılsın?"
+
+#, c-format
+#~ msgid "Do you want to install `%s`?"
+#~ msgstr "\"%s\" quraşdırmaq istəyirsiz?"
+
+#~ msgid "Cancel"
+#~ msgstr "İmtina"
+
+#~ msgid "Install"
+#~ msgstr "Quraşdır"
+
+#~ msgid "Open File (manifest.json/xpi)"
+#~ msgstr "Fayl aç (manifest.json/xpi)"
+
+#~ msgid "Extensions"
+#~ msgstr "Uzantılar"
+
+#~ msgid "Open _Inspector"
+#~ msgstr "_Təftişçini aç"
+
+#~ msgid "Author"
+#~ msgstr "Müəllif"
+
+#~ msgid "Version"
+#~ msgstr "Versiya"
+
+#~ msgid "Enabled"
+#~ msgstr "Açıq"
+
+#~ msgid "Remove Extension…"
+#~ msgstr "Uzantını yığışdır…"
+
+#~ msgid "Firefox Sync"
+#~ msgstr "Firefox Sync"
+
+#~ msgid "Sync _Now"
+#~ msgstr "_İndi sinxronlaşdır"
+
+#~ msgid ""
+#~ "Sign in with your Mozilla account to sync your data with GNOME Web and "
+#~ "Firefox on other computers. GNOME Web is not Firefox and is not produced "
+#~ "or endorsed by Mozilla."
+#~ msgstr ""
+#~ "Məlumatlarınızı digər kompüterlərdə GNOME Veb və Firefox ilə "
+#~ "sinxronlaşdırmaq üçün Mozilla hesabınızla daxil olun. GNOME Veb Firefox "
+#~ "deyil və Mozilla tərəfindən hazırlanmayıb və ya təsdiqlənməyib."
+
+#~ msgid "Mozilla Account"
+#~ msgstr "Mozilla hesabı"
+
+#~ msgid "Logged in"
+#~ msgstr "Daxil olunub"
+
+#~ msgid "Sign _Out"
+#~ msgstr "_Çıxış"
+
+#~ msgid "Sync Options"
+#~ msgstr "Sinxronlaşdırma seçimləri"
+
+#~ msgid "Sync _Bookmarks"
+#~ msgstr "_Əlfəcinləri sinxronlaşdır"
+
+#~ msgid "Sync _Passwords"
+#~ msgstr "_Şifrələri sinxronlaşdır"
+
+#~ msgid "Sync _History"
+#~ msgstr "_Tarixçəni sinxronlaşdır"
+
+#~ msgid "Sync Open _Tabs"
+#~ msgstr "Açıq _vərəqələri sinxronlaşdır"
+
+#~ msgid "S_ynced Tabs"
+#~ msgstr "_Sinxronlaşdırılmış vərəqələr"
+
+#~ msgid "Frequency"
+#~ msgstr "Tezlik"
+
+#~ msgid "Device Name"
+#~ msgstr "Qurğu adı"
+
+#~ msgid "Firefox _Sync"
+#~ msgstr "Firefox _Sync"
+
+#~ msgid "_Help"
+#~ msgstr "_Yardım"
+
+#~ msgid "Add New Extension"
+#~ msgstr "Yeni uzantı əlavə et"
+
+#~ msgid "Extensions must be installed manually from their files"
+#~ msgstr "Uzantılar öz fayllarından əllə quraşdırılmalıdır"
+
+#~ msgid ""
+#~ "Epiphany is compatible with web extensions for Mozilla Firefox. To find "
+#~ "and add web extensions, visit <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+#~ msgstr ""
+#~ "Oculus Web Mozilla Firefox üçün veb uzantıları ilə uyumludur. Veb "
+#~ "uzantıları tapmaq və əlavə etmək üçün <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a> ünvanına baş çəkin"
+
+#~ msgid "No Extensions Installed"
+#~ msgstr "Heç bir uzantı quraşdırılmayıb"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Help"
+#~ msgstr "Yardım"
+
+#~ msgid "Synced Tabs"
+#~ msgstr "Sinxronlaşdırılmış vərəqələr"
+
+#~ msgid ""
+#~ "Below are the synced open tabs of your other devices that use Firefox "
+#~ "Sync with this account. Open a tab by double clicking its name (tabs "
+#~ "under Local Tabs cannot be opened)."
+#~ msgstr ""
+#~ "Aşağıda bu hesab ilə Firefox Sync istifadə edən digər cihazlarınızın "
+#~ "sinxronlaşdırılmış açıq vərəqələri göstərilib. Adına iki dəfə klikləməklə "
+#~ "vərəqəni açın (\"Lokal vərəqələr\" altındakı vərəqələr açıla bilməz)."
+
+#~ msgid "Local Tabs"
+#~ msgstr "Yerli vərəqələr"
+
+#, c-format
+#~ msgid "Options for %s"
+#~ msgstr "%s üçün seçimlər"
+
+#, c-format
+#~ msgid "Failed to parse manifest.json: %s"
+#~ msgstr "manifest.json təhlil edilə bilmədi: %s"
+
+#, c-format
+#~ msgid "manifest.json not found"
+#~ msgstr "manifest.json tapılmadı"
+
+#, c-format
+#~ msgid "manifest.json invalid"
+#~ msgstr "manifest.json etibarsızdır"
+
+#, c-format
+#~ msgid "Failed to determine initiating URI"
+#~ msgstr "Başlanğıc URI-ni müəyyən etmək olmadı"
+
+#, c-format
+#~ msgid "Could not open archive: %s"
+#~ msgstr "Arxiv açıla bilmədi: %s"
+
+#, c-format
+#~ msgid "Error extracting archive: %s"
+#~ msgstr "Arxiv çıxarılarkən xəta: %s"
+
+#, c-format
+#~ msgid "Could not copy archive data: %s"
+#~ msgstr "Arxiv məlumatları köçürülə bilmədi: %s"
+
+#, c-format
+#~ msgid "Could not finish archive: %s"
+#~ msgstr "Arxiv sonlandırıla bilmədi: %s"
+
+#~ msgid "translator-credits"
+#~ msgstr ""
+#~ "Vasif İsmailoğlu <linuxaz@azerimail.net>\n"
+#~ "Mətin Əmirov <metin@karegen.com>\n"
+#~ "Nicat Xalid <nicat.m@pm.me>\n"
+#~ "Tərcümə işləri üzrə yazışma siyahısı ünvanımız:\n"
+#~ "<translation-team-az@lists.sourceforge.net> "
 
 #~ msgid "Epiphany automation"
 #~ msgstr "Epiphany avtomatikası"
@@ -5652,12 +5620,6 @@ msgstr "_Fəallaşdır"
 #~ msgid "_Resume"
 #~ msgstr "_Davam Et"
 
-#, c-format
-#~ msgid "%d download"
-#~ msgid_plural "%d downloads"
-#~ msgstr[0] "%d endirilən fayl"
-#~ msgstr[1] "%d endirilən fayl"
-
 #~ msgid "%"
 #~ msgstr "%"
 
@@ -6089,9 +6051,6 @@ msgstr "_Fəallaşdır"
 #~ msgid "Delete the selected bookmark or topic"
 #~ msgstr "Seçili nişan ya da mövzunu sil"
 
-#~ msgid "_Properties"
-#~ msgstr "_Xassələr"
-
 #~ msgid "View or modify the properties of the selected bookmark"
 #~ msgstr "Seçili nişanın xassələrini göstər ya da dəyişdir"
 
@@ -6103,12 +6062,6 @@ msgstr "_Fəallaşdır"
 
 #~ msgid "Close the bookmarks window"
 #~ msgstr "Nişanlar pəncərəsini bağla"
-
-#~ msgid "Cut the selection"
-#~ msgstr "Seçimi kəs"
-
-#~ msgid "Copy the selection"
-#~ msgstr "Seçimi köçür"
 
 #~ msgid "Paste the clipboard"
 #~ msgstr "Ara yaddaşı yapışdır"

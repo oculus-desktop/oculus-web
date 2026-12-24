@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: epiphany master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/epiphany/issues/\n"
-"POT-Creation-Date: 2024-03-26 14:02+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2024-03-27 06:31+0100\n"
 "Last-Translator: ButterflyOfFire <ButterflyOfFire@protonmail.com>\n"
 "Language-Team: Kabyle <>\n"
@@ -24,109 +24,90 @@ msgstr ""
 "X-DL-State: Translating\n"
 "X-Generator: Gtranslator 41.0\n"
 
-#: data/org.gnome.Epiphany.appdata.xml.in.in:6
-#: data/org.gnome.Epiphany.desktop.in.in:3 embed/ephy-about-handler.c:205
-#: embed/ephy-about-handler.c:237 src/ephy-main.c:103 src/ephy-main.c:279
-#: src/ephy-main.c:432 src/window-commands.c:1066
-msgid "Web"
-msgstr "Web"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
-#: data/org.gnome.Epiphany.appdata.xml.in.in:7
-#: data/org.gnome.Epiphany.desktop.in.in:5
-msgid "Browse the web"
-msgstr ""
-
-#: data/org.gnome.Epiphany.appdata.xml.in.in:9
-msgid ""
-"The web browser for GNOME, featuring tight integration with the desktop and "
-"a simple and intuitive user interface that allows you to focus on your web "
-"pages. If you’re looking for a simple, clean, beautiful view of the web, "
-"this is the browser for you."
-msgstr ""
-
-#: data/org.gnome.Epiphany.appdata.xml.in.in:15
-msgid "Web is often referred to by its code name, Epiphany."
-msgstr ""
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Epiphany.appdata.xml.in.in:35 src/window-commands.c:1076
-msgid "The GNOME Project"
-msgstr "Asenfaṛ n GNOME"
-
-#: data/org.gnome.Epiphany.desktop.in.in:4
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "Iminig n web"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Epiphany.desktop.in.in:7
-msgid "web;browser;internet;epiphany;"
-msgstr "web;iminig;internet;epiphany;"
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
+msgid "Browse the web"
+msgstr ""
 
-#: data/org.gnome.Epiphany.desktop.in.in:21
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr "web;iminig;internet;"
+
+#: data/com.oculusdesktop.web.desktop.in.in:20
 msgid "New Window"
 msgstr "Asfaylu amaynut"
 
-#: data/org.gnome.Epiphany.desktop.in.in:25
+#: data/com.oculusdesktop.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:13
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:17
+#: data/com.oculusdesktop.web.gschema.xml:16
 msgid "Home page"
 msgstr "Asebter agejdan"
 
-#: data/org.gnome.epiphany.gschema.xml:18
+#: data/com.oculusdesktop.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:22
-msgid "Default search engine."
+#: data/com.oculusdesktop.web.gschema.xml:21
+msgid "Default search engine"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:23
+#: data/com.oculusdesktop.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:33
-msgid "Deprecated. Please use search-engine-providers instead."
+#: data/com.oculusdesktop.web.gschema.xml:26
+msgid "Incognito search engine"
 msgstr ""
 
-#. TRANSLATORS: These are the prepopulated search engines. You should
-#. add country-specific URL query parameters if appropriate or change
-#. the domain name's TLD. The different query parameters to be used for each
-#. engine is as follows:
-#. - DuckDuckGo: kl=country-language (see https://duckduckgo.com/params)
-#. - Google: hl=lang (see https://developers.google.com/custom-search/docs/xml_results_appendices#interfaceLanguages)
-#. - Bing: cc=country (see https://docs.microsoft.com/en-us/azure/cognitive-services/bing-web-search/language-support)
-#. You are allowed to add search engines here, *if they make sense*. Please
-#. don't add your favorite search engine just because you like it though,
-#. only do it for search engines that are already widely used in this specific country.
-#. Obvious cases where it makes sense are for example adding Yandex for
-#. Russian, or Baidu for Chinese. If you do add a search engine, then please
-#. make sure that you're not making mistakes in the GVariant text (e.g.
-#. missing ', <, > or trailing comma), and that you're keeping the %s
-#. placeholder for the search query. Also please check if they are actually
-#. properly shown in the Preferences if you reset the gsettings key.
-#: data/org.gnome.epiphany.gschema.xml:53
-msgid ""
-"[\n"
-"\t\t\t\t\t{'name': <'DuckDuckGo'>, 'url': <'https://duckduckgo.com/?"
-"q=%s&t=epiphany'>, 'bang': <'!ddg'>},\n"
-"\t\t\t\t\t{'name': <'Google'>, 'url': <'https://www.google.com/search?"
-"q=%s'>, 'bang': <'!g'>},\n"
-"\t\t\t\t\t{'name': <'Bing'>, 'url': <'https://www.bing.com/search?q=%s'>, "
-"'bang': <'!b'>}\n"
-"\t\t\t\t]"
+#: data/com.oculusdesktop.web.gschema.xml:27
+msgid "Name of the search engine selected in incognito mode."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:61
+#: data/com.oculusdesktop.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:62
+#: data/com.oculusdesktop.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -135,80 +116,80 @@ msgid ""
 "the search engine."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:72
-msgid "Enable Google Search Suggestions"
+#: data/com.oculusdesktop.web.gschema.xml:49
+msgid "Enable Search Suggestions"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:73
-msgid "Whether to show Google Search Suggestion in url entry popdown."
+#: data/com.oculusdesktop.web.gschema.xml:50
+msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:77
+#: data/com.oculusdesktop.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:78
+#: data/com.oculusdesktop.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:85
+#: data/com.oculusdesktop.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:86
+#: data/com.oculusdesktop.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
 "“crashed” (the session is only restored if the application crashes)."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:90
+#: data/com.oculusdesktop.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:91
+#: data/com.oculusdesktop.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:95
+#: data/com.oculusdesktop.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:96
+#: data/com.oculusdesktop.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:100
+#: data/com.oculusdesktop.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:101
+#: data/com.oculusdesktop.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:105
+#: data/com.oculusdesktop.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:106
+#: data/com.oculusdesktop.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:110
+#: data/com.oculusdesktop.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:111
+#: data/com.oculusdesktop.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -217,21 +198,29 @@ msgid ""
 "Prevention data."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:117
+#: data/com.oculusdesktop.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:118
+#: data/com.oculusdesktop.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:122
+#: data/com.oculusdesktop.web.gschema.xml:99
+msgid "Show url bar at bottom"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:100
+msgid "Whether to show url bar on bottom."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:123
+#: data/com.oculusdesktop.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -239,29 +228,50 @@ msgid ""
 "ignored in Pantheon desktop, and “always” value is used."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:127
+#: data/com.oculusdesktop.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:128
+#: data/com.oculusdesktop.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:134
+#: data/com.oculusdesktop.web.gschema.xml:114
+msgid "Show the WebKit features preferences page."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:115
+msgid ""
+"Controls whether the preferences window shows the page which allows toggling "
+"experimental and development WebKit features. This setting is ignored in "
+"Tech Preview, and true is always used."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:119
+msgid "Show internal WebKit features in the features preferences page."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:120
+msgid ""
+"Controls whether the features page in the preferences window shows internal "
+"WebKit features."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:135
+#: data/com.oculusdesktop.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:139
+#: data/com.oculusdesktop.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:140
+#: data/com.oculusdesktop.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -269,165 +279,189 @@ msgid ""
 "wide dark style preference, such as GNOME 42 and newer."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:146
+#: data/com.oculusdesktop.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:150
-msgid "Use GNOME fonts"
+#: data/com.oculusdesktop.web.gschema.xml:142
+msgid "Use system fonts"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:151
-msgid "Use GNOME font settings."
+#: data/com.oculusdesktop.web.gschema.xml:143
+msgid "Use the system font settings."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:155
+#: data/com.oculusdesktop.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:156
+#: data/com.oculusdesktop.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:160
+#: data/com.oculusdesktop.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:161
+#: data/com.oculusdesktop.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:165
+#: data/com.oculusdesktop.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:166
+#: data/com.oculusdesktop.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:170
+#: data/com.oculusdesktop.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:171
+#: data/com.oculusdesktop.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:175
+#: data/com.oculusdesktop.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:176
+#: data/com.oculusdesktop.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:180
+#: data/com.oculusdesktop.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:181
+#: data/com.oculusdesktop.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:185
+#: data/com.oculusdesktop.web.gschema.xml:177
 msgid "Default encoding"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:186
+#: data/com.oculusdesktop.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:190
-#: src/resources/gtk/prefs-general-page.ui:221
+#: data/com.oculusdesktop.web.gschema.xml:182
+#: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:191
+#: data/com.oculusdesktop.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:195
+#: data/com.oculusdesktop.web.gschema.xml:187
 msgid "Allow popups"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:196
+#: data/com.oculusdesktop.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:200
+#: data/com.oculusdesktop.web.gschema.xml:192
+msgid "Hide cookie banner"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:193
+msgid "Hide cookie banners."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:197
 msgid "User agent"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:201
+#: data/com.oculusdesktop.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:205
+#: data/com.oculusdesktop.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:206
+#: data/com.oculusdesktop.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:210
+#: data/com.oculusdesktop.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:211
+#: data/com.oculusdesktop.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:215
+#: data/com.oculusdesktop.web.gschema.xml:212
+msgid "Autofill form data"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:213
+msgid "Whether to auto fill form data in websites."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:216
+#: data/com.oculusdesktop.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:220
+#: data/com.oculusdesktop.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:221
+#: data/com.oculusdesktop.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:225
+#: data/com.oculusdesktop.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:226
+#: data/com.oculusdesktop.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:230
+#: data/com.oculusdesktop.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:234
+#: data/com.oculusdesktop.web.gschema.xml:236
+msgid "Default reader mode zoom level."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:237
+msgid "Sets the zoom level for reader mode pages."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:235
+#: data/com.oculusdesktop.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -435,45 +469,45 @@ msgid ""
 "selected from the dropdown menu."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:239
+#: data/com.oculusdesktop.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:240
+#: data/com.oculusdesktop.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:244
+#: data/com.oculusdesktop.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:245
+#: data/com.oculusdesktop.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:249
+#: data/com.oculusdesktop.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:250
+#: data/com.oculusdesktop.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:254
+#: data/com.oculusdesktop.web.gschema.xml:261
 msgid "Last download directory"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:255
+#: data/com.oculusdesktop.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:259
+#: data/com.oculusdesktop.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:260
+#: data/com.oculusdesktop.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -481,295 +515,137 @@ msgid ""
 "could expose severe hardware-specific graphics driver bugs."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:264
+#: data/com.oculusdesktop.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:265
+#: data/com.oculusdesktop.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:269
+#: data/com.oculusdesktop.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:270
+#: data/com.oculusdesktop.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:274
-msgid "Enable WebExtensions"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:275
-msgid ""
-"Whether to enable WebExtensions. WebExtensions is a cross-browser system for "
-"extensions."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:279
-msgid "Active WebExtensions"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:280
-msgid "Indicates which WebExtensions are set to active."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:284
+#: data/com.oculusdesktop.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:285
+#: data/com.oculusdesktop.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:291
+#: data/com.oculusdesktop.web.gschema.xml:286
+msgid "Always show full URL"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:287
+msgid "Whether to show the full URL in the address bar even when unfocused."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:291
+msgid "Automatically open URIs"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:292
+msgid "This is a permission map of security origins to URL schemes."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:292
+#: data/com.oculusdesktop.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:296
+#: data/com.oculusdesktop.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:297
+#: data/com.oculusdesktop.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:301
+#: data/com.oculusdesktop.web.gschema.xml:308
 msgid "Run in background"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:302
+#: data/com.oculusdesktop.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:306
+#: data/com.oculusdesktop.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:307
+#: data/com.oculusdesktop.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:313
+#: data/com.oculusdesktop.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:314
+#: data/com.oculusdesktop.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:321
+#: data/com.oculusdesktop.web.gschema.xml:328
 msgid "Window position"
 msgstr "Adeg n usfaylu"
 
-#: data/org.gnome.epiphany.gschema.xml:322
+#: data/com.oculusdesktop.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:326
+#: data/com.oculusdesktop.web.gschema.xml:333
 msgid "Window size"
 msgstr "Teɣzi n usfaylu"
 
-#: data/org.gnome.epiphany.gschema.xml:327
+#: data/com.oculusdesktop.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:331
+#: data/com.oculusdesktop.web.gschema.xml:338
 msgid "Is maximized"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:332
+#: data/com.oculusdesktop.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:347
+#: data/com.oculusdesktop.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:348
+#: data/com.oculusdesktop.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:366
-msgid "Firefox Sync Token Server URL"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:367
-msgid "URL to a custom Firefox Sync token server."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:371
-msgid "Firefox Sync Accounts Server URL"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:372
-msgid "URL to a custom Firefox Sync accounts server."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:376
-msgid "Currently signed in sync user"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:377
-msgid ""
-"The email linked to the Mozilla account used to sync data with Mozilla’s "
-"servers."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:381
-msgid "Last sync timestamp"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:382
-msgid "The UNIX time at which last sync was made in seconds."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:386
-msgid "Sync device ID"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:387
-msgid "The sync device ID of the current device."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:391
-msgid "Sync device name"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:392
-msgid "The sync device name of the current device."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:396
-msgid "The sync frequency in minutes"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:397
-msgid "The number of minutes between two consecutive syncs."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:401
-msgid "Sync data with Firefox"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:402
-msgid ""
-"TRUE if Ephy collections should be synced with Firefox collections, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:406
-msgid "Enable bookmarks sync"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:407
-msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:411
-msgid "Bookmarks sync timestamp"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:412
-msgid "The timestamp at which last bookmarks sync was made."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:416
-#: data/org.gnome.epiphany.gschema.xml:431
-#: data/org.gnome.epiphany.gschema.xml:446
-msgid "Initial sync or normal sync"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:417
-msgid ""
-"TRUE if bookmarks collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:421
-msgid "Enable passwords sync"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:422
-msgid "TRUE if passwords collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:426
-msgid "Passwords sync timestamp"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:427
-msgid "The timestamp at which last passwords sync was made."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:432
-msgid ""
-"TRUE if passwords collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:436
-msgid "Enable history sync"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:437
-msgid "TRUE if history collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:441
-msgid "History sync timestamp"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:442
-msgid "The timestamp at which last history sync was made."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:447
-msgid ""
-"TRUE if history collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:451
-msgid "Enable open tabs sync"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:452
-msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:456
-msgid "Open tabs sync timestamp"
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:457
-msgid "The timestamp at which last open tabs sync was made."
-msgstr ""
-
-#: data/org.gnome.epiphany.gschema.xml:468
+#: data/com.oculusdesktop.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:469
+#: data/com.oculusdesktop.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -777,12 +653,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:473
+#: data/com.oculusdesktop.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:474
+#: data/com.oculusdesktop.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -790,12 +666,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:478
+#: data/com.oculusdesktop.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:479
+#: data/com.oculusdesktop.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -803,12 +679,12 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:483
+#: data/com.oculusdesktop.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:484
+#: data/com.oculusdesktop.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -816,11 +692,11 @@ msgid ""
 "make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:488
+#: data/com.oculusdesktop.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:489
+#: data/com.oculusdesktop.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -828,12 +704,24 @@ msgid ""
 "automatically make the decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:493
+#: data/com.oculusdesktop.web.gschema.xml:403
+msgid "Decision to apply when display permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:404
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to access the user’s display. The “undecided” default means the browser "
+"needs to ask the user for permission, while “allow” and “deny” tell it to "
+"automatically make the decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:494
+#: data/com.oculusdesktop.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -841,11 +729,11 @@ msgid ""
 "decision upon request."
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:498
+#: data/com.oculusdesktop.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr ""
 
-#: data/org.gnome.epiphany.gschema.xml:499
+#: data/com.oculusdesktop.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -853,205 +741,252 @@ msgid ""
 "media respectively."
 msgstr ""
 
-#: embed/ephy-about-handler.c:117 embed/ephy-about-handler.c:119
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
 msgid "Memory usage"
 msgstr ""
 
-#: embed/ephy-about-handler.c:171
+#: embed/ephy-about-handler.vala:111
 #, c-format
 msgid "Version %s"
 msgstr "Lqem %s"
 
-#: embed/ephy-about-handler.c:202
-msgid "About Web"
-msgstr "Ɣef Web"
-
-#: embed/ephy-about-handler.c:207 src/window-commands.c:1068
-msgid "Epiphany Technology Preview"
+#: embed/ephy-about-handler.vala:113
+msgid "Oculus Web Technology Preview"
 msgstr ""
 
-#: embed/ephy-about-handler.c:210
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr "Ɣef Oculus Web"
+
+#: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
 msgstr ""
 
 #. Displayed when opening applications without any installed web apps.
-#: embed/ephy-about-handler.c:273 embed/ephy-about-handler.c:275
-#: embed/ephy-about-handler.c:339 embed/ephy-about-handler.c:365
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
 msgid "Apps"
 msgstr "Isnasen"
 
-#: embed/ephy-about-handler.c:276
+#: embed/ephy-about-handler.vala:177
 msgid "List of installed web apps"
 msgstr ""
 
-#: embed/ephy-about-handler.c:324
+#. Translators: Desktop notification when a new web app is created.
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
+msgid "Launch"
+msgstr "Sekker"
+
+#: embed/ephy-about-handler.vala:218
 msgid "Delete"
 msgstr "Kkes"
 
 #. Note for translators: this refers to the installation date.
-#: embed/ephy-about-handler.c:326
+#: embed/ephy-about-handler.vala:220
 msgid "Installed on:"
 msgstr "Yettwasbedd deg"
 
-#: embed/ephy-about-handler.c:365
+#: embed/ephy-about-handler.vala:241
 msgid ""
 "You can add your favorite website by clicking <b>Install as Web App…</b> "
 "within the page menu."
 msgstr ""
 
 #. Displayed when opening the browser for the first time.
-#: embed/ephy-about-handler.c:470
-msgid "Welcome to Web"
-msgstr "Ansuf ɣer Web"
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr "Ansuf ɣer Oculus Web"
 
-#: embed/ephy-about-handler.c:470
+#: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
 msgstr ""
 
-#: embed/ephy-about-handler.c:504
-#: embed/web-process-extension/resources/js/overview.js:151
+#: embed/ephy-about-handler.vala:337
+#: embed/web-process-extension/resources/js/overview.js:165
 msgid "Remove from overview"
 msgstr ""
 
-#: embed/ephy-about-handler.c:594 embed/ephy-about-handler.c:595
+#: embed/ephy-about-handler.vala:338
+#: embed/web-process-extension/resources/js/overview.js:174
+#: embed/web-process-extension/resources/js/overview.js:313
+msgid "Unpin from overview"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:338
+#: embed/web-process-extension/resources/js/overview.js:174
+#: embed/web-process-extension/resources/js/overview.js:317
+msgid "Pin to overview"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
 msgid "Private Browsing"
 msgstr ""
 
-#: embed/ephy-about-handler.c:596
+#: embed/ephy-about-handler.vala:395
 msgid ""
 "You are currently browsing incognito. Pages viewed in this mode will not "
 "show up in your browsing history and all stored information will be cleared "
 "when you close the window. Files you download will be kept."
 msgstr ""
 
-#: embed/ephy-about-handler.c:600
+#: embed/ephy-about-handler.vala:396
 msgid ""
 "Incognito mode hides your activity only from people using this computer."
 msgstr ""
 
-#: embed/ephy-about-handler.c:602
+#: embed/ephy-about-handler.vala:397
 msgid ""
 "It will not hide your activity from your employer if you are at work. Your "
 "internet service provider, your government, other governments, the websites "
 "that you visit, and advertisers on these websites may still be tracking you."
 msgstr ""
 
-#: embed/ephy-client-certificate-manager.c:292
-msgid "PIN required"
-msgstr ""
-
-#: embed/ephy-client-certificate-manager.c:295
+#: embed/ephy-client-certificate-manager.vala:242
 #, c-format
 msgid "Please enter PIN for %s, to authenticate at %s:%d."
 msgstr ""
 
-#: embed/ephy-client-certificate-manager.c:303
-#: embed/ephy-client-certificate-manager.c:388 embed/ephy-download.c:762
-#: src/ephy-history-dialog.c:572 src/ephy-window.c:254
-#: src/preferences/extension-view.c:118 src/preferences/passwords-view.c:183
-#: src/resources/gtk/firefox-sync-dialog.ui:117
-#: src/resources/gtk/history-dialog.ui:41
-#: src/resources/gtk/prefs-lang-dialog.ui:17 src/window-commands.c:331
-#: src/window-commands.c:577 src/window-commands.c:831
-#: src/window-commands.c:1243 src/window-commands.c:1918
-#: src/window-commands.c:2806
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
+#: src/resources/gtk/bookmark-properties.blp:29
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
 msgid "_Cancel"
 msgstr "Sefsex (_C)"
 
-#: embed/ephy-client-certificate-manager.c:304
+#: embed/ephy-client-certificate-manager.vala:250
 msgid "_Login"
 msgstr ""
 
-#: embed/ephy-client-certificate-manager.c:374
-msgid "Select certificate"
-msgstr ""
+#: embed/ephy-client-certificate-manager.vala:256
+#, fuzzy
+msgid "PIN"
+msgstr "PNG"
 
-#: embed/ephy-client-certificate-manager.c:377
+#: embed/ephy-client-certificate-manager.vala:338
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication "
 "for %s."
 msgstr ""
 
-#: embed/ephy-client-certificate-manager.c:382
+#: embed/ephy-client-certificate-manager.vala:341
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication."
 msgstr ""
 
-#: embed/ephy-client-certificate-manager.c:389 src/window-commands.c:335
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
 msgid "_Select"
 msgstr "Fren (_S)"
 
-#: embed/ephy-download.c:708 src/preferences/prefs-general-page.c:557
-msgid "Select a Directory"
-msgstr "Fren akaram"
+#: embed/ephy-client-certificate-manager.vala:382
+#, fuzzy
+msgid "Remember Decision"
+msgstr "Kkes asiɣzef"
 
-#: embed/ephy-download.c:716
-msgid "Select the Destination"
+#: embed/ephy-client-certificate-manager.vala:385
+msgid "Never"
 msgstr ""
 
-#: embed/ephy-download.c:759
+#: embed/ephy-client-certificate-manager.vala:386
+#, fuzzy
+msgid "For Session"
+msgstr "Tiɣimit"
+
+#: embed/ephy-client-certificate-manager.vala:387
+msgid "Permanently"
+msgstr ""
+
+#: embed/ephy-download.vala:295
 msgid "Download Requested"
 msgstr ""
 
-#: embed/ephy-download.c:763
+#: embed/ephy-download.vala:299
 msgid "_Download"
 msgstr "Si_der"
 
 #. Type
-#: embed/ephy-download.c:791
+#: embed/ephy-download.vala:310
 #, c-format
 msgid "Type: %s (%s)"
 msgstr "Anaw: %s (%s)"
 
 #. Source
-#: embed/ephy-download.c:797
+#: embed/ephy-download.vala:318
 #, c-format
 msgid "Source: %s"
 msgstr "Aɣbalu: %s"
 
 #. Question
-#: embed/ephy-download.c:803
+#: embed/ephy-download.vala:326
 msgid "Where do you want to save the file?"
 msgstr ""
 
 #. Translators: a desktop notification when a download finishes.
-#: embed/ephy-download.c:962
+#: embed/ephy-download.vala:440
 #, c-format
 msgid "Finished downloading %s"
 msgstr ""
 
 #. Translators: the title of the notification.
-#: embed/ephy-download.c:964
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
 msgid "Download finished"
 msgstr ""
 
-#. Translators: 'ESC' and 'F11' are keyboard keys.
-#: embed/ephy-embed.c:514
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "Fren akaram"
+
+#: embed/ephy-download.vala:619
+msgid "Select the Destination"
+msgstr ""
+
+#: embed/ephy-embed-autofill.vala:82
+msgid "Autofill All Fields"
+msgstr ""
+
+#: embed/ephy-embed-autofill.vala:87
+msgid "Autofill Personal Fields"
+msgstr ""
+
+#: embed/ephy-embed-autofill.vala:92
+msgid "Fill This Field"
+msgstr ""
+
+#: embed/ephy-embed-autofill.vala:96
+msgid "Do Not Autofill"
+msgstr ""
+
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "Asebter ilem"
+
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "Iccer amaynut"
+
+#: embed/ephy-embed-shell.vala:554
 #, c-format
-msgid "Press %s to exit fullscreen"
+msgid "URI %s not authorized to access Oculus Web resource %s"
 msgstr ""
 
-#: embed/ephy-embed.c:514
-msgid "ESC"
-msgstr "ESC"
-
-#: embed/ephy-embed.c:514
-msgid "F11"
-msgstr "F11"
-
-#. Translators: this means WebDriver control.
-#: embed/ephy-embed.c:793
-msgid "Web is being controlled by automation"
-msgstr ""
-
-#: embed/ephy-embed-shell.c:640
-#, c-format
-msgid "URI %s not authorized to access Epiphany resource %s"
-msgstr ""
-
-#: embed/ephy-embed-utils.c:70
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr ""
@@ -1064,310 +999,319 @@ msgstr ""
 #. * when you hover such link, at the same place as regular URLs when you hover
 #. * a link in a web page.
 #.
-#: embed/ephy-embed-utils.c:82
+#: embed/ephy-embed-utils.vala:84
 #, c-format
 msgid ", “%s”"
 msgstr ""
 
-#: embed/ephy-embed-utils.h:31
-msgid "Blank page"
-msgstr "Asebter ilem"
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr ""
 
-#. Title for the blank page
-#. Translators: tooltip for the new tab button
-#: embed/ephy-embed-utils.h:32 src/resources/gtk/action-bar-start.ui:117
-msgid "New Tab"
-msgstr "Iccer amaynut"
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr ""
 
-#: embed/ephy-encodings.c:58
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr "ESC"
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr "F11"
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "Taɛrabt (_IBM-864)"
 
-#: embed/ephy-encodings.c:59
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "Taɛrabt (ISO-_8859-6)"
 
-#: embed/ephy-encodings.c:60
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "Taɛrabt (_MacArabic)"
 
-#: embed/ephy-encodings.c:61
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "Taɛrabt (_Windows-1256)"
 
-#: embed/ephy-encodings.c:62
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr ""
 
-#: embed/ephy-encodings.c:63
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr ""
 
-#: embed/ephy-encodings.c:64
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr ""
 
-#: embed/ephy-encodings.c:65
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr ""
 
-#: embed/ephy-encodings.c:66
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr ""
 
-#: embed/ephy-encodings.c:67
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr ""
 
-#: embed/ephy-encodings.c:68
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr ""
 
-#: embed/ephy-encodings.c:69
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr ""
 
-#: embed/ephy-encodings.c:70
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr ""
 
-#: embed/ephy-encodings.c:71
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr ""
 
-#: embed/ephy-encodings.c:72
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr ""
 
-#: embed/ephy-encodings.c:73
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr ""
 
-#: embed/ephy-encodings.c:74
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr ""
 
-#: embed/ephy-encodings.c:75
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr ""
 
-#: embed/ephy-encodings.c:76
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr ""
 
-#: embed/ephy-encodings.c:77
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr ""
 
-#: embed/ephy-encodings.c:78
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr ""
 
-#: embed/ephy-encodings.c:79
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr ""
 
-#: embed/ephy-encodings.c:80
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr ""
 
-#: embed/ephy-encodings.c:81
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr ""
 
-#: embed/ephy-encodings.c:82
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr ""
 
-#: embed/ephy-encodings.c:83
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr ""
 
-#: embed/ephy-encodings.c:84
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr ""
 
-#: embed/ephy-encodings.c:85
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr ""
 
-#: embed/ephy-encodings.c:86
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr ""
 
-#: embed/ephy-encodings.c:87
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr ""
 
-#: embed/ephy-encodings.c:88
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr ""
 
-#: embed/ephy-encodings.c:89
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr ""
 
-#: embed/ephy-encodings.c:90
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr ""
 
-#: embed/ephy-encodings.c:91
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr ""
 
-#: embed/ephy-encodings.c:92
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr ""
 
-#: embed/ephy-encodings.c:93
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr ""
 
-#: embed/ephy-encodings.c:94
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr ""
 
-#: embed/ephy-encodings.c:95
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr ""
 
-#: embed/ephy-encodings.c:96
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr ""
 
-#: embed/ephy-encodings.c:97
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr ""
 
-#: embed/ephy-encodings.c:98
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr ""
 
-#: embed/ephy-encodings.c:99
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr ""
 
-#: embed/ephy-encodings.c:100
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr ""
 
-#: embed/ephy-encodings.c:101
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr ""
 
-#: embed/ephy-encodings.c:102
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr ""
 
-#: embed/ephy-encodings.c:103
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr ""
 
-#: embed/ephy-encodings.c:104
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr ""
 
-#: embed/ephy-encodings.c:105
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr ""
 
-#: embed/ephy-encodings.c:106
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr ""
 
-#: embed/ephy-encodings.c:107
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr ""
 
-#: embed/ephy-encodings.c:108
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr ""
 
-#: embed/ephy-encodings.c:109
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr ""
 
-#: embed/ephy-encodings.c:110
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr ""
 
-#: embed/ephy-encodings.c:111
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr ""
 
-#: embed/ephy-encodings.c:112
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr ""
 
-#: embed/ephy-encodings.c:113
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr ""
 
-#: embed/ephy-encodings.c:114
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr ""
 
-#: embed/ephy-encodings.c:115
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr ""
 
-#: embed/ephy-encodings.c:116
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr ""
 
-#: embed/ephy-encodings.c:117
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr ""
 
-#: embed/ephy-encodings.c:118
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr ""
 
-#: embed/ephy-encodings.c:119
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr ""
 
-#: embed/ephy-encodings.c:120
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr ""
 
-#: embed/ephy-encodings.c:121
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr ""
 
-#: embed/ephy-encodings.c:122
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr ""
 
-#: embed/ephy-encodings.c:123
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr ""
 
-#: embed/ephy-encodings.c:124
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr ""
 
-#: embed/ephy-encodings.c:125
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr ""
 
-#: embed/ephy-encodings.c:126
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr ""
 
-#: embed/ephy-encodings.c:127
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr ""
 
-#: embed/ephy-encodings.c:128
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr ""
 
-#: embed/ephy-encodings.c:129
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr ""
 
-#: embed/ephy-encodings.c:130
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr ""
 
@@ -1375,979 +1319,1285 @@ msgstr ""
 #. * pollute the "related" part of the encodings menu with them, so we
 #. * set the language group to 0 here.
 #.
-#: embed/ephy-encodings.c:136
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr ""
 
-#: embed/ephy-encodings.c:137
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "Unicode (UTF-_16 BE)"
 
-#: embed/ephy-encodings.c:138
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "Unicode (UTF-1_6 LE)"
 
-#: embed/ephy-encodings.c:139
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "Unicode (UTF-_32 BE)"
 
-#: embed/ephy-encodings.c:140
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "Unicode (UTF-3_2 LE)"
 
 #. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
-#: embed/ephy-encodings.c:219
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "Arussin (%s)"
 
-#: embed/ephy-find-toolbar.c:235
+#: embed/ephy-find-toolbar.vala:74
 msgid "Type to search…"
 msgstr ""
 
-#: embed/ephy-find-toolbar.c:241
+#: embed/ephy-find-toolbar.vala:80
 msgid "Find previous occurrence of the search string"
 msgstr ""
 
-#: embed/ephy-find-toolbar.c:248
+#: embed/ephy-find-toolbar.vala:87
 msgid "Find next occurrence of the search string"
 msgstr ""
 
-#: embed/ephy-reader-handler.c:309
+#: embed/ephy-find-toolbar.vala:107
+msgid "_Case Sensitive"
+msgstr ""
+
+#: embed/ephy-find-toolbar.vala:108
+msgid "Match Whole _Word Only"
+msgstr ""
+
+#: embed/ephy-find-toolbar.vala:110
+#, fuzzy
+msgid "Search Options"
+msgstr "Nadi ɣef wawalen n uɛeddi"
+
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
 msgid "%s is not a valid URI"
 msgstr ""
 
-#: embed/ephy-search-entry.c:495
+#: embed/ephy-search-entry.vala:109
 msgid "Text not found"
 msgstr ""
 
-#: embed/ephy-search-entry.c:499
+#: embed/ephy-search-entry.vala:113
 msgid "Search wrapped back to the top"
 msgstr ""
 
-#: embed/ephy-web-view.c:227 lib/ephy-file-dialog-utils.c:76
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
 msgid "All files"
 msgstr "Akk ifuyla"
 
-#: embed/ephy-web-view.c:236 lib/ephy-file-dialog-utils.c:64
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
 msgid "All supported types"
 msgstr ""
 
 #. Translators: Message appears when insecure password form is focused.
-#: embed/ephy-web-view.c:566
+#: embed/ephy-web-view.vala:672
 msgid "This form is not secure ‒ passwords will not be kept private"
 msgstr ""
 
-#: embed/ephy-web-view.c:567 embed/ephy-web-view.c:3268
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
 msgid "_Dismiss"
 msgstr ""
 
-#: embed/ephy-web-view.c:741
+#: embed/ephy-web-view.vala:870
 msgid "Web process crashed"
 msgstr ""
 
-#: embed/ephy-web-view.c:744
+#: embed/ephy-web-view.vala:873
 msgid "Web process terminated due to exceeding memory limit"
 msgstr ""
 
-#: embed/ephy-web-view.c:747
+#: embed/ephy-web-view.vala:876
 msgid "Web process terminated by API request"
 msgstr ""
 
-#: embed/ephy-web-view.c:788
+#: embed/ephy-web-view.vala:922
 msgid "Page Unresponsive"
 msgstr ""
 
-#: embed/ephy-web-view.c:792
+#: embed/ephy-web-view.vala:923
 #, c-format
 msgid "The current page “%s” is not responding"
 msgstr ""
 
-#: embed/ephy-web-view.c:796
+#: embed/ephy-web-view.vala:926
 msgid "_Wait"
 msgstr ""
 
-#: embed/ephy-web-view.c:797
+#: embed/ephy-web-view.vala:927
 msgid "Force _Stop"
 msgstr ""
 
 #. translators: %s here is the address of the web page
-#: embed/ephy-web-view.c:1047
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr ""
 
-#: embed/ephy-web-view.c:1049 embed/ephy-web-view.c:1055
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "Yessalay-d…"
 
+#: embed/ephy-web-view.vala:1495
+#, c-format
+msgid ""
+"“%s” will be removed. You will have to re-install the website as an app from "
+"the menu to use it again."
+msgstr ""
+
+#: embed/ephy-web-view.vala:1497
+msgid "Delete Web App?"
+msgstr ""
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
+msgid "_Delete"
+msgstr "Kkes (_D)"
+
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1533
+#: embed/ephy-web-view.vala:1891
 msgid ""
 "This website presented identification that belongs to a different website."
 msgstr ""
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1538
+#: embed/ephy-web-view.vala:1896
 msgid ""
 "This website’s identification is too old to trust. Check the date on your "
 "computer’s calendar."
 msgstr ""
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1543
+#: embed/ephy-web-view.vala:1901
 msgid "This website’s identification was not issued by a trusted organization."
 msgstr ""
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1548
+#: embed/ephy-web-view.vala:1906
 msgid ""
 "This website’s identification could not be processed. It may be corrupted."
 msgstr ""
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1553
+#: embed/ephy-web-view.vala:1911
 msgid ""
 "This website’s identification has been revoked by the trusted organization "
 "that issued it."
 msgstr ""
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1558
+#: embed/ephy-web-view.vala:1916
 msgid ""
 "This website’s identification cannot be trusted because it uses very weak "
 "encryption."
 msgstr ""
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1563
+#: embed/ephy-web-view.vala:1921
 msgid ""
 "This website’s identification is only valid for future dates. Check the date "
 "on your computer’s calendar."
 msgstr ""
 
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr ""
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr ""
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+msgid "Go Back"
+msgstr "Uɣal ɣer deffir"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+msgctxt "back-access-key"
+msgid "B"
+msgstr ""
+
 #. Page title when a site cannot be loaded due to a network error.
 #. Page title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1628 embed/ephy-web-view.c:1684
-#, c-format
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
 msgid "Problem Loading Page"
 msgstr ""
 
 #. Message title when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1631
+#: embed/ephy-web-view.vala:1984
 msgid "Unable to display this website"
 msgstr ""
 
 #. Error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1636
+#: embed/ephy-web-view.vala:1988
 #, c-format
 msgid "The site at %s seems to be unavailable."
 msgstr ""
 
 #. Further error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1640
+#: embed/ephy-web-view.vala:1990
 msgid ""
 "It may be temporarily inaccessible or moved to a new address. You may wish "
 "to verify that your internet connection is working correctly."
 msgstr ""
 
 #. Technical details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1650
+#: embed/ephy-web-view.vala:1995
 #, c-format
 msgid "The precise error was: %s"
 msgstr ""
 
-#. The button on the network error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the page crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the process crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the unresponsive process error page. DO NOT ADD MNEMONICS HERE.
-#. Translators: tooltip for the refresh button
-#: embed/ephy-web-view.c:1655 embed/ephy-web-view.c:1708
-#: embed/ephy-web-view.c:1744 embed/ephy-web-view.c:1780
-#: src/ephy-action-bar-start.c:36 src/resources/gtk/page-menu-popover.ui:170
-msgid "Reload"
-msgstr ""
-
-#. Mnemonic for the Reload button on browser error pages.
-#: embed/ephy-web-view.c:1659 embed/ephy-web-view.c:1712
-#: embed/ephy-web-view.c:1748 embed/ephy-web-view.c:1784
-msgctxt "reload-access-key"
-msgid "R"
-msgstr ""
-
 #. Message title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1687
+#: embed/ephy-web-view.vala:2008
 msgid "Oops! There may be a problem"
 msgstr ""
 
 #. Error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1692
+#: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Web to close unexpectedly."
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
 msgstr ""
 
 #. Further error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1699
+#: embed/ephy-web-view.vala:2016
 #, c-format
 msgid "If this happens again, please report the problem to the %s developers."
 msgstr ""
 
 #. Page title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1733
-#, c-format
+#: embed/ephy-web-view.vala:2027
 msgid "Problem Displaying Page"
 msgstr ""
 
 #. Message title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1736
+#: embed/ephy-web-view.vala:2030
 msgid "Oops!"
 msgstr ""
 
 #. Error details when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1739
+#: embed/ephy-web-view.vala:2033
 msgid ""
 "Something went wrong while displaying this page. Please reload or visit a "
 "different page to continue."
 msgstr ""
 
 #. Page title when web content has become unresponsive.
-#: embed/ephy-web-view.c:1769
-#, c-format
+#: embed/ephy-web-view.vala:2043
 msgid "Unresponsive Page"
 msgstr ""
 
 #. Message title when web content has become unresponsive.
-#: embed/ephy-web-view.c:1772
+#: embed/ephy-web-view.vala:2046
 msgid "Uh-oh!"
 msgstr ""
 
 #. Error details when web content has become unresponsive.
-#: embed/ephy-web-view.c:1775
+#: embed/ephy-web-view.vala:2049
 msgid ""
 "This page has been unresponsive for too long. Please reload or visit a "
 "different page to continue."
 msgstr ""
 
 #. Page title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:1811
-#, c-format
+#: embed/ephy-web-view.vala:2059
 msgid "Security Violation"
 msgstr ""
 
 #. Message title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:1814
+#: embed/ephy-web-view.vala:2062
 msgid "This Connection is Not Secure"
 msgstr ""
 
 #. Error details when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:1819
+#: embed/ephy-web-view.vala:2066
 #, c-format
 msgid ""
 "This does not look like the real %s. Attackers might be trying to steal or "
 "alter information going to or from this site."
 msgstr ""
 
-#. The button on the invalid TLS certificate error page. DO NOT ADD MNEMONICS HERE.
-#. The button on no such file error page. DO NOT ADD MNEMONICS HERE.
-#: embed/ephy-web-view.c:1829 embed/ephy-web-view.c:1879
-msgid "Go Back"
-msgstr "Uɣal ɣer deffir"
-
-#. Mnemonic for the Go Back button on the invalid TLS certificate error page.
-#. Mnemonic for the Go Back button on the no such file error page.
-#: embed/ephy-web-view.c:1832 embed/ephy-web-view.c:1882
-msgctxt "back-access-key"
-msgid "B"
-msgstr ""
-
 #. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
-#: embed/ephy-web-view.c:1835
+#: embed/ephy-web-view.vala:2074
 msgid "Accept Risk and Proceed"
 msgstr ""
 
 #. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
-#: embed/ephy-web-view.c:1839
+#: embed/ephy-web-view.vala:2077
 msgctxt "proceed-anyway-access-key"
 msgid "P"
 msgstr ""
 
 #. Page title on no such file error page
 #. Message title on the no such file error page.
-#: embed/ephy-web-view.c:1862 embed/ephy-web-view.c:1865
-#, c-format
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
 msgid "File not found"
 msgstr "Afaylu ur yettwaf ara"
 
-#: embed/ephy-web-view.c:1870
+#: embed/ephy-web-view.vala:2092
 #, c-format
 msgid "%s could not be found."
 msgstr ""
 
-#: embed/ephy-web-view.c:1872
-#, c-format
+#: embed/ephy-web-view.vala:2093
 msgid ""
 "Please check the file name for capitalization or other typing errors. Also "
 "check if it has been moved, renamed, or deleted."
 msgstr ""
 
-#: embed/ephy-web-view.c:1935
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
+
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
+
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2147
 msgid "None specified"
 msgstr ""
 
-#: embed/ephy-web-view.c:2049
+#: embed/ephy-web-view.vala:2207
 msgid "Technical information"
 msgstr ""
 
-#: lib/contrib/gnome-languages.c:719
+#: lib/contrib/gnome-languages.vala:411
 msgid "Unspecified"
 msgstr ""
 
-#: lib/ephy-file-dialog-utils.c:68
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr ""
 
-#: lib/ephy-file-dialog-utils.c:72
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "Tugniwin"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#. Translators: tooltip for the downloads button
-#: lib/ephy-file-helpers.c:120 lib/ephy-file-helpers.c:196
-#: src/resources/gtk/action-bar-end.ui:11
-#: src/resources/gtk/prefs-general-page.ui:123
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
+#: src/resources/gtk/prefs-general-page.blp:112
 msgid "Downloads"
 msgstr "Isidar"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:177 lib/ephy-file-helpers.c:193
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "Tanarit"
 
-#: lib/ephy-file-helpers.c:190
+#: lib/ephy-file-helpers.vala:96
 msgid "Home"
 msgstr "Agejdan"
 
-#: lib/ephy-file-helpers.c:427
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr ""
 
-#: lib/ephy-file-helpers.c:547
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr ""
 
-#: lib/ephy-file-helpers.c:566
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr ""
 
-#. TRANSLATORS: Please modify the main address of duckduckgo in order to match
-#. * the version used in your country. For example for the french version :
-#. * replace the ".com" with ".fr" :  "https://duckduckgo.fr/?q=%s&amp;t=epiphany"
-#.
-#: lib/ephy-search-engine-manager.h:35
+#: lib/ephy-file-helpers.vala:398
 #, c-format
-msgid "https://duckduckgo.com/?q=%s&amp;t=epiphany"
-msgstr "https://duckduckgo.com/?q=%s&amp;t=epiphany"
+msgid "Error removing file %s: %s"
+msgstr ""
 
-#. Translators: First %s is the name of the user currently logged in on the
-#. * machine. The second %s is the machine's name. You can use the variables
-#. * in a different order by changing them to %2$s and %1$s.
-#: lib/ephy-sync-utils.c:322
+#: lib/ephy-file-helpers.vala:405
 #, c-format
-msgid "%s’s GNOME Web on %s"
-msgstr "%s n GNOME Web ɣef %s"
+msgid "Error removing directory %s: %s"
+msgstr ""
+
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
+#, fuzzy
+msgid "Unnamed Download"
+msgstr "Si_der"
+
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr ""
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
+#, c-format
+msgid "The %s search engine template URL can't be valid."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:197
+#, c-format
+msgid ""
+"Found unclosed URL template parameter curly bracket at pos %d of URL %s."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:204
+#, c-format
+msgid "Found URL template parameter at %d in URL %s, but without any name."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:220
+#, c-format
+msgid "Found unknown URL template parameter %s in URL %s."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:233
+#, c-format
+msgid ""
+"Parsing of URL template %s succeeded, but no search terms were found so it's "
+"not useful as a search engine."
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-engine.vala:262
+#, c-format
+msgid "Couldn't parse search engine description file for %s: "
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:268
+msgid ""
+"Couldn't create search engine as it did not provide sufficient information!"
+msgstr ""
+
+#: lib/ephy-search-engine.vala:146
+#, c-format
+msgid "Invalid search suggestions URL: %s"
+msgstr ""
+
+#. TRANSLATORS: The %s is the URL for the search suggestions.
+#: lib/ephy-search-engine.vala:153
+#, c-format
+msgid "Couldn't load search engine suggestions from %s: "
+msgstr ""
+
+#: lib/ephy-search-engine.vala:160
+#, c-format
+msgid "No content provided, length %ld"
+msgstr ""
+
+#: lib/ephy-search-engine.vala:175
+msgid ""
+"Got empty JSON response or non-array root node or smaller than 2 elements "
+"array root node"
+msgstr ""
+
+#. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
+#: lib/ephy-search-engine.vala:193
+#, c-format
+msgid "Could not parse JSON suggestions from %s with JSON %s: "
+msgstr ""
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
-#: lib/ephy-time-helpers.c:236
+#: lib/ephy-time-helpers.vala:160
 msgid "Today %I∶%M %p"
 msgstr "Ass-a %I∶%M %p"
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
-#: lib/ephy-time-helpers.c:239
+#: lib/ephy-time-helpers.vala:163
 msgid "Today %H∶%M"
 msgstr "Ass-a %H∶%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:254
+#: lib/ephy-time-helpers.vala:176
 msgid "Yesterday %I∶%M %p"
 msgstr "Iḍelli %I∶%M %p"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 15∶34"
 #.
-#: lib/ephy-time-helpers.c:259
+#: lib/ephy-time-helpers.vala:181
 msgid "Yesterday %H∶%M"
 msgstr "Iḍelli %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:277
+#: lib/ephy-time-helpers.vala:196
 msgid "%a %I∶%M %p"
 msgstr "%a %I∶%M %p"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 15∶34"
 #.
-#: lib/ephy-time-helpers.c:282
+#: lib/ephy-time-helpers.vala:201
 msgid "%a %H∶%M"
 msgstr "%a %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:296
+#: lib/ephy-time-helpers.vala:215
 msgid "%b %d %I∶%M %p"
 msgstr "%d %b %I∶%M %p"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 15∶34"
 #.
-#: lib/ephy-time-helpers.c:301
+#: lib/ephy-time-helpers.vala:220
 msgid "%b %d %H∶%M"
 msgstr "%d %b %H∶%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
-#: lib/ephy-time-helpers.c:307
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%d %b %Y"
 
 #. impossible time or broken locale settings
-#: lib/ephy-time-helpers.c:317
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "Arussin"
 
-#: lib/ephy-web-app-utils.c:325
-#, c-format
-msgid "Failed to get desktop filename for webapp id %s"
-msgstr ""
-
-#: lib/ephy-web-app-utils.c:348
+#: lib/ephy-web-app-utils.vala:248
 #, c-format
 msgid "Failed to install desktop file %s: "
 msgstr ""
 
-#: lib/ephy-web-app-utils.c:387
+#: lib/ephy-web-app-utils.vala:265
 #, c-format
 msgid "Profile directory %s already exists"
 msgstr ""
 
-#: lib/ephy-web-app-utils.c:394
+#: lib/ephy-web-app-utils.vala:271
 #, c-format
 msgid "Failed to create directory %s"
 msgstr ""
 
-#: lib/ephy-web-app-utils.c:406
+#: lib/ephy-web-app-utils.vala:282
 #, c-format
 msgid "Failed to create .app file: %s"
 msgstr ""
 
-#: lib/sync/ephy-password-import.c:133
-#, c-format
-msgid "Cannot create SQLite connection. Close browser and try again."
+#: lib/passwords/ephy-password-export.vala:84
+msgid "Error in exporting passwords to a CSV file"
 msgstr ""
 
-#: lib/sync/ephy-password-import.c:142 lib/sync/ephy-password-import.c:152
-#, c-format
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
 msgid ""
 "Browser password database could not be opened. Close browser and try again."
+msgstr ""
+
+#: lib/passwords/ephy-password-import.vala:295
+msgid "Error in reading CSV file"
 msgstr ""
 
 #. Translators: The first %s is the username and the second one is the
 #. * security origin where this is happening. Example: gnome@gmail.com and
 #. * https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:450
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
 msgid "Password for %s in a form in %s"
 msgstr ""
 
 #. Translators: The %s is the security origin where this is happening.
 #. * Example: https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:454
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
 msgid "Password in a form in %s"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:979
-msgid "Failed to obtain storage credentials."
+#: lib/passwords/ephy-password-manager.vala:666
+msgid "Password record not found"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:980 lib/sync/ephy-sync-service.c:1126
-#: lib/sync/ephy-sync-service.c:1890
-msgid "Please visit Firefox Sync and sign in again to continue syncing."
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1116
-msgid "The password of your Mozilla account seems to have been changed."
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1117
-msgid ""
-"Please visit Firefox Sync and sign in with the new password to continue "
-"syncing."
+#: oculus/ask.vala:101
+msgid "Summarize"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1125
-msgid "Failed to obtain signed certificate."
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1915
-#, c-format
-msgid "The sync secrets for the current sync user are invalid: %s"
+#: oculus/ask.vala:102
+msgid "Key points"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1922
-#, c-format
-msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1949
-#, c-format
-msgid "Could not find the sync secrets for the current sync user: %s"
+#: oculus/ask.vala:103
+msgid "Explain selection"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1955
-msgid "Could not find the sync secrets for the current sync user."
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1999
-msgid ""
-"Failed to store sync secrets (is the secret service or secrets portal "
-"broken?): "
+#: oculus/ask.vala:104
+msgid "Translate selection"
 msgstr ""
 
-#. Translators: %s is the email of the user.
-#: lib/sync/ephy-sync-service.c:2041
-#, c-format
-msgid "The sync secrets of %s"
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2071
-msgid "Failed to upload client record."
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2274
-msgid "Failed to upload crypto/keys record."
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2386
-msgid "Failed to retrieve crypto keys."
+#: src/bookmarks/ephy-bookmark-properties.vala:201
+msgid "Select current tag"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2440
-msgid "Failed to upload meta/global record."
+#: src/bookmarks/ephy-bookmark-properties.vala:213
+msgid "Remove current tag"
 msgstr ""
 
-#. Translators: the %d is the storage version, the \n is a newline character.
-#: lib/sync/ephy-sync-service.c:2562
-#, c-format
-msgid ""
-"Your Mozilla account uses storage version %d. Web only supports version %d."
+#: src/bookmarks/ephy-bookmark-properties.vala:268
+#, fuzzy
+msgid "Add Bookmark"
+msgstr "Ẓreg ticreḍt"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
+msgid "This field is required"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2573
-msgid "Failed to verify storage version."
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
+msgid "Address must start with either http:// or https://"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2631
-msgid "Failed to upload device info"
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
+msgid "Address is not a valid URL"
 msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2707 lib/sync/ephy-sync-service.c:2790
-msgid "Failed to retrieve the Sync Key"
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
+#, fuzzy
+msgid "Bookmark removed"
+msgstr "Ticreḍt"
+
+#. Undo, redo.
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
+msgid "_Undo"
+msgstr "Err-d (_U)"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
 msgstr ""
 
-#: src/bookmarks/ephy-bookmark-row.c:67
-msgid "Bookmark Properties"
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
 msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:127
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing tags table"
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
 msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:145
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing bookmarks table"
-msgstr ""
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr "Aziraz"
 
-#: src/bookmarks/ephy-bookmarks-import.c:247
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:261
 msgid ""
 "Firefox bookmarks database could not be opened. Close Firefox and try again."
 msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:260
-#: src/bookmarks/ephy-bookmarks-import.c:292
-#, c-format
-msgid "Firefox bookmarks could not be retrieved!"
-msgstr ""
-
-#: src/bookmarks/ephy-bookmarks-import.c:459
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
 msgid "HTML bookmarks database could not be opened: %s"
 msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:470
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
 msgid "HTML bookmarks database could not be read."
 msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:491
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
 msgid "HTML bookmarks database could not be parsed: %s"
 msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:644
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:533
 msgid "Bookmarks file could not be parsed:"
 msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-manager.h:34
-msgid "Favorites"
-msgstr ""
-
-#: src/bookmarks/ephy-bookmarks-manager.h:35
-msgid "Mobile"
-msgstr "Aziraz"
-
-#: src/context-menu-commands.c:294
-msgid "Save Link As"
-msgstr ""
-
-#: src/context-menu-commands.c:302
-msgid "Save Image As"
-msgstr "Sekles tugna am…"
-
-#: src/context-menu-commands.c:310
-msgid "Save Media As"
-msgstr ""
-
-#. Translators: tooltip for the empty bookmark button
-#: src/ephy-action-bar-end.c:395 src/ephy-location-entry.c:1788
-msgid "Bookmark Page"
-msgstr ""
-
-#. Translators: tooltip for the bookmarked button
-#: src/ephy-action-bar-end.c:403 src/ephy-location-entry.c:1796
-msgid "Edit Bookmark"
-msgstr "Ẓreg ticreḍt"
-
-#: src/ephy-action-bar-start.c:561
+#. Translators: tooltip for the stop button
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
 msgid "Stop"
 msgstr "Seḥbes"
 
-#: src/ephy-certificate-dialog.c:269
-msgid "The certificate does not match this website"
-msgstr ""
-
-#: src/ephy-certificate-dialog.c:272
-msgid "The certificate has expired"
-msgstr ""
-
-#: src/ephy-certificate-dialog.c:275
-msgid "The signing certificate authority is not known"
-msgstr ""
-
-#: src/ephy-certificate-dialog.c:278
-msgid "The certificate contains errors"
-msgstr ""
-
-#: src/ephy-certificate-dialog.c:281
-msgid "The certificate has been revoked"
-msgstr ""
-
-#: src/ephy-certificate-dialog.c:284
-msgid "The certificate is signed using a weak signature algorithm"
-msgstr ""
-
-#: src/ephy-certificate-dialog.c:287
-msgid "The certificate activation time is still in the future"
-msgstr ""
-
-#: src/ephy-certificate-dialog.c:329
+#: src/ephy-certificate-dialog.vala:100
 msgid "The identity of this website has been verified."
 msgstr ""
 
-#: src/ephy-certificate-dialog.c:330
+#: src/ephy-certificate-dialog.vala:101
 msgid "The identity of this website has not been verified."
 msgstr ""
 
 #. Message on certificate dialog
-#: src/ephy-certificate-dialog.c:342
+#: src/ephy-certificate-dialog.vala:109
 msgid "No problems have been detected with your connection."
 msgstr ""
 
-#: src/ephy-certificate-dialog.c:345
-msgid ""
-"This certificate is valid. However, resources on this page were sent "
-"insecurely."
+#: src/ephy-certificate-dialog.vala:190
+msgid "Show More"
 msgstr ""
 
-#: src/ephy-downloads-popover.c:211 src/resources/gtk/history-dialog.ui:139
-#: src/resources/gtk/passwords-view.ui:27
-msgid "_Clear All"
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
 msgstr ""
 
-#: src/ephy-download-widget.c:73
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr ""
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
+#, c-format
+msgid "Error downloading: %s"
+msgstr ""
+
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "Ifukk"
+
+#: src/ephy-download-widget.vala:74
+msgid "Starting…"
+msgstr ""
+
+#: src/ephy-download-widget.vala:130
 #, c-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/ephy-download-widget.c:77
+#: src/ephy-download-widget.vala:133
 #, c-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/ephy-download-widget.c:81
+#: src/ephy-download-widget.vala:136
 #, c-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/ephy-download-widget.c:85
+#: src/ephy-download-widget.vala:139
 #, c-format
 msgid "%d day left"
 msgid_plural "%d days left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/ephy-download-widget.c:89
+#: src/ephy-download-widget.vala:142
 #, c-format
 msgid "%d week left"
 msgid_plural "%d weeks left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/ephy-download-widget.c:93
+#: src/ephy-download-widget.vala:145
 #, c-format
 msgid "%d month left"
 msgid_plural "%d months left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/ephy-download-widget.c:208 src/ephy-download-widget.c:401
-msgid "Finished"
-msgstr "Ifukk"
-
-#: src/ephy-download-widget.c:217
+#: src/ephy-download-widget.vala:224
 msgid "Moved or deleted"
 msgstr ""
 
-#: src/ephy-download-widget.c:232 src/ephy-download-widget.c:398
-#, c-format
-msgid "Error downloading: %s"
-msgstr ""
-
-#: src/ephy-download-widget.c:257
+#: src/ephy-download-widget.vala:246
 msgid "Cancelling…"
 msgstr ""
 
-#: src/ephy-download-widget.c:403
-msgid "Starting…"
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
 msgstr ""
 
-#. Translators: the %s refers to the time at which the last sync was made.
-#. * For example: Today 04:34 PM, Sun 11:25 AM, May 31 06:41 PM.
-#.
-#: src/ephy-firefox-sync-dialog.c:140
-#, c-format
-msgid "Last synchronized: %s"
-msgstr ""
+#: src/ephy-history-dialog.vala:159
+#, fuzzy
+msgid "Clear History"
+msgstr "Amazray"
 
-#: src/ephy-firefox-sync-dialog.c:429
-msgid "Something went wrong, please try again later."
-msgstr ""
+#: src/ephy-history-dialog.vala:305
+#, fuzzy
+msgid "Select _None"
+msgstr "Fren-iten a_kk"
 
-#: src/ephy-firefox-sync-dialog.c:630
-#, c-format
-msgid "%u min"
-msgid_plural "%u mins"
-msgstr[0] ""
-msgstr[1] ""
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
+#: src/resources/gtk/history-dialog.blp:47
+msgid "Select _All"
+msgstr "Fren-iten a_kk"
 
-#. Translators: tooltip for the refresh button
-#: src/ephy-header-bar.c:52
-msgid "Reload the current page"
-msgstr ""
-
-#: src/ephy-header-bar.c:279
-msgid "Main Menu"
-msgstr "Umuɣ agejdan"
-
-#: src/ephy-header-bar.c:458
-msgid "Stop loading the current page"
-msgstr ""
-
-#: src/ephy-history-dialog.c:142 src/ephy-history-dialog.c:1023
-msgid "It is not possible to modify history when in incognito mode."
-msgstr ""
-
-#: src/ephy-history-dialog.c:486
-msgid "Remove the selected pages from history"
-msgstr ""
-
-#: src/ephy-history-dialog.c:492
-msgid "Copy URL"
-msgstr "Nɣel URL"
-
-#: src/ephy-history-dialog.c:567
+#: src/ephy-history-dialog.vala:655
 msgid "Clear Browsing History?"
 msgstr ""
 
-#: src/ephy-history-dialog.c:568
-msgid ""
-"Clearing the browsing history will cause all history links to be permanently "
-"deleted."
+#: src/ephy-history-dialog.vala:656
+msgid "All visible links will be permanently deleted"
 msgstr ""
 
-#: src/ephy-history-dialog.c:573 src/resources/gtk/location-entry.ui:309
+#: src/ephy-history-dialog.vala:659
 msgid "Cl_ear"
 msgstr ""
 
-#: src/ephy-history-dialog.c:1026
-msgid "Remove all history"
+#: src/ephy-location-entry.vala:77
+msgid "Secure Site"
 msgstr ""
 
-#. Translators: Notification policy for a specific site.
-#: src/ephy-location-entry.c:1832 src/ephy-permission-popover.c:271
-msgid "Notification Request"
+#: src/ephy-location-entry.vala:77
+msgid "Insecure Site"
 msgstr ""
 
-#: src/ephy-location-entry.c:1836
-msgid "Camera Request"
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
 msgstr ""
 
-#: src/ephy-location-entry.c:1840
-msgid "Microphone Request"
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
 msgstr ""
 
-#: src/ephy-location-entry.c:1844
-msgid "Location Request"
-msgstr ""
-
-#: src/ephy-location-entry.c:1848
-msgid "Webcam and Microphone Request"
-msgstr ""
-
-#: src/ephy-location-entry.c:1852
-msgid "Permission Request"
-msgstr ""
-
-#: src/ephy-main.c:112
+#: src/ephy-main.vala:76
 msgid "Open a new browser window instead of a new tab"
 msgstr ""
 
-#: src/ephy-main.c:114
+#: src/ephy-main.vala:78
 msgid "Load the given session state file"
 msgstr ""
 
-#: src/ephy-main.c:114
+#: src/ephy-main.vala:78
 msgid "FILE"
 msgstr "AFAYLU"
 
-#: src/ephy-main.c:116
+#: src/ephy-main.vala:80
 msgid "Start an instance with user data read-only"
 msgstr ""
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:82
 msgid "Start a private instance with separate user data"
 msgstr ""
 
-#: src/ephy-main.c:121
+#: src/ephy-main.vala:85
 msgid "Start a private instance in web application mode"
 msgstr ""
 
-#: src/ephy-main.c:123
+#: src/ephy-main.vala:87
 msgid "Start a private instance for WebDriver control"
 msgstr ""
 
-#: src/ephy-main.c:125
+#: src/ephy-main.vala:89
 msgid "Custom profile directory for private instance"
 msgstr ""
 
-#: src/ephy-main.c:125
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr ""
 
-#: src/ephy-main.c:127
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "URL …"
 
-#: src/ephy-main.c:280
-msgid "Web options"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
+msgstr ""
+
+#: src/ephy-passwords-view.vala:137
+msgid "Delete All Passwords?"
+msgstr ""
+
+#: src/ephy-passwords-view.vala:138
+msgid "This will clear all locally stored passwords, and can not be undone."
+msgstr ""
+
+#: src/ephy-passwords-view.vala:209
+#, fuzzy
+msgid "Password copied"
+msgstr "Awal n uɛeddi"
+
+#: src/ephy-passwords-view.vala:264
+msgid "Copy password"
+msgstr "Nɣel awal n uɛeddi"
+
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
+msgid "Username"
+msgstr "Isem n useqdac"
+
+#: src/ephy-passwords-view.vala:278
+msgid "Copy username"
+msgstr "Nɣel isem n useqdac:"
+
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
+msgid "Password"
+msgstr "Awal n uɛeddi"
+
+#: src/ephy-passwords-view.vala:297
+msgid "Remove Password"
+msgstr "Kkes awal n uɛeddi"
+
+#: src/ephy-privacy-report.vala:99
+msgid "Blocked trackers on this site"
+msgstr ""
+
+#: src/ephy-privacy-report.vala:112
+msgid "Sites this tracker was found on"
+msgstr ""
+
+#: src/ephy-privacy-report.vala:188
+#, c-format
+msgid "Oculus Web prevented %u tracker from following you across websites"
+msgid_plural ""
+"Oculus Web prevented %u trackers from following you across websites"
+msgstr[0] ""
+msgstr[1] ""
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
+msgstr ""
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+msgid "Notifications"
+msgstr "Ilɣa"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+#, fuzzy
+msgid "Password Saving"
+msgstr "Awal n uɛeddi"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr ""
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr ""
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr ""
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr ""
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr ""
+
+#: src/ephy-security-dialog.vala:132
+msgid "Without Sound"
+msgstr ""
+
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "Sireg"
+
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "Aggi"
+
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr "Suter"
+
+#. Label in certificate dialog when site is untrusted. %s is a URL.
+#: src/ephy-security-dialog.vala:221
+#, c-format
+msgid ""
+"This web site’s digital identification is not trusted. You may have "
+"connected to an attacker pretending to be %s"
+msgstr ""
+
+#. Label in certificate dialog when site uses HTTP. %s is a URL.
+#: src/ephy-security-dialog.vala:225
+msgid ""
+"This site has no security. An attacker could see any information you send, "
+"or control the content that you see"
+msgstr ""
+
+#. Label in certificate dialog on secure sites.
+#: src/ephy-security-dialog.vala:229
+msgid "Your connection seems to be secure"
+msgstr ""
+
+#: src/ephy-shell.vala:442
+msgid "Uninstall Web App?"
+msgstr ""
+
+#: src/ephy-shell.vala:443
+msgid "This web appʼs data will be permanently deleted"
+msgstr ""
+
+#: src/ephy-shell.vala:446
+msgid "_Uninstall"
+msgstr ""
+
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
+#, fuzzy
+msgid "Edit _Bookmark…"
+msgstr "Ẓreg ticreḍt"
+
+#: src/ephy-site-menu-button.vala:133
+#, fuzzy
+msgid "Add _Bookmark…"
+msgstr "Ẓreg ticreḍt"
+
+#: src/ephy-suggestion-model.vala:343
+#, c-format
+msgid "Could not load search engines suggestions: %s"
+msgstr ""
+
+#. Translators: tooltip for the new tab button
+#: src/ephy-tab-view.vala:408
+msgid "Open a new tab"
+msgstr ""
+
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
+msgid "Leave Website?"
+msgstr ""
+
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
+msgid "A form was modified and has not been submitted"
+msgstr ""
+
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
+msgid "_Discard Form"
+msgstr ""
+
+#: src/ephy-window.vala:911
+#, c-format
+msgid "Search the Web for “%s”"
+msgstr ""
+
+#: src/ephy-window.vala:937
+msgid "Open Link"
+msgstr ""
+
+#: src/ephy-window.vala:939
+msgid "Open Link In New Tab"
+msgstr ""
+
+#: src/ephy-window.vala:941
+msgid "Open Link In New Window"
+msgstr ""
+
+#: src/ephy-window.vala:943
+msgid "Open Link In Incognito Window"
+msgstr ""
+
+#: src/ephy-window.vala:1473
+#, c-format
+msgid "Allow “%s” to open the “%s” link in an external app"
+msgstr ""
+
+#: src/ephy-window.vala:1474
+msgid "Open in External App?"
+msgstr ""
+
+#: src/ephy-window.vala:1478
+#, fuzzy
+msgid "_Open Link"
+msgstr "Ldi (_O)"
+
+#: src/ephy-window.vala:1484
+msgid "Always Allow"
+msgstr ""
+
+#: src/ephy-window.vala:1713
+msgid "Search Engine Available"
+msgstr ""
+
+#. TRANSLATORS: %s is the name of the search engine for this row in the popover.
+#: src/ephy-window.vala:1718
+#, c-format
+msgid "Add “%s”"
+msgstr ""
+
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
+msgid "Add Search Engine"
+msgstr ""
+
+#: src/ephy-window.vala:1992
+msgid "Reader Mode Available"
 msgstr ""
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-permission-popover.c:273
+#: src/ephy-window.vala:2023
+msgid "Notification Request"
+msgstr ""
+
+#. Translators: Notification policy for a specific site.
+#: src/ephy-window.vala:2025
 #, c-format
 msgid "The page at “%s” would like to send you notifications"
 msgstr ""
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-permission-popover.c:278
+#: src/ephy-window.vala:2029
 msgid "Location Access Request"
 msgstr ""
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-permission-popover.c:280
+#: src/ephy-window.vala:2031
 #, c-format
 msgid "The page at “%s” would like to know your location"
 msgstr ""
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-permission-popover.c:285
+#: src/ephy-window.vala:2035
 msgid "Microphone Access Request"
 msgstr ""
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-permission-popover.c:287
+#: src/ephy-window.vala:2037
 #, c-format
 msgid "The page at “%s” would like to use your microphone"
 msgstr ""
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-permission-popover.c:292
+#: src/ephy-window.vala:2041
 msgid "Webcam Access Request"
 msgstr ""
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-permission-popover.c:294
+#: src/ephy-window.vala:2043
 #, c-format
 msgid "The page at “%s” would like to use your webcam"
 msgstr ""
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-permission-popover.c:299
+#: src/ephy-window.vala:2047
 msgid "Webcam and Microphone Access Request"
 msgstr ""
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-permission-popover.c:301
+#: src/ephy-window.vala:2049
 #, c-format
 msgid "The page at “%s” would like to use your webcam and microphone"
 msgstr ""
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-permission-popover.c:308
+#: src/ephy-window.vala:2062
 msgid "Website Data Access Request"
 msgstr ""
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-permission-popover.c:310
+#: src/ephy-window.vala:2064
 #, c-format
 msgid ""
 "The page at “%s” would like to access its own data (including cookies) while "
@@ -2355,1784 +2605,1933 @@ msgid ""
 msgstr ""
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-permission-popover.c:315
+#: src/ephy-window.vala:2069
 msgid "Clipboard Access Request"
 msgstr ""
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-permission-popover.c:317
+#: src/ephy-window.vala:2071
 #, c-format
 msgid "The page at “%s” would like to access your clipboard"
 msgstr ""
 
-#. Label in certificate popover when site is untrusted. %s is a URL.
-#: src/ephy-security-popover.c:185
-#, c-format
-msgid ""
-"This web site’s digital identification is not trusted. You may have "
-"connected to an attacker pretending to be %s."
-msgstr ""
-
-#. Label in certificate popover when site uses HTTP. %s is a URL.
-#: src/ephy-security-popover.c:192
-#, c-format
-msgid ""
-"This site has no security. An attacker could see any information you send, "
-"or control the content that you see."
-msgstr ""
-
-#. Label in certificate popover when site sends mixed content.
-#: src/ephy-security-popover.c:199
-msgid "This web site did not properly secure your connection."
-msgstr ""
-
-#. Label in certificate popover on secure sites.
-#: src/ephy-security-popover.c:204
-msgid "Your connection seems to be secure."
-msgstr ""
-
-#: src/ephy-security-popover.c:247
-msgid "_View Certificate…"
-msgstr ""
-
-#: src/ephy-security-popover.c:494
-msgid "Allow"
-msgstr "Sireg"
-
-#: src/ephy-security-popover.c:495
-msgid "Deny"
-msgstr "Aggi"
-
-#: src/ephy-security-popover.c:498
-msgid "Ask"
-msgstr "Suter"
-
-#: src/ephy-security-popover.c:516
-msgid "Permissions"
-msgstr "Tisirag"
-
-#: src/ephy-security-popover.c:558
-msgid "Advertisements"
-msgstr ""
-
-#: src/ephy-security-popover.c:559
-msgid "Notifications"
-msgstr "Ilɣa"
-
-#: src/ephy-security-popover.c:560
-msgid "Password saving"
-msgstr ""
-
-#: src/ephy-security-popover.c:561
-msgid "Location access"
-msgstr ""
-
-#: src/ephy-security-popover.c:562
-msgid "Microphone access"
-msgstr ""
-
-#: src/ephy-security-popover.c:563
-msgid "Webcam access"
-msgstr ""
-
-#: src/ephy-security-popover.c:564
-msgid "Media autoplay"
-msgstr ""
-
-#: src/ephy-security-popover.c:564
-msgid "Without Sound"
-msgstr ""
-
-#. Translators: tooltip for the new tab button
-#: src/ephy-tab-view.c:650
-msgid "Open a new tab"
-msgstr ""
-
-#. Undo, redo.
-#: src/ephy-window.c:950 src/resources/gtk/location-entry.ui:277
-msgid "_Undo"
-msgstr "Err-d (_U)"
-
-#: src/ephy-window.c:951
-msgid "Re_do"
-msgstr ""
-
-#. Edit.
-#: src/ephy-window.c:954 src/resources/gtk/location-entry.ui:287
-msgid "Cu_t"
-msgstr "Gzem (_T)"
-
-#: src/ephy-window.c:955 src/resources/gtk/location-entry.ui:291
-msgid "_Copy"
-msgstr "Nɣel (_C)"
-
-#: src/ephy-window.c:956 src/resources/gtk/location-entry.ui:295
-msgid "_Paste"
-msgstr "Senteḍ (_P)"
-
-#: src/ephy-window.c:957
-msgid "_Paste Text Only"
-msgstr ""
-
-#: src/ephy-window.c:958 src/resources/gtk/location-entry.ui:313
-msgid "Select _All"
-msgstr "Fren-iten a_kk"
-
-#: src/ephy-window.c:960
-msgid "S_end Link by Email…"
-msgstr ""
-
-#: src/ephy-window.c:962
-msgid "_Reload"
-msgstr ""
-
-#: src/ephy-window.c:963
-msgid "_Back"
-msgstr ""
-
-#: src/ephy-window.c:964
-msgid "_Forward"
-msgstr ""
-
-#. Bookmarks
-#: src/ephy-window.c:967
-msgid "Add Boo_kmark…"
-msgstr ""
-
-#. Links.
-#: src/ephy-window.c:971
-msgid "Open Link in New _Window"
-msgstr ""
-
-#: src/ephy-window.c:972
-msgid "Open Link in New _Tab"
-msgstr ""
-
-#: src/ephy-window.c:973
-msgid "Open Link in I_ncognito Window"
-msgstr ""
-
-#: src/ephy-window.c:974
-msgid "_Save Link As…"
-msgstr ""
-
-#: src/ephy-window.c:975
-msgid "_Copy Link Address"
-msgstr ""
-
-#: src/ephy-window.c:976
-msgid "_Copy E-mail Address"
-msgstr ""
-
-#. Images.
-#: src/ephy-window.c:980
-msgid "View _Image in New Tab"
-msgstr ""
-
-#: src/ephy-window.c:981
-msgid "Copy I_mage Address"
-msgstr ""
-
-#: src/ephy-window.c:982
-msgid "_Save Image As…"
-msgstr ""
-
-#: src/ephy-window.c:983
-msgid "Set as _Wallpaper"
-msgstr ""
-
-#. Video.
-#: src/ephy-window.c:987
-msgid "Open Video in New _Window"
-msgstr ""
-
-#: src/ephy-window.c:988
-msgid "Open Video in New _Tab"
-msgstr ""
-
-#: src/ephy-window.c:989
-msgid "_Save Video As…"
-msgstr ""
-
-#: src/ephy-window.c:990
-msgid "_Copy Video Address"
-msgstr ""
-
-#. Audio.
-#: src/ephy-window.c:994
-msgid "Open Audio in New _Window"
-msgstr ""
-
-#: src/ephy-window.c:995
-msgid "Open Audio in New _Tab"
-msgstr ""
-
-#: src/ephy-window.c:996
-msgid "_Save Audio As…"
-msgstr ""
-
-#: src/ephy-window.c:997
-msgid "_Copy Audio Address"
-msgstr ""
-
-#: src/ephy-window.c:1003
-msgid "Save Pa_ge As…"
-msgstr ""
-
-#: src/ephy-window.c:1004
-msgid "_Take Screenshot…"
-msgstr ""
-
-#: src/ephy-window.c:1005
-msgid "_Page Source"
-msgstr ""
-
-#: src/ephy-window.c:1382
-#, c-format
-msgid "Search the Web for “%s”"
-msgstr ""
-
-#: src/ephy-window.c:1411
-msgid "Open Link"
-msgstr ""
-
-#: src/ephy-window.c:1413
-msgid "Open Link In New Tab"
-msgstr ""
-
-#: src/ephy-window.c:1415
-msgid "Open Link In New Window"
-msgstr ""
-
-#: src/ephy-window.c:1417
-msgid "Open Link In Incognito Window"
-msgstr ""
-
-#: src/ephy-window.c:2797
+#: src/ephy-window.vala:2092
 msgid "_Ask Later"
 msgstr ""
 
-#: src/ephy-window.c:2798 src/resources/gtk/permission-popover.ui:51
+#: src/ephy-window.vala:2093
 msgid "_Deny"
-msgstr ""
+msgstr "Aggi"
 
-#: src/ephy-window.c:2799 src/resources/gtk/permission-popover.ui:66
+#: src/ephy-window.vala:2094
 msgid "_Allow"
-msgstr ""
+msgstr "Sireg"
 
-#: src/ephy-window.c:3001 src/ephy-window.c:4432
-msgid "Leave Website?"
-msgstr ""
-
-#: src/ephy-window.c:3002 src/ephy-window.c:4433 src/window-commands.c:1240
-msgid "A form was modified and has not been submitted"
-msgstr ""
-
-#: src/ephy-window.c:3003 src/ephy-window.c:4434 src/window-commands.c:1244
-msgid "_Discard Form"
-msgstr ""
-
-#: src/ephy-window.c:3024
+#: src/ephy-window.vala:2275
 msgid "Download operation"
 msgstr ""
 
-#: src/ephy-window.c:3026
+#: src/ephy-window.vala:2277
 msgid "Show details"
 msgstr "Sken-d talqayt"
 
-#: src/ephy-window.c:3028
+#: src/ephy-window.vala:2278
 #, c-format
 msgid "%d download operation active"
 msgid_plural "%d download operations active"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/ephy-window.c:3269
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2434
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2436
 msgid "Set as Default Browser?"
 msgstr ""
 
-#: src/ephy-window.c:3271
-msgid "Use Web as your default web browser and for opening external links"
-msgstr ""
-
-#: src/ephy-window.c:3273
-msgid ""
-"Use Epiphany Technology Preview as your default web browser and for opening "
-"external links"
-msgstr ""
-
-#: src/ephy-window.c:3277
+#: src/ephy-window.vala:2438
 msgid "_Ask Again Later"
 msgstr "Steqsi-iyi-d ticki (_A)"
 
-#: src/ephy-window.c:3278
+#: src/ephy-window.vala:2439
 msgid "_No"
 msgstr "Uhu (_N)"
 
-#: src/ephy-window.c:3279
+#: src/ephy-window.vala:2440
 msgid "_Yes"
 msgstr "Ih (_Y)"
 
-#: src/ephy-window.c:3725
-msgid "Save password?"
+#: src/ephy-window.vala:2610
+#, fuzzy
+msgid "Download started"
+msgstr "Isidar"
+
+#: src/ephy-window.vala:2644
+#, fuzzy
+msgid "_Open Folder"
+msgstr "Ldi afaylu"
+
+#: src/ephy-window.vala:2663
+#, fuzzy
+msgid "Save Password?"
+msgstr "Kkes awal n uɛeddi"
+
+#: src/ephy-window.vala:2664
+msgid "Passwords are saved only on your device and can be removed at any time."
 msgstr ""
 
-#: src/ephy-window.c:3726
-msgid "Passwords can be removed at any time in Preferences"
-msgstr ""
-
-#: src/ephy-window.c:3728
+#: src/ephy-window.vala:2666
 msgid "Not Now"
 msgstr "Mačči tura"
 
-#: src/ephy-window.c:3729
+#: src/ephy-window.vala:2667
 msgid "Never Save"
 msgstr ""
 
-#: src/ephy-window.c:3730
+#: src/ephy-window.vala:2668
 msgid "Save"
 msgstr "Sekles"
 
-#: src/ephy-window.c:4563
+#: src/ephy-window.vala:2816
+msgctxt "shortcuts dialog"
+msgid "Web App"
+msgstr ""
+
+#: src/ephy-window.vala:2817
+msgctxt "shortcuts dialog"
+msgid "Install Site as Web App"
+msgstr ""
+
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
+msgid "Re_do"
+msgstr ""
+
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "Gzem (_T)"
+
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "Nɣel (_C)"
+
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "Senteḍ (_P)"
+
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr ""
+
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
+
+#: src/ephy-window.vala:3034
+#, fuzzy
+msgid "Generate _Password"
+msgstr "Kkes awal n uɛeddi"
+
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr ""
+
+#: src/ephy-window.vala:3037
+#, fuzzy
+msgid "Add _Link to Bookmarks"
+msgstr "Ẓreg ticreḍt"
+
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr ""
+
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "Uɣal"
+
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "Ɣer sdat"
+
+#. Bookmarks
+#: src/ephy-window.vala:3044
+msgid "Add Boo_kmark…"
+msgstr ""
+
+#. Links.
+#: src/ephy-window.vala:3047
+msgid "Open Link in New _Window"
+msgstr ""
+
+#: src/ephy-window.vala:3048
+msgid "Open Link in New _Tab"
+msgstr ""
+
+#: src/ephy-window.vala:3049
+msgid "Open Link in I_ncognito Window"
+msgstr ""
+
+#: src/ephy-window.vala:3050
+msgid "_Save Link As…"
+msgstr ""
+
+#: src/ephy-window.vala:3051
+msgid "_Copy Link Address"
+msgstr ""
+
+#: src/ephy-window.vala:3052
+msgid "_Copy E-mail Address"
+msgstr ""
+
+#. Images.
+#: src/ephy-window.vala:3055
+msgid "View _Image in New Tab"
+msgstr ""
+
+#: src/ephy-window.vala:3056
+msgid "Copy I_mage Address"
+msgstr ""
+
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr ""
+
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
+msgstr ""
+
+#. Video.
+#: src/ephy-window.vala:3061
+msgid "Open Video in New _Window"
+msgstr ""
+
+#: src/ephy-window.vala:3062
+msgid "Open Video in New _Tab"
+msgstr ""
+
+#: src/ephy-window.vala:3063
+msgid "_Save Video As…"
+msgstr ""
+
+#: src/ephy-window.vala:3064
+msgid "_Copy Video Address"
+msgstr ""
+
+#. Audio.
+#: src/ephy-window.vala:3067
+msgid "Open Audio in New _Window"
+msgstr ""
+
+#: src/ephy-window.vala:3068
+msgid "Open Audio in New _Tab"
+msgstr ""
+
+#: src/ephy-window.vala:3069
+msgid "_Save Audio As…"
+msgstr ""
+
+#: src/ephy-window.vala:3070
+msgid "_Copy Audio Address"
+msgstr ""
+
+#: src/ephy-window.vala:3076
+msgid "Save Pa_ge As…"
+msgstr ""
+
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
+msgstr ""
+
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr ""
+
+#: src/ephy-window.vala:3326
+msgid "Page URL copied"
+msgstr ""
+
+#: src/ephy-window.vala:3495
 msgid "Close Multiple Tabs?"
 msgstr ""
 
-#: src/ephy-window.c:4564
+#: src/ephy-window.vala:3496
 msgid "If this window is closed, all open tabs will be lost"
 msgstr ""
 
-#: src/ephy-window.c:4565
+#: src/ephy-window.vala:3497
 msgid "C_lose Tabs"
 msgstr "Mde_l iccaren"
 
-#: src/ephy-window.c:4658
+#: src/ephy-window.vala:3619
 msgid "New tab opened"
 msgstr ""
 
-#: src/ephy-window.c:4662
+#: src/ephy-window.vala:3624
 msgid "Switch"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:68
+#: src/preferences/autofill-view.vala:297
+msgid "Delete All Entries?"
+msgstr ""
+
+#: src/preferences/autofill-view.vala:298
+msgid "This will clear all locally stored entries, and can not be undone."
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:63
 msgid "Cookies"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:69
+#: src/preferences/clear-data-view.vala:64
 msgid "HTTP disk cache"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:70
+#: src/preferences/clear-data-view.vala:65
 msgid "Local storage data"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:71
+#: src/preferences/clear-data-view.vala:66
 msgid "Offline web application cache"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:72
+#: src/preferences/clear-data-view.vala:67
 msgid "IndexedDB databases"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:73
+#: src/preferences/clear-data-view.vala:68
 msgid "HSTS policies cache"
 msgstr ""
 
-#: src/preferences/clear-data-view.c:74
+#: src/preferences/clear-data-view.vala:69
 msgid "Intelligent Tracking Prevention data"
 msgstr ""
 
-#: src/preferences/ephy-search-engine-listbox.c:29
+#: src/preferences/clear-data-view.vala:70
+msgid "MediaDevices device IDs"
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:71
+msgid "ServiceWorker registrations"
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:72
+msgid "CacheStorage data"
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:262
+msgid "Data cleared"
+msgstr ""
+
+#: src/preferences/ephy-prefs-dialog.vala:85
 msgid "New search engine"
 msgstr ""
 
-#: src/preferences/ephy-search-engine-listbox.c:304
-msgid "A_dd Search Engine…"
+#: src/preferences/ephy-search-engine-listbox.vala:58
+msgid "A_dd Search Engine"
 msgstr ""
 
-#: src/preferences/ephy-search-engine-row.c:114
-msgid "This field is required"
+#: src/preferences/ephy-search-engine-row.vala:47
+msgid "No search suggestions"
 msgstr ""
 
-#: src/preferences/ephy-search-engine-row.c:119
-msgid "Address must start with either http:// or https://"
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:131
-#, c-format
-msgid "Address must contain the search term represented by %s"
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:134
-msgid "Address should not contain the search term several times"
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:140
-msgid "Address is not a valid URI"
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:145
-#, c-format
-msgid ""
-"Address is not a valid URL. The address should look like https://www.example."
-"com/search?q=%s"
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:188
-msgid "This shortcut is already used."
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:190
-msgid "Search shortcuts must not contain any space."
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:198
-msgid "Search shortcuts should start with a symbol such as !, # or @."
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:331
-msgid "A name is required"
-msgstr ""
-
-#: src/preferences/ephy-search-engine-row.c:333
-msgid "This search engine already exists"
-msgstr ""
-
-#: src/preferences/extension-view.c:114 src/resources/gtk/extension-view.ui:95
-msgid "Remove Extension"
-msgstr "Kkes asiɣzef"
-
-#: src/preferences/extension-view.c:115
-msgid "Do you really want to remove this extension?"
-msgstr ""
-
-#: src/preferences/extension-view.c:119
-#: src/resources/gtk/bookmark-properties.ui:106
-msgid "_Remove"
-msgstr "Kkes (_R)"
-
-#: src/preferences/passwords-view.c:179
-msgid "Delete All Passwords?"
-msgstr ""
-
-#: src/preferences/passwords-view.c:180
-msgid "This will clear all locally stored passwords, and can not be undone."
-msgstr ""
-
-#: src/preferences/passwords-view.c:184 src/resources/gtk/history-dialog.ui:154
-#: src/resources/gtk/location-entry.ui:303
-msgid "_Delete"
-msgstr "Kkes (_D)"
-
-#: src/preferences/passwords-view.c:239
-msgid "Copy password"
-msgstr "Nɣel awal n uɛeddi"
-
-#: src/preferences/passwords-view.c:246
-msgid "Username"
-msgstr "Isem n useqdac"
-
-#: src/preferences/passwords-view.c:256
-msgid "Copy username"
-msgstr "Nɣel isem n useqdac:"
-
-#: src/preferences/passwords-view.c:263
-msgid "Password"
-msgstr "Awal n uɛeddi"
-
-#: src/preferences/passwords-view.c:275
-msgid "Remove Password"
-msgstr "Kkes awal n uɛeddi"
-
-#: src/preferences/prefs-appearance-page.c:64
+#: src/preferences/prefs-appearance-page.vala:91
 msgid "Sans"
 msgstr "Sans"
 
-#: src/preferences/prefs-appearance-page.c:66
+#: src/preferences/prefs-appearance-page.vala:93
 msgid "Serif"
 msgstr "Serif"
 
-#: src/preferences/prefs-appearance-page.c:108
+#: src/preferences/prefs-appearance-page.vala:124
 msgid "Light"
 msgstr "Aceεlal"
 
-#: src/preferences/prefs-appearance-page.c:110
+#: src/preferences/prefs-appearance-page.vala:126
 msgid "Dark"
 msgstr "Ubrik"
 
-#. Translators: this is the title of a file chooser dialog.
-#: src/preferences/prefs-extensions-page.c:79
-msgid "Open File (manifest.json/xpi)"
+#: src/preferences/prefs-features-page.vala:84
+msgid "Reset to default"
 msgstr ""
 
-#: src/preferences/prefs-general-page.c:204
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr ""
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
 msgid "Add Language"
 msgstr ""
 
-#: src/preferences/prefs-general-page.c:366
-#: src/preferences/prefs-general-page.c:522
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/preferences/prefs-general-page.c:731
-msgid "Supported Image Files"
-msgstr ""
-
-#: src/profile-migrator/ephy-profile-migrator.c:1810
-msgid "Executes only the n-th migration step"
-msgstr ""
-
-#: src/profile-migrator/ephy-profile-migrator.c:1812
-msgid "Specifies the required version for the migrator"
-msgstr ""
-
-#: src/profile-migrator/ephy-profile-migrator.c:1814
-msgid "Specifies the profile where the migrator should run"
-msgstr ""
-
-#: src/profile-migrator/ephy-profile-migrator.c:1835
-msgid "Web profile migrator"
-msgstr ""
-
-#: src/profile-migrator/ephy-profile-migrator.c:1836
-msgid "Web profile migrator options"
-msgstr ""
-
-#. Translators: tooltip for the webextension actions button
-#: src/resources/gtk/action-bar-end.ui:29
-#: src/resources/gtk/prefs-extensions-page.ui:6
-msgid "Extensions"
-msgstr "Isiɣzaf"
-
-#: src/resources/gtk/action-bar-end.ui:100
-msgid "View Open Tabs"
-msgstr ""
-
-#. Translators: tooltip for the bookmarks popover button
-#: src/resources/gtk/action-bar-end.ui:118
-msgid "Bookmarks"
-msgstr "Ticraḍ"
-
-#. Translators: tooltip for the back button
-#: src/resources/gtk/action-bar-start.ui:17
-msgid "Back"
-msgstr "Uɣal"
-
-#. Translators: tooltip for the forward button
-#: src/resources/gtk/action-bar-start.ui:48
-msgid "Forward"
-msgstr "Ɣer sdat"
-
-#. Translators: tooltip for the secret homepage button
-#: src/resources/gtk/action-bar-start.ui:98
-#: src/resources/gtk/extension-view.ui:62
-#: src/resources/gtk/prefs-general-page.ui:73
-msgid "Homepage"
-msgstr "Asebter agejdan"
-
-#: src/resources/gtk/bookmark-properties.ui:14
-msgid "Bookmark"
-msgstr "Ticreḍt"
-
-#: src/resources/gtk/bookmark-properties.ui:23
-msgid "_Name"
-msgstr "Isem (_N)"
-
-#: src/resources/gtk/bookmark-properties.ui:40
-msgid "_Address"
-msgstr "T_ansa"
-
-#: src/resources/gtk/bookmark-properties.ui:55
-#: src/resources/gtk/bookmarks-popover.ui:57
-msgid "Tags"
-msgstr "Tibzimin"
-
-#: src/resources/gtk/bookmark-properties.ui:88
-msgid "Add Tag…"
-msgstr ""
-
-#: src/resources/gtk/bookmark-properties.ui:93
-#: src/resources/gtk/prefs-lang-dialog.ui:25
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
 msgid "_Add"
 msgstr "Rnu (_A)"
 
-#: src/resources/gtk/bookmarks-popover.ui:36
-msgid "All"
-msgstr "Akk"
+#: src/preferences/prefs-general-page.vala:667
+msgid "Supported Image Files"
+msgstr ""
 
-#: src/resources/gtk/bookmarks-popover.ui:138
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:56
+#, fuzzy
+msgid "Remove Search Engine"
+msgstr "Kkes asiɣzef"
+
+#: src/preferences/prefs-search-engine-page.vala:105
+#, c-format
+msgid "Address must contain the search term represented by %s"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:108
+msgid "Address should not contain the search term several times"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:122
+#, c-format
+msgid ""
+"Address is not a valid URL. The address should look like https://"
+"www.example.com/search?q=%s"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:143
+msgid "A name is required"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:145
+msgid "This search engine already exists"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:184
+#, c-format
+msgid "Address (with search term as %s)"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:184
+#: src/resources/gtk/autofill-view.blp:56
+#: src/resources/gtk/bookmark-properties.blp:54
+#: src/resources/gtk/prefs-search-engine-page.blp:16
+msgid "Address"
+msgstr "Tansa"
+
+#: src/preferences/prefs-search-engine-page.vala:192
+msgid "This shortcut is already used."
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:194
+msgid "Search shortcuts must not contain any space."
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:202
+msgid "Search shortcuts should start with a symbol such as !, # or @."
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:211
+msgid "Shortcut (for example !ddg)"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:211
+#: src/resources/gtk/prefs-search-engine-page.blp:49
+msgid "Shortcut"
+msgstr "Anegzum"
+
+#: src/preferences/webapp-additional-urls-dialog.vala:64
+#, fuzzy
+msgid "Remove URL"
+msgstr "Kkes (_R)"
+
+#: src/profile-migrator/ephy-profile-migrator.vala:316
+msgid "Executes only the n-th migration step"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:318
+msgid "Specifies the required version for the migrator"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:320
+msgid "Specifies the profile where the migrator should run"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr ""
+
+#: src/resources/gtk/action-bar-end.blp:28
+msgid "View Open Tabs"
+msgstr ""
+
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
+msgid "Bookmarks"
+msgstr "Ticraḍ"
+
+#: src/resources/gtk/action-bar-start.blp:17
+#: src/resources/gtk/action-bar.blp:15
+msgid "Back"
+msgstr "Uɣal"
+
+#: src/resources/gtk/action-bar-start.blp:42
+#: src/resources/gtk/action-bar.blp:40
+msgid "Forward"
+msgstr "Ɣer sdat"
+
+#: src/resources/gtk/action-bar-start.blp:88
+#: src/resources/gtk/prefs-general-page.blp:67
+msgid "Homepage"
+msgstr "Asebter agejdan"
+
+#: src/resources/gtk/autofill-view.blp:5
+msgid "Autofill Data"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:13
+#: src/resources/gtk/downloads-popover.blp:23
+#: src/resources/gtk/passwords-view.blp:112
+msgid "_Clear All"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:24
+msgid "Personal"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:27
+msgid "First Name"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:31
+#, fuzzy
+msgid "Last Name"
+msgstr "Isem"
+
+#: src/resources/gtk/autofill-view.blp:35
+#, fuzzy
+msgid "Full Name"
+msgstr "Isem"
+
+#: src/resources/gtk/autofill-view.blp:40
+msgid "Contact"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:43
+#, fuzzy
+msgid "User Name"
+msgstr "Isem n useqdac"
+
+#: src/resources/gtk/autofill-view.blp:47
+msgid "E-Mail"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:51
+msgid "Phone"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:59
+msgid "Street"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:63
+#, fuzzy
+msgid "Organization"
+msgstr "Tunigin"
+
+#: src/resources/gtk/autofill-view.blp:67
+msgid "Postal Code"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:71
+msgid "State"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:75
+msgid "City"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:79
+msgid "Country"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:86
+msgid "Credit Card"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:89
+msgid "Type"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:93
+msgid "Owner"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:97
+msgid "Number"
+msgstr ""
+
+#: src/resources/gtk/bookmark-properties.blp:18
+msgid "Bookmark"
+msgstr "Ticreḍt"
+
+#: src/resources/gtk/bookmark-properties.blp:50
+#: src/resources/gtk/prefs-search-engine-page.blp:12
+msgid "Name"
+msgstr "Isem"
+
+#: src/resources/gtk/bookmark-properties.blp:60
+#: src/resources/gtk/bookmark-properties.blp:86
+msgid "Tags"
+msgstr "Tibzimin"
+
+#: src/resources/gtk/bookmark-properties.blp:73
+#: src/resources/gtk/bookmark-row.blp:44
+msgid "Remove"
+msgstr "Kkes"
+
+#: src/resources/gtk/bookmark-properties.blp:109
+msgid "Add Tag"
+msgstr ""
+
+#: src/resources/gtk/bookmark-properties.blp:122
+msgid "Add new tag"
+msgstr ""
+
+#: src/resources/gtk/bookmark-row.blp:7
+#: src/resources/gtk/bookmark-tag-row.blp:7 src/resources/gtk/lang-row.blp:7
+msgid "Move Up"
+msgstr ""
+
+#: src/resources/gtk/bookmark-row.blp:12
+#: src/resources/gtk/bookmark-tag-row.blp:12 src/resources/gtk/lang-row.blp:12
+msgid "Move Down"
+msgstr ""
+
+#: src/resources/gtk/bookmark-row.blp:57
+msgid "Properties"
+msgstr ""
+
+#: src/resources/gtk/bookmark-row.blp:70
+#: src/resources/gtk/bookmark-tag-row.blp:49 src/resources/gtk/lang-row.blp:34
+msgid "Move Controls"
+msgstr ""
+
+#: src/resources/gtk/bookmarks-dialog.blp:22
+#: src/resources/gtk/search-engine-row.blp:9
+#, fuzzy
+msgid "Edit"
+msgstr "Asiẓreg"
+
+#: src/resources/gtk/bookmarks-dialog.blp:30
+msgid "Done"
+msgstr ""
+
+#: src/resources/gtk/bookmarks-dialog.blp:37
+msgid "Close"
+msgstr "Mdel"
+
+#: src/resources/gtk/bookmarks-dialog.blp:44
+#: src/resources/gtk/passwords-view.blp:20
+msgid "Options"
+msgstr ""
+
+#: src/resources/gtk/bookmarks-dialog.blp:74
+#, fuzzy
+msgid "Search bookmarks"
+msgstr "Ticraḍ"
+
+#: src/resources/gtk/bookmarks-dialog.blp:182
 msgid "No Bookmarks"
 msgstr ""
 
-#: src/resources/gtk/bookmarks-popover.ui:139
+#: src/resources/gtk/bookmarks-dialog.blp:183
 msgid "Bookmarked pages will appear here"
 msgstr ""
 
-#: src/resources/gtk/clear-data-view.ui:22
+#: src/resources/gtk/bookmarks-dialog.blp:201
+#, fuzzy
+msgid "I_mport…"
+msgstr "Kter (_I)"
+
+#: src/resources/gtk/bookmarks-dialog.blp:206
+msgid "E_xport…"
+msgstr ""
+
+#: src/resources/gtk/clear-data-view.blp:5
 msgid "Website Data"
 msgstr ""
 
-#: src/resources/gtk/clear-data-view.ui:23
-msgid "_Clear Data"
-msgstr ""
-
-#: src/resources/gtk/clear-data-view.ui:24
-msgid "Remove selected website data"
-msgstr ""
-
-#: src/resources/gtk/clear-data-view.ui:25
+#: src/resources/gtk/clear-data-view.blp:8
 msgid "Search website data"
 msgstr ""
 
-#: src/resources/gtk/clear-data-view.ui:26
+#: src/resources/gtk/clear-data-view.blp:9
 msgid "No Website Data Found"
 msgstr ""
 
-#: src/resources/gtk/clear-data-view.ui:27
+#: src/resources/gtk/clear-data-view.blp:10
 msgid "Website data will be listed here"
 msgstr ""
 
-#: src/resources/gtk/clear-data-view.ui:50
-msgid "Clear selected website data:"
+#: src/resources/gtk/clear-data-view.blp:32
+msgid "Clear selected website data"
 msgstr ""
 
-#: src/resources/gtk/clear-data-view.ui:105
+#: src/resources/gtk/clear-data-view.blp:63
 msgid ""
 "You cannot undo this action. The data you are choosing to clear will be "
 "removed forever."
 msgstr ""
 
-#: src/resources/gtk/data-view.ui:14 src/resources/gtk/history-dialog.ui:29
-#: src/resources/gtk/history-dialog.ui:48
+#: src/resources/gtk/clear-data-view.blp:78
+msgid "_Clear Data"
+msgstr ""
+
+#: src/resources/gtk/clear-data-view.blp:80
+msgid "Remove Selected Website Data"
+msgstr ""
+
+#: src/resources/gtk/data-view.blp:12 src/resources/gtk/history-dialog.blp:37
+#: src/resources/gtk/history-dialog.blp:62
+#: src/resources/gtk/prefs-general-page.blp:158
 msgid "Search"
 msgstr "Anadi"
 
-#: src/resources/gtk/data-view.ui:66 src/resources/gtk/history-dialog.ui:125
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
 msgid "No Results Found"
 msgstr "Ulac igmad i yettwafen"
 
-#: src/resources/gtk/data-view.ui:67 src/resources/gtk/history-dialog.ui:126
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
 msgid "Try a different search"
 msgstr "Ɛreḍ anadi-nniḍen"
 
-#: src/resources/gtk/encoding-dialog.ui:6
+#: src/resources/gtk/encoding-dialog.blp:5
 msgid "Text Encoding"
 msgstr ""
 
-#: src/resources/gtk/encoding-dialog.ui:30
+#: src/resources/gtk/encoding-dialog.blp:28
 msgid "Use Encoding Specified by Document"
 msgstr ""
 
-#: src/resources/gtk/encoding-dialog.ui:62
+#: src/resources/gtk/encoding-dialog.blp:57
 msgid "Recent Encodings"
 msgstr ""
 
-#: src/resources/gtk/encoding-dialog.ui:88
+#: src/resources/gtk/encoding-dialog.blp:80
 msgid "Related Encodings"
 msgstr ""
 
-#: src/resources/gtk/encoding-dialog.ui:111
+#: src/resources/gtk/encoding-dialog.blp:100
 msgid "Show All…"
 msgstr "Sken-iten-id akk…"
 
-#: src/resources/gtk/extension-view.ui:7
-msgid "Open _Inspector"
+#: src/resources/gtk/header-bar.blp:14
+#, fuzzy
+msgid "Exit Fullscreen"
+msgstr "Agdil aččuran"
+
+#: src/resources/gtk/history-dialog-row.blp:18
+msgid "Remove the selected pages from history"
 msgstr ""
 
-#: src/resources/gtk/extension-view.ui:35
-msgid "Author"
-msgstr "Ameskar"
+#: src/resources/gtk/history-dialog-row.blp:36
+msgid "Copy URL"
+msgstr "Nɣel URL"
 
-#: src/resources/gtk/extension-view.ui:48
-msgid "Version"
-msgstr "Lqem"
-
-#: src/resources/gtk/extension-view.ui:77
-msgid "Enabled"
-msgstr "Yermed"
-
-#: src/resources/gtk/firefox-sync-dialog.ui:9
-msgid "Firefox Sync"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:19
-msgid "Sync _Now"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:32
-msgid ""
-"Sign in with your Mozilla account to sync your data with GNOME Web and "
-"Firefox on other computers. GNOME Web is not Firefox and is not produced or "
-"endorsed by Mozilla."
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:49
-msgid "Mozilla Account"
-msgstr "Amiḍan n Mozilla"
-
-#: src/resources/gtk/firefox-sync-dialog.ui:52
-msgid "Logged in"
-msgstr "Taqqneḍ"
-
-#: src/resources/gtk/firefox-sync-dialog.ui:56
-msgid "Sign _Out"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:68
-msgid "Sync Options"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:71
-msgid "Sync _Bookmarks"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:78
-msgid "Sync _Passwords"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:84
-msgid "Sync _History"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:90
-msgid "Sync Open _Tabs"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:94
-msgid "S_ynced Tabs"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:104
-msgid "Frequency"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:113
-msgid "Device name"
-msgstr ""
-
-#: src/resources/gtk/firefox-sync-dialog.ui:126
-#: src/resources/gtk/password-popover.ui:94
-msgid "_Save"
-msgstr "_Sekles"
-
-#: src/resources/gtk/firefox-sync-dialog.ui:135
-msgid "_Change"
-msgstr ""
-
-#: src/resources/gtk/history-dialog.ui:10
+#: src/resources/gtk/history-dialog.blp:7
 msgid "History"
 msgstr "Amazray"
 
-#: src/resources/gtk/history-dialog.ui:22
+#: src/resources/gtk/history-dialog.blp:18
+msgid "_Clear"
+msgstr ""
+
+#: src/resources/gtk/history-dialog.blp:30
 msgid "Select Items"
 msgstr ""
 
-#: src/resources/gtk/history-dialog.ui:67
+#: src/resources/gtk/history-dialog.blp:79
 msgid "Search history"
 msgstr ""
 
-#: src/resources/gtk/history-dialog.ui:118
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr ""
+
+#: src/resources/gtk/history-dialog.blp:130
 msgid "No History Found"
 msgstr ""
 
-#: src/resources/gtk/history-dialog.ui:119
+#: src/resources/gtk/history-dialog.blp:131
 msgid "Visited pages will be listed here"
 msgstr ""
 
-#: src/resources/gtk/history-dialog.ui:165
+#: src/resources/gtk/history-dialog.blp:160
 msgid "_Open"
 msgstr "Ldi (_O)"
 
-#: src/resources/gtk/lang-row.ui:21
+#: src/resources/gtk/lang-row.blp:47
 msgid "Delete Language"
 msgstr ""
 
-#: src/resources/gtk/location-entry.ui:12
-msgid "Search for websites, bookmarks, and open tabs"
-msgstr ""
-
-#: src/resources/gtk/location-entry.ui:67
-msgid "Website Security Status and Permissions"
-msgstr ""
-
-#: src/resources/gtk/location-entry.ui:86
-#: src/resources/gtk/prefs-appearance-page.ui:59
-msgid "Reader Mode"
-msgstr ""
-
-#: src/resources/gtk/location-entry.ui:98
-msgid "Clear"
-msgstr ""
-
-#: src/resources/gtk/location-entry.ui:111
-msgid "View Available Passwords"
-msgstr ""
-
-#: src/resources/gtk/location-entry.ui:281
-msgid "_Redo"
-msgstr ""
-
-#: src/resources/gtk/location-entry.ui:299
+#: src/resources/gtk/location-entry.blp:202
 msgid "Paste and _Go"
 msgstr ""
 
-#: src/resources/gtk/notebook-context-menu.ui:7
-msgid "R_eload"
-msgstr ""
+#: src/resources/gtk/page-menu-button.blp:7
+msgid "Main Menu"
+msgstr "Umuɣ agejdan"
 
-#: src/resources/gtk/notebook-context-menu.ui:11
-msgid "Reload _All Tabs"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:15
-msgid "_Duplicate"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:21
-msgid "P_in Tab"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:26
-msgid "Unp_in Tab"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:31
-msgid "_Mute Tab"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:37
-msgid "Close Tabs to the _Left"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:41
-msgid "Close Tabs to the _Right"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:45
-msgid "Close _Other Tabs"
-msgstr ""
-
-#: src/resources/gtk/notebook-context-menu.ui:49 src/window-commands.c:263
-msgid "_Close"
-msgstr "Mdel (_C)"
-
-#: src/resources/gtk/page-menu-popover.ui:14
+#. Translators: 'Run in Background' item is a toggle, not an action
+#: src/resources/gtk/page-menu-button.blp:15
 msgid "_Run in Background"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:21
-#: src/resources/gtk/tab-overview-menu.ui:6
+#: src/resources/gtk/page-menu-button.blp:23 src/resources/gtk/window.blp:7
 msgid "_New Window"
 msgstr "Asfaylu amay_nut"
 
-#: src/resources/gtk/page-menu-popover.ui:25
-#: src/resources/gtk/tab-overview-menu.ui:10
+#: src/resources/gtk/page-menu-button.blp:28 src/resources/gtk/window.blp:12
 msgid "New _Incognito Window"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:31
-#: src/resources/gtk/tab-overview-menu.ui:16
+#: src/resources/gtk/page-menu-button.blp:33 src/resources/gtk/window.blp:19
 msgid "Reopen Closed _Tab"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:35
+#: src/resources/gtk/page-menu-button.blp:38
+msgid "_Fullscreen"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:46
 msgid "Histo_ry"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:41
-msgid "Firefox _Sync"
+#: src/resources/gtk/page-menu-button.blp:51
+msgid "_Web Apps"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:45
-msgid "I_mport and Export"
-msgstr ""
-
-#: src/resources/gtk/page-menu-popover.ui:49
-msgid "I_mport Bookmarks…"
-msgstr ""
-
-#: src/resources/gtk/page-menu-popover.ui:53
-msgid "E_xport Bookmarks…"
-msgstr ""
-
-#: src/resources/gtk/page-menu-popover.ui:59
-msgid "Import _Passwords…"
-msgstr ""
-
-#: src/resources/gtk/page-menu-popover.ui:67
+#: src/resources/gtk/page-menu-button.blp:56
 msgid "Install as _Web App…"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:71
+#: src/resources/gtk/page-menu-button.blp:62
 msgid "Manag_e Web Apps"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:77
-msgid "Text Enco_ding…"
+#: src/resources/gtk/page-menu-button.blp:69
+msgid "Pri_vacy Report"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:83
+#: src/resources/gtk/page-menu-button.blp:74
+msgid "Passw_ords"
+msgstr ""
+
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:89
 msgid "Pr_eferences"
 msgstr "Is_menyafen"
 
-#: src/resources/gtk/page-menu-popover.ui:87
+#: src/resources/gtk/page-menu-button.blp:94
 msgid "_Keyboard Shortcuts"
 msgstr "Inegzumen n unasiw (_K)"
 
-#: src/resources/gtk/page-menu-popover.ui:91
-msgid "_Help"
-msgstr "Tallalt (_H)"
-
-#: src/resources/gtk/page-menu-popover.ui:95
-msgid "_About Web"
-msgstr "Ɣef Web"
-
-#: src/resources/gtk/page-menu-popover.ui:112
-msgctxt "tooltip"
-msgid "Zoom Out"
-msgstr "Semẓi"
-
-#: src/resources/gtk/page-menu-popover.ui:119
-msgid "Restore Zoom"
+#: src/resources/gtk/page-menu-button.blp:101
+msgid "_Uninstall Web App"
 msgstr ""
 
-#: src/resources/gtk/page-menu-popover.ui:130
-msgctxt "tooltip"
-msgid "Zoom In"
-msgstr "Semɣeṛ"
-
-#: src/resources/gtk/page-menu-popover.ui:148
-msgid "Print…"
-msgstr "Siggez…"
-
-#: src/resources/gtk/page-menu-popover.ui:155
-msgid "Find…"
-msgstr "Af-d…"
-
-#: src/resources/gtk/page-menu-popover.ui:162
-msgid "Fullscreen"
-msgstr "Agdil aččuran"
-
-#: src/resources/gtk/password-popover.ui:22
-msgid "Save Login?"
+#: src/resources/gtk/page-menu-button.blp:107
+msgid "_Quit"
 msgstr ""
 
-#: src/resources/gtk/password-popover.ui:42
-msgid ""
-"Passwords are saved only on your device and can be removed at any time in "
-"Preferences"
+#: src/resources/gtk/password-popover.blp:22
+#, fuzzy
+msgid "Saved Passwords"
+msgstr "Awalen n uɛeddi"
+
+#: src/resources/gtk/password-popover.blp:56
+#, fuzzy
+msgid "Manage Passwords…"
+msgstr "Awalen n uɛeddi"
+
+#: src/resources/gtk/password-popover.blp:95
+msgid "Use and Save Suggested Password"
 msgstr ""
 
-#: src/resources/gtk/password-popover.ui:64
-msgid "_Never Save"
+#: src/resources/gtk/password-popover.blp:119
+msgid "Generate new password"
 msgstr ""
 
-#: src/resources/gtk/password-popover.ui:79
-msgid "N_ot Now"
-msgstr ""
-
-#: src/resources/gtk/passwords-view.ui:25
-#: src/resources/gtk/prefs-privacy-page.ui:57
+#: src/resources/gtk/passwords-view.blp:7
+#: src/resources/gtk/prefs-privacy-page.blp:52
 msgid "Passwords"
 msgstr "Awalen n uɛeddi"
 
-#: src/resources/gtk/passwords-view.ui:28
-msgid "Remove All Passwords"
-msgstr "Kkes akk awalen n uɛeddi"
-
-#: src/resources/gtk/passwords-view.ui:29
+#: src/resources/gtk/passwords-view.blp:10
 msgid "Search passwords"
 msgstr "Nadi ɣef wawalen n uɛeddi"
 
-#: src/resources/gtk/passwords-view.ui:30
+#: src/resources/gtk/passwords-view.blp:11
 msgid "No Passwords Found"
 msgstr ""
 
-#: src/resources/gtk/passwords-view.ui:31
+#: src/resources/gtk/passwords-view.blp:12
 msgid "Saved passwords will be listed here"
 msgstr ""
 
-#: src/resources/gtk/passwords-view.ui:69
+#: src/resources/gtk/passwords-view.blp:50
+msgid "Current Website"
+msgstr ""
+
+#: src/resources/gtk/passwords-view.blp:80
+#, fuzzy
+msgid "Other Passwords"
+msgstr "Awalen n uɛeddi"
+
+#: src/resources/gtk/passwords-view.blp:114
+msgid "Remove All Passwords"
+msgstr "Kkes akk awalen n uɛeddi"
+
+#: src/resources/gtk/passwords-view.blp:127
 msgid "_Copy Password"
 msgstr "Nɣel awal n uɛeddi (_C)"
 
-#: src/resources/gtk/passwords-view.ui:73
+#: src/resources/gtk/passwords-view.blp:132
 msgid "C_opy Username"
 msgstr "Nɣel isem n useqda_c"
 
-#: src/resources/gtk/prefs-appearance-page.ui:6
+#: src/resources/gtk/passwords-view.blp:141
+#, fuzzy
+msgid "_Import…"
+msgstr "Kter (_I)"
+
+#: src/resources/gtk/passwords-view.blp:146
+msgid "_Export…"
+msgstr ""
+
+#: src/resources/gtk/prefs-appearance-page.blp:6
 msgid "Appearance"
 msgstr "Timeẓri"
 
-#: src/resources/gtk/prefs-appearance-page.ui:9
+#: src/resources/gtk/prefs-appearance-page.blp:9
 msgid "Fonts"
 msgstr "Tisefsa"
 
-#: src/resources/gtk/prefs-appearance-page.ui:13
+#: src/resources/gtk/prefs-appearance-page.blp:13
 msgid "Use Custom Fonts"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:17
+#: src/resources/gtk/prefs-appearance-page.blp:17
 msgid "Sans Serif Font"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:30
+#: src/resources/gtk/prefs-appearance-page.blp:26
 msgid "Serif Font"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:43
+#: src/resources/gtk/prefs-appearance-page.blp:35
 msgid "Monospace Font"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:62
+#: src/resources/gtk/prefs-appearance-page.blp:45
+msgid "Reader Mode"
+msgstr ""
+
+#: src/resources/gtk/prefs-appearance-page.blp:48
 msgid "Font Style"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:77
+#: src/resources/gtk/prefs-appearance-page.blp:57
 msgid "Color Scheme"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:94
+#: src/resources/gtk/prefs-appearance-page.blp:67
 msgid "Style"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:97
+#: src/resources/gtk/prefs-appearance-page.blp:70
 msgid "Use Custom Stylesheet"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:111
+#: src/resources/gtk/prefs-appearance-page.blp:83
 msgid "Use Custom JavaScript"
 msgstr ""
 
-#: src/resources/gtk/prefs-appearance-page.ui:125
+#: src/resources/gtk/prefs-appearance-page.blp:96
 msgid "Default Zoom Level"
 msgstr ""
 
-#: src/resources/gtk/prefs-extensions-page.ui:12
-msgid "Add New Extension"
+#: src/resources/gtk/prefs-features-page.blp:6
+msgid "Features"
 msgstr ""
 
-#: src/resources/gtk/prefs-extensions-page.ui:13
-msgid "Extensions must be installed manually from their files"
-msgstr ""
+#: src/resources/gtk/prefs-features-page.blp:10
+#, fuzzy
+msgid "Reset All"
+msgstr "Fren-iten akk"
 
-#: src/resources/gtk/prefs-extensions-page.ui:27
-msgid ""
-"Epiphany is compatible with web extensions for Mozilla Firefox. To find and "
-"add web extensions, visit <a href=\"https://addons.mozilla.org\">addons."
-"mozilla.org</a>"
-msgstr ""
-
-#: src/resources/gtk/prefs-extensions-page.ui:59
-msgid "No Extensions Installed"
-msgstr ""
-
-#: src/resources/gtk/prefs-general-page.ui:6
+#: src/resources/gtk/prefs-general-page.blp:6
 msgid "General"
 msgstr "Amatu"
 
-#: src/resources/gtk/prefs-general-page.ui:9
+#: src/resources/gtk/prefs-general-page.blp:10
 msgid "Web App"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:13
+#: src/resources/gtk/prefs-general-page.blp:14
 msgid "_Icon"
 msgstr "T_ignit"
 
-#: src/resources/gtk/prefs-general-page.ui:25
+#: src/resources/gtk/prefs-general-page.blp:24
 msgid "_Homepage"
 msgstr "Asebter agejdan (_H)"
 
-#: src/resources/gtk/prefs-general-page.ui:32
+#: src/resources/gtk/prefs-general-page.blp:30
 msgid "_Title"
 msgstr "Azwel (_T)"
 
-#: src/resources/gtk/prefs-general-page.ui:40
-msgid "_Manage Additional URLs"
+#: src/resources/gtk/prefs-general-page.blp:37
+msgid "Additional _Domains"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:56
+#: src/resources/gtk/prefs-general-page.blp:48
 msgid "Web Content"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:59
+#: src/resources/gtk/prefs-general-page.blp:51
 msgid "Block _Advertisements"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:65
+#: src/resources/gtk/prefs-general-page.blp:56
 msgid "Block _Popup Windows"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:77
+#: src/resources/gtk/prefs-general-page.blp:61
+msgid "Block C_ookie Banners"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:71
 msgid "Most _Visited Pages"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:89
+#: src/resources/gtk/prefs-general-page.blp:82
 msgid "_Blank Page"
-msgstr ""
+msgstr "Asebter ilem"
 
-#: src/resources/gtk/prefs-general-page.ui:102
+#: src/resources/gtk/prefs-general-page.blp:94
 msgid "_Custom"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:126
-msgid "Ask o_n Download"
+#: src/resources/gtk/prefs-general-page.blp:115
+msgid "Ask _Where to Save Files Before Downloading"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:133
-msgid "_Download Folder"
+#: src/resources/gtk/prefs-general-page.blp:121
+msgid "Default Download _Folder"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:173
-msgid "Search Engines"
+#: src/resources/gtk/prefs-general-page.blp:161
+#, fuzzy
+msgid "Search Engine"
+msgstr "Anadi"
+
+#: src/resources/gtk/prefs-general-page.blp:165
+msgid "Incognito Search Engine"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:181
+#: src/resources/gtk/prefs-general-page.blp:174
 msgid "Session"
 msgstr "Tiɣimit"
 
-#: src/resources/gtk/prefs-general-page.ui:184
+#: src/resources/gtk/prefs-general-page.blp:177
 msgid "Start in _Incognito Mode"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:190
+#: src/resources/gtk/prefs-general-page.blp:182
 msgid "_Restore Tabs on Startup"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:198
+#: src/resources/gtk/prefs-general-page.blp:188
 msgid "Browsing"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:201
+#: src/resources/gtk/prefs-general-page.blp:191
 msgid "Mouse _Gestures"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:207
-msgid "S_witch Immediately to New Tabs"
+#: src/resources/gtk/prefs-general-page.blp:196
+msgid "Switch Immediately to New _Tabs"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:213
+#: src/resources/gtk/prefs-general-page.blp:201
 msgid "Touch _Navigation Gestures"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:236
+#: src/resources/gtk/prefs-general-page.blp:220
 msgid "_Spell Checking"
 msgstr ""
 
-#: src/resources/gtk/prefs-general-page.ui:244
+#: src/resources/gtk/prefs-general-page.blp:226
 msgid "Developer"
 msgstr "Aneflay"
 
-#: src/resources/gtk/prefs-general-page.ui:247
+#: src/resources/gtk/prefs-general-page.blp:229
 msgid "Show D_eveloper Actions"
 msgstr ""
 
-#: src/resources/gtk/prefs-lang-dialog.ui:8
-msgid "Add Language…"
-msgstr "Rnu tutlayt…"
+#: src/resources/gtk/prefs-general-page.blp:234
+msgid "Always Show Full _URL"
+msgstr ""
 
-#: src/resources/gtk/prefs-lang-dialog.ui:45
-msgid "Choose a language:"
+#: src/resources/gtk/prefs-lang-dialog.blp:13
+#, fuzzy
+msgid "Choose a language"
 msgstr "Fren tutlayt"
 
-#: src/resources/gtk/prefs-privacy-page.ui:6
+#: src/resources/gtk/prefs-privacy-page.blp:6
 msgid "Privacy"
 msgstr "Tabaḍnit"
 
-#: src/resources/gtk/prefs-privacy-page.ui:9
+#: src/resources/gtk/prefs-privacy-page.blp:10
 msgid "Web Tracking"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:12
+#: src/resources/gtk/prefs-privacy-page.blp:13
 msgid "Intelligent _Tracking Prevention"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:18
-msgid "Allow websites to store cookies, databases, and local storage data"
+#: src/resources/gtk/prefs-privacy-page.blp:19
+msgid ""
+"Allow websites to store cookies, databases, and local storage data. "
+"Disabling website data storage will break many websites."
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:19
+#: src/resources/gtk/prefs-privacy-page.blp:21
 msgid "_Website Data Storage"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:27
+#: src/resources/gtk/prefs-privacy-page.blp:27
 msgid "Search Suggestions"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:30
+#: src/resources/gtk/prefs-privacy-page.blp:30
 msgid "Enable search suggestions in the URL entry"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:31
-msgid "_Google Search Suggestions"
+#: src/resources/gtk/prefs-privacy-page.blp:31
+msgid "Search Su_ggestions"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:39
+#: src/resources/gtk/prefs-privacy-page.blp:37
 msgid "Personal Data"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:43
-msgid "Clear Website _Data"
+#: src/resources/gtk/prefs-privacy-page.blp:40
+msgid "Website _Data"
 msgstr ""
 
-#: src/resources/gtk/prefs-privacy-page.ui:61
-msgid "_Passwords"
-msgstr ""
-
-#: src/resources/gtk/prefs-privacy-page.ui:73
+#: src/resources/gtk/prefs-privacy-page.blp:55
 msgid "_Remember Passwords"
 msgstr ""
 
-#: src/resources/gtk/search-engine-row.ui:8
-msgid "Selects Default Search Engine"
+#: src/resources/gtk/prefs-privacy-page.blp:60
+msgid "Forms and Autofill"
 msgstr ""
 
-#: src/resources/gtk/search-engine-row.ui:26
-msgid "Name"
-msgstr "Isem"
+#: src/resources/gtk/prefs-privacy-page.blp:63
+msgid "_Autofill Forms"
+msgstr ""
 
-#: src/resources/gtk/search-engine-row.ui:46
-msgid "Address"
-msgstr "Tansa"
+#: src/resources/gtk/prefs-privacy-page.blp:69
+msgid "Autofill _Data"
+msgstr ""
 
-#: src/resources/gtk/search-engine-row.ui:69
-msgid "Shortcut"
-msgstr "Anegzum"
+#: src/resources/gtk/prefs-search-engine-page.blp:21
+msgid "More Information"
+msgstr ""
 
-#: src/resources/gtk/search-engine-row.ui:92
+#: src/resources/gtk/prefs-search-engine-page.blp:27
+#, c-format
 msgid ""
 "To determine the search address, perform a search using the search engine "
 "that you want to add and replace the search term with %s"
 msgstr ""
 
-#: src/resources/gtk/search-engine-row.ui:110
-msgid "R_emove Search Engine"
+#: src/resources/gtk/privacy-report.blp:10
+#, fuzzy
+msgid "Privacy Report"
+msgstr "Tabaḍnit"
+
+#: src/resources/gtk/privacy-report.blp:29
+msgid "_Websites"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:13
-msgctxt "shortcut window"
+#: src/resources/gtk/privacy-report.blp:49
+msgid "_Trackers"
+msgstr ""
+
+#: src/resources/gtk/privacy-report.blp:73
+msgid "No Trackers Blocked"
+msgstr ""
+
+#: src/resources/gtk/privacy-report.blp:74
+msgid ""
+"Trackers that tried to collect personal information across websites will "
+"appear here"
+msgstr ""
+
+#: src/resources/gtk/privacy-report.blp:82
+#, fuzzy
+msgid "Details"
+msgstr "Sken-d talqayt"
+
+#: src/resources/gtk/security-dialog.blp:20
+msgid "_Security"
+msgstr ""
+
+#: src/resources/gtk/security-dialog.blp:26
+msgid "_View Certificate…"
+msgstr ""
+
+#: src/resources/gtk/security-dialog.blp:40
+msgid "_Permissions"
+msgstr "Tisirag"
+
+#: src/resources/gtk/shortcuts-dialog.blp:6
+msgctxt "shortcuts dialog"
 msgid "General"
 msgstr "Amatu"
 
-#: src/resources/gtk/shortcuts-dialog.ui:16
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:9
+msgctxt "shortcuts dialog"
 msgid "New Window"
 msgstr "Asfaylu amaynut"
 
-#: src/resources/gtk/shortcuts-dialog.ui:22
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:14
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "New Incognito Window"
-msgstr ""
+msgstr "Asfaylu amaynut"
 
-#: src/resources/gtk/shortcuts-dialog.ui:28
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:19
+msgctxt "shortcuts dialog"
 msgid "Open File"
 msgstr "Ldi afaylu"
 
-#: src/resources/gtk/shortcuts-dialog.ui:34
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:24
+msgctxt "shortcuts dialog"
 msgid "Save Page"
 msgstr "Sekles asebter"
 
-#: src/resources/gtk/shortcuts-dialog.ui:40
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:29
+msgctxt "shortcuts dialog"
 msgid "Take Screenshot"
 msgstr "Ṭṭef-d agdil"
 
-#: src/resources/gtk/shortcuts-dialog.ui:46
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:34
+msgctxt "shortcuts dialog"
 msgid "Print Page"
 msgstr "Siggez asebter"
 
-#: src/resources/gtk/shortcuts-dialog.ui:52
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:39
+msgctxt "shortcuts dialog"
 msgid "Quit"
 msgstr "Ffeɣ"
 
-#: src/resources/gtk/shortcuts-dialog.ui:58
-msgctxt "shortcut window"
-msgid "Help"
-msgstr "Tallalt"
+#: src/resources/gtk/shortcuts-dialog.blp:44
+msgctxt "shortcuts dialog"
+msgid "Keyboard Shortcuts"
+msgstr "Inegzumen n unasiw"
 
-#: src/resources/gtk/shortcuts-dialog.ui:64
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:49
+msgctxt "shortcuts dialog"
 msgid "Open Menu"
 msgstr "Ldi umuɣ"
 
-#: src/resources/gtk/shortcuts-dialog.ui:70
-msgctxt "shortcut window"
-msgid "Shortcuts"
-msgstr "Inegzumen"
-
-#: src/resources/gtk/shortcuts-dialog.ui:76
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:54
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Show Downloads List"
-msgstr ""
+msgstr "Isidar"
 
-#: src/resources/gtk/shortcuts-dialog.ui:86
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:60
 msgid "Navigation"
 msgstr "Tunigin"
 
-#: src/resources/gtk/shortcuts-dialog.ui:89
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:63
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Go to Homepage"
-msgstr ""
+msgstr "Asebter agejdan"
 
-#: src/resources/gtk/shortcuts-dialog.ui:95
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:68
+msgctxt "shortcuts dialog"
 msgid "Reload Current Page"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:101
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:73
+msgctxt "shortcuts dialog"
 msgid "Reload Bypassing Cache"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:107
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:78
+msgctxt "shortcuts dialog"
 msgid "Stop Loading Current Page"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:113
-#: src/resources/gtk/shortcuts-dialog.ui:126
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
+msgctxt "shortcuts dialog"
 msgid "Go Back to Previous Page"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:119
-#: src/resources/gtk/shortcuts-dialog.ui:132
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
+msgctxt "shortcuts dialog"
 msgid "Go Forward to Next Page"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:141
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:108
+msgctxt "shortcuts dialog"
 msgid "Tabs"
 msgstr "Iccaren"
 
-#: src/resources/gtk/shortcuts-dialog.ui:144
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:111
+msgctxt "shortcuts dialog"
 msgid "New Tab"
-msgstr "Mdel iccer amiran"
+msgstr "Iccer amaynut"
 
-#: src/resources/gtk/shortcuts-dialog.ui:150
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:116
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Close Current Tab"
-msgstr ""
+msgstr "Mde_l iccaren"
 
-#: src/resources/gtk/shortcuts-dialog.ui:156
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:121
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Reopen Closed Tab"
-msgstr ""
+msgstr "Mde_l iccaren"
 
-#: src/resources/gtk/shortcuts-dialog.ui:162
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:126
+msgctxt "shortcuts dialog"
 msgid "Go to Next Tab"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:168
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:131
+msgctxt "shortcuts dialog"
 msgid "Go to Previous Tab"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:174
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:136
+msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Left"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:180
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:141
+msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Right"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:186
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:146
+msgctxt "shortcuts dialog"
 msgid "Duplicate Current Tab"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:192
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:151
+msgctxt "shortcuts dialog"
 msgid "View Open Tabs"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:202
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:157
+msgctxt "shortcuts dialog"
 msgid "Miscellaneous"
 msgstr "Ayen-nniḍen"
 
-#: src/resources/gtk/shortcuts-dialog.ui:205
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:160
+msgctxt "shortcuts dialog"
 msgid "History"
 msgstr "Amazray"
 
-#: src/resources/gtk/shortcuts-dialog.ui:211
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:165
+msgctxt "shortcuts dialog"
+msgid "Clear Website Data"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:170
+msgctxt "shortcuts dialog"
 msgid "Preferences"
 msgstr "Imenyafen"
 
-#: src/resources/gtk/shortcuts-dialog.ui:217
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:175
+msgctxt "shortcuts dialog"
 msgid "Bookmark Current Page"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:223
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:180
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Show Bookmarks List"
-msgstr ""
+msgstr "Ticraḍ"
 
-#: src/resources/gtk/shortcuts-dialog.ui:229
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:185
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Import Bookmarks"
-msgstr ""
+msgstr "Ticraḍ"
 
-#: src/resources/gtk/shortcuts-dialog.ui:235
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:190
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Export Bookmarks"
-msgstr ""
+msgstr "Ẓreg ticreḍt"
 
-#: src/resources/gtk/shortcuts-dialog.ui:241
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:195
+msgctxt "shortcuts dialog"
 msgid "Toggle Caret Browsing"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:251
-msgctxt "shortcut window"
-msgid "Web App"
-msgstr ""
-
-#: src/resources/gtk/shortcuts-dialog.ui:254
-msgctxt "shortcut window"
-msgid "Install Site as Web App"
-msgstr ""
-
-#: src/resources/gtk/shortcuts-dialog.ui:264
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:201
+msgctxt "shortcuts dialog"
 msgid "View"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:267
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:204
+msgctxt "shortcuts dialog"
 msgid "Zoom In"
 msgstr "Semɣeṛ"
 
-#: src/resources/gtk/shortcuts-dialog.ui:273
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:209
+msgctxt "shortcuts dialog"
 msgid "Zoom Out"
 msgstr "Semẓi"
 
-#: src/resources/gtk/shortcuts-dialog.ui:279
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:214
+msgctxt "shortcuts dialog"
 msgid "Reset Zoom"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:285
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:219
+msgctxt "shortcuts dialog"
 msgid "Fullscreen"
 msgstr "Agdil aččuran"
 
-#: src/resources/gtk/shortcuts-dialog.ui:291
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:224
+msgctxt "shortcuts dialog"
 msgid "View Page Source"
 msgstr "Wali aɣbalu n usebter"
 
-#: src/resources/gtk/shortcuts-dialog.ui:297
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:229
+msgctxt "shortcuts dialog"
 msgid "Toggle Inspector"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:303
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:234
+msgctxt "shortcuts dialog"
 msgid "Toggle Reader Mode"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:313
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:240
+msgctxt "shortcuts dialog"
 msgid "Editing"
 msgstr "Asiẓreg"
 
-#: src/resources/gtk/shortcuts-dialog.ui:316
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:243
+msgctxt "shortcuts dialog"
 msgid "Cut"
 msgstr "Gzem"
 
-#: src/resources/gtk/shortcuts-dialog.ui:322
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:248
+msgctxt "shortcuts dialog"
 msgid "Copy"
 msgstr "Nɣel"
 
-#: src/resources/gtk/shortcuts-dialog.ui:328
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:253
+msgctxt "shortcuts dialog"
 msgid "Paste"
 msgstr "Senṭeḍ"
 
-#: src/resources/gtk/shortcuts-dialog.ui:334
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:258
+msgctxt "shortcuts dialog"
 msgid "Undo"
 msgstr "Err-d"
 
-#: src/resources/gtk/shortcuts-dialog.ui:340
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:263
+msgctxt "shortcuts dialog"
 msgid "Redo"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:346
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:268
+msgctxt "shortcuts dialog"
 msgid "Select All"
 msgstr "Fren-iten akk"
 
-#: src/resources/gtk/shortcuts-dialog.ui:352
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:273
+#, fuzzy
+msgctxt "shortcuts dialog"
 msgid "Select Page URL"
-msgstr ""
+msgstr "Fren amaɣnu"
 
-#: src/resources/gtk/shortcuts-dialog.ui:358
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:278
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Copy Page URL"
+msgstr "Nɣel URL"
+
+#: src/resources/gtk/shortcuts-dialog.blp:283
+msgctxt "shortcuts dialog"
 msgid "Search With Default Search Engine"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:364
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:288
+msgctxt "shortcuts dialog"
 msgid "Find"
 msgstr "Af-d"
 
-#: src/resources/gtk/shortcuts-dialog.ui:370
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:293
+msgctxt "shortcuts dialog"
 msgid "Next Find Result"
 msgstr ""
 
-#: src/resources/gtk/shortcuts-dialog.ui:376
-msgctxt "shortcut window"
+#: src/resources/gtk/shortcuts-dialog.blp:298
+msgctxt "shortcuts dialog"
 msgid "Previous Find Result"
 msgstr ""
 
-#: src/resources/gtk/synced-tabs-dialog.ui:18
-msgid "Synced Tabs"
+#: src/resources/gtk/site-menu-button.blp:12
+msgid "_Reader Mode"
 msgstr ""
 
-#: src/resources/gtk/synced-tabs-dialog.ui:36
-msgid ""
-"Below are the synced open tabs of your other devices that use Firefox Sync "
-"with this account. Open a tab by double clicking its name (tabs under Local "
-"Tabs cannot be opened)."
+#: src/resources/gtk/site-menu-button.blp:21
+msgid "_Find…"
+msgstr "Af-d…"
+
+#: src/resources/gtk/site-menu-button.blp:27
+msgid "_Print…"
+msgstr "Siggez…"
+
+#: src/resources/gtk/site-menu-button.blp:33 src/resources/gtk/tab-view.blp:38
+msgid "_Mute Tab"
 msgstr ""
 
-#: src/resources/gtk/webapp-additional-urls-dialog.ui:15
+#: src/resources/gtk/site-menu-button.blp:46
+#, fuzzy
+msgid "Add Search _Engine…"
+msgstr "Rnu tutlayt…"
+
+#: src/resources/gtk/site-menu-button.blp:52
+msgid "Text Enco_ding…"
+msgstr ""
+
+#: src/resources/gtk/site-menu-button.blp:57
+#, fuzzy
+msgid "_Security & Permissions"
+msgstr "Tisirag"
+
+#: src/resources/gtk/site-menu-button.blp:76
+msgctxt "tooltip"
+msgid "Zoom Out"
+msgstr "Semẓi"
+
+#: src/resources/gtk/site-menu-button.blp:82
+msgid "Restore Zoom"
+msgstr ""
+
+#: src/resources/gtk/site-menu-button.blp:91
+msgctxt "tooltip"
+msgid "Zoom In"
+msgstr "Semɣeṛ"
+
+#: src/resources/gtk/site-menu-button.blp:99
+#, fuzzy
+msgid "Site Menu"
+msgstr "Umuɣ agejdan"
+
+#: src/resources/gtk/tab-view.blp:7
+msgid "R_eload"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:13
+msgid "Reload _All Tabs"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:18
+msgid "_Duplicate"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:26
+msgid "P_in Tab"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:32
+msgid "Unp_in Tab"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:46
+msgid "Close Tabs to the _Left"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:51
+msgid "Close Tabs to the _Right"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:56
+msgid "Close _Other Tabs"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
+msgid "_Close"
+msgstr "Mdel (_C)"
+
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:5
 msgid "Additional URLs"
 msgstr ""
 
-#: src/resources/gtk/webapp-additional-urls-dialog.ui:32
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:12
 msgid ""
-"A URL that starts with any of the additional URLs will be opened by the web "
-"application. If you omit the URL scheme, the one from the currently loaded "
-"URL will be used."
+"URLs that start with the same base domain (example.com) will be opened by "
+"this web app"
 msgstr ""
 
-#: src/resources/gtk/webapp-additional-urls-dialog.ui:54
-msgctxt "Column header in the Additional URLs dialog"
-msgid "URL"
-msgstr "URL"
-
-#: src/resources/gtk/webapp-additional-urls-dialog.ui:81
-msgid "Add New URL"
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:16
+msgid "Base Domain"
 msgstr ""
 
-#: src/resources/gtk/webapp-additional-urls-dialog.ui:87
-msgid "Remove Selected URLs"
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:24
+msgid "Add URL"
 msgstr ""
 
-#: src/resources/gtk/webapp-additional-urls-dialog.ui:94
-msgid "C_lear All"
-msgstr ""
+#: src/resources/gtk/window.blp:24
+#, fuzzy
+msgid "Close _All Tabs"
+msgstr "Mde_l iccaren"
 
-#: src/search-provider/ephy-search-provider.c:214
+#: src/search-provider/ephy-search-provider.vala:67
 #, c-format
 msgid "Search the web for “%s”"
 msgstr ""
 
-#: src/search-provider/ephy-search-provider.c:224
+#: src/search-provider/ephy-search-provider.vala:71
 #, c-format
 msgid "Load “%s”"
 msgstr ""
 
-#: src/synced-tabs-dialog.c:194
-msgid "Local Tabs"
-msgstr ""
-
-#: src/webapp-provider/ephy-webapp-provider.c:120
+#: src/webapp-provider/ephy-webapp-provider.vala:65
 msgid "The install_token is required for the Install() method"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:126
+#: src/webapp-provider/ephy-webapp-provider.vala:70
 #, c-format
 msgid "The url passed was not valid: ‘%s’"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:132
+#: src/webapp-provider/ephy-webapp-provider.vala:74
 msgid "The name passed was not valid"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:144
+#: src/webapp-provider/ephy-webapp-provider.vala:81
 #, c-format
 msgid "Installing the web application ‘%s’ (%s) failed: %s"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:176
+#: src/webapp-provider/ephy-webapp-provider.vala:100
 #, c-format
 msgid "The desktop file ID passed ‘%s’ was not valid"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:185
+#: src/webapp-provider/ephy-webapp-provider.vala:107
 #, c-format
 msgid "The web application ‘%s’ does not exist"
 msgstr ""
 
-#: src/webapp-provider/ephy-webapp-provider.c:190
+#: src/webapp-provider/ephy-webapp-provider.vala:110
 #, c-format
 msgid "The web application ‘%s’ could not be deleted"
 msgstr ""
 
-#: src/webextension/api/runtime.c:161
-#, c-format
-msgid "Options for %s"
-msgstr ""
-
-#: src/window-commands.c:118
-msgid "GVDB File"
-msgstr "Afaylu GVDB"
-
-#: src/window-commands.c:119
+#: src/window-commands.vala:38
 msgid "HTML File"
 msgstr "Afaylu HTML"
 
-#: src/window-commands.c:120
+#: src/window-commands.vala:38
 msgid "Firefox"
 msgstr "Firefox"
 
-#: src/window-commands.c:121 src/window-commands.c:714
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chrome"
 msgstr "Chrome"
 
-#: src/window-commands.c:122 src/window-commands.c:715
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chromium"
 msgstr "Chromium"
 
-#: src/window-commands.c:137 src/window-commands.c:581
-#: src/window-commands.c:793
-msgid "Ch_oose File"
-msgstr "Fren afaylu (_O)"
+#: src/window-commands.vala:42
+#, fuzzy
+msgid "CSV File"
+msgstr "Afaylu GVDB"
 
-#: src/window-commands.c:139 src/window-commands.c:795
-#: src/window-commands.c:835
+#: src/window-commands.vala:146
+msgid "File Type"
+msgstr ""
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+#, fuzzy
+msgid "_Select File"
+msgstr "Fren amaɣnu"
+
+#: src/window-commands.vala:179
 msgid "I_mport"
 msgstr "Kter (_I)"
 
-#: src/window-commands.c:300 src/window-commands.c:385
-#: src/window-commands.c:432 src/window-commands.c:476
-#: src/window-commands.c:499 src/window-commands.c:515
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
 msgid "Bookmarks successfully imported!"
 msgstr ""
 
-#: src/window-commands.c:319
+#: src/window-commands.vala:223
 msgid "Select Profile"
 msgstr "Fren amaɣnu"
 
-#: src/window-commands.c:396 src/window-commands.c:443
-#: src/window-commands.c:673
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
 msgid "Choose File"
 msgstr "Fren afaylu"
 
-#: src/window-commands.c:564
+#: src/window-commands.vala:374
 msgid "Import Bookmarks"
 msgstr ""
 
-#: src/window-commands.c:594 src/window-commands.c:848
-msgid "From:"
-msgstr "Seg:"
-
-#: src/window-commands.c:634
-msgid "Bookmarks successfully exported!"
-msgstr ""
-
-#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
-#: src/window-commands.c:684
-msgid "bookmarks.html"
-msgstr "ticraḍ.html"
-
-#: src/window-commands.c:758
+#: src/window-commands.vala:396 src/window-commands.vala:431
 msgid "Passwords successfully imported!"
 msgstr ""
 
-#: src/window-commands.c:819
+#: src/window-commands.vala:482
 msgid "Import Passwords"
 msgstr ""
 
-#: src/window-commands.c:1063
-msgid "Epiphany Canary"
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+msgid "bookmarks.html"
+msgstr "ticraḍ.html"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
 msgstr ""
 
-#: src/window-commands.c:1086
-msgid "translator-credits"
+#. Translators: Only translate the part before ".csv" (e.g. "passwords")
+#: src/window-commands.vala:544
+#, fuzzy
+msgid "passwords.csv"
+msgstr "Awalen n uɛeddi"
+
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
 msgstr ""
 
-#: src/window-commands.c:1239
-msgid "Reload Website?"
+#: src/window-commands.vala:819
+msgid "New Web App"
 msgstr ""
 
-#: src/window-commands.c:1830
+#: src/window-commands.vala:863
 #, c-format
-msgid "The application “%s” is ready to be used"
+msgid "The app “%s” is ready to be used"
 msgstr ""
 
-#: src/window-commands.c:1833
+#: src/window-commands.vala:865
 #, c-format
-msgid "The application “%s” could not be created: %s"
+msgid "The app “%s” could not be created"
 msgstr ""
 
-#. Translators: Desktop notification when a new web app is created.
-#: src/window-commands.c:1843
-msgid "Launch"
-msgstr "Sekker"
-
-#: src/window-commands.c:1910
-msgid "Replace Existing Web App?"
-msgstr ""
-
-#: src/window-commands.c:1914
+#: src/window-commands.vala:941
 #, c-format
 msgid ""
 "An application named “%s” already exists, replacing it will overwrite it"
 msgstr ""
 
-#: src/window-commands.c:1919
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
+msgstr ""
+
+#: src/window-commands.vala:946
 msgid "_Replace"
 msgstr "Semselsi (_R)"
 
-#: src/window-commands.c:2268
+#: src/window-commands.vala:1209
+msgid "Reload Website?"
+msgstr ""
+
+#: src/window-commands.vala:1285
+msgid "Screenshot finished"
+msgstr ""
+
+#: src/window-commands.vala:1363
+#, c-format
+msgid "Search engine “%s” added"
+msgstr ""
+
+#: src/window-commands.vala:1388
+msgid "Show"
+msgstr ""
+
+#: src/window-commands.vala:1635
 msgid "HTML"
 msgstr "HTML"
 
-#: src/window-commands.c:2272
+#: src/window-commands.vala:1639
 msgid "MHTML"
 msgstr ""
 
-#: src/window-commands.c:2318
+#: src/window-commands.vala:1658
 msgid "PNG"
 msgstr "PNG"
 
-#: src/window-commands.c:2801
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr ""
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "Err-d"
+
+#: src/window-commands.vala:1913
 msgid "Enable Caret Browsing Mode?"
 msgstr ""
 
-#: src/window-commands.c:2802
+#: src/window-commands.vala:1914
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
 "want to enable caret browsing?"
 msgstr ""
 
-#: src/window-commands.c:2807
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "Sermed (_E)"
+
+#~ msgid "The GNOME Project"
+#~ msgstr "Asenfaṛ n GNOME"
+
+#, c-format
+#~ msgid "https://duckduckgo.com/?q=%s&amp;t=epiphany"
+#~ msgstr "https://duckduckgo.com/?q=%s&amp;t=epiphany"
+
+#, c-format
+#~ msgid "%s’s GNOME Web on %s"
+#~ msgstr "%s n Oculus Web ɣef %s"
+
+#~ msgid "Save Image As"
+#~ msgstr "Sekles tugna am…"
+
+#~ msgid "Extensions"
+#~ msgstr "Isiɣzaf"
+
+#~ msgid "_Name"
+#~ msgstr "Isem (_N)"
+
+#~ msgid "_Address"
+#~ msgstr "T_ansa"
+
+#~ msgid "All"
+#~ msgstr "Akk"
+
+#~ msgid "Author"
+#~ msgstr "Ameskar"
+
+#~ msgid "Version"
+#~ msgstr "Lqem"
+
+#~ msgid "Enabled"
+#~ msgstr "Yermed"
+
+#~ msgid "Mozilla Account"
+#~ msgstr "Amiḍan n Mozilla"
+
+#~ msgid "Logged in"
+#~ msgstr "Taqqneḍ"
+
+#~ msgid "_Save"
+#~ msgstr "_Sekles"
+
+#~ msgid "_Help"
+#~ msgstr "Tallalt (_H)"
+
+#~ msgid "_About Oculus Web"
+#~ msgstr "Ɣef Oculus Web"
+
+#~ msgctxt "shortcut window"
+#~ msgid "General"
+#~ msgstr "Amatu"
+
+#~ msgctxt "shortcut window"
+#~ msgid "New Window"
+#~ msgstr "Asfaylu amaynut"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Help"
+#~ msgstr "Tallalt"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Shortcuts"
+#~ msgstr "Inegzumen"
+
+#~ msgctxt "shortcut window"
+#~ msgid "New Tab"
+#~ msgstr "Mdel iccer amiran"
+
+#~ msgctxt "shortcut window"
+#~ msgid "History"
+#~ msgstr "Amazray"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Zoom In"
+#~ msgstr "Semɣeṛ"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Zoom Out"
+#~ msgstr "Semẓi"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Fullscreen"
+#~ msgstr "Agdil aččuran"
+
+#~ msgctxt "Column header in the Additional URLs dialog"
+#~ msgid "URL"
+#~ msgstr "URL"
+
+#~ msgid "Ch_oose File"
+#~ msgstr "Fren afaylu (_O)"
+
+#~ msgid "From:"
+#~ msgstr "Seg:"

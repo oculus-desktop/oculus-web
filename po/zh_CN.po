@@ -21,8 +21,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: epiphany master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/epiphany/issues/\n"
-"POT-Creation-Date: 2026-08-05 20:22+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2026-08-06 07:48+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
@@ -34,69 +34,91 @@ msgstr ""
 "X-Generator: Gtranslator 50.0\n"
 "X-DamnedLies-Scope: partial\n"
 
-#: data/org.gnome.Epiphany.desktop.in.in:2
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:6 embed/ephy-about-handler.c:206
-#: embed/ephy-about-handler.c:238 src/ephy-main.c:104 src/ephy-main.c:268
-#: src/ephy-main.c:429 src/window-commands.c:1231
-msgid "Web"
-msgstr "浏览器"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
 # 这样翻译，与GNOME开发者把这个浏览器改名的用意接近。
-#: data/org.gnome.Epiphany.desktop.in.in:3
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "网络浏览器"
 
-#: data/org.gnome.Epiphany.desktop.in.in:4
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:7
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "浏览网络"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Epiphany.desktop.in.in:6
-msgid "web;browser;internet;epiphany;"
-msgstr "web;browser;internet;epiphany;网络;浏览器;互联网;"
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr "web;browser;internet;网络;浏览器;互联网;"
 
-#: data/org.gnome.Epiphany.desktop.in.in:20
+#: data/com.oculusdesktop.web.desktop.in.in:20
 msgid "New Window"
 msgstr "新建窗口"
 
-#: data/org.gnome.Epiphany.desktop.in.in:24
+#: data/com.oculusdesktop.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "新建无痕窗口"
 
-#: data/org.gnome.epiphany.gschema.xml:13
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr "浏览器窗口"
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "光标浏览"
 
-#: data/org.gnome.epiphany.gschema.xml:17
+#: data/com.oculusdesktop.web.gschema.xml:16
 msgid "Home page"
 msgstr "主页"
 
-#: data/org.gnome.epiphany.gschema.xml:18
+#: data/com.oculusdesktop.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "用户主页的地址。"
 
-#: data/org.gnome.epiphany.gschema.xml:22
+#: data/com.oculusdesktop.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "默认搜索引擎"
 
-#: data/org.gnome.epiphany.gschema.xml:23
+#: data/com.oculusdesktop.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "默认使用的搜索引擎名称。"
 
-#: data/org.gnome.epiphany.gschema.xml:27
+#: data/com.oculusdesktop.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "隐身搜索引擎"
 
-#: data/org.gnome.epiphany.gschema.xml:28
+#: data/com.oculusdesktop.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "隐身模式中选择的搜索引擎名称。"
 
-#: data/org.gnome.epiphany.gschema.xml:39
+#: data/com.oculusdesktop.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "搜索引擎列表。"
 
-#: data/org.gnome.epiphany.gschema.xml:40
+#: data/com.oculusdesktop.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -108,28 +130,28 @@ msgstr ""
 "键：“name”是搜索引擎的名称。“url”是搜索词语被 %s 替换后的搜索网址。“bang”是搜"
 "索引擎的快捷键词语。"
 
-#: data/org.gnome.epiphany.gschema.xml:50
+#: data/com.oculusdesktop.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "启用搜索建议"
 
-#: data/org.gnome.epiphany.gschema.xml:51
+#: data/com.oculusdesktop.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "是否在地址栏结果中显示搜索建议。"
 
-#: data/org.gnome.epiphany.gschema.xml:55
+#: data/com.oculusdesktop.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "强制在新标签页中打开新窗口"
 
-#: data/org.gnome.epiphany.gschema.xml:56
+#: data/com.oculusdesktop.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr "对待打开新窗口请求时，强制在标签页中打开而不使用新窗口。"
 
-#: data/org.gnome.epiphany.gschema.xml:63
+#: data/com.oculusdesktop.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "是否自动恢复上一次会话"
 
-#: data/org.gnome.epiphany.gschema.xml:64
+#: data/com.oculusdesktop.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -138,13 +160,13 @@ msgstr ""
 "定义在启动过程中，如何恢复会话。允许的值有“always”（总是恢复程序先前的状"
 "态），“crashed”（仅当程序崩溃时恢复会话）。"
 
-#: data/org.gnome.epiphany.gschema.xml:68
+#: data/com.oculusdesktop.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
 msgstr "会话恢复时，是否延时加载非立即可见的标签页"
 
-#: data/org.gnome.epiphany.gschema.xml:69
+#: data/com.oculusdesktop.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -152,41 +174,41 @@ msgstr ""
 "当该选项设为真时，在会话恢复时用户切换到该标签页才开始加载内容，否则不会启动"
 "加载。"
 
-#: data/org.gnome.epiphany.gschema.xml:73
+#: data/com.oculusdesktop.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "广告封锁过滤器列表"
 
-#: data/org.gnome.epiphany.gschema.xml:74
+#: data/com.oculusdesktop.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
 msgstr "广告过滤器使用的带有过滤器规则的 JSON 格式网址列表。"
 
-#: data/org.gnome.epiphany.gschema.xml:78
+#: data/com.oculusdesktop.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "是否询问设置为默认浏览器"
 
-#: data/org.gnome.epiphany.gschema.xml:79
+#: data/com.oculusdesktop.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
 msgstr ""
 "当该选项设为真时，在当前浏览器在不是默认浏览器时将询问是否将其设为默认。"
 
-#: data/org.gnome.epiphany.gschema.xml:83
+#: data/com.oculusdesktop.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "以无痕模式启动"
 
-#: data/org.gnome.epiphany.gschema.xml:84
+#: data/com.oculusdesktop.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr "当该选项设为真时，浏览器总会以无痕模式启动"
 
-#: data/org.gnome.epiphany.gschema.xml:88
+#: data/com.oculusdesktop.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "激活清空数据项目。"
 
-#: data/org.gnome.epiphany.gschema.xml:89
+#: data/com.oculusdesktop.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -198,11 +220,11 @@ msgstr ""
 "本地存储数据，8 = 离线网页应用缓存，16 = IndexDB 数据库，32 = WebSQL 数据库，"
 "64 = 插件数据，128 = HSTS 策略缓存，256 = 智能追踪拦截数据。"
 
-#: data/org.gnome.epiphany.gschema.xml:95
+#: data/com.oculusdesktop.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr "缩放标签页大小以填满标签栏的空闲空间。"
 
-#: data/org.gnome.epiphany.gschema.xml:96
+#: data/com.oculusdesktop.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -210,19 +232,19 @@ msgstr ""
 "如果启用此选项，标签页将会占用整个标签栏的可用空间。该设置在 Pantheon 桌面下"
 "无效。"
 
-#: data/org.gnome.epiphany.gschema.xml:100
+#: data/com.oculusdesktop.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "底部显示地址栏"
 
-#: data/org.gnome.epiphany.gschema.xml:101
+#: data/com.oculusdesktop.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "是否在底部显示地址栏。"
 
-#: data/org.gnome.epiphany.gschema.xml:105
+#: data/com.oculusdesktop.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "标签栏显示策略。"
 
-#: data/org.gnome.epiphany.gschema.xml:106
+#: data/com.oculusdesktop.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -233,19 +255,19 @@ msgstr ""
 "有两个或以上标签页时显示标签栏）和“never”（从不显示标签栏）。该设置在 "
 "Pantheon 桌面下固定为\"always\"（总是显示标签栏）。"
 
-#: data/org.gnome.epiphany.gschema.xml:110
+#: data/com.oculusdesktop.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "关闭最后一个标签页时保持窗口打开"
 
-#: data/org.gnome.epiphany.gschema.xml:111
+#: data/com.oculusdesktop.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr "如果启用，在关闭最后一个标签页后应用窗口将不关闭。"
 
-#: data/org.gnome.epiphany.gschema.xml:115
+#: data/com.oculusdesktop.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "显示 WebKit 特性首选项页面。"
 
-#: data/org.gnome.epiphany.gschema.xml:116
+#: data/com.oculusdesktop.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -254,31 +276,31 @@ msgstr ""
 "控制首选项窗口是否显示允许开关实验性和开发中 WebKit 特性的页面。此设置在技术"
 "预览中被忽略，且总是使用 true。"
 
-#: data/org.gnome.epiphany.gschema.xml:120
+#: data/com.oculusdesktop.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr "在特性首选项页面中显示内部 WebKit 特性。"
 
-#: data/org.gnome.epiphany.gschema.xml:121
+#: data/com.oculusdesktop.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
 msgstr "控制首选项窗口中的特性页面是否显示内部 WebKit 特性。"
 
-#: data/org.gnome.epiphany.gschema.xml:127
+#: data/com.oculusdesktop.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "阅读模式下的字体样式。"
 
-#: data/org.gnome.epiphany.gschema.xml:128
+#: data/com.oculusdesktop.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
 msgstr "选择阅读模式下主题文字的风格。可选的值有 “sans”和“serif”。"
 
-#: data/org.gnome.epiphany.gschema.xml:132
+#: data/com.oculusdesktop.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "阅读模式下的配色方案。"
 
-#: data/org.gnome.epiphany.gschema.xml:133
+#: data/com.oculusdesktop.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -288,150 +310,152 @@ msgstr ""
 "选择阅读模式下的显示配色方案。可选的值有“light”（白底黑字）和“dark”（黑底白"
 "字）。在提供全局暗色样式首选项如 GNOME 42 及更新的系统上会忽略该设置。"
 
-#: data/org.gnome.epiphany.gschema.xml:139
+#: data/com.oculusdesktop.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "最小字体大小"
 
-#: data/org.gnome.epiphany.gschema.xml:143
-msgid "Use GNOME fonts"
-msgstr "使用 GNOME 字体"
+#: data/com.oculusdesktop.web.gschema.xml:142
+#, fuzzy
+msgid "Use system fonts"
+msgstr "使用自定义字体"
 
-#: data/org.gnome.epiphany.gschema.xml:144
-msgid "Use GNOME font settings."
+#: data/com.oculusdesktop.web.gschema.xml:143
+#, fuzzy
+msgid "Use the system font settings."
 msgstr "使用 GNOME 字体设置。"
 
-#: data/org.gnome.epiphany.gschema.xml:148
+#: data/com.oculusdesktop.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "自定义无衬线字体"
 
-#: data/org.gnome.epiphany.gschema.xml:149
+#: data/com.oculusdesktop.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
 msgstr "在设置了 use-gnome-fonts 时，这个值用来代替桌面无衬线字体。"
 
-#: data/org.gnome.epiphany.gschema.xml:153
+#: data/com.oculusdesktop.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "自定义衬线字体"
 
-#: data/org.gnome.epiphany.gschema.xml:154
+#: data/com.oculusdesktop.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
 msgstr "在设置了 use-gnome-fonts 时，这个值用来替代桌面衬线字体。"
 
-#: data/org.gnome.epiphany.gschema.xml:158
+#: data/com.oculusdesktop.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "自定义等宽字体"
 
-#: data/org.gnome.epiphany.gschema.xml:159
+#: data/com.oculusdesktop.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
 msgstr "在设置了 use-gnome-fonts 时，这个值用来替代桌面等宽字体。"
 
-#: data/org.gnome.epiphany.gschema.xml:163
+#: data/com.oculusdesktop.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "使用自定义 CSS"
 
-#: data/org.gnome.epiphany.gschema.xml:164
+#: data/com.oculusdesktop.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr "使用自定义 CSS 更改网站本身的 CSS。"
 
-#: data/org.gnome.epiphany.gschema.xml:168
+#: data/com.oculusdesktop.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "使用自定义 JS"
 
-#: data/org.gnome.epiphany.gschema.xml:169
+#: data/com.oculusdesktop.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "使用自定义 JS 来更改网站行为。"
 
-#: data/org.gnome.epiphany.gschema.xml:173
+#: data/com.oculusdesktop.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "启用拼写检查"
 
-#: data/org.gnome.epiphany.gschema.xml:174
+#: data/com.oculusdesktop.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "对所有可编辑区域中输入的文字进行拼写检查。"
 
-#: data/org.gnome.epiphany.gschema.xml:178
+#: data/com.oculusdesktop.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "默认编码"
 
-#: data/org.gnome.epiphany.gschema.xml:179
+#: data/com.oculusdesktop.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr "默认编码。只接受 WebKitGTK 能理解的值。"
 
-#: data/org.gnome.epiphany.gschema.xml:183
+#: data/com.oculusdesktop.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "语言"
 
-#: data/org.gnome.epiphany.gschema.xml:184
+#: data/com.oculusdesktop.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr "首选语言。填入一个带有地域代号的数组或“system”以使用当前地域设置。"
 
-#: data/org.gnome.epiphany.gschema.xml:188
+#: data/com.oculusdesktop.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "允许弹出窗口"
 
-#: data/org.gnome.epiphany.gschema.xml:189
+#: data/com.oculusdesktop.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr "允许网站使用 JavaScript 打开新窗口(若 JavaScript 已启用)。"
 
-#: data/org.gnome.epiphany.gschema.xml:193
+#: data/com.oculusdesktop.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "隐藏 cookie 横幅"
 
-#: data/org.gnome.epiphany.gschema.xml:194
+#: data/com.oculusdesktop.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "隐藏 cookie 横幅通知。"
 
-#: data/org.gnome.epiphany.gschema.xml:198
+#: data/com.oculusdesktop.web.gschema.xml:197
 msgid "User agent"
 msgstr "用户代理"
 
-#: data/org.gnome.epiphany.gschema.xml:199
+#: data/com.oculusdesktop.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
 msgstr ""
 "将用作用户代理(user agent)的字符串，用户代理用来向网络服务器标识浏览器。"
 
-#: data/org.gnome.epiphany.gschema.xml:203
+#: data/com.oculusdesktop.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "启用广告封锁"
 
-#: data/org.gnome.epiphany.gschema.xml:204
+#: data/com.oculusdesktop.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "是否屏蔽可能不想显示的网页内置广告。"
 
-#: data/org.gnome.epiphany.gschema.xml:208
+#: data/com.oculusdesktop.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "记住密码"
 
-#: data/org.gnome.epiphany.gschema.xml:209
+#: data/com.oculusdesktop.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "是否储存并预先填充网页中的密码。"
 
-#: data/org.gnome.epiphany.gschema.xml:213
+#: data/com.oculusdesktop.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "自动填充表单数据"
 
-#: data/org.gnome.epiphany.gschema.xml:214
+#: data/com.oculusdesktop.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "是否自动填充网站中的表单数据。"
 
-#: data/org.gnome.epiphany.gschema.xml:218
+#: data/com.oculusdesktop.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "启动站点特定的怪异模式"
 
-#: data/org.gnome.epiphany.gschema.xml:219
+#: data/com.oculusdesktop.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -439,19 +463,19 @@ msgstr ""
 "启动怪异模式可以使一些网站工作得更好。当调试一个特定问题时您可能想关闭这个设"
 "置。"
 
-#: data/org.gnome.epiphany.gschema.xml:223
+#: data/com.oculusdesktop.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "启用智能跟踪预防（ITP）"
 
-#: data/org.gnome.epiphany.gschema.xml:224
+#: data/com.oculusdesktop.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "是否启用智能跟踪预防。"
 
-#: data/org.gnome.epiphany.gschema.xml:228
+#: data/com.oculusdesktop.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "允许网站在本地存储数据"
 
-#: data/org.gnome.epiphany.gschema.xml:229
+#: data/com.oculusdesktop.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -459,23 +483,23 @@ msgstr ""
 "是否允许网站存储 Cookie、本地存储数据和 IndexedDB 数据库。禁用此功能将使许多"
 "网站工作不正常。"
 
-#: data/org.gnome.epiphany.gschema.xml:233
+#: data/com.oculusdesktop.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "新页面的默认缩放级别"
 
-#: data/org.gnome.epiphany.gschema.xml:237
+#: data/com.oculusdesktop.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "默认阅读器模式缩放级别。"
 
-#: data/org.gnome.epiphany.gschema.xml:238
+#: data/com.oculusdesktop.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "设置阅读器模式页面的缩放级别。"
 
-#: data/org.gnome.epiphany.gschema.xml:242
+#: data/com.oculusdesktop.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "启用自动搜索"
 
-#: data/org.gnome.epiphany.gschema.xml:243
+#: data/com.oculusdesktop.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -485,11 +509,11 @@ msgstr ""
 "是否在地址栏中所输入内容不像 URL 时自动使用互联网搜索。如该选项被禁用，除非在"
 "下拉菜单中选择搜索引擎，一切输入内容将作为 URL 访问。"
 
-#: data/org.gnome.epiphany.gschema.xml:247
+#: data/com.oculusdesktop.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "启用鼠标手势"
 
-#: data/org.gnome.epiphany.gschema.xml:248
+#: data/com.oculusdesktop.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -497,35 +521,35 @@ msgstr ""
 "是否启用鼠标手势。可用的鼠标手势类似 Opera 的行为，可使用鼠标中键 + 手势的操"
 "作激活。"
 
-#: data/org.gnome.epiphany.gschema.xml:252
+#: data/com.oculusdesktop.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "启用导航手势"
 
-#: data/org.gnome.epiphany.gschema.xml:253
+#: data/com.oculusdesktop.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "是否在启用前进和后退导航手势。"
 
-#: data/org.gnome.epiphany.gschema.xml:257
+#: data/com.oculusdesktop.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "上次上传的目录"
 
-#: data/org.gnome.epiphany.gschema.xml:258
+#: data/com.oculusdesktop.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "记录上次上传的目录"
 
-#: data/org.gnome.epiphany.gschema.xml:262
+#: data/com.oculusdesktop.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "上次下载的目录"
 
-#: data/org.gnome.epiphany.gschema.xml:263
+#: data/com.oculusdesktop.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "记录上次下载的目录"
 
-#: data/org.gnome.epiphany.gschema.xml:267
+#: data/com.oculusdesktop.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "硬件加速策略"
 
-#: data/org.gnome.epiphany.gschema.xml:268
+#: data/com.oculusdesktop.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -536,105 +560,87 @@ msgstr ""
 "和“never”（从不）。为了在嵌入式设备上获得可接受的性能，可能需要硬件加速，但会"
 "增加内存使用需求，并可能暴露严重的硬件特定图形驱动程序错误。"
 
-#: data/org.gnome.epiphany.gschema.xml:272
+#: data/com.oculusdesktop.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "总是询问下载目录"
 
-#: data/org.gnome.epiphany.gschema.xml:273
+#: data/com.oculusdesktop.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr "是否为每次下载任务提供目录选择器对话框。"
 
-#: data/org.gnome.epiphany.gschema.xml:277
+#: data/com.oculusdesktop.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "启用立即切换到新打开的标签页"
 
-#: data/org.gnome.epiphany.gschema.xml:278
+#: data/com.oculusdesktop.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "是否自动切换到新的标签页。"
 
-#: data/org.gnome.epiphany.gschema.xml:282
-msgid "Enable WebExtensions"
-msgstr "启用 WebExtensions"
-
-#: data/org.gnome.epiphany.gschema.xml:283
-msgid ""
-"Whether to enable WebExtensions. WebExtensions is a cross-browser system for "
-"extensions."
-msgstr "是否启用 WebExtensions。WebExtensions 是一种跨平台的扩展程序。"
-
-#: data/org.gnome.epiphany.gschema.xml:287
-msgid "Active WebExtensions"
-msgstr "已启用的 WebExtensions"
-
-#: data/org.gnome.epiphany.gschema.xml:288
-msgid "Indicates which WebExtensions are set to active."
-msgstr "指示哪个 WebExtensions 被启用。"
-
-#: data/org.gnome.epiphany.gschema.xml:292
+#: data/com.oculusdesktop.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "显示开发者操作"
 
-#: data/org.gnome.epiphany.gschema.xml:293
+#: data/com.oculusdesktop.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
 msgstr "是否显示开发者上下文菜单操作。这将允许使用“页面源”和“检查元素”操作。"
 
-#: data/org.gnome.epiphany.gschema.xml:297
+#: data/com.oculusdesktop.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "总是显示完整 URL"
 
-#: data/org.gnome.epiphany.gschema.xml:298
+#: data/com.oculusdesktop.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr "是否在地址栏中显示完整 URL，即使未聚焦。"
 
-#: data/org.gnome.epiphany.gschema.xml:302
+#: data/com.oculusdesktop.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "自动打开 URI"
 
-#: data/org.gnome.epiphany.gschema.xml:303
+#: data/com.oculusdesktop.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr "这是安全源到 URL 方案的权限映射。"
 
-#: data/org.gnome.epiphany.gschema.xml:309
+#: data/com.oculusdesktop.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "网页应用程序的附加 URL"
 
-#: data/org.gnome.epiphany.gschema.xml:310
+#: data/com.oculusdesktop.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "可以使用网页应用程序打开的 URL 列表"
 
-#: data/org.gnome.epiphany.gschema.xml:314
+#: data/com.oculusdesktop.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "网页应用中显示导航按钮"
 
-#: data/org.gnome.epiphany.gschema.xml:315
+#: data/com.oculusdesktop.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "是否在网页应用中显示导航按钮。"
 
-#: data/org.gnome.epiphany.gschema.xml:319
+#: data/com.oculusdesktop.web.gschema.xml:308
 msgid "Run in background"
 msgstr "在后台运行"
 
-#: data/org.gnome.epiphany.gschema.xml:320
+#: data/com.oculusdesktop.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
 msgstr "如果启用，应用程序将在关闭窗口后在后台继续运行。"
 
-#: data/org.gnome.epiphany.gschema.xml:324
+#: data/com.oculusdesktop.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "网页应用是系统级的"
 
-#: data/org.gnome.epiphany.gschema.xml:325
+#: data/com.oculusdesktop.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "如果启用，应用将不能被编辑或移除。"
 
-#: data/org.gnome.epiphany.gschema.xml:331
+#: data/com.oculusdesktop.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "下载文件夹"
 
-#: data/org.gnome.epiphany.gschema.xml:332
+#: data/com.oculusdesktop.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -642,207 +648,51 @@ msgstr ""
 "文件将被下载到的文件夹；“Downloads”表示使用默认文件夹，“Desktop”表示使用桌面"
 "文件夹。"
 
-#: data/org.gnome.epiphany.gschema.xml:339
+#: data/com.oculusdesktop.web.gschema.xml:328
 msgid "Window position"
 msgstr "窗口位置"
 
-#: data/org.gnome.epiphany.gschema.xml:340
+#: data/com.oculusdesktop.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr "新会话窗口使用的屏幕位置。"
 
-#: data/org.gnome.epiphany.gschema.xml:344
+#: data/com.oculusdesktop.web.gschema.xml:333
 msgid "Window size"
 msgstr "窗口大小"
 
-#: data/org.gnome.epiphany.gschema.xml:345
+#: data/com.oculusdesktop.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr "新会话窗口使用的窗口大小。"
 
-#: data/org.gnome.epiphany.gschema.xml:349
+#: data/com.oculusdesktop.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "最大化"
 
-#: data/org.gnome.epiphany.gschema.xml:350
+#: data/com.oculusdesktop.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
 msgstr "新会话窗口打开时是否应当自动最大化。"
 
-#: data/org.gnome.epiphany.gschema.xml:365
+#: data/com.oculusdesktop.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "禁用前进及后退按钮"
 
-#: data/org.gnome.epiphany.gschema.xml:366
+#: data/com.oculusdesktop.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
 msgstr "如果设为“true”，则禁用前进及后退按钮，以阻止用户直接访问最近的浏览历史"
 
-#: data/org.gnome.epiphany.gschema.xml:384
-msgid "Firefox Sync Token Server URL"
-msgstr "Firefox 同步令牌服务器 URL"
-
-#: data/org.gnome.epiphany.gschema.xml:385
-msgid "URL to a custom Firefox Sync token server."
-msgstr "自定义 Firefox 同步令牌服务器的 URL。"
-
-#: data/org.gnome.epiphany.gschema.xml:389
-msgid "Firefox Sync Accounts Server URL"
-msgstr "Firefox 同步账户服务器 URL"
-
-#: data/org.gnome.epiphany.gschema.xml:390
-msgid "URL to a custom Firefox Sync accounts server."
-msgstr "自定义 Firefox 同步账户服务器的 URL。"
-
-#: data/org.gnome.epiphany.gschema.xml:394
-msgid "Currently signed in sync user"
-msgstr "当前已登录到同步服务的用户"
-
-#: data/org.gnome.epiphany.gschema.xml:395
-msgid ""
-"The email linked to the Mozilla account used to sync data with Mozilla’s "
-"servers."
-msgstr "链接到 Mozilla 账户的电子邮件地址，用于与 Mozilla 服务器同步数据。"
-
-#: data/org.gnome.epiphany.gschema.xml:399
-msgid "Last sync timestamp"
-msgstr "最近一次同步的时间戳"
-
-#: data/org.gnome.epiphany.gschema.xml:400
-msgid "The UNIX time at which last sync was made in seconds."
-msgstr "最近一次同步的 UNIX 时间，按秒计。"
-
-#: data/org.gnome.epiphany.gschema.xml:404
-msgid "Sync device ID"
-msgstr "同步设备 ID"
-
-#: data/org.gnome.epiphany.gschema.xml:405
-msgid "The sync device ID of the current device."
-msgstr "当前设备的同步 ID。"
-
-#: data/org.gnome.epiphany.gschema.xml:409
-msgid "Sync device name"
-msgstr "同步设备名称"
-
-#: data/org.gnome.epiphany.gschema.xml:410
-msgid "The sync device name of the current device."
-msgstr "当前设备的同步设备名称。"
-
-#: data/org.gnome.epiphany.gschema.xml:414
-msgid "The sync frequency in minutes"
-msgstr "按分钟计的同步频率"
-
-#: data/org.gnome.epiphany.gschema.xml:415
-msgid "The number of minutes between two consecutive syncs."
-msgstr "连续两次同步之间间隔的分钟数。"
-
-#: data/org.gnome.epiphany.gschema.xml:419
-msgid "Sync data with Firefox"
-msgstr "与 Firefox 同步数据"
-
-#: data/org.gnome.epiphany.gschema.xml:420
-msgid ""
-"TRUE if Ephy collections should be synced with Firefox collections, FALSE "
-"otherwise."
-msgstr "如需要与 Firefox 同步数据则设为 TRUE，否则为 FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:424
-msgid "Enable bookmarks sync"
-msgstr "启用书签同步"
-
-#: data/org.gnome.epiphany.gschema.xml:425
-msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
-msgstr "如需要同步书签则设为 TRUE，否则为 FLASE。"
-
-#: data/org.gnome.epiphany.gschema.xml:429
-msgid "Bookmarks sync timestamp"
-msgstr "书签同步时间戳"
-
-#: data/org.gnome.epiphany.gschema.xml:430
-msgid "The timestamp at which last bookmarks sync was made."
-msgstr "最近一次同步书签的时间戳。"
-
-#: data/org.gnome.epiphany.gschema.xml:434
-#: data/org.gnome.epiphany.gschema.xml:449
-#: data/org.gnome.epiphany.gschema.xml:464
-msgid "Initial sync or normal sync"
-msgstr "初次同步或常规同步"
-
-#: data/org.gnome.epiphany.gschema.xml:435
-msgid ""
-"TRUE if bookmarks collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr "如需要初次同步书签则设为 TRUE，否则为 FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:439
-msgid "Enable passwords sync"
-msgstr "启用密码同步"
-
-#: data/org.gnome.epiphany.gschema.xml:440
-msgid "TRUE if passwords collection should be synced, FALSE otherwise."
-msgstr "如需要同步密码则设为 TRUE，否则为 FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:444
-msgid "Passwords sync timestamp"
-msgstr "密码同步时间戳"
-
-#: data/org.gnome.epiphany.gschema.xml:445
-msgid "The timestamp at which last passwords sync was made."
-msgstr "最近一次同步密码的时间戳。"
-
-#: data/org.gnome.epiphany.gschema.xml:450
-msgid ""
-"TRUE if passwords collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr "如需要初次同步密码则设为 TRUE，否则为 FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:454
-msgid "Enable history sync"
-msgstr "启用历史记录同步"
-
-#: data/org.gnome.epiphany.gschema.xml:455
-msgid "TRUE if history collection should be synced, FALSE otherwise."
-msgstr "如需要同步历史记录则设为 TRUE，否则为 FLASE。"
-
-#: data/org.gnome.epiphany.gschema.xml:459
-msgid "History sync timestamp"
-msgstr "历史记录同步时间戳"
-
-#: data/org.gnome.epiphany.gschema.xml:460
-msgid "The timestamp at which last history sync was made."
-msgstr "最近一次同步历史记录的时间戳。"
-
-#: data/org.gnome.epiphany.gschema.xml:465
-msgid ""
-"TRUE if history collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr "如需要初次同步历史记录则设为 TRUE，否则为 FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:469
-msgid "Enable open tabs sync"
-msgstr "启用标签页同步"
-
-#: data/org.gnome.epiphany.gschema.xml:470
-msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
-msgstr "如需要同步标签页则设为 TRUE，否则为 FALSE。"
-
-#: data/org.gnome.epiphany.gschema.xml:474
-msgid "Open tabs sync timestamp"
-msgstr "标签页同步时间戳"
-
-#: data/org.gnome.epiphany.gschema.xml:475
-msgid "The timestamp at which last open tabs sync was made."
-msgstr "最近一次同步标签页的时间戳。"
-
-#: data/org.gnome.epiphany.gschema.xml:486
+#: data/com.oculusdesktop.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr "主机请求使用麦克风权限时的决定"
 
-#: data/org.gnome.epiphany.gschema.xml:487
+#: data/com.oculusdesktop.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -852,12 +702,12 @@ msgstr ""
 "该选项用于保存在主机未获得使用用户麦克风权限时的选择。默认值“undecided”意味着"
 "浏览器需要询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.epiphany.gschema.xml:491
+#: data/com.oculusdesktop.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr "主机请求使用地理位置权限时的决定"
 
-#: data/org.gnome.epiphany.gschema.xml:492
+#: data/com.oculusdesktop.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -867,12 +717,12 @@ msgstr ""
 "该选项用于保存在主机未获得使用用户位置权限时的选择。默认值“undecided”意味着浏"
 "览器需要询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.epiphany.gschema.xml:496
+#: data/com.oculusdesktop.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr "主机请求使用通知权限时的决定"
 
-#: data/org.gnome.epiphany.gschema.xml:497
+#: data/com.oculusdesktop.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -882,12 +732,12 @@ msgstr ""
 "该选项用于保存在主机未获得显示通知时权限的选择。默认值“undecided”意味着浏览器"
 "需要询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.epiphany.gschema.xml:501
+#: data/com.oculusdesktop.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr "主机请求使用保存密码权限时的决定"
 
-#: data/org.gnome.epiphany.gschema.xml:502
+#: data/com.oculusdesktop.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -897,11 +747,11 @@ msgstr ""
 "该选项用于保存在主机未获得保存用户密码权限时的选择。默认值“undecided”意味着浏"
 "览器需要询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.epiphany.gschema.xml:506
+#: data/com.oculusdesktop.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr "主机请求使用摄像头权限时的决定"
 
-#: data/org.gnome.epiphany.gschema.xml:507
+#: data/com.oculusdesktop.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -911,11 +761,11 @@ msgstr ""
 "该选项用于保存在主机未获得使用用户摄像头权限时的选择。默认值“undecided”意味着"
 "浏览器需要询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.epiphany.gschema.xml:511
+#: data/com.oculusdesktop.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr "主机请求使用显示权限时的决定"
 
-#: data/org.gnome.epiphany.gschema.xml:512
+#: data/com.oculusdesktop.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -925,12 +775,12 @@ msgstr ""
 "该选项用于保存指定主机是否获得访问用户显示内容的权限。默认值“undecided”意味着"
 "浏览器需要询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.epiphany.gschema.xml:516
+#: data/com.oculusdesktop.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr "网站请求使用通知权限时"
 
-#: data/org.gnome.epiphany.gschema.xml:517
+#: data/com.oculusdesktop.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -940,11 +790,11 @@ msgstr ""
 "该选项用于设置指定网站申请通知权限时的行为。默认值“undecided”意味着浏览器需要"
 "询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.epiphany.gschema.xml:521
+#: data/com.oculusdesktop.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr "网站请求使用自动播放权限时"
 
-#: data/org.gnome.epiphany.gschema.xml:522
+#: data/com.oculusdesktop.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -954,112 +804,88 @@ msgstr ""
 "该选项用于设置指定网站申请自动播放权限时的行为。默认值“undecided”意味着浏览器"
 "需要询问用户并请求权限，“allow”和“deny”则指示浏览器自动提交决定。"
 
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:9
-msgid ""
-"The web browser for GNOME, featuring tight integration with the desktop and "
-"a simple and intuitive user interface that allows you to focus on your web "
-"pages. If you’re looking for a simple, clean, beautiful view of the web, "
-"this is the browser for you."
-msgstr ""
-"GNOME 桌面的网络浏览器，与桌面紧密集成，用户界面简单直观，使您能够专注于网页"
-"浏览。如果需要的是简单，干净，美观的网页体验，这就是您的选择。"
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:15
-msgid "Web is often referred to by its code name, Epiphany."
-msgstr "人们一般用 GNOME 浏览器的代号将其称为 Epiphany。"
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:21
-msgid "A browser window"
-msgstr "浏览器窗口"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:36
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:38 src/window-commands.c:1241
-msgid "The GNOME Project"
-msgstr "GNOME 项目"
-
-#: embed/ephy-about-handler.c:117 embed/ephy-about-handler.c:119
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
 msgid "Memory usage"
 msgstr "内存使用"
 
-#: embed/ephy-about-handler.c:172
+#: embed/ephy-about-handler.vala:111
 #, c-format
 msgid "Version %s"
 msgstr "版本 %s"
 
-#: embed/ephy-about-handler.c:203
-msgid "About Web"
-msgstr "关于浏览器"
+#: embed/ephy-about-handler.vala:113
+msgid "Oculus Web Technology Preview"
+msgstr "Oculus Web 技术预览"
 
-#: embed/ephy-about-handler.c:208 src/window-commands.c:1233
-msgid "Epiphany Technology Preview"
-msgstr "Epiphany 技术预览"
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr "关于Oculus Web"
 
-#: embed/ephy-about-handler.c:211
+#: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
 msgstr "简单、干净、美观的网页浏览体验"
 
 #. Displayed when opening applications without any installed web apps.
-#: embed/ephy-about-handler.c:275 embed/ephy-about-handler.c:278
-#: embed/ephy-about-handler.c:346 embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
 msgid "Apps"
 msgstr "应用"
 
-#: embed/ephy-about-handler.c:279
+#: embed/ephy-about-handler.vala:177
 msgid "List of installed web apps"
 msgstr "已安装的网页应用列表"
 
 #. Translators: Desktop notification when a new web app is created.
-#: embed/ephy-about-handler.c:331 src/window-commands.c:2026
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
 msgid "Launch"
 msgstr "启动"
 
-#: embed/ephy-about-handler.c:331
+#: embed/ephy-about-handler.vala:218
 msgid "Delete"
 msgstr "删除"
 
 #. Note for translators: this refers to the installation date.
-#: embed/ephy-about-handler.c:333
+#: embed/ephy-about-handler.vala:220
 msgid "Installed on:"
 msgstr "安装时间："
 
-#: embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:241
 msgid ""
 "You can add your favorite website by clicking <b>Install as Web App…</b> "
 "within the page menu."
 msgstr "您可以通过点击页面菜单内的<b>安装为网页应用...</b>来添加您喜爱的网站。"
 
 #. Displayed when opening the browser for the first time.
-#: embed/ephy-about-handler.c:478
-msgid "Welcome to Web"
-msgstr "欢迎使用网络浏览器"
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr "欢迎使用Oculus Web"
 
-#: embed/ephy-about-handler.c:478
+#: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
 msgstr "开始浏览，而且您最常访问的网站将会显示在这里。"
 
-#: embed/ephy-about-handler.c:514
+#: embed/ephy-about-handler.vala:337
 #: embed/web-process-extension/resources/js/overview.js:165
 msgid "Remove from overview"
 msgstr "从概览中移除"
 
-#: embed/ephy-about-handler.c:515
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:313
 msgid "Unpin from overview"
 msgstr "从概览中取消固定"
 
-#: embed/ephy-about-handler.c:515
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:317
 msgid "Pin to overview"
 msgstr "固定到概览"
 
-#: embed/ephy-about-handler.c:604 embed/ephy-about-handler.c:605
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
 msgid "Private Browsing"
 msgstr "隐私浏览"
 
-#: embed/ephy-about-handler.c:606
+#: embed/ephy-about-handler.vala:395
 msgid ""
 "You are currently browsing incognito. Pages viewed in this mode will not "
 "show up in your browsing history and all stored information will be cleared "
@@ -1068,12 +894,12 @@ msgstr ""
 "您正在无痕浏览网页。在该模式下，访问过的页面不会显示在浏览历史中且储存的全部"
 "信息也将在该窗口关闭后清除。下载的文件将会保留。"
 
-#: embed/ephy-about-handler.c:610
+#: embed/ephy-about-handler.vala:396
 msgid ""
 "Incognito mode hides your activity only from people using this computer."
 msgstr "无痕模式只能让使用此计算机的用户看不到您的活动。"
 
-#: embed/ephy-about-handler.c:612
+#: embed/ephy-about-handler.vala:397
 msgid ""
 "It will not hide your activity from your employer if you are at work. Your "
 "internet service provider, your government, other governments, the websites "
@@ -1082,161 +908,149 @@ msgstr ""
 "无痕模式不能在工作中对雇主隐藏您的活动。您的互联网服务提供商、政府或其他政府"
 "机构，您访问的网站，以及广告提供商依然可以追踪您。"
 
-#: embed/ephy-client-certificate-manager.c:310
-msgid "PIN required"
-msgstr "需要 PIN 码"
-
-#: embed/ephy-client-certificate-manager.c:313
+#: embed/ephy-client-certificate-manager.vala:242
 #, c-format
 msgid "Please enter PIN for %s, to authenticate at %s:%d."
 msgstr "请输入PIN码进行 %s，以便在 %s:%d 进行身份验证。"
 
-#: embed/ephy-client-certificate-manager.c:321
-#: embed/ephy-client-certificate-manager.c:445 embed/ephy-download.c:765
-#: embed/ephy-web-view.c:1349 src/ephy-history-dialog.c:860
-#: src/ephy-passwords-view.c:156 src/ephy-shell.c:418 src/ephy-window.c:275
-#: src/ephy-window.c:2338 src/preferences/autofill-view.c:365
-#: src/preferences/extension-view.c:115
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr "需要 PIN 码"
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
 #: src/resources/gtk/bookmark-properties.blp:29
-#: src/resources/gtk/firefox-sync-dialog.blp:100
-#: src/resources/gtk/history-dialog.blp:55
-#: src/resources/gtk/prefs-lang-dialog.blp:16 src/window-commands.c:364
-#: src/window-commands.c:569 src/window-commands.c:935
-#: src/window-commands.c:1411 src/window-commands.c:2119
-#: src/window-commands.c:3229
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
 msgid "_Cancel"
 msgstr "取消(_C)"
 
-#: embed/ephy-client-certificate-manager.c:322
+#: embed/ephy-client-certificate-manager.vala:250
 msgid "_Login"
 msgstr "登录(_L)"
 
-#: embed/ephy-client-certificate-manager.c:334
+#: embed/ephy-client-certificate-manager.vala:256
 msgid "PIN"
 msgstr "PIN"
 
-#: embed/ephy-client-certificate-manager.c:430
-msgid "Select certificate"
-msgstr "选择证书"
-
-#: embed/ephy-client-certificate-manager.c:434
+#: embed/ephy-client-certificate-manager.vala:338
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication "
 "for %s."
 msgstr "网站 %s:%d 要求您提供用于%s身份验证的证书。"
 
-#: embed/ephy-client-certificate-manager.c:439
+#: embed/ephy-client-certificate-manager.vala:341
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication."
 msgstr "网站 %s:%d 要求您提供用于身份验证的证书。"
 
-#: embed/ephy-client-certificate-manager.c:446 src/window-commands.c:368
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr "选择证书"
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
 msgid "_Select"
 msgstr "选中(_S)"
 
-#: embed/ephy-client-certificate-manager.c:488
+#: embed/ephy-client-certificate-manager.vala:382
 msgid "Remember Decision"
 msgstr "记住决定"
 
-#: embed/ephy-client-certificate-manager.c:491
+#: embed/ephy-client-certificate-manager.vala:385
 msgid "Never"
 msgstr "永不"
 
-#: embed/ephy-client-certificate-manager.c:492
+#: embed/ephy-client-certificate-manager.vala:386
 msgid "For Session"
 msgstr "仅会话"
 
-#: embed/ephy-client-certificate-manager.c:493
+#: embed/ephy-client-certificate-manager.vala:387
 msgid "Permanently"
 msgstr "永久"
 
-#: embed/ephy-download.c:713 src/preferences/prefs-general-page.c:589
-msgid "Select a Directory"
-msgstr "选择目录"
-
-#: embed/ephy-download.c:721
-msgid "Select the Destination"
-msgstr "选择目标位置"
-
-#: embed/ephy-download.c:763
+#: embed/ephy-download.vala:295
 msgid "Download Requested"
 msgstr "已请求下载"
 
-#: embed/ephy-download.c:766
+#: embed/ephy-download.vala:299
 msgid "_Download"
 msgstr "下载(_D)"
 
 #. Type
-#: embed/ephy-download.c:794
+#: embed/ephy-download.vala:310
 #, c-format
 msgid "Type: %s (%s)"
 msgstr "类型：%s (%s)"
 
 #. Source
-#: embed/ephy-download.c:800
+#: embed/ephy-download.vala:318
 #, c-format
 msgid "Source: %s"
 msgstr "来源：%s"
 
 #. Question
-#: embed/ephy-download.c:806
+#: embed/ephy-download.vala:326
 msgid "Where do you want to save the file?"
 msgstr "您想将文件保存到哪里？"
 
 #. Translators: a desktop notification when a download finishes.
-#: embed/ephy-download.c:965
+#: embed/ephy-download.vala:440
 #, c-format
 msgid "Finished downloading %s"
 msgstr "已完成下载 %s"
 
 #. Translators: the title of the notification.
-#: embed/ephy-download.c:967 src/ephy-window.c:4131
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
 msgid "Download finished"
 msgstr "已完成下载"
 
-#. Translators: 'ESC' and 'F11' are keyboard keys.
-#: embed/ephy-embed.c:554
-#, c-format
-msgid "Press %s to exit fullscreen"
-msgstr "按下 %s 退出全屏模式"
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "选择目录"
 
-#: embed/ephy-embed.c:554
-msgid "ESC"
-msgstr "ESC"
+#: embed/ephy-download.vala:619
+msgid "Select the Destination"
+msgstr "选择目标位置"
 
-#: embed/ephy-embed.c:554
-msgid "F11"
-msgstr "F11"
-
-#. Translators: this means WebDriver control.
-#: embed/ephy-embed.c:828
-msgid "Web is being controlled by automation"
-msgstr "浏览器正被自动化控制"
-
-#: embed/ephy-embed-autofill.c:116
+#: embed/ephy-embed-autofill.vala:82
 msgid "Autofill All Fields"
 msgstr "自动填充所有区域"
 
-#: embed/ephy-embed-autofill.c:125
+#: embed/ephy-embed-autofill.vala:87
 msgid "Autofill Personal Fields"
 msgstr "自动填充个人区域"
 
-#: embed/ephy-embed-autofill.c:133
+#: embed/ephy-embed-autofill.vala:92
 msgid "Fill This Field"
 msgstr "填充该区域"
 
-#: embed/ephy-embed-autofill.c:141
+#: embed/ephy-embed-autofill.vala:96
 msgid "Do Not Autofill"
 msgstr "不要自动填充"
 
-#: embed/ephy-embed-shell.c:708
-#, c-format
-msgid "URI %s not authorized to access Epiphany resource %s"
-msgstr "URI %s 未被授权访问 Epiphany 资源 %s"
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "空白页"
 
-#: embed/ephy-embed-utils.c:74
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "新建标签页"
+
+#: embed/ephy-embed-shell.vala:554
+#, c-format
+msgid "URI %s not authorized to access Oculus Web resource %s"
+msgstr "URI %s 未被授权访问 Oculus Web 资源 %s"
+
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr "给“%s”发送电子邮件"
@@ -1249,309 +1063,319 @@ msgstr "给“%s”发送电子邮件"
 #. * when you hover such link, at the same place as regular URLs when you hover
 #. * a link in a web page.
 #.
-#: embed/ephy-embed-utils.c:86
+#: embed/ephy-embed-utils.vala:84
 #, c-format
 msgid ", “%s”"
 msgstr "，“%s”"
 
-#: embed/ephy-embed-utils.h:32
-msgid "Blank page"
-msgstr "空白页"
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr "Oculus Web正被自动化控制"
 
-#. Title for the blank page
-#: embed/ephy-embed-utils.h:33 src/resources/gtk/action-bar-start.blp:104
-msgid "New Tab"
-msgstr "新建标签页"
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr "按下 %s 退出全屏模式"
 
-#: embed/ephy-encodings.c:59
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr "ESC"
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr "F11"
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "阿拉伯语(IBM-864)(_I)"
 
-#: embed/ephy-encodings.c:60
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "阿拉伯语(ISO-8859-6)(_8)"
 
-#: embed/ephy-encodings.c:61
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "阿拉伯语(MacArabic)(_M)"
 
-#: embed/ephy-encodings.c:62
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "阿拉伯语(Windows-1256)(_W)"
 
-#: embed/ephy-encodings.c:63
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr "波罗的海语言 (ISO-8859-13)(_I)"
 
-#: embed/ephy-encodings.c:64
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr "波罗的海语言 (ISO-8859-4)(_S)"
 
-#: embed/ephy-encodings.c:65
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr "波罗的海语言 (Windows-1257)(_W)"
 
-#: embed/ephy-encodings.c:66
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr "亚美尼亚语(ARMSCII-8)(_A)"
 
-#: embed/ephy-encodings.c:67
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr "格鲁吉亚语(GEOSTD8)(_G)"
 
-#: embed/ephy-encodings.c:68
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr "中欧 (IBM-852)(_I)"
 
-#: embed/ephy-encodings.c:69
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr "中欧 (ISO-8859-2)(_S)"
 
-#: embed/ephy-encodings.c:70
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr "中欧 (MacCE)(_M)"
 
-#: embed/ephy-encodings.c:71
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr "中欧 (Windows-1250)(_W)"
 
-#: embed/ephy-encodings.c:72
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr "简体中文 (GB18030)(_G)"
 
-#: embed/ephy-encodings.c:73
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr "简体中文 (GB2312)(_B)"
 
-#: embed/ephy-encodings.c:74
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr "简体中文 (GBK)(_K)"
 
-#: embed/ephy-encodings.c:75
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr "简体中文 (HZ)(_H)"
 
-#: embed/ephy-encodings.c:76
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr "简体中文 (ISO-2022-CN)(_I)"
 
-#: embed/ephy-encodings.c:77
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr "繁体中文 (Big5)(_5)"
 
-#: embed/ephy-encodings.c:78
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr "繁体中文 (Big5-HKSCS)(_S)"
 
-#: embed/ephy-encodings.c:79
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr "繁体中文 (EUC-TW)(_E)"
 
-#: embed/ephy-encodings.c:80
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr "斯拉夫语(IBM-855)(_I)"
 
-#: embed/ephy-encodings.c:81
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr "斯拉夫语(ISO-8859-5)(_S)"
 
-#: embed/ephy-encodings.c:82
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr "斯拉夫语(ISO-IR-111)(_O)"
 
-#: embed/ephy-encodings.c:83
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr "斯拉夫语(KOI8-R)(_K)"
 
-#: embed/ephy-encodings.c:84
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr "斯拉夫语(MacCyrillic)(_M)"
 
-#: embed/ephy-encodings.c:85
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr "斯拉夫语(Windows-1251)(_W)"
 
-#: embed/ephy-encodings.c:86
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr "斯拉夫语/俄语(IBM-866)(_R)"
 
-#: embed/ephy-encodings.c:87
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr "希腊语(ISO-8859-7)(_I)"
 
-#: embed/ephy-encodings.c:88
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr "希腊语(MacGreek)(_M)"
 
-#: embed/ephy-encodings.c:89
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr "希腊语(Windows-1253)(_W)"
 
-#: embed/ephy-encodings.c:90
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr "克罗地亚语(MacCroation)(_M)"
 
-#: embed/ephy-encodings.c:91
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr "旁遮普语(MacGurmukhi)(_G)"
 
-#: embed/ephy-encodings.c:92
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr "北印度语(MacDevanagari)(_D)"
 
-#: embed/ephy-encodings.c:93
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr "希伯来语(IBM-862)(_I)"
 
-#: embed/ephy-encodings.c:94
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr "希伯来语(ISO-8859-8-I)(_O)"
 
-#: embed/ephy-encodings.c:95
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr "希伯来语(MacHebrew)(_M)"
 
-#: embed/ephy-encodings.c:96
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr "希伯来语(Windows-1255)(_W)"
 
-#: embed/ephy-encodings.c:97
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr "视觉希伯来语(ISO-8859-8)(_V)"
 
-#: embed/ephy-encodings.c:98
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr "日语(EUC-JP)(_E)"
 
-#: embed/ephy-encodings.c:99
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr "日语(ISO-2022-JP)(_I)"
 
-#: embed/ephy-encodings.c:100
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr "日语(_Shift-JIS)(_S)"
 
-#: embed/ephy-encodings.c:101
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr "朝鲜语(EUC-KR)(_E)"
 
-#: embed/ephy-encodings.c:102
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr "朝鲜语(ISO-2022-KR)(_I)"
 
-#: embed/ephy-encodings.c:103
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr "朝鲜语(JOHAB)(_J)"
 
-#: embed/ephy-encodings.c:104
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr "朝鲜语(UHC)(_U)"
 
-#: embed/ephy-encodings.c:105
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr "凯尔特语(ISO-8859-14))(_C)"
 
-#: embed/ephy-encodings.c:106
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr "冰岛语(MacIcelandic)(_I)"
 
-#: embed/ephy-encodings.c:107
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr "日耳曼语(ISO-8859-10)(_N)"
 
-#: embed/ephy-encodings.c:108
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr "波斯语(MacFarsi)(_P)"
 
-#: embed/ephy-encodings.c:109
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr "克罗地亚语(MacCroation)(_C)"
 
-#: embed/ephy-encodings.c:110
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr "罗马尼亚语(MacRomanian)(_R)"
 
-#: embed/ephy-encodings.c:111
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr "罗马尼亚语(ISO-8859-16)(_O)"
 
-#: embed/ephy-encodings.c:112
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr "南欧 (ISO-8859-3)(_E)"
 
-#: embed/ephy-encodings.c:113
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr "泰语(TIS-620)(_6)"
 
-#: embed/ephy-encodings.c:114
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr "泰语(ISO-8859-11)(_O)"
 
-#: embed/ephy-encodings.c:115
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr "泰语(Windows-874)(_T)"
 
-#: embed/ephy-encodings.c:116
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr "土耳其语(IBM-857)(_I)"
 
-#: embed/ephy-encodings.c:117
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr "土耳其语(ISO-8859-9)(_S)"
 
-#: embed/ephy-encodings.c:118
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr "土耳其语(MacTurkish)(_M)"
 
-#: embed/ephy-encodings.c:119
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr "土耳其语(Windows-1254)(_W)"
 
-#: embed/ephy-encodings.c:120
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr "Unicode (UTF-8)(_8)"
 
-#: embed/ephy-encodings.c:121
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr "斯拉夫语/乌克兰语(KOI8-U)(_K)"
 
-#: embed/ephy-encodings.c:122
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr "斯拉夫语/乌克兰语(MacUkrainian)(_U)"
 
-#: embed/ephy-encodings.c:123
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr "越南语(TCVN)(_T)"
 
-#: embed/ephy-encodings.c:124
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr "越南语(VISCII)(_V)"
 
-#: embed/ephy-encodings.c:125
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr "越南语(VPS)(_P)"
 
-#: embed/ephy-encodings.c:126
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr "越南语(Windows-1258)(_W)"
 
-#: embed/ephy-encodings.c:127
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr "西方 (IBM-850)(_I)"
 
-#: embed/ephy-encodings.c:128
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr "西方 (ISO-8859-1)(_I)"
 
-#: embed/ephy-encodings.c:129
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr "西方 (ISO-8859-15)(_O)"
 
-#: embed/ephy-encodings.c:130
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr "西方 (MacRoman)(_M)"
 
-#: embed/ephy-encodings.c:131
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr "西方 (Windows-1252(_W)"
 
@@ -1559,208 +1383,234 @@ msgstr "西方 (Windows-1252(_W)"
 #. * pollute the "related" part of the encodings menu with them, so we
 #. * set the language group to 0 here.
 #.
-#: embed/ephy-encodings.c:137
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr "英语(US-ASCII)(_U)"
 
-#: embed/ephy-encodings.c:138
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "Unicode (UTF-16 BE)(_1)"
 
-#: embed/ephy-encodings.c:139
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "Unicode (UTF-16 LE)(_6)"
 
-#: embed/ephy-encodings.c:140
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "Unicode (UTF-32 BE)(_3)"
 
-#: embed/ephy-encodings.c:141
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "Unicode (UTF-32 LE)(_2)"
 
 #. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
-#: embed/ephy-encodings.c:220
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "未知(%s)"
 
-#: embed/ephy-find-toolbar.c:286
+#: embed/ephy-find-toolbar.vala:74
 msgid "Type to search…"
 msgstr "输入要搜索的内容…"
 
-#: embed/ephy-find-toolbar.c:292
+#: embed/ephy-find-toolbar.vala:80
 msgid "Find previous occurrence of the search string"
 msgstr "查找所搜索字符串上次出现之处"
 
-#: embed/ephy-find-toolbar.c:299
+#: embed/ephy-find-toolbar.vala:87
 msgid "Find next occurrence of the search string"
 msgstr "查找搜索字符串下次出现之处"
 
-#: embed/ephy-find-toolbar.c:319
+#: embed/ephy-find-toolbar.vala:107
 msgid "_Case Sensitive"
 msgstr "区分大小写(_C)"
 
-#: embed/ephy-find-toolbar.c:320
+#: embed/ephy-find-toolbar.vala:108
 msgid "Match Whole _Word Only"
 msgstr "仅匹配整个单词(_W)"
 
-#: embed/ephy-find-toolbar.c:323
+#: embed/ephy-find-toolbar.vala:110
 msgid "Search Options"
 msgstr "搜索选项"
 
-#: embed/ephy-reader-handler.c:316
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
 msgid "%s is not a valid URI"
 msgstr "%s 不是有效的 URI"
 
-#: embed/ephy-search-entry.c:491
+#: embed/ephy-search-entry.vala:109
 msgid "Text not found"
 msgstr "未找到文本"
 
-#: embed/ephy-search-entry.c:495
+#: embed/ephy-search-entry.vala:113
 msgid "Search wrapped back to the top"
 msgstr "搜索环绕回顶部"
 
-#: embed/ephy-web-view.c:247 lib/ephy-file-dialog-utils.c:76
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
 msgid "All files"
 msgstr "全部文件"
 
-#: embed/ephy-web-view.c:256 lib/ephy-file-dialog-utils.c:64
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
 msgid "All supported types"
 msgstr "支持的全部类型"
 
 #. Translators: Message appears when insecure password form is focused.
-#: embed/ephy-web-view.c:623
+#: embed/ephy-web-view.vala:672
 msgid "This form is not secure ‒ passwords will not be kept private"
 msgstr "此表格不安全 - 密码不会被保密"
 
-#: embed/ephy-web-view.c:624 embed/ephy-web-view.c:3614
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
 msgid "_Dismiss"
 msgstr "撤消(_D)"
 
-#: embed/ephy-web-view.c:799
+#: embed/ephy-web-view.vala:870
 msgid "Web process crashed"
 msgstr "网页进程已崩溃"
 
-#: embed/ephy-web-view.c:802
+#: embed/ephy-web-view.vala:873
 msgid "Web process terminated due to exceeding memory limit"
 msgstr "网页进程因为超出内存限制已被终止"
 
-#: embed/ephy-web-view.c:805
+#: embed/ephy-web-view.vala:876
 msgid "Web process terminated by API request"
 msgstr "网页进程被 API 请求终止"
 
-#: embed/ephy-web-view.c:850
+#: embed/ephy-web-view.vala:922
 msgid "Page Unresponsive"
 msgstr "页面无响应"
 
-#: embed/ephy-web-view.c:853
+#: embed/ephy-web-view.vala:923
 #, c-format
 msgid "The current page “%s” is not responding"
 msgstr "当前页面 %s 无响应"
 
-#: embed/ephy-web-view.c:857
+#: embed/ephy-web-view.vala:926
 msgid "_Wait"
 msgstr "等待(_W)"
 
-#: embed/ephy-web-view.c:858
+#: embed/ephy-web-view.vala:927
 msgid "Force _Stop"
 msgstr "强制停止(_S)"
 
 #. translators: %s here is the address of the web page
-#: embed/ephy-web-view.c:1104
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr "正在加载“%s”…"
 
-#: embed/ephy-web-view.c:1106 embed/ephy-web-view.c:1112
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "正在载入…"
 
-#: embed/ephy-web-view.c:1342
-msgid "Delete Web App?"
-msgstr "删除网页应用吗？"
-
-#: embed/ephy-web-view.c:1345
+#: embed/ephy-web-view.vala:1495
 #, c-format
 msgid ""
 "“%s” will be removed. You will have to re-install the website as an app from "
 "the menu to use it again."
 msgstr "“%s”将被移除。您必须通过菜单重新将该网站安装为应用才能再次使用它。"
 
-#: embed/ephy-web-view.c:1350 src/ephy-passwords-view.c:157
-#: src/preferences/autofill-view.c:366 src/resources/gtk/history-dialog.blp:144
+#: embed/ephy-web-view.vala:1497
+msgid "Delete Web App?"
+msgstr "删除网页应用吗？"
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
 msgid "_Delete"
 msgstr "删除(_D)"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1778
+#: embed/ephy-web-view.vala:1891
 msgid ""
 "This website presented identification that belongs to a different website."
 msgstr "此站点给出了一个其他站点的证书。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1783
+#: embed/ephy-web-view.vala:1896
 msgid ""
 "This website’s identification is too old to trust. Check the date on your "
 "computer’s calendar."
 msgstr "此站点的证书因太老而无法信任。请检查计算机的时间是否正确。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1788
+#: embed/ephy-web-view.vala:1901
 msgid "This website’s identification was not issued by a trusted organization."
 msgstr "此站点的证书不是由可信的组织签发。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1793
+#: embed/ephy-web-view.vala:1906
 msgid ""
 "This website’s identification could not be processed. It may be corrupted."
 msgstr "此站点的证书无法处理。可能已经损坏。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1798
+#: embed/ephy-web-view.vala:1911
 msgid ""
 "This website’s identification has been revoked by the trusted organization "
 "that issued it."
 msgstr "此站点的证书已经被发布它的可信组织吊销。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1803
+#: embed/ephy-web-view.vala:1916
 msgid ""
 "This website’s identification cannot be trusted because it uses very weak "
 "encryption."
 msgstr "此站点的证书不受信任，因为使用了非常弱的加密。"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1808
+#: embed/ephy-web-view.vala:1921
 msgid ""
 "This website’s identification is only valid for future dates. Check the date "
 "on your computer’s calendar."
 msgstr "此站点的证书尚未到生效时间。检查计算机的时间是不是正确。"
 
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr "刷新"
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr "R"
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+msgid "Go Back"
+msgstr "后退"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+msgctxt "back-access-key"
+msgid "B"
+msgstr "B"
+
 #. Page title when a site cannot be loaded due to a network error.
 #. Page title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1873 embed/ephy-web-view.c:1929
-#, c-format
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
 msgid "Problem Loading Page"
 msgstr "载入页面时发生问题"
 
 #. Message title when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1876
+#: embed/ephy-web-view.vala:1984
 msgid "Unable to display this website"
 msgstr "无法显示此网站"
 
 #. Error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1881
+#: embed/ephy-web-view.vala:1988
 #, c-format
 msgid "The site at %s seems to be unavailable."
 msgstr "站点 %s 似乎不可用。"
 
 #. Further error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1885
+#: embed/ephy-web-view.vala:1990
 msgid ""
 "It may be temporarily inaccessible or moved to a new address. You may wish "
 "to verify that your internet connection is working correctly."
@@ -1768,95 +1618,74 @@ msgstr ""
 "该站点可能暂时无法访问或已移动到新的地址。您可能需要确定互联网连接是否正常。"
 
 #. Technical details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1895
+#: embed/ephy-web-view.vala:1995
 #, c-format
 msgid "The precise error was: %s"
 msgstr "确切的错误为：%s"
 
-#. The button on the network error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the page crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the process crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the unresponsive process error page. DO NOT ADD MNEMONICS HERE.
-#. Translators: tooltip for the refresh button
-#: embed/ephy-web-view.c:1900 embed/ephy-web-view.c:1953
-#: embed/ephy-web-view.c:1989 embed/ephy-web-view.c:2025
-#: src/ephy-action-bar-start.c:37 src/ephy-location-entry.c:1597
-msgid "Reload"
-msgstr "刷新"
-
-#. Mnemonic for the Reload button on browser error pages.
-#: embed/ephy-web-view.c:1904 embed/ephy-web-view.c:1957
-#: embed/ephy-web-view.c:1993 embed/ephy-web-view.c:2029
-msgctxt "reload-access-key"
-msgid "R"
-msgstr "R"
-
 #. Message title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1932
+#: embed/ephy-web-view.vala:2008
 msgid "Oops! There may be a problem"
 msgstr "糟糕！好像出问题了"
 
 #. Error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1937
+#: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Web to close unexpectedly."
-msgstr "页面 %s 可能导致了浏览器的异常关闭。"
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
+msgstr "页面 %s 可能导致了Oculus Web的异常关闭。"
 
 #. Further error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1944
+#: embed/ephy-web-view.vala:2016
 #, c-format
 msgid "If this happens again, please report the problem to the %s developers."
 msgstr "如果此错误再次发生，请将问题报告给 %s 开发者。"
 
 #. Page title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1978
-#, c-format
+#: embed/ephy-web-view.vala:2027
 msgid "Problem Displaying Page"
 msgstr "渲染页面时发生问题"
 
 #. Message title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1981
+#: embed/ephy-web-view.vala:2030
 msgid "Oops!"
 msgstr "哎唷！"
 
 #. Error details when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1984
+#: embed/ephy-web-view.vala:2033
 msgid ""
 "Something went wrong while displaying this page. Please reload or visit a "
 "different page to continue."
 msgstr "显示页面时发生了错误。请重新载入或转到其他网页。"
 
 #. Page title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2014
-#, c-format
+#: embed/ephy-web-view.vala:2043
 msgid "Unresponsive Page"
 msgstr "无响应页面"
 
 #. Message title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2017
+#: embed/ephy-web-view.vala:2046
 msgid "Uh-oh!"
 msgstr "糟糕！"
 
 #. Error details when web content has become unresponsive.
-#: embed/ephy-web-view.c:2020
+#: embed/ephy-web-view.vala:2049
 msgid ""
 "This page has been unresponsive for too long. Please reload or visit a "
 "different page to continue."
 msgstr "这个页面很长时间没有响应了。请重新载入或转到其他网页。"
 
 #. Page title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2056
-#, c-format
+#: embed/ephy-web-view.vala:2059
 msgid "Security Violation"
 msgstr "安全违例"
 
 #. Message title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2059
+#: embed/ephy-web-view.vala:2062
 msgid "This Connection is Not Secure"
 msgstr "连接不安全"
 
 #. Error details when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2064
+#: embed/ephy-web-view.vala:2066
 #, c-format
 msgid ""
 "This does not look like the real %s. Attackers might be trying to steal or "
@@ -1865,44 +1694,29 @@ msgstr ""
 "这个页面似乎不是真的 %s。攻击者可能正在尝试窃取您发送的数据或者改变网站向您发"
 "送的数据（如私信、信用卡信息或密码）。"
 
-#. The button on the invalid TLS certificate error page. DO NOT ADD MNEMONICS HERE.
-#. The button on no such file error page. DO NOT ADD MNEMONICS HERE.
-#: embed/ephy-web-view.c:2074 embed/ephy-web-view.c:2124
-msgid "Go Back"
-msgstr "后退"
-
-#. Mnemonic for the Go Back button on the invalid TLS certificate error page.
-#. Mnemonic for the Go Back button on the no such file error page.
-#: embed/ephy-web-view.c:2077 embed/ephy-web-view.c:2127
-msgctxt "back-access-key"
-msgid "B"
-msgstr "B"
-
 #. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
-#: embed/ephy-web-view.c:2080
+#: embed/ephy-web-view.vala:2074
 msgid "Accept Risk and Proceed"
 msgstr "接受风险并继续"
 
 #. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
-#: embed/ephy-web-view.c:2084
+#: embed/ephy-web-view.vala:2077
 msgctxt "proceed-anyway-access-key"
 msgid "P"
 msgstr "P"
 
 #. Page title on no such file error page
 #. Message title on the no such file error page.
-#: embed/ephy-web-view.c:2107 embed/ephy-web-view.c:2110
-#, c-format
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
 msgid "File not found"
 msgstr "文件未找到"
 
-#: embed/ephy-web-view.c:2115
+#: embed/ephy-web-view.vala:2092
 #, c-format
 msgid "%s could not be found."
 msgstr "无法找到 %s。"
 
-#: embed/ephy-web-view.c:2117
-#, c-format
+#: embed/ephy-web-view.vala:2093
 msgid ""
 "Please check the file name for capitalization or other typing errors. Also "
 "check if it has been moved, renamed, or deleted."
@@ -1910,754 +1724,751 @@ msgstr ""
 "请检查文件名中是否存在大小写、拼写错误等问题，以及文件是否被移动、重命名或删"
 "除。"
 
-#: embed/ephy-web-view.c:2180
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
+
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
+
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2147
 msgid "None specified"
 msgstr "未指定"
 
-#: embed/ephy-web-view.c:2294
+#: embed/ephy-web-view.vala:2207
 msgid "Technical information"
 msgstr "技术信息"
 
-#: embed/web-process-extension/resources/js/ephy.js:182
-msgid "Use and Save Suggested Password"
-msgstr "使用并保存建议的密码"
-
-#: embed/web-process-extension/resources/js/ephy.js:196
-msgid "Generate new password"
-msgstr "生成新的密码"
-
-#: lib/contrib/gnome-languages.c:719
+#: lib/contrib/gnome-languages.vala:411
 msgid "Unspecified"
 msgstr "未指定"
 
-#: lib/ephy-file-dialog-utils.c:68
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr "网页"
 
-#: lib/ephy-file-dialog-utils.c:72
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "图像"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:121 lib/ephy-file-helpers.c:197
-#: src/resources/gtk/action-bar-end.blp:10 src/resources/gtk/action-bar.blp:83
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
 #: src/resources/gtk/prefs-general-page.blp:112
 msgid "Downloads"
 msgstr "下载"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:178 lib/ephy-file-helpers.c:194
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "桌面"
 
-#: lib/ephy-file-helpers.c:191
+#: lib/ephy-file-helpers.vala:96
 msgid "Home"
 msgstr "主页"
 
-#: lib/ephy-file-helpers.c:428
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr "无法在“%s”中创建临时目录。"
 
-#: lib/ephy-file-helpers.c:547
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr "文件“%s”已存在，请将其移出。"
 
-#: lib/ephy-file-helpers.c:566
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr "创建目录“%s”失败。"
 
-#: lib/ephy-file-helpers.c:722
+#: lib/ephy-file-helpers.vala:398
 #, c-format
 msgid "Error removing file %s: %s"
 msgstr "移除文件 %s 出错：%s"
 
-#: lib/ephy-file-helpers.c:740
+#: lib/ephy-file-helpers.vala:405
 #, c-format
 msgid "Error removing directory %s: %s"
 msgstr "移除目录 %s 出错：%s"
 
-#: lib/ephy-opensearch-engine.c:112
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
+#, fuzzy
+msgid "Unnamed Download"
+msgstr "下载(_D)"
+
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr "无法下载 %s 的搜索引擎描述文件："
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, fuzzy, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr "无法下载 %s 的搜索引擎描述文件："
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr "跳过 <Param> 标签，因为其没有名称或值属性"
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
 #, c-format
 msgid "The %s search engine template URL can't be valid."
 msgstr "%s 搜索引擎模板 URL 无法验证。"
 
-#: lib/ephy-opensearch-engine.c:210
+#: lib/ephy-opensearch-engine.vala:197
 #, c-format
 msgid ""
 "Found unclosed URL template parameter curly bracket at pos %d of URL %s."
 msgstr "发现 URL %2$s 位于 %1$d 未闭合的 URL 模板参数大括号。"
 
-#: lib/ephy-opensearch-engine.c:220
+#: lib/ephy-opensearch-engine.vala:204
 #, c-format
 msgid "Found URL template parameter at %d in URL %s, but without any name."
 msgstr "在 URL %2$s 中 %1$d 处发现 URL 模板参数，但没有名称。"
 
-#: lib/ephy-opensearch-engine.c:243
+#: lib/ephy-opensearch-engine.vala:220
 #, c-format
 msgid "Found unknown URL template parameter %s in URL %s."
 msgstr "在 URL %2$s 中发现未知 URL 模板参数 %1$s。"
 
-#: lib/ephy-opensearch-engine.c:262
+#: lib/ephy-opensearch-engine.vala:233
 #, c-format
 msgid ""
 "Parsing of URL template %s succeeded, but no search terms were found so it's "
 "not useful as a search engine."
 msgstr "URL 模板 %s 解析成功但未发现搜索词，因此不能作为搜索引擎使用。"
 
-#: lib/ephy-opensearch-engine.c:339
-#, c-format
-msgid "Skipping <Param> tag as it has no name or value attribute"
-msgstr "跳过 <Param> 标签，因为其没有名称或值属性"
-
 #. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:447
+#: lib/ephy-opensearch-engine.vala:262
 #, c-format
 msgid "Couldn't parse search engine description file for %s: "
 msgstr "无法解析 %s 的搜索引擎描述文件："
 
-#: lib/ephy-opensearch-engine.c:459
-#, c-format
+#: lib/ephy-opensearch-engine.vala:268
 msgid ""
 "Couldn't create search engine as it did not provide sufficient information!"
 msgstr "无法创建搜索引擎，因为其未提供足够信息！"
 
-#. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:517
-#, c-format
-msgid "Couldn't download search engine description file for %s: "
-msgstr "无法下载 %s 的搜索引擎描述文件："
+#: lib/ephy-search-engine.vala:146
+#, fuzzy, c-format
+msgid "Invalid search suggestions URL: %s"
+msgstr "在地址栏结果中显示搜索建议"
 
 #. TRANSLATORS: The %s is the URL for the search suggestions.
-#: lib/ephy-search-engine.c:492
+#: lib/ephy-search-engine.vala:153
 #, c-format
 msgid "Couldn't load search engine suggestions from %s: "
 msgstr "无法从 %s 加载搜索引擎建议："
 
-#: lib/ephy-search-engine.c:501
+#: lib/ephy-search-engine.vala:160
 #, c-format
 msgid "No content provided, length %ld"
 msgstr "无内容提供，长度 %ld"
 
-#: lib/ephy-search-engine.c:520
-#, c-format
+#: lib/ephy-search-engine.vala:175
 msgid ""
 "Got empty JSON response or non-array root node or smaller than 2 elements "
 "array root node"
 msgstr "获得空的 JSON 响应或非数组根节点或少于 2 个元素数组的根节点"
 
 #. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
-#: lib/ephy-search-engine.c:525 lib/ephy-search-engine.c:540
+#: lib/ephy-search-engine.vala:193
 #, c-format
 msgid "Could not parse JSON suggestions from %s with JSON %s: "
 msgstr "无法解析来自 %s 的 JSON 建议 %s："
 
-#. Translators: First %s is the name of the user currently logged in on the
-#. * machine. The second %s is the machine's name. You can use the variables
-#. * in a different order by changing them to %2$s and %1$s.
-#: lib/ephy-sync-utils.c:324
-#, c-format
-msgid "%s’s GNOME Web on %s"
-msgstr "%s 运行于 %s 的 GNOME 浏览器"
-
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
-#: lib/ephy-time-helpers.c:238
+#: lib/ephy-time-helpers.vala:160
 msgid "Today %I∶%M %p"
 msgstr "今天%p %I:%M"
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
-#: lib/ephy-time-helpers.c:241
+#: lib/ephy-time-helpers.vala:163
 msgid "Today %H∶%M"
 msgstr "今天 %H:%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:256
+#: lib/ephy-time-helpers.vala:176
 msgid "Yesterday %I∶%M %p"
 msgstr "昨天%p %I:%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 15∶34"
 #.
-#: lib/ephy-time-helpers.c:261
+#: lib/ephy-time-helpers.vala:181
 msgid "Yesterday %H∶%M"
 msgstr "昨天 %H:%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:279
+#: lib/ephy-time-helpers.vala:196
 msgid "%a %I∶%M %p"
 msgstr "星期%a%p %H:%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 15∶34"
 #.
-#: lib/ephy-time-helpers.c:284
+#: lib/ephy-time-helpers.vala:201
 msgid "%a %H∶%M"
 msgstr "星期%a %H:%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:298
+#: lib/ephy-time-helpers.vala:215
 msgid "%b %d %I∶%M %p"
 msgstr "%-m 月 %-d 日%p %I:%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 15∶34"
 #.
-#: lib/ephy-time-helpers.c:303
+#: lib/ephy-time-helpers.vala:220
 msgid "%b %d %H∶%M"
 msgstr "%-m 月 %-d 日 %H:%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
-#: lib/ephy-time-helpers.c:309
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%Y 年 %-m 月 %-d 日"
 
 #. impossible time or broken locale settings
-#: lib/ephy-time-helpers.c:318
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "未知"
 
-#: lib/ephy-web-app-utils.c:329
-#, c-format
-msgid "Failed to get desktop filename for webapp id %s"
-msgstr "为网页应用标识 %s 获取桌面文件名称失败"
-
-#: lib/ephy-web-app-utils.c:352
+#: lib/ephy-web-app-utils.vala:248
 #, c-format
 msgid "Failed to install desktop file %s: "
 msgstr "安装桌面快捷方式 %s 失败："
 
-#: lib/ephy-web-app-utils.c:391
+#: lib/ephy-web-app-utils.vala:265
 #, c-format
 msgid "Profile directory %s already exists"
 msgstr "配置文件目录 %s 已存在"
 
-#: lib/ephy-web-app-utils.c:398
+#: lib/ephy-web-app-utils.vala:271
 #, c-format
 msgid "Failed to create directory %s"
 msgstr "创建目录 %s 失败"
 
-#: lib/ephy-web-app-utils.c:410
+#: lib/ephy-web-app-utils.vala:282
 #, c-format
 msgid "Failed to create .app file: %s"
 msgstr "创建 .app 文件失败：%s"
 
-#: lib/sync/ephy-password-export.c:123
+#: lib/passwords/ephy-password-export.vala:84
 msgid "Error in exporting passwords to a CSV file"
 msgstr "导出密码至 CSV 文件出错"
 
-#: lib/sync/ephy-password-import.c:133
-#, c-format
-msgid "Cannot create SQLite connection. Close browser and try again."
-msgstr "无法创建 SQLite 连接，请关闭浏览器后重试。"
-
-#: lib/sync/ephy-password-import.c:142 lib/sync/ephy-password-import.c:152
-#, c-format
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
 msgid ""
 "Browser password database could not be opened. Close browser and try again."
 msgstr "无法打开浏览器的密码数据库。请关闭浏览器并重试。"
 
-#: lib/sync/ephy-password-import.c:361
+#: lib/passwords/ephy-password-import.vala:295
 msgid "Error in reading CSV file"
 msgstr "读取 CSV 文件出错"
 
 #. Translators: The first %s is the username and the second one is the
 #. * security origin where this is happening. Example: gnome@gmail.com and
 #. * https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:472
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
 msgid "Password for %s in a form in %s"
 msgstr "%s 的用户密码，用于 %s 中表格内"
 
 #. Translators: The %s is the security origin where this is happening.
 #. * Example: https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:476
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
 msgid "Password in a form in %s"
 msgstr "%s 中表单里的密码"
 
-#: lib/sync/ephy-sync-service.c:724
-msgid "Response body is empty, do you need to install glib-networking?"
-msgstr "响应正文为空，您是否需要安装 glib-networking？"
+#: lib/passwords/ephy-password-manager.vala:666
+#, fuzzy
+msgid "Password record not found"
+msgstr "无法找到 %s。"
 
-#: lib/sync/ephy-sync-service.c:782
-msgid "Failed to obtain storage credentials."
-msgstr "无法获取存储凭据。"
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:783 lib/sync/ephy-sync-service.c:1543
-msgid "Please visit Firefox Sync and sign in again to continue syncing."
-msgstr "请访问 Firefox 同步并重新登录以继续同步进程。"
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1568
-#, c-format
-msgid "The sync secrets for the current sync user are invalid: %s"
-msgstr "当前同步用户的密钥无效：%s"
+#: oculus/ask.vala:101
+msgid "Summarize"
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1575
-#, c-format
-msgid "The sync secrets for the current sync user are not valid JSON: %s"
-msgstr "当前同步用户的同步密钥不是有效的 JSON：%s"
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1602
-#, c-format
-msgid "Could not find the sync secrets for the current sync user: %s"
-msgstr "找不到当前同步用户的密钥：%s"
+#: oculus/ask.vala:102
+msgid "Key points"
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1608
-msgid "Could not find the sync secrets for the current sync user."
-msgstr "找不到当前同步用户的密钥。"
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1652
-msgid ""
-"Failed to store sync secrets (is the secret service or secrets portal "
-"broken?): "
-msgstr "无法存储同步机密（机密服务或机密门户是否已损坏？）："
+#: oculus/ask.vala:103
+msgid "Explain selection"
+msgstr ""
 
-#. Translators: %s is the email of the user.
-#: lib/sync/ephy-sync-service.c:1694
-#, c-format
-msgid "The sync secrets of %s"
-msgstr "%s 的同步密钥"
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1724
-msgid "Failed to upload client record."
-msgstr "无法上传客户端记录。"
+#: oculus/ask.vala:104
+msgid "Translate selection"
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:1924
-msgid "Failed to upload crypto/keys record."
-msgstr "无法上传密文/密钥记录。"
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2064
-msgid "Failed to retrieve crypto keys."
-msgstr "无法获取密文密钥。"
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
+msgstr ""
 
-#: lib/sync/ephy-sync-service.c:2118
-msgid "Failed to upload meta/global record."
-msgstr "无法上传元/全局记录。"
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
+msgstr "收藏夹"
 
-#. Translators: the %d is the storage version, the \n is a newline character.
-#: lib/sync/ephy-sync-service.c:2240
-#, c-format
-msgid ""
-"Your Mozilla account uses storage version %d. Web only supports version %d."
-msgstr "您 Mozilla 账户使用的存储版本为 %d。该浏览器只支持 %d。"
-
-#: lib/sync/ephy-sync-service.c:2251
-msgid "Failed to verify storage version."
-msgstr "无法验证存储版本。"
-
-#: src/bookmarks/ephy-bookmark-properties.c:148
+#: src/bookmarks/ephy-bookmark-properties.vala:201
 msgid "Select current tag"
 msgstr "选择当前标签"
 
-#: src/bookmarks/ephy-bookmark-properties.c:164
+#: src/bookmarks/ephy-bookmark-properties.vala:213
 msgid "Remove current tag"
 msgstr "移除当前标签"
 
-#: src/bookmarks/ephy-bookmark-properties.c:314
+#: src/bookmarks/ephy-bookmark-properties.vala:268
 msgid "Add Bookmark"
 msgstr "添加书签"
 
-#: src/bookmarks/ephy-bookmark-properties.c:354
-#: src/preferences/prefs-search-engine-page.c:91
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
 msgid "This field is required"
 msgstr "请填写此项"
 
-#: src/bookmarks/ephy-bookmark-properties.c:356
-#: src/preferences/prefs-search-engine-page.c:96
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
 msgid "Address must start with either http:// or https://"
 msgstr "地址必须以http://或https://开头"
 
-#: src/bookmarks/ephy-bookmark-properties.c:358
-#: src/preferences/prefs-search-engine-page.c:117
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
 msgid "Address is not a valid URL"
 msgstr "地址不是有效的 URL"
 
-#: src/bookmarks/ephy-bookmarks-dialog.c:658
-#: src/resources/gtk/bookmark-row.blp:66 src/resources/gtk/lang-row.blp:34
-msgid "Move Controls"
-msgstr "移动控制"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:663
-#: src/resources/gtk/bookmark-row.blp:7 src/resources/gtk/lang-row.blp:7
-msgid "Move Up"
-msgstr "上移"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:664
-#: src/resources/gtk/bookmark-row.blp:12 src/resources/gtk/lang-row.blp:12
-msgid "Move Down"
-msgstr "下移"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:849
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
 msgid "Bookmark removed"
 msgstr "书签已移除"
 
 #. Undo, redo.
-#: src/bookmarks/ephy-bookmarks-dialog.c:851 src/ephy-window.c:1014
-#: src/preferences/prefs-features-page.c:277
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
 msgid "_Undo"
 msgstr "撤消(_U)"
 
-#: src/bookmarks/ephy-bookmarks-import.c:128
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing tags table"
-msgstr "该文件不是有效的 Epiphany 书签文件：缺少标签页表"
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
+msgstr "该文件不是有效的 Oculus Web 书签文件：缺少标签页表"
 
-#: src/bookmarks/ephy-bookmarks-import.c:162
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing bookmarks table"
-msgstr "该文件不是有效的 Epiphany 书签文件：缺少书签表"
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
+msgstr "该文件不是有效的 Oculus Web 书签文件：缺少书签表"
 
-#: src/bookmarks/ephy-bookmarks-import.c:322
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
+msgstr "无法获取 Firefox 书签！"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr "移动设备"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:261
 msgid ""
 "Firefox bookmarks database could not be opened. Close Firefox and try again."
 msgstr "无法打开 Firefox 书签数据库。请关闭 Firefox 并重试。"
 
-#: src/bookmarks/ephy-bookmarks-import.c:336
-#: src/bookmarks/ephy-bookmarks-import.c:372
-#, c-format
-msgid "Firefox bookmarks could not be retrieved!"
-msgstr "无法获取 Firefox 书签！"
-
-#: src/bookmarks/ephy-bookmarks-import.c:539
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
 msgid "HTML bookmarks database could not be opened: %s"
 msgstr "无法打开HTML书签数据库： %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:550
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
 msgid "HTML bookmarks database could not be read."
 msgstr "无法读取HTML书签数据库。"
 
-#: src/bookmarks/ephy-bookmarks-import.c:572
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
 msgid "HTML bookmarks database could not be parsed: %s"
 msgstr "无法解析HTML书签数据库： %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:744
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:533
 msgid "Bookmarks file could not be parsed:"
 msgstr "无法处理书签文件："
 
-#: src/bookmarks/ephy-bookmarks-manager.h:34
-msgid "Favorites"
-msgstr "收藏夹"
-
-#: src/bookmarks/ephy-bookmarks-manager.h:35
-msgid "Mobile"
-msgstr "移动设备"
-
-#: src/context-menu-commands.c:302
-msgid "Save Link As"
-msgstr "链接另存为"
-
-#: src/context-menu-commands.c:310
-msgid "Save Image As"
-msgstr "图像另存为"
-
-#: src/context-menu-commands.c:318
-msgid "Save Media As"
-msgstr "媒体另存为"
-
 #. Translators: tooltip for the stop button
-#: src/ephy-action-bar-start.c:581 src/ephy-location-entry.c:1606
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
 msgid "Stop"
 msgstr "停止"
 
-#: src/ephy-certificate-dialog.c:178
-msgid "Show More"
-msgstr "显示更多"
-
-#: src/ephy-certificate-dialog.c:252
-msgid "The certificate does not match this website"
-msgstr "证书与此网站不符"
-
-#: src/ephy-certificate-dialog.c:255
-msgid "The certificate has expired"
-msgstr "证书已过期"
-
-#: src/ephy-certificate-dialog.c:258
-msgid "The signing certificate authority is not known"
-msgstr "该签名证书机构未知"
-
-#: src/ephy-certificate-dialog.c:261
-msgid "The certificate contains errors"
-msgstr "证书包含错误"
-
-#: src/ephy-certificate-dialog.c:264
-msgid "The certificate has been revoked"
-msgstr "证书已被吊销"
-
-#: src/ephy-certificate-dialog.c:267
-msgid "The certificate is signed using a weak signature algorithm"
-msgstr "该证书使用弱签名算法签署"
-
-#: src/ephy-certificate-dialog.c:270
-msgid "The certificate activation time is still in the future"
-msgstr "证书的激活时间是在未来"
-
-#: src/ephy-certificate-dialog.c:312
+#: src/ephy-certificate-dialog.vala:100
 msgid "The identity of this website has been verified."
 msgstr "该网站的身份已经验证。"
 
-#: src/ephy-certificate-dialog.c:313
+#: src/ephy-certificate-dialog.vala:101
 msgid "The identity of this website has not been verified."
 msgstr "该网站的身份尚未验证。"
 
 #. Message on certificate dialog
-#: src/ephy-certificate-dialog.c:325
+#: src/ephy-certificate-dialog.vala:109
 msgid "No problems have been detected with your connection."
 msgstr "没有发现您的连接存在问题。"
 
-#: src/ephy-certificate-dialog.c:328
-msgid ""
-"This certificate is valid. However, resources on this page were sent "
-"insecurely."
-msgstr "这个证书确实是有效的。但是这个页面上的资源使用的不是安全连接。"
+#: src/ephy-certificate-dialog.vala:190
+msgid "Show More"
+msgstr "显示更多"
 
-#: src/ephy-downloads-popover.c:214 src/resources/gtk/autofill-view.blp:13
-#: src/resources/gtk/passwords-view.blp:11
-msgid "_Clear All"
-msgstr "清空所有(_C)"
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
+msgstr "证书与此网站不符"
 
-#: src/ephy-download-widget.c:72
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr "证书已过期"
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr "该签名证书机构未知"
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr "证书包含错误"
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr "证书已被吊销"
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr "该证书使用弱签名算法签署"
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr "证书的激活时间是在未来"
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
+#, c-format
+msgid "Error downloading: %s"
+msgstr "下载出错：%s"
+
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "已完成"
+
+#: src/ephy-download-widget.vala:74
+msgid "Starting…"
+msgstr "正在启动…"
+
+#: src/ephy-download-widget.vala:130
 #, c-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] "剩余 %d 秒"
 
-#: src/ephy-download-widget.c:76
+#: src/ephy-download-widget.vala:133
 #, c-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] "剩余 %d 分钟"
 
-#: src/ephy-download-widget.c:80
+#: src/ephy-download-widget.vala:136
 #, c-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] "剩余 %d 小时"
 
-#: src/ephy-download-widget.c:84
+#: src/ephy-download-widget.vala:139
 #, c-format
 msgid "%d day left"
 msgid_plural "%d days left"
 msgstr[0] "剩余 %d 天"
 
-#: src/ephy-download-widget.c:88
+#: src/ephy-download-widget.vala:142
 #, c-format
 msgid "%d week left"
 msgid_plural "%d weeks left"
 msgstr[0] "剩余 %d 星期"
 
-#: src/ephy-download-widget.c:92
+#: src/ephy-download-widget.vala:145
 #, c-format
 msgid "%d month left"
 msgid_plural "%d months left"
 msgstr[0] "剩余 %d 月"
 
-#: src/ephy-download-widget.c:207 src/ephy-download-widget.c:393
-msgid "Finished"
-msgstr "已完成"
-
-#: src/ephy-download-widget.c:216
+#: src/ephy-download-widget.vala:224
 msgid "Moved or deleted"
 msgstr "已被移动或删除"
 
-#: src/ephy-download-widget.c:231 src/ephy-download-widget.c:390
-#, c-format
-msgid "Error downloading: %s"
-msgstr "下载出错：%s"
-
-#: src/ephy-download-widget.c:256
+#: src/ephy-download-widget.vala:246
 msgid "Cancelling…"
 msgstr "正在取消…"
 
-#: src/ephy-download-widget.c:395
-msgid "Starting…"
-msgstr "正在启动…"
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
+msgstr "无痕模式下不可用"
 
-#. Translators: the %s refers to the time at which the last sync was made.
-#. * For example: Today 04:34 PM, Sun 11:25 AM, May 31 06:41 PM.
-#.
-#: src/ephy-firefox-sync-dialog.c:152
-#, c-format
-msgid "Last synchronized: %s"
-msgstr "上次同步：%s"
+#: src/ephy-history-dialog.vala:159
+msgid "Clear History"
+msgstr "清除历史"
 
-#: src/ephy-firefox-sync-dialog.c:586 src/ephy-firefox-sync-dialog.c:763
-msgid "Something went wrong, please try again later."
-msgstr "哎呦！出错了，请稍后重试。"
-
-#: src/ephy-firefox-sync-dialog.c:1019
-#, c-format
-msgid "%u min"
-msgid_plural "%u mins"
-msgstr[0] "%u 分钟"
-
-#: src/ephy-header-bar.c:200
-msgid "Exit Fullscreen"
-msgstr "退出全屏"
-
-#: src/ephy-history-dialog.c:265
+#: src/ephy-history-dialog.vala:305
 msgid "Select _None"
 msgstr "不选(_N)"
 
-#: src/ephy-history-dialog.c:268 src/ephy-window.c:1022
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
 #: src/resources/gtk/history-dialog.blp:47
 msgid "Select _All"
 msgstr "全选(_A)"
 
-#: src/ephy-history-dialog.c:442
-msgid "Link copied"
-msgstr "链接已复制"
-
-#: src/ephy-history-dialog.c:531
-msgid "Remove the selected pages from history"
-msgstr "从历史中移除选中的页面"
-
-#: src/ephy-history-dialog.c:538
-msgid "Copy URL"
-msgstr "复制 URL"
-
-#: src/ephy-history-dialog.c:856
+#: src/ephy-history-dialog.vala:655
 msgid "Clear Browsing History?"
 msgstr "清除浏览历史吗？"
 
-#: src/ephy-history-dialog.c:857
+#: src/ephy-history-dialog.vala:656
 msgid "All visible links will be permanently deleted"
 msgstr "所有可见链接将被永久删除"
 
-#: src/ephy-history-dialog.c:861
+#: src/ephy-history-dialog.vala:659
 msgid "Cl_ear"
 msgstr "清除(_E)"
 
-#: src/ephy-history-dialog.c:1076
-msgid "Unavailable in Incognito Mode"
-msgstr "无痕模式下不可用"
-
-#: src/ephy-history-dialog.c:1079
-msgid "Clear History"
-msgstr "清除历史"
-
-#: src/ephy-location-entry.c:352 src/resources/gtk/location-entry.blp:77
-msgid "Search for websites, bookmarks, and open tabs"
-msgstr "搜索网站、书签和打开的标签页"
-
-#: src/ephy-location-entry.c:377
-msgid "Not Secure — "
-msgstr "不安全 — "
-
-#: src/ephy-location-entry.c:1331
+#: src/ephy-location-entry.vala:77
 msgid "Secure Site"
 msgstr "安全网站"
 
-#: src/ephy-location-entry.c:1333
+#: src/ephy-location-entry.vala:77
 msgid "Insecure Site"
 msgstr "不安全网站"
 
-#: src/ephy-main.c:114
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
+msgstr "搜索网站、书签和打开的标签页"
+
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
+msgstr "不安全 — "
+
+#: src/ephy-main.vala:76
 msgid "Open a new browser window instead of a new tab"
 msgstr "在新的浏览器窗口中打开"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "Load the given session state file"
 msgstr "载入指定的会话文件"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "FILE"
 msgstr "文件"
 
-#: src/ephy-main.c:122
+#: src/ephy-main.vala:80
 msgid "Start an instance with user data read-only"
 msgstr "启动一个使用只读用户数据的模式进程"
 
-#: src/ephy-main.c:126
+#: src/ephy-main.vala:82
 msgid "Start a private instance with separate user data"
 msgstr "启动一个使用独立用户数据的私密浏览进程"
 
-#: src/ephy-main.c:131
+#: src/ephy-main.vala:85
 msgid "Start a private instance in web application mode"
 msgstr "以网页应用程序模式启动私密浏览进程"
 
-#: src/ephy-main.c:135
+#: src/ephy-main.vala:87
 msgid "Start a private instance for WebDriver control"
 msgstr "启动一个由网络驱动器控制的私密浏览进程"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "Custom profile directory for private instance"
 msgstr "私密浏览进程中所使用的配置文件目录"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr "目录"
 
-#: src/ephy-main.c:143
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "网址…"
 
-#: src/ephy-main.c:269
-msgid "Web options"
-msgstr "浏览器选项"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
+msgstr "Oculus Web选项"
 
-#: src/ephy-passwords-view.c:105
-msgid "Password copied"
-msgstr "密码已复制"
-
-#: src/ephy-passwords-view.c:152
+#: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
 msgstr "删除所有密码？"
 
-#: src/ephy-passwords-view.c:153
+#: src/ephy-passwords-view.vala:138
 msgid "This will clear all locally stored passwords, and can not be undone."
 msgstr "这将清除所有本地保存的密码，且本操作无法恢复。"
 
-#: src/ephy-passwords-view.c:253
+#: src/ephy-passwords-view.vala:209
+msgid "Password copied"
+msgstr "密码已复制"
+
+#: src/ephy-passwords-view.vala:264
 msgid "Copy password"
 msgstr "复制密码"
 
-#: src/ephy-passwords-view.c:260 src/ephy-window.c:4226
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
 msgid "Username"
 msgstr "用户名"
 
-#: src/ephy-passwords-view.c:271
+#: src/ephy-passwords-view.vala:278
 msgid "Copy username"
 msgstr "复制用户名"
 
-#: src/ephy-passwords-view.c:278 src/ephy-window.c:4233
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
 msgid "Password"
 msgstr "密码"
 
-#: src/ephy-passwords-view.c:291
+#: src/ephy-passwords-view.vala:297
 msgid "Remove Password"
 msgstr "移除密码"
 
-#: src/ephy-privacy-report.c:65
+#: src/ephy-privacy-report.vala:99
 msgid "Blocked trackers on this site"
 msgstr "已封锁该网站上的跟踪器"
 
-#: src/ephy-privacy-report.c:85
+#: src/ephy-privacy-report.vala:112
 msgid "Sites this tracker was found on"
 msgstr "发现该跟踪器的网站"
 
-#: src/ephy-privacy-report.c:254
+#: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "GNOME Web prevented %u tracker from following you across websites"
+msgid "Oculus Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"GNOME Web prevented %u trackers from following you across websites"
-msgstr[0] "GNOME 网络阻止了 %u 个跟踪器跨网站跟随你"
+"Oculus Web prevented %u trackers from following you across websites"
+msgstr[0] ""
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
+msgstr "广告"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+msgid "Notifications"
+msgstr "通知"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+msgid "Password Saving"
+msgstr "密码保存"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr "位置访问"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr "麦克风访问"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr "摄像头访问"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr "显示器访问"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr "媒体自动播放"
+
+#: src/ephy-security-dialog.vala:132
+msgid "Without Sound"
+msgstr "无声音"
+
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "允许"
+
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "拒绝"
+
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr "询问"
 
 #. Label in certificate dialog when site is untrusted. %s is a URL.
-#: src/ephy-security-dialog.c:185
+#: src/ephy-security-dialog.vala:221
 #, c-format
 msgid ""
 "This web site’s digital identification is not trusted. You may have "
@@ -2665,373 +2476,181 @@ msgid ""
 msgstr "此网站的数字证书不可信。您可能已经连接到了攻击者伪装的 %s"
 
 #. Label in certificate dialog when site uses HTTP. %s is a URL.
-#: src/ephy-security-dialog.c:192
-#, c-format
+#: src/ephy-security-dialog.vala:225
 msgid ""
 "This site has no security. An attacker could see any information you send, "
 "or control the content that you see"
 msgstr "此网站没有安全保护。攻击者可能会看到您发送的信息，或者控制您看到的内容"
 
-#. Label in certificate dialog when site sends mixed content.
-#: src/ephy-security-dialog.c:199
-msgid "This web site did not properly secure your connection"
-msgstr "此网站没有正确地保护您的连接"
-
 #. Label in certificate dialog on secure sites.
-#: src/ephy-security-dialog.c:204
+#: src/ephy-security-dialog.vala:229
 msgid "Your connection seems to be secure"
 msgstr "您的连接似乎是安全的"
 
-#: src/ephy-security-dialog.c:489
-msgid "Allow"
-msgstr "允许"
-
-#: src/ephy-security-dialog.c:490
-msgid "Deny"
-msgstr "拒绝"
-
-#: src/ephy-security-dialog.c:492
-msgid "Ask"
-msgstr "询问"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:515
-msgid "Advertisements"
-msgstr "广告"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:517
-msgid "Notifications"
-msgstr "通知"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:519
-msgid "Password Saving"
-msgstr "密码保存"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:521
-msgid "Location Access"
-msgstr "位置访问"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:523
-msgid "Microphone Access"
-msgstr "麦克风访问"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:525
-msgid "Webcam Access"
-msgstr "摄像头访问"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:527
-msgid "Display Access"
-msgstr "显示器访问"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:529
-msgid "Media Autoplay"
-msgstr "媒体自动播放"
-
-#: src/ephy-security-dialog.c:529
-msgid "Without Sound"
-msgstr "无声音"
-
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:442
 msgid "Uninstall Web App?"
 msgstr "卸载网页应用吗？"
 
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:443
 msgid "This web appʼs data will be permanently deleted"
 msgstr "此网页应用的数据将被永久删除"
 
-#: src/ephy-shell.c:419
+#: src/ephy-shell.vala:446
 msgid "_Uninstall"
 msgstr "卸载(_U)"
 
-#: src/ephy-site-menu-button.c:279 src/resources/gtk/site-menu-button.blp:36
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
 msgid "Edit _Bookmark…"
 msgstr "编辑书签(_B)…"
 
-#: src/ephy-site-menu-button.c:281
+#: src/ephy-site-menu-button.vala:133
 msgid "Add _Bookmark…"
 msgstr "添加书签(_B)…"
 
-#: src/ephy-suggestion-model.c:663
+#: src/ephy-suggestion-model.vala:343
 #, c-format
 msgid "Could not load search engines suggestions: %s"
 msgstr "无法加载搜索引擎建议：%s"
 
 #. Translators: tooltip for the new tab button
-#: src/ephy-tab-view.c:658
+#: src/ephy-tab-view.vala:408
 msgid "Open a new tab"
 msgstr "打开新标签页"
 
-#: src/ephy-window.c:1015
-msgid "Re_do"
-msgstr "重做(_D)"
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
+msgid "Leave Website?"
+msgstr "离开网站？"
 
-#. Edit.
-#: src/ephy-window.c:1018
-msgid "Cu_t"
-msgstr "剪切(_T)"
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
+msgid "A form was modified and has not been submitted"
+msgstr "一个表格已被修改，但还没有提交"
 
-#: src/ephy-window.c:1019
-msgid "_Copy"
-msgstr "复制(_C)"
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
+msgid "_Discard Form"
+msgstr "丢弃表单(_D)"
 
-#: src/ephy-window.c:1020
-msgid "_Paste"
-msgstr "粘贴(_P)"
-
-#: src/ephy-window.c:1021
-msgid "_Paste Text Only"
-msgstr "仅粘贴文本(_P)"
-
-#: src/ephy-window.c:1023
-msgid "Generate _Password"
-msgstr "生成密码(_P)"
-
-#: src/ephy-window.c:1025
-msgid "S_end Link by Email…"
-msgstr "用电子邮件发送链接(_E)…"
-
-#: src/ephy-window.c:1026
-msgid "Add _Link to Bookmarks"
-msgstr "添加链接至书签(_L)"
-
-#: src/ephy-window.c:1028
-msgid "_Reload"
-msgstr "重新载入(_R)"
-
-#: src/ephy-window.c:1029
-msgid "_Back"
-msgstr "后退(_B)"
-
-#: src/ephy-window.c:1030
-msgid "_Forward"
-msgstr "前进(_F)"
-
-#. Bookmarks
-#: src/ephy-window.c:1033
-msgid "Add Boo_kmark…"
-msgstr "添加书签(_K)…"
-
-#. Links.
-#: src/ephy-window.c:1037
-msgid "Open Link in New _Window"
-msgstr "在新窗口中打开链接(_W)"
-
-#: src/ephy-window.c:1038
-msgid "Open Link in New _Tab"
-msgstr "在新标签页中打开链接(_T)"
-
-#: src/ephy-window.c:1039
-msgid "Open Link in I_ncognito Window"
-msgstr "在无痕窗口中打开链接(_N)"
-
-#: src/ephy-window.c:1040
-msgid "_Save Link As…"
-msgstr "链接另存为(_S)…"
-
-#: src/ephy-window.c:1041
-msgid "_Copy Link Address"
-msgstr "复制链接地址(_C)"
-
-#: src/ephy-window.c:1042
-msgid "_Copy E-mail Address"
-msgstr "复制电子邮件地址(_C)"
-
-#. Images.
-#: src/ephy-window.c:1046
-msgid "View _Image in New Tab"
-msgstr "在新标签页中查看图像(_I)"
-
-#: src/ephy-window.c:1047
-msgid "Copy I_mage Address"
-msgstr "复制图像地址(_M)"
-
-#: src/ephy-window.c:1048
-msgid "_Save Image As…"
-msgstr "图像另存为(_S)…"
-
-#: src/ephy-window.c:1049
-msgid "Set as _Wallpaper"
-msgstr "设为墙纸(_W)"
-
-#. Video.
-#: src/ephy-window.c:1053
-msgid "Open Video in New _Window"
-msgstr "在新窗口中打开视频(_W)"
-
-#: src/ephy-window.c:1054
-msgid "Open Video in New _Tab"
-msgstr "在新标签页中打开视频(_T)"
-
-#: src/ephy-window.c:1055
-msgid "_Save Video As…"
-msgstr "视频另存为(_S)…"
-
-#: src/ephy-window.c:1056
-msgid "_Copy Video Address"
-msgstr "复制视频地址(_C)"
-
-#. Audio.
-#: src/ephy-window.c:1060
-msgid "Open Audio in New _Window"
-msgstr "在新窗口中打开音频(_W)"
-
-#: src/ephy-window.c:1061
-msgid "Open Audio in New _Tab"
-msgstr "在新标签页中打开音频(_T)"
-
-#: src/ephy-window.c:1062
-msgid "_Save Audio As…"
-msgstr "音频另存为(_S)…"
-
-#: src/ephy-window.c:1063
-msgid "_Copy Audio Address"
-msgstr "复制音频地址(_C)"
-
-#: src/ephy-window.c:1069
-msgid "Save Pa_ge As…"
-msgstr "页面另存为(_G)…"
-
-#: src/ephy-window.c:1070
-msgid "_Take Screenshot…"
-msgstr "截图(_T)…"
-
-#: src/ephy-window.c:1071
-msgid "_Page Source"
-msgstr "页面源代码(_P)"
-
-#: src/ephy-window.c:1451
+#: src/ephy-window.vala:911
 #, c-format
 msgid "Search the Web for “%s”"
 msgstr "上网搜索“%s”"
 
-#: src/ephy-window.c:1480
+#: src/ephy-window.vala:937
 msgid "Open Link"
 msgstr "打开链接"
 
-#: src/ephy-window.c:1482
+#: src/ephy-window.vala:939
 msgid "Open Link In New Tab"
 msgstr "在新标签页中打开链接"
 
-#: src/ephy-window.c:1484
+#: src/ephy-window.vala:941
 msgid "Open Link In New Window"
 msgstr "在新窗口中打开链接"
 
-#: src/ephy-window.c:1486
+#: src/ephy-window.vala:943
 msgid "Open Link In Incognito Window"
 msgstr "在无痕窗口中打开链接"
 
-#. Additional user interaction is required to prevent malicious websites
-#. * from launching URL handler application's on the user's computer without
-#. * explicit user consent. Notably, websites can download malicious files
-#. * without consent, so they should not be able to also open those files
-#. * without user interaction.
-#.
-#: src/ephy-window.c:2336
+#: src/ephy-window.vala:1473
 #, c-format
 msgid "Allow “%s” to open the “%s” link in an external app"
 msgstr "允许“%s”在外部应用打开链接“%s”"
 
-#: src/ephy-window.c:2337
+#: src/ephy-window.vala:1474
 msgid "Open in External App?"
 msgstr "在外部应用打开吗？"
 
-#: src/ephy-window.c:2339
+#: src/ephy-window.vala:1478
 msgid "_Open Link"
 msgstr "打开链接(_O)"
 
-#: src/ephy-window.c:2345
+#: src/ephy-window.vala:1484
 msgid "Always Allow"
 msgstr "总是允许"
 
-#: src/ephy-window.c:2627
+#: src/ephy-window.vala:1713
 msgid "Search Engine Available"
 msgstr "搜索引擎可用"
 
 #. TRANSLATORS: %s is the name of the search engine for this row in the popover.
-#: src/ephy-window.c:2633
+#: src/ephy-window.vala:1718
 #, c-format
 msgid "Add “%s”"
 msgstr "添加“%s”"
 
-#: src/ephy-window.c:2637 src/ephy-window.c:2645
-#: src/preferences/prefs-search-engine-page.c:307
-#: src/preferences/prefs-search-engine-page.c:309
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
 msgid "Add Search Engine"
 msgstr "添加搜索引擎"
 
-#: src/ephy-window.c:3086
+#: src/ephy-window.vala:1992
 msgid "Reader Mode Available"
 msgstr "阅读模式可用"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3185
+#: src/ephy-window.vala:2023
 msgid "Notification Request"
 msgstr "通知请求"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3187
+#: src/ephy-window.vala:2025
 #, c-format
 msgid "The page at “%s” would like to send you notifications"
 msgstr "位于 %s 的页面想要发送桌面通知"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3192
+#: src/ephy-window.vala:2029
 msgid "Location Access Request"
 msgstr "位置信息访问请求"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3194
+#: src/ephy-window.vala:2031
 #, c-format
 msgid "The page at “%s” would like to know your location"
 msgstr "位于 %s 的页面想了解您的位置"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3199
+#: src/ephy-window.vala:2035
 msgid "Microphone Access Request"
 msgstr "麦克风访问请求"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3201
+#: src/ephy-window.vala:2037
 #, c-format
 msgid "The page at “%s” would like to use your microphone"
 msgstr "位于 %s 的页面想要使用您的麦克风"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3206
+#: src/ephy-window.vala:2041
 msgid "Webcam Access Request"
 msgstr "摄像头访问请求"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3208
+#: src/ephy-window.vala:2043
 #, c-format
 msgid "The page at “%s” would like to use your webcam"
 msgstr "位于 %s 的页面想要使用您的摄像头"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3213
+#: src/ephy-window.vala:2047
 msgid "Webcam and Microphone Access Request"
 msgstr "摄像头和麦克风访问请求"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3215
+#: src/ephy-window.vala:2049
 #, c-format
 msgid "The page at “%s” would like to use your webcam and microphone"
 msgstr "位于 %s 的页面想要使用您的摄像头和麦克风"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3229
+#: src/ephy-window.vala:2062
 msgid "Website Data Access Request"
 msgstr "网站数据访问请求"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3231
+#: src/ephy-window.vala:2064
 #, c-format
 msgid ""
 "The page at “%s” would like to access its own data (including cookies) while "
@@ -3041,376 +2660,487 @@ msgstr ""
 "允许 %s 跟踪您在 %s 上的活动。"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3236
+#: src/ephy-window.vala:2069
 msgid "Clipboard Access Request"
 msgstr "剪贴板访问请求"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3238
+#: src/ephy-window.vala:2071
 #, c-format
 msgid "The page at “%s” would like to access your clipboard"
 msgstr "位于 %s 的页面想要访问您的剪贴板"
 
-#: src/ephy-window.c:3266
+#: src/ephy-window.vala:2092
 msgid "_Ask Later"
 msgstr "稍后询问(_A)"
 
-#: src/ephy-window.c:3267
+#: src/ephy-window.vala:2093
 msgid "_Deny"
 msgstr "拒绝(_D)"
 
-#: src/ephy-window.c:3268
+#: src/ephy-window.vala:2094
 msgid "_Allow"
 msgstr "允许(_A)"
 
-#: src/ephy-window.c:3474 src/ephy-window.c:5156
-msgid "Leave Website?"
-msgstr "离开网站？"
-
-#: src/ephy-window.c:3475 src/ephy-window.c:5157 src/window-commands.c:1408
-msgid "A form was modified and has not been submitted"
-msgstr "一个表格已被修改，但还没有提交"
-
-#: src/ephy-window.c:3476 src/ephy-window.c:5158 src/window-commands.c:1412
-msgid "_Discard Form"
-msgstr "丢弃表单(_D)"
-
-#: src/ephy-window.c:3497
+#: src/ephy-window.vala:2275
 msgid "Download operation"
 msgstr "下载操作"
 
-#: src/ephy-window.c:3499
+#: src/ephy-window.vala:2277
 msgid "Show details"
 msgstr "显示细节"
 
-#: src/ephy-window.c:3501
+#: src/ephy-window.vala:2278
 #, c-format
 msgid "%d download operation active"
 msgid_plural "%d download operations active"
 msgstr[0] "有 %d 个项目正在下载"
 
-#: src/ephy-window.c:3779
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr "使用 Oculus Web 作为您的默认网络浏览器并用于打开外部链接"
+
+#: src/ephy-window.vala:2434
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr "使用 Oculus Web 技术预览版作为您的默认网络浏览器，并用于打开外部链接"
+
+#: src/ephy-window.vala:2436
 msgid "Set as Default Browser?"
 msgstr "是否设置为默认浏览器？"
 
-#: src/ephy-window.c:3781
-msgid "Use Web as your default web browser and for opening external links"
-msgstr "使用浏览器作为您的默认网络浏览器并用于打开外部链接"
-
-#: src/ephy-window.c:3783
-msgid ""
-"Use Epiphany Technology Preview as your default web browser and for opening "
-"external links"
-msgstr "使用 Epiphany 技术预览版作为您的默认网络浏览器，并用于打开外部链接"
-
-#: src/ephy-window.c:3787
+#: src/ephy-window.vala:2438
 msgid "_Ask Again Later"
 msgstr "稍后再次询问(_A)"
 
-#: src/ephy-window.c:3788
+#: src/ephy-window.vala:2439
 msgid "_No"
 msgstr "否(_N)"
 
-#: src/ephy-window.c:3789
+#: src/ephy-window.vala:2440
 msgid "_Yes"
 msgstr "是(_Y)"
 
-#: src/ephy-window.c:4119
+#: src/ephy-window.vala:2610
 msgid "Download started"
 msgstr "下载已开始"
 
-#: src/ephy-window.c:4207
+#: src/ephy-window.vala:2644
+#, fuzzy
+msgid "_Open Folder"
+msgstr "打开文件"
+
+#: src/ephy-window.vala:2663
 msgid "Save Password?"
 msgstr "保存密码吗？"
 
-#: src/ephy-window.c:4208
+#: src/ephy-window.vala:2664
 msgid "Passwords are saved only on your device and can be removed at any time."
 msgstr "密码只保存在您的设备上且任何时候都可移除。"
 
-#: src/ephy-window.c:4210
+#: src/ephy-window.vala:2666
 msgid "Not Now"
 msgstr "暂不"
 
-#: src/ephy-window.c:4211
+#: src/ephy-window.vala:2667
 msgid "Never Save"
 msgstr "从不保存"
 
-#: src/ephy-window.c:4212
+#: src/ephy-window.vala:2668
 msgid "Save"
 msgstr "保存"
 
-#: src/ephy-window.c:4413
+#: src/ephy-window.vala:2816
 msgctxt "shortcuts dialog"
 msgid "Web App"
 msgstr "网页应用"
 
-#: src/ephy-window.c:4416
+#: src/ephy-window.vala:2817
 msgctxt "shortcuts dialog"
 msgid "Install Site as Web App"
 msgstr "安装站点为网页应用"
 
-#: src/ephy-window.c:4948
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
+msgid "Re_do"
+msgstr "重做(_D)"
+
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "剪切(_T)"
+
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "复制(_C)"
+
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "粘贴(_P)"
+
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr "仅粘贴文本(_P)"
+
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
+
+#: src/ephy-window.vala:3034
+msgid "Generate _Password"
+msgstr "生成密码(_P)"
+
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr "用电子邮件发送链接(_E)…"
+
+#: src/ephy-window.vala:3037
+msgid "Add _Link to Bookmarks"
+msgstr "添加链接至书签(_L)"
+
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr "重新载入(_R)"
+
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "后退(_B)"
+
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "前进(_F)"
+
+#. Bookmarks
+#: src/ephy-window.vala:3044
+msgid "Add Boo_kmark…"
+msgstr "添加书签(_K)…"
+
+#. Links.
+#: src/ephy-window.vala:3047
+msgid "Open Link in New _Window"
+msgstr "在新窗口中打开链接(_W)"
+
+#: src/ephy-window.vala:3048
+msgid "Open Link in New _Tab"
+msgstr "在新标签页中打开链接(_T)"
+
+#: src/ephy-window.vala:3049
+msgid "Open Link in I_ncognito Window"
+msgstr "在无痕窗口中打开链接(_N)"
+
+#: src/ephy-window.vala:3050
+msgid "_Save Link As…"
+msgstr "链接另存为(_S)…"
+
+#: src/ephy-window.vala:3051
+msgid "_Copy Link Address"
+msgstr "复制链接地址(_C)"
+
+#: src/ephy-window.vala:3052
+msgid "_Copy E-mail Address"
+msgstr "复制电子邮件地址(_C)"
+
+#. Images.
+#: src/ephy-window.vala:3055
+msgid "View _Image in New Tab"
+msgstr "在新标签页中查看图像(_I)"
+
+#: src/ephy-window.vala:3056
+msgid "Copy I_mage Address"
+msgstr "复制图像地址(_M)"
+
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr "图像另存为(_S)…"
+
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
+msgstr "设为墙纸(_W)"
+
+#. Video.
+#: src/ephy-window.vala:3061
+msgid "Open Video in New _Window"
+msgstr "在新窗口中打开视频(_W)"
+
+#: src/ephy-window.vala:3062
+msgid "Open Video in New _Tab"
+msgstr "在新标签页中打开视频(_T)"
+
+#: src/ephy-window.vala:3063
+msgid "_Save Video As…"
+msgstr "视频另存为(_S)…"
+
+#: src/ephy-window.vala:3064
+msgid "_Copy Video Address"
+msgstr "复制视频地址(_C)"
+
+#. Audio.
+#: src/ephy-window.vala:3067
+msgid "Open Audio in New _Window"
+msgstr "在新窗口中打开音频(_W)"
+
+#: src/ephy-window.vala:3068
+msgid "Open Audio in New _Tab"
+msgstr "在新标签页中打开音频(_T)"
+
+#: src/ephy-window.vala:3069
+msgid "_Save Audio As…"
+msgstr "音频另存为(_S)…"
+
+#: src/ephy-window.vala:3070
+msgid "_Copy Audio Address"
+msgstr "复制音频地址(_C)"
+
+#: src/ephy-window.vala:3076
+msgid "Save Pa_ge As…"
+msgstr "页面另存为(_G)…"
+
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
+msgstr "截图(_T)…"
+
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr "页面源代码(_P)"
+
+#: src/ephy-window.vala:3326
 msgid "Page URL copied"
 msgstr "页面 URL 已复制"
 
-#: src/ephy-window.c:5271
+#: src/ephy-window.vala:3495
 msgid "Close Multiple Tabs?"
 msgstr "关闭多个标签页？"
 
-#: src/ephy-window.c:5272
+#: src/ephy-window.vala:3496
 msgid "If this window is closed, all open tabs will be lost"
 msgstr "如果你关闭该窗口，所有其中的标签页都将被关闭"
 
-#: src/ephy-window.c:5273
+#: src/ephy-window.vala:3497
 msgid "C_lose Tabs"
 msgstr "关闭多个标签页(_L)"
 
-#: src/ephy-window.c:5389
+#: src/ephy-window.vala:3619
 msgid "New tab opened"
 msgstr "打开的新标签页"
 
-#: src/ephy-window.c:5393
+#: src/ephy-window.vala:3624
 msgid "Switch"
 msgstr "开关"
 
-#: src/preferences/autofill-view.c:361
+#: src/preferences/autofill-view.vala:297
 msgid "Delete All Entries?"
 msgstr "删除所有条目吗？"
 
-#: src/preferences/autofill-view.c:362
+#: src/preferences/autofill-view.vala:298
 msgid "This will clear all locally stored entries, and can not be undone."
 msgstr "这将清除所有本地存储的条目，且本操作无法撤消。"
 
-#: src/preferences/clear-data-view.c:81
+#: src/preferences/clear-data-view.vala:63
 msgid "Cookies"
 msgstr "Cookies"
 
-#: src/preferences/clear-data-view.c:82
+#: src/preferences/clear-data-view.vala:64
 msgid "HTTP disk cache"
 msgstr "HTTP 磁盘缓存"
 
-#: src/preferences/clear-data-view.c:83
+#: src/preferences/clear-data-view.vala:65
 msgid "Local storage data"
 msgstr "本地存储数据"
 
-#: src/preferences/clear-data-view.c:84
+#: src/preferences/clear-data-view.vala:66
 msgid "Offline web application cache"
 msgstr "离线网页应用程序缓存"
 
-#: src/preferences/clear-data-view.c:85
+#: src/preferences/clear-data-view.vala:67
 msgid "IndexedDB databases"
 msgstr "IndexedDB 数据库"
 
-#: src/preferences/clear-data-view.c:86
+#: src/preferences/clear-data-view.vala:68
 msgid "HSTS policies cache"
 msgstr "HTTP 策略缓存"
 
-#: src/preferences/clear-data-view.c:87
+#: src/preferences/clear-data-view.vala:69
 msgid "Intelligent Tracking Prevention data"
 msgstr "智能跟踪预防数据"
 
-#: src/preferences/clear-data-view.c:88
+#: src/preferences/clear-data-view.vala:70
 msgid "MediaDevices device IDs"
 msgstr "媒体设备标识符"
 
-#: src/preferences/clear-data-view.c:89
+#: src/preferences/clear-data-view.vala:71
 msgid "ServiceWorker registrations"
 msgstr "服务进程注册"
 
-#: src/preferences/clear-data-view.c:90
+#: src/preferences/clear-data-view.vala:72
 msgid "CacheStorage data"
 msgstr "缓存存储数据"
 
-#: src/preferences/clear-data-view.c:240
+#: src/preferences/clear-data-view.vala:262
 msgid "Data cleared"
 msgstr "数据已清除"
 
-#: src/preferences/ephy-prefs-dialog.c:100
+#: src/preferences/ephy-prefs-dialog.vala:85
 msgid "New search engine"
 msgstr "新建搜索引擎"
 
-#: src/preferences/ephy-search-engine-listbox.c:86
+#: src/preferences/ephy-search-engine-listbox.vala:58
 msgid "A_dd Search Engine"
 msgstr "添加搜索引擎(_D)"
 
-#: src/preferences/ephy-search-engine-row.c:126
+#: src/preferences/ephy-search-engine-row.vala:47
 msgid "No search suggestions"
 msgstr "无搜索建议"
 
-#: src/preferences/extension-view.c:111
-msgid "Remove Extension"
-msgstr "移除扩展"
-
-#: src/preferences/extension-view.c:112
-msgid "Do you really want to remove this extension?"
-msgstr "您确实要移除这个扩展吗？"
-
-#: src/preferences/extension-view.c:116
-msgid "_Remove"
-msgstr "移除(_R)"
-
-#: src/preferences/prefs-appearance-page.c:67
+#: src/preferences/prefs-appearance-page.vala:91
 msgid "Sans"
 msgstr "Sans"
 
-#: src/preferences/prefs-appearance-page.c:69
+#: src/preferences/prefs-appearance-page.vala:93
 msgid "Serif"
 msgstr "Serif"
 
-#: src/preferences/prefs-appearance-page.c:111
+#: src/preferences/prefs-appearance-page.vala:124
 msgid "Light"
 msgstr "明亮"
 
-#: src/preferences/prefs-appearance-page.c:113
+#: src/preferences/prefs-appearance-page.vala:126
 msgid "Dark"
 msgstr "暗色"
 
-#: src/preferences/prefs-extensions-page.c:101
-msgid "Install WebExtension?"
-msgstr "安装扩展吗？"
-
-#: src/preferences/prefs-extensions-page.c:103
-#, c-format
-msgid "Do you want to install `%s`?"
-msgstr "您确实要安装“%s”吗？"
-
-#: src/preferences/prefs-extensions-page.c:105
-msgid "Cancel"
-msgstr "取消"
-
-#: src/preferences/prefs-extensions-page.c:106
-msgid "Install"
-msgstr "安装"
-
-#. Translators: this is the title of a file chooser dialog.
-#: src/preferences/prefs-extensions-page.c:147
-msgid "Open File (manifest.json/xpi)"
-msgstr "打开文件 (manifest.json/xpi)"
-
-#: src/preferences/prefs-features-page.c:276
-msgid "All values reset"
-msgstr "重置全部值"
-
-#: src/preferences/prefs-features-page.c:330
+#: src/preferences/prefs-features-page.vala:84
 msgid "Reset to default"
 msgstr "重置为默认值"
 
-#: src/preferences/prefs-general-page.c:210
-#: src/resources/gtk/prefs-lang-dialog.blp:6
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr "重置全部值"
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
 msgid "Add Language"
 msgstr "添加语言"
 
-#: src/preferences/prefs-general-page.c:402
-#: src/preferences/prefs-general-page.c:554
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
 msgstr[0] "系统语言 (%s)"
 
-#: src/preferences/prefs-general-page.c:766
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
+msgid "_Add"
+msgstr "添加(_A)"
+
+#: src/preferences/prefs-general-page.vala:667
 msgid "Supported Image Files"
 msgstr "支持的图像文件"
 
-#: src/preferences/prefs-search-engine-page.c:108
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr "编辑搜索引擎"
+
+#: src/preferences/prefs-search-engine-page.vala:56
+msgid "Remove Search Engine"
+msgstr "移除搜索引擎"
+
+#: src/preferences/prefs-search-engine-page.vala:105
 #, c-format
 msgid "Address must contain the search term represented by %s"
 msgstr "地址必须包含%s来代表搜索词"
 
-#: src/preferences/prefs-search-engine-page.c:111
+#: src/preferences/prefs-search-engine-page.vala:108
 msgid "Address should not contain the search term several times"
 msgstr "地址不能包含多个搜索词"
 
-#: src/preferences/prefs-search-engine-page.c:122
+#: src/preferences/prefs-search-engine-page.vala:122
 #, c-format
 msgid ""
 "Address is not a valid URL. The address should look like https://"
 "www.example.com/search?q=%s"
 msgstr "地址无效，应当看起来像这样https://www.example.com/search?q=%s"
 
-#: src/preferences/prefs-search-engine-page.c:147
+#: src/preferences/prefs-search-engine-page.vala:143
 msgid "A name is required"
 msgstr "请填写名字"
 
-#: src/preferences/prefs-search-engine-page.c:149
+#: src/preferences/prefs-search-engine-page.vala:145
 msgid "This search engine already exists"
 msgstr "该搜索引擎已存在"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #, c-format
 msgid "Address (with search term as %s)"
 msgstr "地址（用 %s 来代表搜索词）"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #: src/resources/gtk/autofill-view.blp:56
 #: src/resources/gtk/bookmark-properties.blp:54
 #: src/resources/gtk/prefs-search-engine-page.blp:16
 msgid "Address"
 msgstr "地址"
 
-#: src/preferences/prefs-search-engine-page.c:206
+#: src/preferences/prefs-search-engine-page.vala:192
 msgid "This shortcut is already used."
 msgstr "该快捷键已使用。"
 
-#: src/preferences/prefs-search-engine-page.c:208
+#: src/preferences/prefs-search-engine-page.vala:194
 msgid "Search shortcuts must not contain any space."
 msgstr "搜索快捷键不能包含任何空格。"
 
-#: src/preferences/prefs-search-engine-page.c:216
+#: src/preferences/prefs-search-engine-page.vala:202
 msgid "Search shortcuts should start with a symbol such as !, # or @."
 msgstr "搜索快捷键应该以符号如 !、# 或 @ 等开头。"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 msgid "Shortcut (for example !ddg)"
 msgstr "快捷键（例如：!ddg）"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 #: src/resources/gtk/prefs-search-engine-page.blp:49
 msgid "Shortcut"
 msgstr "快捷键"
 
-#: src/preferences/prefs-search-engine-page.c:312
-msgid "Edit Search Engine"
-msgstr "编辑搜索引擎"
-
-#: src/preferences/prefs-search-engine-page.c:314
-msgid "Remove Search Engine"
-msgstr "移除搜索引擎"
-
-#: src/preferences/webapp-additional-urls-dialog.c:72
+#: src/preferences/webapp-additional-urls-dialog.vala:64
 msgid "Remove URL"
 msgstr "移除 URL"
 
-#: src/profile-migrator/ephy-profile-migrator.c:366
+#: src/profile-migrator/ephy-profile-migrator.vala:316
 msgid "Executes only the n-th migration step"
 msgstr "仅执行第 n 个迁移步骤"
 
-#: src/profile-migrator/ephy-profile-migrator.c:370
+#: src/profile-migrator/ephy-profile-migrator.vala:318
 msgid "Specifies the required version for the migrator"
 msgstr "指定迁移助手要求的版本"
 
-#: src/profile-migrator/ephy-profile-migrator.c:374
+#: src/profile-migrator/ephy-profile-migrator.vala:320
 msgid "Specifies the profile where the migrator should run"
 msgstr "指定迁移助手需要迁移的资料"
 
-#: src/profile-migrator/ephy-profile-migrator.c:396
-msgid "Web profile migrator"
-msgstr "浏览器配置迁移助手"
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr "Oculus Web配置迁移助手"
 
-#: src/profile-migrator/ephy-profile-migrator.c:397
-msgid "Web profile migrator options"
-msgstr "浏览器配置迁移助手选项"
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr "Oculus Web配置迁移助手选项"
 
-#: src/resources/gtk/action-bar-end.blp:25
-#: src/resources/gtk/prefs-extensions-page.blp:6
-msgid "Extensions"
-msgstr "扩展程序"
-
-#: src/resources/gtk/action-bar-end.blp:93
+#: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
 msgstr "显示打开的标签页"
 
-#: src/resources/gtk/action-bar-end.blp:101 src/resources/gtk/action-bar.blp:71
-#: src/resources/gtk/bookmarks-dialog.blp:55
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
 msgid "Bookmarks"
 msgstr "书签"
 
@@ -3425,7 +3155,6 @@ msgid "Forward"
 msgstr "前进"
 
 #: src/resources/gtk/action-bar-start.blp:88
-#: src/resources/gtk/extension-view.blp:52
 #: src/resources/gtk/prefs-general-page.blp:67
 msgid "Homepage"
 msgstr "主页"
@@ -3433,6 +3162,12 @@ msgstr "主页"
 #: src/resources/gtk/autofill-view.blp:5
 msgid "Autofill Data"
 msgstr "自动填充数据"
+
+#: src/resources/gtk/autofill-view.blp:13
+#: src/resources/gtk/downloads-popover.blp:23
+#: src/resources/gtk/passwords-view.blp:112
+msgid "_Clear All"
+msgstr "清空所有(_C)"
 
 #: src/resources/gtk/autofill-view.blp:24
 msgid "Personal"
@@ -3510,11 +3245,6 @@ msgstr "编号"
 msgid "Bookmark"
 msgstr "书签"
 
-#: src/resources/gtk/bookmark-properties.blp:37
-#: src/resources/gtk/prefs-lang-dialog.blp:24
-msgid "_Add"
-msgstr "添加(_A)"
-
 #: src/resources/gtk/bookmark-properties.blp:50
 #: src/resources/gtk/prefs-search-engine-page.blp:12
 msgid "Name"
@@ -3526,7 +3256,7 @@ msgid "Tags"
 msgstr "标签"
 
 #: src/resources/gtk/bookmark-properties.blp:73
-#: src/resources/gtk/bookmark-row.blp:43
+#: src/resources/gtk/bookmark-row.blp:44
 msgid "Remove"
 msgstr "移除"
 
@@ -3534,58 +3264,70 @@ msgstr "移除"
 msgid "Add Tag"
 msgstr "添加标签"
 
-#: src/resources/gtk/bookmark-properties.blp:121
+#: src/resources/gtk/bookmark-properties.blp:122
 msgid "Add new tag"
 msgstr "添加新标签"
 
-#: src/resources/gtk/bookmarks-dialog.blp:18
+#: src/resources/gtk/bookmark-row.blp:7
+#: src/resources/gtk/bookmark-tag-row.blp:7 src/resources/gtk/lang-row.blp:7
+msgid "Move Up"
+msgstr "上移"
+
+#: src/resources/gtk/bookmark-row.blp:12
+#: src/resources/gtk/bookmark-tag-row.blp:12 src/resources/gtk/lang-row.blp:12
+msgid "Move Down"
+msgstr "下移"
+
+#: src/resources/gtk/bookmark-row.blp:57
+msgid "Properties"
+msgstr "属性"
+
+#: src/resources/gtk/bookmark-row.blp:70
+#: src/resources/gtk/bookmark-tag-row.blp:49 src/resources/gtk/lang-row.blp:34
+msgid "Move Controls"
+msgstr "移动控制"
+
+#: src/resources/gtk/bookmarks-dialog.blp:22
 #: src/resources/gtk/search-engine-row.blp:9
 msgid "Edit"
 msgstr "编辑"
 
-#: src/resources/gtk/bookmarks-dialog.blp:26
+#: src/resources/gtk/bookmarks-dialog.blp:30
 msgid "Done"
 msgstr "完成"
 
-#: src/resources/gtk/bookmarks-dialog.blp:33
+#: src/resources/gtk/bookmarks-dialog.blp:37
 msgid "Close"
 msgstr "关闭"
 
-#: src/resources/gtk/bookmarks-dialog.blp:40 src/resources/gtk/data-view.blp:18
+#: src/resources/gtk/bookmarks-dialog.blp:44
+#: src/resources/gtk/passwords-view.blp:20
 msgid "Options"
 msgstr "选项"
 
-#: src/resources/gtk/bookmarks-dialog.blp:70
+#: src/resources/gtk/bookmarks-dialog.blp:74
 msgid "Search bookmarks"
 msgstr "搜索书签"
 
-#: src/resources/gtk/bookmarks-dialog.blp:163
+#: src/resources/gtk/bookmarks-dialog.blp:182
 msgid "No Bookmarks"
 msgstr "没有书签"
 
-#: src/resources/gtk/bookmarks-dialog.blp:164
+#: src/resources/gtk/bookmarks-dialog.blp:183
 msgid "Bookmarked pages will appear here"
 msgstr "收藏的网页将出现在这里"
 
-#: src/resources/gtk/bookmarks-dialog.blp:183
+#: src/resources/gtk/bookmarks-dialog.blp:201
 msgid "I_mport…"
 msgstr "导入(_M)…"
 
-#: src/resources/gtk/bookmarks-dialog.blp:188
+#: src/resources/gtk/bookmarks-dialog.blp:206
 msgid "E_xport…"
 msgstr "导出(_X)…"
 
 #: src/resources/gtk/clear-data-view.blp:5
 msgid "Website Data"
 msgstr "网站数据"
-
-#: src/resources/gtk/clear-data-view.blp:6
-msgid "_Clear Data"
-msgstr "清空数据(_C)"
-
-#: src/resources/gtk/clear-data-view.blp:7
-msgid "Remove selected website data"
-msgstr "移除已选择的网站数据"
 
 #: src/resources/gtk/clear-data-view.blp:8
 msgid "Search website data"
@@ -3600,8 +3342,8 @@ msgid "Website data will be listed here"
 msgstr "网站数据将在此列出"
 
 #: src/resources/gtk/clear-data-view.blp:32
-msgid "Clear selected website data:"
-msgstr "清除选择的网站数据："
+msgid "Clear selected website data"
+msgstr "清除选择的网站数据"
 
 #: src/resources/gtk/clear-data-view.blp:63
 msgid ""
@@ -3609,17 +3351,25 @@ msgid ""
 "removed forever."
 msgstr "您不能撤消该操作。您选择清除的数据将被永久移除。"
 
+#: src/resources/gtk/clear-data-view.blp:78
+msgid "_Clear Data"
+msgstr "清空数据(_C)"
+
+#: src/resources/gtk/clear-data-view.blp:80
+msgid "Remove Selected Website Data"
+msgstr "移除已选择的网站数据"
+
 #: src/resources/gtk/data-view.blp:12 src/resources/gtk/history-dialog.blp:37
 #: src/resources/gtk/history-dialog.blp:62
 #: src/resources/gtk/prefs-general-page.blp:158
 msgid "Search"
 msgstr "搜索"
 
-#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:130
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
 msgid "No Results Found"
 msgstr "未找到结果"
 
-#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:131
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
 msgid "Try a different search"
 msgstr "尝试不同的搜索"
 
@@ -3643,94 +3393,17 @@ msgstr "相关编码"
 msgid "Show All…"
 msgstr "显示全部…"
 
-#: src/resources/gtk/extension-view.blp:7
-msgid "Open _Inspector"
-msgstr "打开检查工具(_I)"
+#: src/resources/gtk/header-bar.blp:14
+msgid "Exit Fullscreen"
+msgstr "退出全屏"
 
-#: src/resources/gtk/extension-view.blp:29
-msgid "Author"
-msgstr "作者"
+#: src/resources/gtk/history-dialog-row.blp:18
+msgid "Remove the selected pages from history"
+msgstr "从历史中移除选中的页面"
 
-#: src/resources/gtk/extension-view.blp:40
-msgid "Version"
-msgstr "版本"
-
-#: src/resources/gtk/extension-view.blp:63
-msgid "Enabled"
-msgstr "已启用"
-
-#: src/resources/gtk/extension-view.blp:70
-msgid "Remove Extension…"
-msgstr "移除扩展…"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:9
-msgid "Firefox Sync"
-msgstr "Firefox 同步"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:17
-msgid "Sync _Now"
-msgstr "立即同步(_N)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:28
-msgid ""
-"Sign in with your Mozilla account to sync your data with GNOME Web and "
-"Firefox on other computers. GNOME Web is not Firefox and is not produced or "
-"endorsed by Mozilla."
-msgstr ""
-"登录到您的 Mozilla 账户以和其他电脑同步浏览器数据。本浏览器不是 Firefox，"
-"Mozilla 亦不是 GNOME 浏览器的开发者或维护者。"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:43
-msgid "Mozilla Account"
-msgstr "Mozilla 账户"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:46
-msgid "Logged in"
-msgstr "当前以 %s 用户登录"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:50
-msgid "Sign _Out"
-msgstr "注销(_O)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:59
-msgid "Sync Options"
-msgstr "同步选项"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:62
-msgid "Sync _Bookmarks"
-msgstr "同步书签(_B)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:68
-msgid "Sync _Passwords"
-msgstr "同步密码(_P)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:73
-msgid "Sync _History"
-msgstr "同步历史(_H)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:78
-msgid "Sync Open _Tabs"
-msgstr "同步打开的标签页(_T)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:82
-msgid "S_ynced Tabs"
-msgstr "已同步的标签页(_Y)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:90
-msgid "Frequency"
-msgstr "频率"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:96
-msgid "Device name"
-msgstr "设备名称"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:108
-msgid "_Save"
-msgstr "保存(_S)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:116
-msgid "_Change"
-msgstr "更改(_C)"
+#: src/resources/gtk/history-dialog-row.blp:36
+msgid "Copy URL"
+msgstr "复制 URL"
 
 #: src/resources/gtk/history-dialog.blp:7
 msgid "History"
@@ -3748,15 +3421,19 @@ msgstr "选择项目"
 msgid "Search history"
 msgstr "搜索历史"
 
-#: src/resources/gtk/history-dialog.blp:124
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr "链接已复制"
+
+#: src/resources/gtk/history-dialog.blp:130
 msgid "No History Found"
 msgstr "未找到历史记录"
 
-#: src/resources/gtk/history-dialog.blp:125
+#: src/resources/gtk/history-dialog.blp:131
 msgid "Visited pages will be listed here"
 msgstr "曾访问的网页将在此列出"
 
-#: src/resources/gtk/history-dialog.blp:155
+#: src/resources/gtk/history-dialog.blp:160
 msgid "_Open"
 msgstr "打开(_O)"
 
@@ -3768,47 +3445,6 @@ msgstr "删除语言"
 msgid "Paste and _Go"
 msgstr "粘贴并前往(_G)"
 
-#: src/resources/gtk/notebook-context-menu.blp:6
-msgid "R_eload"
-msgstr "刷新(_E)"
-
-#: src/resources/gtk/notebook-context-menu.blp:11
-msgid "Reload _All Tabs"
-msgstr "重新载入全部标签页(_A)"
-
-#: src/resources/gtk/notebook-context-menu.blp:16
-msgid "_Duplicate"
-msgstr "克隆窗口(_D)"
-
-#: src/resources/gtk/notebook-context-menu.blp:23
-msgid "P_in Tab"
-msgstr "固定标签页(_I)"
-
-#: src/resources/gtk/notebook-context-menu.blp:29
-msgid "Unp_in Tab"
-msgstr "取消固定标签页(_I)"
-
-#: src/resources/gtk/notebook-context-menu.blp:35
-#: src/resources/gtk/site-menu-button.blp:30
-msgid "_Mute Tab"
-msgstr "静音标签页(_M)"
-
-#: src/resources/gtk/notebook-context-menu.blp:42
-msgid "Close Tabs to the _Left"
-msgstr "关闭左侧的标签页(_L)"
-
-#: src/resources/gtk/notebook-context-menu.blp:47
-msgid "Close Tabs to the _Right"
-msgstr "关于右侧的标签页(_R)"
-
-#: src/resources/gtk/notebook-context-menu.blp:52
-msgid "Close _Other Tabs"
-msgstr "关闭其他标签页(_O)"
-
-#: src/resources/gtk/notebook-context-menu.blp:57 src/window-commands.c:295
-msgid "_Close"
-msgstr "关闭(_C)"
-
 #: src/resources/gtk/page-menu-button.blp:7
 msgid "Main Menu"
 msgstr "主菜单"
@@ -3818,18 +3454,15 @@ msgstr "主菜单"
 msgid "_Run in Background"
 msgstr "在后台运行(_R)"
 
-#: src/resources/gtk/page-menu-button.blp:23
-#: src/resources/gtk/tab-overview-menu.blp:6
+#: src/resources/gtk/page-menu-button.blp:23 src/resources/gtk/window.blp:7
 msgid "_New Window"
 msgstr "新建窗口(_N)"
 
-#: src/resources/gtk/page-menu-button.blp:28
-#: src/resources/gtk/tab-overview-menu.blp:11
+#: src/resources/gtk/page-menu-button.blp:28 src/resources/gtk/window.blp:12
 msgid "New _Incognito Window"
 msgstr "新建无痕窗口(_I)"
 
-#: src/resources/gtk/page-menu-button.blp:33
-#: src/resources/gtk/tab-overview-menu.blp:18
+#: src/resources/gtk/page-menu-button.blp:33 src/resources/gtk/window.blp:19
 msgid "Reopen Closed _Tab"
 msgstr "重新打开关闭的标签页(_T)"
 
@@ -3837,45 +3470,42 @@ msgstr "重新打开关闭的标签页(_T)"
 msgid "_Fullscreen"
 msgstr "全屏(_F)"
 
-#: src/resources/gtk/page-menu-button.blp:45
+#: src/resources/gtk/page-menu-button.blp:46
 msgid "Histo_ry"
 msgstr "历史(_R)"
 
-#: src/resources/gtk/page-menu-button.blp:50
+#: src/resources/gtk/page-menu-button.blp:51
 msgid "_Web Apps"
 msgstr "网页应用(_W)"
 
-#: src/resources/gtk/page-menu-button.blp:55
+#: src/resources/gtk/page-menu-button.blp:56
 msgid "Install as _Web App…"
 msgstr "安装为网页应用(_A)…"
 
-#: src/resources/gtk/page-menu-button.blp:60
+#: src/resources/gtk/page-menu-button.blp:62
 msgid "Manag_e Web Apps"
 msgstr "管理网页应用(E)"
 
-#: src/resources/gtk/page-menu-button.blp:67
+#: src/resources/gtk/page-menu-button.blp:69
 msgid "Pri_vacy Report"
 msgstr "隐私报告(_V)"
 
-#: src/resources/gtk/page-menu-button.blp:72
+#: src/resources/gtk/page-menu-button.blp:74
 msgid "Passw_ords"
 msgstr "密码(_O)"
 
-#: src/resources/gtk/page-menu-button.blp:79
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:89
 msgid "Pr_eferences"
 msgstr "首选项(_E)"
 
-#: src/resources/gtk/page-menu-button.blp:84
+#: src/resources/gtk/page-menu-button.blp:94
 msgid "_Keyboard Shortcuts"
 msgstr "键盘快捷键(_K)"
-
-#: src/resources/gtk/page-menu-button.blp:89
-msgid "_Help"
-msgstr "帮助(_H)"
-
-#: src/resources/gtk/page-menu-button.blp:94
-msgid "_About Web"
-msgstr "关于浏览器(_A)"
 
 #: src/resources/gtk/page-menu-button.blp:101
 msgid "_Uninstall Web App"
@@ -3885,39 +3515,68 @@ msgstr "卸载网页应用(_U)"
 msgid "_Quit"
 msgstr "退出(_Q)"
 
-#: src/resources/gtk/passwords-view.blp:9
+#: src/resources/gtk/password-popover.blp:22
+#, fuzzy
+msgid "Saved Passwords"
+msgstr "保存密码吗？"
+
+#: src/resources/gtk/password-popover.blp:56
+#, fuzzy
+msgid "Manage Passwords…"
+msgstr "保存密码吗？"
+
+#: src/resources/gtk/password-popover.blp:95
+msgid "Use and Save Suggested Password"
+msgstr "使用并保存建议的密码"
+
+#: src/resources/gtk/password-popover.blp:119
+msgid "Generate new password"
+msgstr "生成新的密码"
+
+#: src/resources/gtk/passwords-view.blp:7
+#: src/resources/gtk/prefs-privacy-page.blp:52
 msgid "Passwords"
 msgstr "密码"
 
-#: src/resources/gtk/passwords-view.blp:12
-msgid "Remove All Passwords"
-msgstr "移除所有密码"
-
-#: src/resources/gtk/passwords-view.blp:13
+#: src/resources/gtk/passwords-view.blp:10
 msgid "Search passwords"
 msgstr "搜索密码"
 
-#: src/resources/gtk/passwords-view.blp:14
+#: src/resources/gtk/passwords-view.blp:11
 msgid "No Passwords Found"
 msgstr "未找到密码"
 
-#: src/resources/gtk/passwords-view.blp:15
+#: src/resources/gtk/passwords-view.blp:12
 msgid "Saved passwords will be listed here"
 msgstr "保存的密码将在此列出"
 
-#: src/resources/gtk/passwords-view.blp:53
+#: src/resources/gtk/passwords-view.blp:50
+#, fuzzy
+msgid "Current Website"
+msgstr "当前维护者："
+
+#: src/resources/gtk/passwords-view.blp:80
+#, fuzzy
+msgid "Other Passwords"
+msgstr "用户密码"
+
+#: src/resources/gtk/passwords-view.blp:114
+msgid "Remove All Passwords"
+msgstr "移除所有密码"
+
+#: src/resources/gtk/passwords-view.blp:127
 msgid "_Copy Password"
 msgstr "复制密码(_C)"
 
-#: src/resources/gtk/passwords-view.blp:58
+#: src/resources/gtk/passwords-view.blp:132
 msgid "C_opy Username"
 msgstr "复制用户名(_O)"
 
-#: src/resources/gtk/passwords-view.blp:67
+#: src/resources/gtk/passwords-view.blp:141
 msgid "_Import…"
 msgstr "导入(_I)…"
 
-#: src/resources/gtk/passwords-view.blp:72
+#: src/resources/gtk/passwords-view.blp:146
 msgid "_Export…"
 msgstr "导出(_E)…"
 
@@ -3972,26 +3631,6 @@ msgstr "使用自定义 JavaScript"
 #: src/resources/gtk/prefs-appearance-page.blp:96
 msgid "Default Zoom Level"
 msgstr "默认缩放级别"
-
-#: src/resources/gtk/prefs-extensions-page.blp:11
-msgid "Add New Extension"
-msgstr "添加新的扩展"
-
-#: src/resources/gtk/prefs-extensions-page.blp:12
-msgid "Extensions must be installed manually from their files"
-msgstr "扩展程序必须从其文件中手动安装"
-
-#: src/resources/gtk/prefs-extensions-page.blp:26
-msgid ""
-"Epiphany is compatible with web extensions for Mozilla Firefox. To find and "
-"add web extensions, visit <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-msgstr ""
-"Epiphany与Mozilla Firefox的网络扩展兼容。要查找和添加网络扩展程序，请访问"
-
-#: src/resources/gtk/prefs-extensions-page.blp:55
-msgid "No Extensions Installed"
-msgstr "未安装扩展"
 
 #: src/resources/gtk/prefs-features-page.blp:6
 msgid "Features"
@@ -4054,11 +3693,12 @@ msgid "_Custom"
 msgstr "自定义(_C)"
 
 #: src/resources/gtk/prefs-general-page.blp:115
-msgid "Ask o_n Download"
-msgstr "下载时询问(_N)"
+msgid "Ask _Where to Save Files Before Downloading"
+msgstr ""
 
 #: src/resources/gtk/prefs-general-page.blp:121
-msgid "_Download Folder"
+#, fuzzy
+msgid "Default Download _Folder"
 msgstr "下载文件夹(_D)"
 
 #: src/resources/gtk/prefs-general-page.blp:161
@@ -4090,7 +3730,7 @@ msgid "Mouse _Gestures"
 msgstr "鼠标手势(_G)"
 
 #: src/resources/gtk/prefs-general-page.blp:196
-msgid "S_witch Immediately to New Tabs"
+msgid "Switch Immediately to New _Tabs"
 msgstr "立即切换到新标签页(_W)"
 
 #: src/resources/gtk/prefs-general-page.blp:201
@@ -4113,7 +3753,7 @@ msgstr "显示开发者操作(_E)"
 msgid "Always Show Full _URL"
 msgstr "总是显示完整 _URL"
 
-#: src/resources/gtk/prefs-lang-dialog.blp:43
+#: src/resources/gtk/prefs-lang-dialog.blp:13
 msgid "Choose a language"
 msgstr "选择语言"
 
@@ -4161,15 +3801,19 @@ msgstr "个人数据"
 msgid "Website _Data"
 msgstr "网站数据(_D)"
 
-#: src/resources/gtk/prefs-privacy-page.blp:53
+#: src/resources/gtk/prefs-privacy-page.blp:55
+msgid "_Remember Passwords"
+msgstr "记住密码(_R)"
+
+#: src/resources/gtk/prefs-privacy-page.blp:60
 msgid "Forms and Autofill"
 msgstr "表单和自动填充"
 
-#: src/resources/gtk/prefs-privacy-page.blp:56
+#: src/resources/gtk/prefs-privacy-page.blp:63
 msgid "_Autofill Forms"
 msgstr "自动填充表单(_A)"
 
-#: src/resources/gtk/prefs-privacy-page.blp:62
+#: src/resources/gtk/prefs-privacy-page.blp:69
 msgid "Autofill _Data"
 msgstr "自动填充数据(_D)"
 
@@ -4198,17 +3842,17 @@ msgstr "网站(_W)"
 msgid "_Trackers"
 msgstr "跟踪器(_T)"
 
-#: src/resources/gtk/privacy-report.blp:74
+#: src/resources/gtk/privacy-report.blp:73
 msgid "No Trackers Blocked"
 msgstr "无封锁的追踪器"
 
-#: src/resources/gtk/privacy-report.blp:75
+#: src/resources/gtk/privacy-report.blp:74
 msgid ""
 "Trackers that tried to collect personal information across websites will "
 "appear here"
 msgstr "尝试跨网站收集个人信息的追踪器将显示在这里"
 
-#: src/resources/gtk/privacy-report.blp:83
+#: src/resources/gtk/privacy-report.blp:82
 msgid "Details"
 msgstr "详情"
 
@@ -4271,251 +3915,246 @@ msgstr "键盘快捷键"
 
 #: src/resources/gtk/shortcuts-dialog.blp:49
 msgctxt "shortcuts dialog"
-msgid "Help"
-msgstr "帮助"
-
-#: src/resources/gtk/shortcuts-dialog.blp:54
-msgctxt "shortcuts dialog"
 msgid "Open Menu"
 msgstr "打开菜单"
 
-#: src/resources/gtk/shortcuts-dialog.blp:59
+#: src/resources/gtk/shortcuts-dialog.blp:54
 msgctxt "shortcuts dialog"
 msgid "Show Downloads List"
 msgstr "显示下载列表"
 
-#: src/resources/gtk/shortcuts-dialog.blp:65
+#: src/resources/gtk/shortcuts-dialog.blp:60
 msgid "Navigation"
 msgstr "导航"
 
-#: src/resources/gtk/shortcuts-dialog.blp:68
+#: src/resources/gtk/shortcuts-dialog.blp:63
 msgctxt "shortcuts dialog"
 msgid "Go to Homepage"
 msgstr "前往主页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:73
+#: src/resources/gtk/shortcuts-dialog.blp:68
 msgctxt "shortcuts dialog"
 msgid "Reload Current Page"
 msgstr "重新加载当前页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:78
+#: src/resources/gtk/shortcuts-dialog.blp:73
 msgctxt "shortcuts dialog"
 msgid "Reload Bypassing Cache"
 msgstr "重新加载且跳过缓存"
 
-#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:78
 msgctxt "shortcuts dialog"
 msgid "Stop Loading Current Page"
 msgstr "停止加载当前页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:88
-#: src/resources/gtk/shortcuts-dialog.blp:94
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
 msgctxt "shortcuts dialog"
 msgid "Go Back to Previous Page"
 msgstr "后退到上一页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:100
-#: src/resources/gtk/shortcuts-dialog.blp:106
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
 msgctxt "shortcuts dialog"
 msgid "Go Forward to Next Page"
 msgstr "前进到下一页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:113
+#: src/resources/gtk/shortcuts-dialog.blp:108
 msgctxt "shortcuts dialog"
 msgid "Tabs"
 msgstr "标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:116
+#: src/resources/gtk/shortcuts-dialog.blp:111
 msgctxt "shortcuts dialog"
 msgid "New Tab"
 msgstr "新建标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:121
+#: src/resources/gtk/shortcuts-dialog.blp:116
 msgctxt "shortcuts dialog"
 msgid "Close Current Tab"
 msgstr "关闭当前标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:126
+#: src/resources/gtk/shortcuts-dialog.blp:121
 msgctxt "shortcuts dialog"
 msgid "Reopen Closed Tab"
 msgstr "重新打开关闭的标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:131
+#: src/resources/gtk/shortcuts-dialog.blp:126
 msgctxt "shortcuts dialog"
 msgid "Go to Next Tab"
 msgstr "前往下一个标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:136
+#: src/resources/gtk/shortcuts-dialog.blp:131
 msgctxt "shortcuts dialog"
 msgid "Go to Previous Tab"
 msgstr "前往上一个标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:141
+#: src/resources/gtk/shortcuts-dialog.blp:136
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Left"
 msgstr "左移当前标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:146
+#: src/resources/gtk/shortcuts-dialog.blp:141
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Right"
 msgstr "右移当前标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:151
+#: src/resources/gtk/shortcuts-dialog.blp:146
 msgctxt "shortcuts dialog"
 msgid "Duplicate Current Tab"
 msgstr "再制当前标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:156
+#: src/resources/gtk/shortcuts-dialog.blp:151
 msgctxt "shortcuts dialog"
 msgid "View Open Tabs"
 msgstr "查看打开的标签页"
 
-#: src/resources/gtk/shortcuts-dialog.blp:162
+#: src/resources/gtk/shortcuts-dialog.blp:157
 msgctxt "shortcuts dialog"
 msgid "Miscellaneous"
 msgstr "杂项"
 
-#: src/resources/gtk/shortcuts-dialog.blp:165
+#: src/resources/gtk/shortcuts-dialog.blp:160
 msgctxt "shortcuts dialog"
 msgid "History"
 msgstr "历史"
 
-#: src/resources/gtk/shortcuts-dialog.blp:170
+#: src/resources/gtk/shortcuts-dialog.blp:165
 msgctxt "shortcuts dialog"
 msgid "Clear Website Data"
 msgstr "清除网站数据"
 
-#: src/resources/gtk/shortcuts-dialog.blp:175
+#: src/resources/gtk/shortcuts-dialog.blp:170
 msgctxt "shortcuts dialog"
 msgid "Preferences"
 msgstr "首选项"
 
-#: src/resources/gtk/shortcuts-dialog.blp:180
+#: src/resources/gtk/shortcuts-dialog.blp:175
 msgctxt "shortcuts dialog"
 msgid "Bookmark Current Page"
 msgstr "将当前页面加入书签"
 
-#: src/resources/gtk/shortcuts-dialog.blp:185
+#: src/resources/gtk/shortcuts-dialog.blp:180
 msgctxt "shortcuts dialog"
 msgid "Show Bookmarks List"
 msgstr "显示书签列表"
 
-#: src/resources/gtk/shortcuts-dialog.blp:190
+#: src/resources/gtk/shortcuts-dialog.blp:185
 msgctxt "shortcuts dialog"
 msgid "Import Bookmarks"
 msgstr "导入书签"
 
-#: src/resources/gtk/shortcuts-dialog.blp:195
+#: src/resources/gtk/shortcuts-dialog.blp:190
 msgctxt "shortcuts dialog"
 msgid "Export Bookmarks"
 msgstr "导出书签"
 
-#: src/resources/gtk/shortcuts-dialog.blp:200
+#: src/resources/gtk/shortcuts-dialog.blp:195
 msgctxt "shortcuts dialog"
 msgid "Toggle Caret Browsing"
 msgstr "切换光标浏览模式"
 
-#: src/resources/gtk/shortcuts-dialog.blp:206
+#: src/resources/gtk/shortcuts-dialog.blp:201
 msgctxt "shortcuts dialog"
 msgid "View"
 msgstr "视图"
 
-#: src/resources/gtk/shortcuts-dialog.blp:209
+#: src/resources/gtk/shortcuts-dialog.blp:204
 msgctxt "shortcuts dialog"
 msgid "Zoom In"
 msgstr "放大"
 
-#: src/resources/gtk/shortcuts-dialog.blp:214
+#: src/resources/gtk/shortcuts-dialog.blp:209
 msgctxt "shortcuts dialog"
 msgid "Zoom Out"
 msgstr "缩小"
 
-#: src/resources/gtk/shortcuts-dialog.blp:219
+#: src/resources/gtk/shortcuts-dialog.blp:214
 msgctxt "shortcuts dialog"
 msgid "Reset Zoom"
 msgstr "重置缩放"
 
-#: src/resources/gtk/shortcuts-dialog.blp:224
+#: src/resources/gtk/shortcuts-dialog.blp:219
 msgctxt "shortcuts dialog"
 msgid "Fullscreen"
 msgstr "全屏"
 
-#: src/resources/gtk/shortcuts-dialog.blp:229
+#: src/resources/gtk/shortcuts-dialog.blp:224
 msgctxt "shortcuts dialog"
 msgid "View Page Source"
 msgstr "查看页面源代码"
 
-#: src/resources/gtk/shortcuts-dialog.blp:234
+#: src/resources/gtk/shortcuts-dialog.blp:229
 msgctxt "shortcuts dialog"
 msgid "Toggle Inspector"
 msgstr "开关检查工具"
 
-#: src/resources/gtk/shortcuts-dialog.blp:239
+#: src/resources/gtk/shortcuts-dialog.blp:234
 msgctxt "shortcuts dialog"
 msgid "Toggle Reader Mode"
 msgstr "开关阅读器模式"
 
-#: src/resources/gtk/shortcuts-dialog.blp:245
+#: src/resources/gtk/shortcuts-dialog.blp:240
 msgctxt "shortcuts dialog"
 msgid "Editing"
 msgstr "编辑"
 
-#: src/resources/gtk/shortcuts-dialog.blp:248
+#: src/resources/gtk/shortcuts-dialog.blp:243
 msgctxt "shortcuts dialog"
 msgid "Cut"
 msgstr "剪切"
 
-#: src/resources/gtk/shortcuts-dialog.blp:253
+#: src/resources/gtk/shortcuts-dialog.blp:248
 msgctxt "shortcuts dialog"
 msgid "Copy"
 msgstr "复制"
 
-#: src/resources/gtk/shortcuts-dialog.blp:258
+#: src/resources/gtk/shortcuts-dialog.blp:253
 msgctxt "shortcuts dialog"
 msgid "Paste"
 msgstr "粘贴"
 
-#: src/resources/gtk/shortcuts-dialog.blp:263
+#: src/resources/gtk/shortcuts-dialog.blp:258
 msgctxt "shortcuts dialog"
 msgid "Undo"
 msgstr "撤消"
 
-#: src/resources/gtk/shortcuts-dialog.blp:268
+#: src/resources/gtk/shortcuts-dialog.blp:263
 msgctxt "shortcuts dialog"
 msgid "Redo"
 msgstr "重做"
 
-#: src/resources/gtk/shortcuts-dialog.blp:273
+#: src/resources/gtk/shortcuts-dialog.blp:268
 msgctxt "shortcuts dialog"
 msgid "Select All"
 msgstr "全选"
 
-#: src/resources/gtk/shortcuts-dialog.blp:278
+#: src/resources/gtk/shortcuts-dialog.blp:273
 msgctxt "shortcuts dialog"
 msgid "Select Page URL"
 msgstr "选中页面 URL"
 
-#: src/resources/gtk/shortcuts-dialog.blp:283
+#: src/resources/gtk/shortcuts-dialog.blp:278
 msgctxt "shortcuts dialog"
 msgid "Copy Page URL"
 msgstr "复制页面 URL"
 
-#: src/resources/gtk/shortcuts-dialog.blp:288
+#: src/resources/gtk/shortcuts-dialog.blp:283
 msgctxt "shortcuts dialog"
 msgid "Search With Default Search Engine"
 msgstr "使用默认搜索引擎搜索"
 
-#: src/resources/gtk/shortcuts-dialog.blp:293
+#: src/resources/gtk/shortcuts-dialog.blp:288
 msgctxt "shortcuts dialog"
 msgid "Find"
 msgstr "查找"
 
-#: src/resources/gtk/shortcuts-dialog.blp:298
+#: src/resources/gtk/shortcuts-dialog.blp:293
 msgctxt "shortcuts dialog"
 msgid "Next Find Result"
 msgstr "下一个搜索结果"
 
-#: src/resources/gtk/shortcuts-dialog.blp:303
+#: src/resources/gtk/shortcuts-dialog.blp:298
 msgctxt "shortcuts dialog"
 msgid "Previous Find Result"
 msgstr "上一个搜索结果"
@@ -4524,60 +4163,83 @@ msgstr "上一个搜索结果"
 msgid "_Reader Mode"
 msgstr "阅读模式(_R)"
 
-#: src/resources/gtk/site-menu-button.blp:20
+#: src/resources/gtk/site-menu-button.blp:21
 msgid "_Find…"
 msgstr "查找(_F)…"
 
-#: src/resources/gtk/site-menu-button.blp:25
+#: src/resources/gtk/site-menu-button.blp:27
 msgid "_Print…"
 msgstr "打印(_P)…"
 
-#: src/resources/gtk/site-menu-button.blp:41
+#: src/resources/gtk/site-menu-button.blp:33 src/resources/gtk/tab-view.blp:38
+msgid "_Mute Tab"
+msgstr "静音标签页(_M)"
+
+#: src/resources/gtk/site-menu-button.blp:46
 msgid "Add Search _Engine…"
 msgstr "添加搜索引擎(_E)…"
 
-#: src/resources/gtk/site-menu-button.blp:47
+#: src/resources/gtk/site-menu-button.blp:52
 msgid "Text Enco_ding…"
 msgstr "文字编码(_D)…"
 
-#: src/resources/gtk/site-menu-button.blp:52
+#: src/resources/gtk/site-menu-button.blp:57
 msgid "_Security & Permissions"
 msgstr "安全和权限(_S)"
 
-#: src/resources/gtk/site-menu-button.blp:71
+#: src/resources/gtk/site-menu-button.blp:76
 msgctxt "tooltip"
 msgid "Zoom Out"
 msgstr "缩小"
 
-#: src/resources/gtk/site-menu-button.blp:77
+#: src/resources/gtk/site-menu-button.blp:82
 msgid "Restore Zoom"
 msgstr "恢复缩小"
 
-#: src/resources/gtk/site-menu-button.blp:86
+#: src/resources/gtk/site-menu-button.blp:91
 msgctxt "tooltip"
 msgid "Zoom In"
 msgstr "恢复放大"
 
-#: src/resources/gtk/site-menu-button.blp:94
+#: src/resources/gtk/site-menu-button.blp:99
 msgid "Site Menu"
 msgstr "网站菜单"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:9
-msgid "Synced Tabs"
-msgstr "已同步的标签页"
+#: src/resources/gtk/tab-view.blp:7
+msgid "R_eload"
+msgstr "刷新(_E)"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:27
-msgid ""
-"Below are the synced open tabs of your other devices that use Firefox Sync "
-"with this account. Open a tab by double clicking its name (tabs under Local "
-"Tabs cannot be opened)."
-msgstr ""
-"如下为来自其他使用此 Firefox 同步账户的设备的标签页。双击标签页名称以打开此标"
-"签页（不能打开本地标签页）。"
+#: src/resources/gtk/tab-view.blp:13
+msgid "Reload _All Tabs"
+msgstr "重新载入全部标签页(_A)"
 
-#: src/resources/gtk/tab-overview-menu.blp:23
-msgid "Close _All Tabs"
-msgstr "关闭全部标签页(_A)"
+#: src/resources/gtk/tab-view.blp:18
+msgid "_Duplicate"
+msgstr "克隆窗口(_D)"
+
+#: src/resources/gtk/tab-view.blp:26
+msgid "P_in Tab"
+msgstr "固定标签页(_I)"
+
+#: src/resources/gtk/tab-view.blp:32
+msgid "Unp_in Tab"
+msgstr "取消固定标签页(_I)"
+
+#: src/resources/gtk/tab-view.blp:46
+msgid "Close Tabs to the _Left"
+msgstr "关闭左侧的标签页(_L)"
+
+#: src/resources/gtk/tab-view.blp:51
+msgid "Close Tabs to the _Right"
+msgstr "关于右侧的标签页(_R)"
+
+#: src/resources/gtk/tab-view.blp:56
+msgid "Close _Other Tabs"
+msgstr "关闭其他标签页(_O)"
+
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
+msgid "_Close"
+msgstr "关闭(_C)"
 
 #: src/resources/gtk/webapp-additional-urls-dialog.blp:5
 msgid "Additional URLs"
@@ -4597,252 +4259,199 @@ msgstr "基础域名"
 msgid "Add URL"
 msgstr "添加 URL"
 
-#: src/search-provider/ephy-search-provider.c:217
+#: src/resources/gtk/window.blp:24
+msgid "Close _All Tabs"
+msgstr "关闭全部标签页(_A)"
+
+#: src/search-provider/ephy-search-provider.vala:67
 #, c-format
 msgid "Search the web for “%s”"
 msgstr "在线搜索 “%s”"
 
-#: src/search-provider/ephy-search-provider.c:227
+#: src/search-provider/ephy-search-provider.vala:71
 #, c-format
 msgid "Load “%s”"
 msgstr "加载 “%s”…"
 
-#: src/synced-tabs-dialog.c:136
-msgid "Local Tabs"
-msgstr "本地标签页"
-
-#: src/webapp-provider/ephy-webapp-provider.c:120
+#: src/webapp-provider/ephy-webapp-provider.vala:65
 msgid "The install_token is required for the Install() method"
 msgstr "Install() 方式需要 install_token"
 
-#: src/webapp-provider/ephy-webapp-provider.c:126
+#: src/webapp-provider/ephy-webapp-provider.vala:70
 #, c-format
 msgid "The url passed was not valid: ‘%s’"
 msgstr "传递的网址无效：“%s”"
 
-#: src/webapp-provider/ephy-webapp-provider.c:132
+#: src/webapp-provider/ephy-webapp-provider.vala:74
 msgid "The name passed was not valid"
 msgstr "传递的名称无效"
 
-#: src/webapp-provider/ephy-webapp-provider.c:144
+#: src/webapp-provider/ephy-webapp-provider.vala:81
 #, c-format
 msgid "Installing the web application ‘%s’ (%s) failed: %s"
 msgstr "安装该网页应用程序“%s”（%s）失败：%s"
 
-#: src/webapp-provider/ephy-webapp-provider.c:176
+#: src/webapp-provider/ephy-webapp-provider.vala:100
 #, c-format
 msgid "The desktop file ID passed ‘%s’ was not valid"
 msgstr "传递的桌面文件标识“%s”无效"
 
-#: src/webapp-provider/ephy-webapp-provider.c:185
+#: src/webapp-provider/ephy-webapp-provider.vala:107
 #, c-format
 msgid "The web application ‘%s’ does not exist"
 msgstr "网页应用程序“%s”不存在"
 
-#: src/webapp-provider/ephy-webapp-provider.c:190
+#: src/webapp-provider/ephy-webapp-provider.vala:110
 #, c-format
 msgid "The web application ‘%s’ could not be deleted"
 msgstr "无法删除网页应用程序“%s”"
 
-#: src/webextension/api/runtime.c:161
-#, c-format
-msgid "Options for %s"
-msgstr "%s 的选项"
-
-#: src/webextension/ephy-web-extension.c:888
-#: src/webextension/ephy-web-extension.c:900
-#, c-format
-msgid "Failed to parse manifest.json: %s"
-msgstr "解析 manifest.json 失败：%s"
-
-#: src/webextension/ephy-web-extension.c:894
-#, c-format
-msgid "manifest.json not found"
-msgstr "未找到 manifest.json"
-
-#: src/webextension/ephy-web-extension.c:906
-#: src/webextension/ephy-web-extension.c:912
-#, c-format
-msgid "manifest.json invalid"
-msgstr "manifest.json 无效"
-
-#: src/webextension/ephy-web-extension-manager.c:297
-#, c-format
-msgid "Failed to determine initiating URI"
-msgstr "确定启动 URI 失败"
-
-#: src/window-commands.c:132
+#: src/window-commands.vala:38
 msgid "HTML File"
 msgstr "HTML 文件"
 
-#: src/window-commands.c:133
+#: src/window-commands.vala:38
 msgid "Firefox"
 msgstr "Firefox"
 
-#: src/window-commands.c:134 src/window-commands.c:736
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chrome"
 msgstr "Chrome"
 
-#: src/window-commands.c:135 src/window-commands.c:737
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chromium"
 msgstr "Chromium"
 
-#: src/window-commands.c:177 src/window-commands.c:573
-#: src/window-commands.c:899 src/window-commands.c:939
-msgid "_Select File"
-msgstr "选择文件(_S)"
-
-#: src/window-commands.c:179 src/window-commands.c:901
-msgid "I_mport"
-msgstr "导入(_M)"
-
-#: src/window-commands.c:332 src/window-commands.c:421
-#: src/window-commands.c:465 src/window-commands.c:488
-#: src/window-commands.c:504
-msgid "Bookmarks successfully imported!"
-msgstr "成功导入书签！"
-
-#: src/window-commands.c:351
-msgid "Select Profile"
-msgstr "选择档案"
-
-#: src/window-commands.c:432 src/window-commands.c:694
-#: src/window-commands.c:820 src/window-commands.c:1042
-msgid "Choose File"
-msgstr "选择文件"
-
-#: src/window-commands.c:559
-msgid "Import Bookmarks"
-msgstr "导入书签"
-
-#: src/window-commands.c:587 src/window-commands.c:953
-msgid "File Type"
-msgstr "文件类型"
-
-#: src/window-commands.c:651
-msgid "Bookmarks successfully exported!"
-msgstr "成功导出书签！"
-
-#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
-#: src/window-commands.c:705
-msgid "bookmarks.html"
-msgstr "bookmarks.html"
-
-#: src/window-commands.c:735
+#: src/window-commands.vala:42
 msgid "CSV File"
 msgstr "CSV 文件"
 
-#: src/window-commands.c:783 src/window-commands.c:809
+#: src/window-commands.vala:146
+msgid "File Type"
+msgstr "文件类型"
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+msgid "_Select File"
+msgstr "选择文件(_S)"
+
+#: src/window-commands.vala:179
+msgid "I_mport"
+msgstr "导入(_M)"
+
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
+msgid "Bookmarks successfully imported!"
+msgstr "成功导入书签！"
+
+#: src/window-commands.vala:223
+msgid "Select Profile"
+msgstr "选择档案"
+
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
+msgid "Choose File"
+msgstr "选择文件"
+
+#: src/window-commands.vala:374
+msgid "Import Bookmarks"
+msgstr "导入书签"
+
+#: src/window-commands.vala:396 src/window-commands.vala:431
 msgid "Passwords successfully imported!"
 msgstr "成功导入密码数据！"
 
-#: src/window-commands.c:925
+#: src/window-commands.vala:482
 msgid "Import Passwords"
 msgstr "导入密码"
 
-#: src/window-commands.c:1001
-msgid "Passwords successfully exported!"
-msgstr "成功导出密码数据！"
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+msgid "bookmarks.html"
+msgstr "bookmarks.html"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
+msgstr "成功导出书签！"
 
 #. Translators: Only translate the part before ".csv" (e.g. "passwords")
-#: src/window-commands.c:1052
+#: src/window-commands.vala:544
 msgid "passwords.csv"
 msgstr "密码.csv"
 
-#: src/window-commands.c:1228
-msgid "Epiphany Canary"
-msgstr "Epiphany Canary"
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
+msgstr "成功导出密码数据！"
 
-#: src/window-commands.c:1251
-msgid "translator-credits"
-msgstr ""
-"Funda Wang <fundawang@linux.net.cn>, 2003, 2006\n"
-"Liu Songhe <jackliu9999@263.net>, 2004\n"
-"Tao Wei <weitao1979@gmail.com>, 2010\n"
-"Aron Xu <aronxu@gnome.org>, 2010\n"
-"bsfmig <bigslowfat@gmail.com>,2012\n"
-"成羽丰 <onetwogoo@gmail.com>, 2012\n"
-"tuhaihe <1132321739qq@gmail.com>, 2012, 2013\n"
-"eternalhui <www.eternalhui@gmail.com>, 2013\n"
-"Tong Hui <tonghuix@gmail.com>, 2014\n"
-"Mingcong Bai <jeffbai@aosc.xyz>, 2017, 2018\n"
-"Alex Mo <kuwater@163.com>, 2017\n"
-"Merrick Zhang <anphorea@gmail.com>,2020\n"
-"Weiyi Xu <xuweiyi0923@gmail.com>,2020\n"
-"lumingzh <lumingzh@qq.com>,2022-2026\n"
-"Nanling <neithern@outlook.com>,2023\n"
-"Eni <enigma@petalmail.com>,2023"
-
-#: src/window-commands.c:1407
-msgid "Reload Website?"
-msgstr "重新加载网站？"
-
-#: src/window-commands.c:1955
+#: src/window-commands.vala:819
 msgid "New Web App"
 msgstr "新建网页应用"
 
-#: src/window-commands.c:2008
+#: src/window-commands.vala:863
 #, c-format
 msgid "The app “%s” is ready to be used"
 msgstr "应用“%s”已就绪"
 
-#: src/window-commands.c:2011
+#: src/window-commands.vala:865
 #, c-format
 msgid "The app “%s” could not be created"
 msgstr "无法创建应用“%s”"
 
-#: src/window-commands.c:2112
-msgid "Replace Existing Web App?"
-msgstr "替换现有的网页应用？"
-
-#: src/window-commands.c:2115
+#: src/window-commands.vala:941
 #, c-format
 msgid ""
 "An application named “%s” already exists, replacing it will overwrite it"
 msgstr "一个名为 %s 的应用程序已经存在，替换它将覆盖它"
 
-#: src/window-commands.c:2120
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
+msgstr "替换现有的网页应用？"
+
+#: src/window-commands.vala:946
 msgid "_Replace"
 msgstr "替换(_R)"
 
-#: src/window-commands.c:2426
+#: src/window-commands.vala:1209
+msgid "Reload Website?"
+msgstr "重新加载网站？"
+
+#: src/window-commands.vala:1285
 msgid "Screenshot finished"
 msgstr "截图已完成"
 
-#: src/window-commands.c:2548
-msgid "HTML"
-msgstr "HTML"
-
-#: src/window-commands.c:2552
-msgid "MHTML"
-msgstr "MHTML"
-
-#: src/window-commands.c:2598
-msgid "PNG"
-msgstr "PNG"
-
-#: src/window-commands.c:2646
-msgid "Item removed from overview"
-msgstr "已从概览中移除项目"
-
-#: src/window-commands.c:2648
-msgid "Undo"
-msgstr "撤消"
-
-#: src/window-commands.c:2961
+#: src/window-commands.vala:1363
 #, c-format
 msgid "Search engine “%s” added"
 msgstr "搜索引擎“%s”已添加"
 
-#: src/window-commands.c:2987
+#: src/window-commands.vala:1388
 msgid "Show"
 msgstr "显示"
 
-#: src/window-commands.c:3224
+#: src/window-commands.vala:1635
+msgid "HTML"
+msgstr "HTML"
+
+#: src/window-commands.vala:1639
+msgid "MHTML"
+msgstr "MHTML"
+
+#: src/window-commands.vala:1658
+msgid "PNG"
+msgstr "PNG"
+
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr "已从概览中移除项目"
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "撤消"
+
+#: src/window-commands.vala:1913
 msgid "Enable Caret Browsing Mode?"
 msgstr "启用光标导航吗？"
 
-#: src/window-commands.c:3225
+#: src/window-commands.vala:1914
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
@@ -4851,9 +4460,430 @@ msgstr ""
 "按 F7 键可以启用或停用光标导航功能。此功能在网页中放置一个可移动光标，从而允"
 "许您使用键盘在页面内导航。您是否要启用光标导航？"
 
-#: src/window-commands.c:3230
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "启用(_E)"
+
+#~ msgid "Use GNOME fonts"
+#~ msgstr "使用 GNOME 字体"
+
+#~ msgid "Enable WebExtensions"
+#~ msgstr "启用 WebExtensions"
+
+#~ msgid ""
+#~ "Whether to enable WebExtensions. WebExtensions is a cross-browser system "
+#~ "for extensions."
+#~ msgstr "是否启用 WebExtensions。WebExtensions 是一种跨平台的扩展程序。"
+
+#~ msgid "Active WebExtensions"
+#~ msgstr "已启用的 WebExtensions"
+
+#~ msgid "Indicates which WebExtensions are set to active."
+#~ msgstr "指示哪个 WebExtensions 被启用。"
+
+#~ msgid "Firefox Sync Token Server URL"
+#~ msgstr "Firefox 同步令牌服务器 URL"
+
+#~ msgid "URL to a custom Firefox Sync token server."
+#~ msgstr "自定义 Firefox 同步令牌服务器的 URL。"
+
+#~ msgid "Firefox Sync Accounts Server URL"
+#~ msgstr "Firefox 同步账户服务器 URL"
+
+#~ msgid "URL to a custom Firefox Sync accounts server."
+#~ msgstr "自定义 Firefox 同步账户服务器的 URL。"
+
+#~ msgid "Currently signed in sync user"
+#~ msgstr "当前已登录到同步服务的用户"
+
+#~ msgid ""
+#~ "The email linked to the Mozilla account used to sync data with Mozilla’s "
+#~ "servers."
+#~ msgstr "链接到 Mozilla 账户的电子邮件地址，用于与 Mozilla 服务器同步数据。"
+
+#~ msgid "Last sync timestamp"
+#~ msgstr "最近一次同步的时间戳"
+
+#~ msgid "The UNIX time at which last sync was made in seconds."
+#~ msgstr "最近一次同步的 UNIX 时间，按秒计。"
+
+#~ msgid "Sync device ID"
+#~ msgstr "同步设备 ID"
+
+#~ msgid "The sync device ID of the current device."
+#~ msgstr "当前设备的同步 ID。"
+
+#~ msgid "Sync device name"
+#~ msgstr "同步设备名称"
+
+#~ msgid "The sync device name of the current device."
+#~ msgstr "当前设备的同步设备名称。"
+
+#~ msgid "The sync frequency in minutes"
+#~ msgstr "按分钟计的同步频率"
+
+#~ msgid "The number of minutes between two consecutive syncs."
+#~ msgstr "连续两次同步之间间隔的分钟数。"
+
+#~ msgid "Sync data with Firefox"
+#~ msgstr "与 Firefox 同步数据"
+
+#~ msgid ""
+#~ "TRUE if Ephy collections should be synced with Firefox collections, FALSE "
+#~ "otherwise."
+#~ msgstr "如需要与 Firefox 同步数据则设为 TRUE，否则为 FALSE。"
+
+#~ msgid "Enable bookmarks sync"
+#~ msgstr "启用书签同步"
+
+#~ msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
+#~ msgstr "如需要同步书签则设为 TRUE，否则为 FLASE。"
+
+#~ msgid "Bookmarks sync timestamp"
+#~ msgstr "书签同步时间戳"
+
+#~ msgid "The timestamp at which last bookmarks sync was made."
+#~ msgstr "最近一次同步书签的时间戳。"
+
+#~ msgid "Initial sync or normal sync"
+#~ msgstr "初次同步或常规同步"
+
+#~ msgid ""
+#~ "TRUE if bookmarks collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr "如需要初次同步书签则设为 TRUE，否则为 FALSE。"
+
+#~ msgid "Enable passwords sync"
+#~ msgstr "启用密码同步"
+
+#~ msgid "TRUE if passwords collection should be synced, FALSE otherwise."
+#~ msgstr "如需要同步密码则设为 TRUE，否则为 FALSE。"
+
+#~ msgid "Passwords sync timestamp"
+#~ msgstr "密码同步时间戳"
+
+#~ msgid "The timestamp at which last passwords sync was made."
+#~ msgstr "最近一次同步密码的时间戳。"
+
+#~ msgid ""
+#~ "TRUE if passwords collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr "如需要初次同步密码则设为 TRUE，否则为 FALSE。"
+
+#~ msgid "Enable history sync"
+#~ msgstr "启用历史记录同步"
+
+#~ msgid "TRUE if history collection should be synced, FALSE otherwise."
+#~ msgstr "如需要同步历史记录则设为 TRUE，否则为 FLASE。"
+
+#~ msgid "History sync timestamp"
+#~ msgstr "历史记录同步时间戳"
+
+#~ msgid "The timestamp at which last history sync was made."
+#~ msgstr "最近一次同步历史记录的时间戳。"
+
+#~ msgid ""
+#~ "TRUE if history collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr "如需要初次同步历史记录则设为 TRUE，否则为 FALSE。"
+
+#~ msgid "Enable open tabs sync"
+#~ msgstr "启用标签页同步"
+
+#~ msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
+#~ msgstr "如需要同步标签页则设为 TRUE，否则为 FALSE。"
+
+#~ msgid "Open tabs sync timestamp"
+#~ msgstr "标签页同步时间戳"
+
+#~ msgid "The timestamp at which last open tabs sync was made."
+#~ msgstr "最近一次同步标签页的时间戳。"
+
+#~ msgid ""
+#~ "The web browser for GNOME, featuring tight integration with the desktop "
+#~ "and a simple and intuitive user interface that allows you to focus on "
+#~ "your web pages. If you’re looking for a simple, clean, beautiful view of "
+#~ "the web, this is the browser for you."
+#~ msgstr ""
+#~ "GNOME 桌面的网络浏览器，与桌面紧密集成，用户界面简单直观，使您能够专注于网"
+#~ "页浏览。如果需要的是简单，干净，美观的网页体验，这就是您的选择。"
+
+#~ msgid "Web is often referred to by its code name, Epiphany."
+#~ msgstr "人们一般用 GNOME 浏览器的代号将其称为 Oculus Web。"
+
+#~ msgid "The GNOME Project"
+#~ msgstr "GNOME 项目"
+
+#, c-format
+#~ msgid "%s’s GNOME Web on %s"
+#~ msgstr "%s 运行于 %s 的 GNOME 浏览器"
+
+#, c-format
+#~ msgid "Failed to get desktop filename for webapp id %s"
+#~ msgstr "为网页应用标识 %s 获取桌面文件名称失败"
+
+#, c-format
+#~ msgid "Cannot create SQLite connection. Close browser and try again."
+#~ msgstr "无法创建 SQLite 连接，请关闭浏览器后重试。"
+
+#~ msgid "Response body is empty, do you need to install glib-networking?"
+#~ msgstr "响应正文为空，您是否需要安装 glib-networking？"
+
+#~ msgid "Failed to obtain storage credentials."
+#~ msgstr "无法获取存储凭据。"
+
+#~ msgid "Please visit Firefox Sync and sign in again to continue syncing."
+#~ msgstr "请访问 Firefox 同步并重新登录以继续同步进程。"
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are invalid: %s"
+#~ msgstr "当前同步用户的密钥无效：%s"
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#~ msgstr "当前同步用户的同步密钥不是有效的 JSON：%s"
+
+#, c-format
+#~ msgid "Could not find the sync secrets for the current sync user: %s"
+#~ msgstr "找不到当前同步用户的密钥：%s"
+
+#~ msgid "Could not find the sync secrets for the current sync user."
+#~ msgstr "找不到当前同步用户的密钥。"
+
+#~ msgid ""
+#~ "Failed to store sync secrets (is the secret service or secrets portal "
+#~ "broken?): "
+#~ msgstr "无法存储同步机密（机密服务或机密门户是否已损坏？）："
+
+#, c-format
+#~ msgid "The sync secrets of %s"
+#~ msgstr "%s 的同步密钥"
+
+#~ msgid "Failed to upload client record."
+#~ msgstr "无法上传客户端记录。"
+
+#~ msgid "Failed to upload crypto/keys record."
+#~ msgstr "无法上传密文/密钥记录。"
+
+#~ msgid "Failed to retrieve crypto keys."
+#~ msgstr "无法获取密文密钥。"
+
+#~ msgid "Failed to upload meta/global record."
+#~ msgstr "无法上传元/全局记录。"
+
+#, c-format
+#~ msgid ""
+#~ "Your Mozilla account uses storage version %d. Web only supports version "
+#~ "%d."
+#~ msgstr "您 Mozilla 账户使用的存储版本为 %d。该浏览器只支持 %d。"
+
+#~ msgid "Failed to verify storage version."
+#~ msgstr "无法验证存储版本。"
+
+#~ msgid "Save Link As"
+#~ msgstr "链接另存为"
+
+#~ msgid "Save Image As"
+#~ msgstr "图像另存为"
+
+#~ msgid "Save Media As"
+#~ msgstr "媒体另存为"
+
+#~ msgid ""
+#~ "This certificate is valid. However, resources on this page were sent "
+#~ "insecurely."
+#~ msgstr "这个证书确实是有效的。但是这个页面上的资源使用的不是安全连接。"
+
+#, c-format
+#~ msgid "Last synchronized: %s"
+#~ msgstr "上次同步：%s"
+
+#~ msgid "Something went wrong, please try again later."
+#~ msgstr "哎呦！出错了，请稍后重试。"
+
+#, c-format
+#~ msgid "%u min"
+#~ msgid_plural "%u mins"
+#~ msgstr[0] "%u 分钟"
+
+#~ msgid "This web site did not properly secure your connection"
+#~ msgstr "此网站没有正确地保护您的连接"
+
+#~ msgid "Remove Extension"
+#~ msgstr "移除扩展"
+
+#~ msgid "Do you really want to remove this extension?"
+#~ msgstr "您确实要移除这个扩展吗？"
+
+#~ msgid "_Remove"
+#~ msgstr "移除(_R)"
+
+#~ msgid "Install WebExtension?"
+#~ msgstr "安装扩展吗？"
+
+#, c-format
+#~ msgid "Do you want to install `%s`?"
+#~ msgstr "您确实要安装“%s”吗？"
+
+#~ msgid "Cancel"
+#~ msgstr "取消"
+
+#~ msgid "Install"
+#~ msgstr "安装"
+
+#~ msgid "Open File (manifest.json/xpi)"
+#~ msgstr "打开文件 (manifest.json/xpi)"
+
+#~ msgid "Extensions"
+#~ msgstr "扩展程序"
+
+#~ msgid "Open _Inspector"
+#~ msgstr "打开检查工具(_I)"
+
+#~ msgid "Author"
+#~ msgstr "作者"
+
+#~ msgid "Version"
+#~ msgstr "版本"
+
+#~ msgid "Enabled"
+#~ msgstr "已启用"
+
+#~ msgid "Remove Extension…"
+#~ msgstr "移除扩展…"
+
+#~ msgid "Firefox Sync"
+#~ msgstr "Firefox 同步"
+
+#~ msgid "Sync _Now"
+#~ msgstr "立即同步(_N)"
+
+#~ msgid ""
+#~ "Sign in with your Mozilla account to sync your data with GNOME Web and "
+#~ "Firefox on other computers. GNOME Web is not Firefox and is not produced "
+#~ "or endorsed by Mozilla."
+#~ msgstr ""
+#~ "登录到您的 Mozilla 账户以和其他电脑同步浏览器数据。本浏览器不是 Firefox，"
+#~ "Mozilla 亦不是 GNOME 浏览器的开发者或维护者。"
+
+#~ msgid "Mozilla Account"
+#~ msgstr "Mozilla 账户"
+
+#~ msgid "Logged in"
+#~ msgstr "当前以 %s 用户登录"
+
+#~ msgid "Sign _Out"
+#~ msgstr "注销(_O)"
+
+#~ msgid "Sync Options"
+#~ msgstr "同步选项"
+
+#~ msgid "Sync _Bookmarks"
+#~ msgstr "同步书签(_B)"
+
+#~ msgid "Sync _Passwords"
+#~ msgstr "同步密码(_P)"
+
+#~ msgid "Sync _History"
+#~ msgstr "同步历史(_H)"
+
+#~ msgid "Sync Open _Tabs"
+#~ msgstr "同步打开的标签页(_T)"
+
+#~ msgid "S_ynced Tabs"
+#~ msgstr "已同步的标签页(_Y)"
+
+#~ msgid "Frequency"
+#~ msgstr "频率"
+
+#~ msgid "Device name"
+#~ msgstr "设备名称"
+
+#~ msgid "_Save"
+#~ msgstr "保存(_S)"
+
+#~ msgid "_Change"
+#~ msgstr "更改(_C)"
+
+#~ msgid "_Help"
+#~ msgstr "帮助(_H)"
+
+#~ msgid "Add New Extension"
+#~ msgstr "添加新的扩展"
+
+#~ msgid "Extensions must be installed manually from their files"
+#~ msgstr "扩展程序必须从其文件中手动安装"
+
+#~ msgid ""
+#~ "Epiphany is compatible with web extensions for Mozilla Firefox. To find "
+#~ "and add web extensions, visit <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+#~ msgstr ""
+#~ "Oculus Web与Mozilla Firefox的网络扩展兼容。要查找和添加网络扩展程序，请访"
+#~ "问"
+
+#~ msgid "No Extensions Installed"
+#~ msgstr "未安装扩展"
+
+#~ msgid "Ask o_n Download"
+#~ msgstr "下载时询问(_N)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Help"
+#~ msgstr "帮助"
+
+#~ msgid "Synced Tabs"
+#~ msgstr "已同步的标签页"
+
+#~ msgid ""
+#~ "Below are the synced open tabs of your other devices that use Firefox "
+#~ "Sync with this account. Open a tab by double clicking its name (tabs "
+#~ "under Local Tabs cannot be opened)."
+#~ msgstr ""
+#~ "如下为来自其他使用此 Firefox 同步账户的设备的标签页。双击标签页名称以打开"
+#~ "此标签页（不能打开本地标签页）。"
+
+#~ msgid "Local Tabs"
+#~ msgstr "本地标签页"
+
+#, c-format
+#~ msgid "Options for %s"
+#~ msgstr "%s 的选项"
+
+#, c-format
+#~ msgid "Failed to parse manifest.json: %s"
+#~ msgstr "解析 manifest.json 失败：%s"
+
+#, c-format
+#~ msgid "manifest.json not found"
+#~ msgstr "未找到 manifest.json"
+
+#, c-format
+#~ msgid "manifest.json invalid"
+#~ msgstr "manifest.json 无效"
+
+#, c-format
+#~ msgid "Failed to determine initiating URI"
+#~ msgstr "确定启动 URI 失败"
+
+#~ msgid "translator-credits"
+#~ msgstr ""
+#~ "Funda Wang <fundawang@linux.net.cn>, 2003, 2006\n"
+#~ "Liu Songhe <jackliu9999@263.net>, 2004\n"
+#~ "Tao Wei <weitao1979@gmail.com>, 2010\n"
+#~ "Aron Xu <aronxu@gnome.org>, 2010\n"
+#~ "bsfmig <bigslowfat@gmail.com>,2012\n"
+#~ "成羽丰 <onetwogoo@gmail.com>, 2012\n"
+#~ "tuhaihe <1132321739qq@gmail.com>, 2012, 2013\n"
+#~ "eternalhui <www.eternalhui@gmail.com>, 2013\n"
+#~ "Tong Hui <tonghuix@gmail.com>, 2014\n"
+#~ "Mingcong Bai <jeffbai@aosc.xyz>, 2017, 2018\n"
+#~ "Alex Mo <kuwater@163.com>, 2017\n"
+#~ "Merrick Zhang <anphorea@gmail.com>,2020\n"
+#~ "Weiyi Xu <xuweiyi0923@gmail.com>,2020\n"
+#~ "lumingzh <lumingzh@qq.com>,2022-2026\n"
+#~ "Nanling <neithern@outlook.com>,2023\n"
+#~ "Eni <enigma@petalmail.com>,2023"
 
 #~ msgid "The password of your Mozilla account seems to have been changed."
 #~ msgstr "您 Mozilla 账号的密码似乎被更改。"
@@ -4933,9 +4963,6 @@ msgstr "启用(_E)"
 #~ msgid "Passwords can be removed at any time in Preferences"
 #~ msgstr "密码可以在任何时候从首选项中删除"
 
-#~ msgid "Properties"
-#~ msgstr "属性"
-
 #~ msgid "Clear"
 #~ msgstr "清除"
 
@@ -4971,9 +4998,6 @@ msgstr "启用(_E)"
 
 #~ msgid "_Passwords"
 #~ msgstr "密码(_P)"
-
-#~ msgid "_Remember Passwords"
-#~ msgstr "记住密码(_R)"
 
 #~ msgid "Selects Default Search Engine"
 #~ msgstr "选择默认搜索引擎"
@@ -5273,9 +5297,6 @@ msgstr "启用(_E)"
 
 #~ msgid "Toggle reader mode"
 #~ msgstr "切换阅读模式"
-
-#~ msgid "Bookmark this page"
-#~ msgstr "将当前页面加入书签"
 
 #~ msgid "Open Inspector for debugging Background Page"
 #~ msgstr "打开检查工具以对背景页面进行除错"
@@ -5685,9 +5706,6 @@ msgstr "启用(_E)"
 #~ msgid "Date"
 #~ msgstr "日期"
 
-#~ msgid "Open the selected pages in new tabs"
-#~ msgstr "在新标签页中打开选中的页面"
-
 #~ msgid "_About"
 #~ msgstr "关于(_A)"
 
@@ -5745,9 +5763,6 @@ msgstr "启用(_E)"
 
 #~ msgid "Ch_oose File…"
 #~ msgstr "选择文件…(_O)"
-
-#~ msgid "Current maintainers:"
-#~ msgstr "当前维护者："
 
 #~ msgid "Past maintainers:"
 #~ msgstr "前维护者："
@@ -6045,12 +6060,6 @@ msgstr "启用(_E)"
 
 #~ msgid "Close the bookmarks window"
 #~ msgstr "关闭书签窗口"
-
-#~ msgid "Cut the selection"
-#~ msgstr "剪切所选内容"
-
-#~ msgid "Copy the selection"
-#~ msgstr "复制所选内容"
 
 #~ msgid "Paste the clipboard"
 #~ msgstr "从剪贴板粘贴"
@@ -6420,9 +6429,6 @@ msgstr "启用(_E)"
 #~ msgid "Close the history window"
 #~ msgstr "关闭历史窗口"
 
-#~ msgid "Delete the selected history link"
-#~ msgstr "删除选中的历史链接"
-
 #~ msgid "Select all history links or text"
 #~ msgstr "选中全部历史链接或文字"
 
@@ -6506,9 +6512,6 @@ msgstr "启用(_E)"
 
 #~ msgid "Host"
 #~ msgstr "主机"
-
-#~ msgid "User Password"
-#~ msgstr "用户密码"
 
 #~ msgid ""
 #~ "Web is free software; you can redistribute it and/or modify it under the "

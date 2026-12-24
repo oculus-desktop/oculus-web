@@ -1,0 +1,26 @@
+<!-- The values of the enums in lib/ephy-prefs.vala that com.oculusdesktop.web.gschema.xml names; keep the two the same -->
+
+<schemalist>
+  <enum id="com.oculusdesktop.web.EphyPrefsReaderFontStyle">
+    <value nick="sans" value="0"/>
+    <value nick="serif" value="1"/>
+  </enum>
+  <enum id="com.oculusdesktop.web.EphyPrefsReaderColorScheme">
+    <value nick="light" value="0"/>
+    <value nick="dark" value="1"/>
+  </enum>
+  <enum id="com.oculusdesktop.web.EphyPrefsRestoreSessionPolicy">
+    <value nick="always" value="0"/>
+    <value nick="crashed" value="1"/>
+  </enum>
+  <enum id="com.oculusdesktop.web.EphyPrefsUITabsBarVisibilityPolicy">
+    <value nick="always" value="0"/>
+    <value nick="more-than-one" value="1"/>
+    <value nick="never" value="2"/>
+  </enum>
+  <enum id="com.oculusdesktop.web.EphyPrefsWebHardwareAccelerationPolicy">
+    <value nick="always" value="0"/>
+    <value nick="never" value="1"/>
+  </enum>
+</schemalist>
+

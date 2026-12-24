@@ -2,19 +2,19 @@
 
 set -eu
 
-srcdirs="embed lib src"
+srcdirs="embed lib oculus src"
 uidirs="src/resources/gtk"
 
 # find source files that contain gettext keywords
-c_files="$(grep -lR --include='*.c' '\(gettext\|[^I_)]_\)(' $srcdirs)" || {
-  echo >&2 "Error: Failed to search for translatable C files in: $srcdirs"
+vala_files="$(grep -lR --include='*.vala' '\(gettext\|[^I_)]_\)(' $srcdirs)" || {
+  echo >&2 "Error: Failed to search for translatable Vala files in: $srcdirs"
   exit 1
 }
 
 # find ui files that contain translatable string
 ui_files="$(grep -lRi --include='*.blp' '\(gettext\|[^I_)]_\)(' $uidirs)"
 
-files="$c_files $ui_files"
+files="$vala_files $ui_files"
 
 # filter out excluded files
 if [ -f po/POTFILES.skip ]; then

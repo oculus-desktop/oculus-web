@@ -2,15 +2,17 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  * SPDX-FileCopyrightText: 2026 Oculus Desktop
  *
- * First start of Oculus Web after GNOME Web: bring the data of org.gnome.Epiphany across, and give the web apps the new
- * application ID. Nothing is ever moved or deleted in the old app's folders, so GNOME Web keeps working until it is
- * removed, and a failed copy leaves the new profile as it was.
+ * First start of this version of Oculus Web: bring across the data of an earlier Oculus Web (which kept it under the name
+ * of GNOME Web, "epiphany") or, failing that, of GNOME Web itself, and give the web apps the new application ID. Nothing
+ * is ever moved or deleted where it came from, and a failed copy leaves the new profile as it was.
  */
 
-// The old app's data, where it is found, and what to take from it: everything that is the person's, nothing that can be
-// rebuilt (caches).
-const string[] DATA_ITEMS = { "epiphany", "keyrings" };
-const string[] CONFIG_ITEMS = { "epiphany" };
+// The names the folders had, and have now
+const string OLD_NAME = "epiphany";
+const string NEW_NAME = "oculus-web";
+// The settings paths the browser had, and has now, as groups of the settings keyfile
+const string OLD_SETTINGS = "org/gnome/epiphany";
+const string NEW_SETTINGS = "com/oculusdesktop/web";
 const string MARKER = ".oculus-migrated";
 
 class Opts {
@@ -20,7 +22,7 @@ class Opts {
     public static bool verbose = false;
 }
 
-void log (string text) {
+void log_message (string text) {
     if (Opts.verbose) {
         printerr ("oculus-web-migrate: %s\n", text);
     }
@@ -62,69 +64,99 @@ bool exists (string path) {
 }
 
 // A profile that holds the person's own data. An empty folder, or one a start of the browser just created, does not.
-bool has_profile (string data_dir) {
-    var profile = Path.build_filename (data_dir, "epiphany");
+bool has_profile (string profile) {
     return exists (Path.build_filename (profile, "ephy-history.db"))
         || exists (Path.build_filename (profile, "cookies.sqlite"))
         || exists (Path.build_filename (profile, "bookmarks.gvdb"))
         || exists (Path.build_filename (profile, "session_state.xml"));
 }
 
-// Step one: the data of the old app, copied into this app's folders.
+// The default search address carried the old name; it is not sent any more
+string clean_value (string value) {
+    return value.replace ("?t=epiphany&", "?").replace ("?t=epiphany", "").replace ("&t=epiphany", "");
+}
+
+// Gives the settings in the keyfile at @source_path their new paths in the one at @dest_path. What is already set under
+// the new paths stays as it is, and the old groups are left alone. True when the old settings were there.
+bool carry_settings (string source_path, string dest_path) throws Error {
+    if (!exists (source_path)) {
+        return false;
+    }
+    var source = new KeyFile ();
+    source.load_from_file (source_path, KeyFileFlags.KEEP_COMMENTS);
+    var dest = new KeyFile ();
+    // A new settings file starts as a copy of the old one, so that what is not the browser's own comes across too
+    dest.load_from_file (exists (dest_path) ? dest_path : source_path, KeyFileFlags.KEEP_COMMENTS);
+
+    var found = false;
+    foreach (var group in source.get_groups ()) {
+        if (group != OLD_SETTINGS && !group.has_prefix (OLD_SETTINGS + "/")) {
+            continue;
+        }
+        found = true;
+        var new_group = NEW_SETTINGS + group.substring (OLD_SETTINGS.length).replace (Opts.old_id, Opts.new_id);
+        foreach (var key in source.get_keys (group)) {
+            if (!dest.has_group (new_group) || !dest.has_key (new_group, key)) {
+                dest.set_value (new_group, key, clean_value (source.get_value (group, key)));
+            }
+        }
+    }
+    if (found) {
+        DirUtils.create_with_parents (Path.get_dirname (dest_path), 0700);
+        dest.save_to_file (dest_path);
+    }
+    return found;
+}
+
+// Step one: the data of an earlier version, copied to where this one keeps it.
 void copy_old_data (string data_dir, string config_dir) {
-    var marker = Path.build_filename (data_dir, "epiphany", MARKER);
+    var profile = Path.build_filename (data_dir, NEW_NAME);
+    var marker = Path.build_filename (profile, MARKER);
     if (exists (marker)) {
         return;
     }
-
-    var old_data = Path.build_filename (Opts.old_root, "data");
-    var old_config = Path.build_filename (Opts.old_root, "config");
-
-    if (has_profile (data_dir)) {
-        // The data is already here (Flatpak moved it with the app, or this is a profile in use): never overwrite it
-        log ("the profile is already here; not copying");
+    if (has_profile (profile)) {
+        // A profile in use: never overwrite it
+        log_message ("the profile is already here; not copying");
         write_marker (marker, "existing profile");
         return;
     }
-    if (!exists (Path.build_filename (old_data, "epiphany"))) {
-        log ("no data of %s to copy".printf (Opts.old_id));
-        return;
-    }
+
+    // An earlier Oculus Web kept its data in this app's own folders; GNOME Web kept it in its own app's
+    var in_place = has_profile (Path.build_filename (data_dir, OLD_NAME));
+    var old_data = in_place ? data_dir : Path.build_filename (Opts.old_root, "data");
+    var old_config = in_place ? config_dir : Path.build_filename (Opts.old_root, "config");
+    var old_keyfile = Path.build_filename (old_config, "glib-2.0", "settings", "keyfile");
+    var keyfile = Path.build_filename (config_dir, "glib-2.0", "settings", "keyfile");
 
     // Copy next to the destination first, then put each piece in place: a failure leaves nothing half-done behind
     var staging = File.new_for_path (Path.build_filename (data_dir, ".oculus-migrate-staging"));
     remove_tree (staging);
     try {
-        staging.make_directory_with_parents ();
         string[] pieces = {};
-        foreach (var item in DATA_ITEMS) {
-            var source = Path.build_filename (old_data, item);
-            if (exists (source)) {
-                copy_tree (File.new_for_path (source), staging.get_child ("data").get_child (item));
-                pieces += ("data/" + item);
+        if (exists (Path.build_filename (old_data, OLD_NAME))) {
+            staging.make_directory_with_parents ();
+            copy_tree (File.new_for_path (Path.build_filename (old_data, OLD_NAME)), staging.get_child ("data").get_child (NEW_NAME));
+            pieces += ("data/" + NEW_NAME);
+            if (exists (Path.build_filename (old_config, OLD_NAME))) {
+                copy_tree (File.new_for_path (Path.build_filename (old_config, OLD_NAME)), staging.get_child ("config").get_child (NEW_NAME));
+                pieces += ("config/" + NEW_NAME);
             }
-        }
-        foreach (var item in CONFIG_ITEMS) {
-            var source = Path.build_filename (old_config, item);
-            if (exists (source)) {
-                copy_tree (File.new_for_path (source), staging.get_child ("config").get_child (item));
-                pieces += ("config/" + item);
+            if (!in_place) {
+                // Saved passwords, and the web apps: their profiles carry the old ID in their name, which step two changes
+                if (exists (Path.build_filename (old_data, "keyrings"))) {
+                    copy_tree (File.new_for_path (Path.build_filename (old_data, "keyrings")), staging.get_child ("data").get_child ("keyrings"));
+                    pieces += "data/keyrings";
+                }
+                foreach (var name in names_with_prefix (old_data, Opts.old_id + ".WebApp_")) {
+                    copy_tree (File.new_for_path (Path.build_filename (old_data, name)), staging.get_child ("data").get_child (name));
+                    pieces += ("data/" + name);
+                }
+                foreach (var name in names_with_prefix (old_config, Opts.old_id + ".WebApp_")) {
+                    copy_tree (File.new_for_path (Path.build_filename (old_config, name)), staging.get_child ("config").get_child (name));
+                    pieces += ("config/" + name);
+                }
             }
-        }
-        // The settings of the browser. Where a key is unset here, the old value applies.
-        var keyfile = Path.build_filename (old_config, "glib-2.0", "settings", "keyfile");
-        if (exists (keyfile) && !exists (Path.build_filename (config_dir, "glib-2.0", "settings", "keyfile"))) {
-            copy_tree (File.new_for_path (keyfile), staging.get_child ("config").get_child ("glib-2.0").get_child ("settings").get_child ("keyfile"));
-            pieces += ("config/glib-2.0/settings/keyfile");
-        }
-        // The web apps: their profiles carry the old ID in their name, which step two changes
-        foreach (var name in names_with_prefix (old_data, Opts.old_id + ".WebApp_")) {
-            copy_tree (File.new_for_path (Path.build_filename (old_data, name)), staging.get_child ("data").get_child (name));
-            pieces += ("data/" + name);
-        }
-        foreach (var name in names_with_prefix (old_config, Opts.old_id + ".WebApp_")) {
-            copy_tree (File.new_for_path (Path.build_filename (old_config, name)), staging.get_child ("config").get_child (name));
-            pieces += ("config/" + name);
         }
 
         foreach (var piece in pieces) {
@@ -132,7 +164,7 @@ void copy_old_data (string data_dir, string config_dir) {
             var relative = piece.substring (piece.index_of_char ('/') + 1);
             var target = File.new_for_path (Path.build_filename (base_dir, relative));
             if (target.query_exists ()) {
-                // Whatever is there is not the old app's profile (a fresh start made it): keep it as a backup
+                // Whatever is there is not the old profile (a fresh start made it): keep it as a backup
                 var backup = File.new_for_path (target.get_path () + ".before-migration");
                 remove_tree (backup);
                 target.move (backup, FileCopyFlags.NONE);
@@ -140,10 +172,21 @@ void copy_old_data (string data_dir, string config_dir) {
             DirUtils.create_with_parents (Path.get_dirname (target.get_path ()), 0700);
             staging.get_child (piece.has_prefix ("data/") ? "data" : "config").get_child (relative).move (target, FileCopyFlags.NONE);
         }
-        write_marker (marker, "copied from " + Opts.old_root);
-        log ("copied %d pieces from %s".printf (pieces.length, Opts.old_root));
+
+        // The settings of the browser. Where a key is unset here, the old value applies: this app's own earlier
+        // settings first, then GNOME Web's.
+        var had_settings = carry_settings (keyfile, keyfile);
+        if (!in_place) {
+            had_settings = carry_settings (old_keyfile, keyfile) || had_settings;
+        }
+        if (pieces.length > 0 || had_settings) {
+            write_marker (marker, "copied from " + old_data);
+            log_message ("copied %d pieces from %s".printf (pieces.length, old_data));
+        } else {
+            log_message ("nothing to copy");
+        }
     } catch (Error e) {
-        warning ("Could not bring the data of %s across: %s", Opts.old_id, e.message);
+        warning ("Could not bring the earlier data across: %s", e.message);
     }
     remove_tree (staging);
 }
@@ -185,14 +228,14 @@ void rename_web_apps (string data_dir, string config_dir, string cache_dir) {
             var from = Path.build_filename (base_dir, name);
             var to = Path.build_filename (base_dir, new_name);
             if (exists (to)) {
-                log ("%s is already there; leaving %s".printf (to, from));
+                log_message ("%s is already there; leaving %s".printf (to, from));
                 continue;
             }
             if (FileUtils.rename (from, to) != 0) {
                 warning ("Could not rename %s", from);
                 continue;
             }
-            log ("renamed %s".printf (name));
+            log_message ("renamed %s".printf (name));
             if (base_dir == data_dir) {
                 // The launcher inside the profile
                 var launcher = Path.build_filename (to, name + ".desktop");
@@ -227,7 +270,9 @@ void rewrite_launcher (string from, string to) {
     try {
         string text;
         FileUtils.get_contents (from, out text);
-        FileUtils.set_contents (to, text.replace (Opts.old_id, Opts.new_id));
+        FileUtils.set_contents (to, text.replace (Opts.old_id, Opts.new_id)
+                                        .replace ("--command=" + OLD_NAME + " ", "--command=" + NEW_NAME + " ")
+                                        .replace ("Exec=" + OLD_NAME + " ", "Exec=" + NEW_NAME + " "));
         if (from != to) {
             FileUtils.unlink (from);
         }

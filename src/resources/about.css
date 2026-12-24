@@ -101,32 +101,6 @@ h1 {
             drop-shadow(-1px 0 rgba(0, 0, 0, 0.1));
 }
 
-/* about:epiphany */
-
-html.epiphany-html {
-    background-color: #3465a4;
-    background-image: none;
-}
-
-.epiphany-body {
-    color: #eeeeec;
-    max-width: 40em;
-    margin: 2em auto;
-}
-
-#ephytext {
-    margin-top: 15%;
-    font-size: 1.5em;
-    text-align: center;
-}
-
-#from {
-    margin-top: 1em;
-    font-size: 1.5em;
-    text-align: right;
-    font-weight: bold;
-}
-
 /* about:memory */
 
 #memory {
@@ -341,7 +315,7 @@ html.epiphany-html {
  *
  * IMPORTANT: If you change the CSS below such that the thumbnails render larger,
  * you must also update EPHY_THUMBNAIL_WIDTH and EPHY_THUMBNAIL_HEIGHT in
- * ephy-snapshot-service.h.
+ * ephy-snapshot-service.vala.
  *
  * To maintain crisp rendering on HiDPI (e.g. 2x Retina) displays, the values
  * in the C header are calculated based on the maximum rendered dimensions:
@@ -371,7 +345,7 @@ html.epiphany-html {
 .overview-thumbnail {
     height: 160px;
     display: block;
-    background: url(ephy-resource:///org/gnome/epiphany/page-icons/web-watermark.svg) center no-repeat, var(--base-color);
+    background: url(ephy-resource:///com/oculusdesktop/web/page-icons/web-watermark.svg) center no-repeat, var(--base-color);
     background-repeat: no-repeat;
     border-radius: 12px;
     border-color: 1px solid transparent;
@@ -417,12 +391,12 @@ html.epiphany-html {
     color: #888;
     width: 24px;
     height: 24px;
-    background: url(ephy-resource:///org/gnome/epiphany/page-icons/overview-remove-item.svg) center no-repeat, rgba(0,0,0,.55);
+    background: url(ephy-resource:///com/oculusdesktop/web/page-icons/overview-remove-item.svg) center no-repeat, rgba(0,0,0,.55);
     border-radius: 50%;
 }
 
 .overview-close-button:hover {
-    background: url(ephy-resource:///org/gnome/epiphany/page-icons/overview-remove-item.svg) center no-repeat, rgba(0,0,0,.8);
+    background: url(ephy-resource:///com/oculusdesktop/web/page-icons/overview-remove-item.svg) center no-repeat, rgba(0,0,0,.8);
 }
 
 .overview-close-button:active {
@@ -440,7 +414,7 @@ html.epiphany-html {
     color: #888;
     width: 24px;
     height: 24px;
-    background: url(ephy-resource:///org/gnome/epiphany/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.55);
+    background: url(ephy-resource:///com/oculusdesktop/web/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.55);
     border-radius: 50%;
 }
 
@@ -450,7 +424,7 @@ html.epiphany-html {
 }
 
 .overview-pin-button:hover {
-    background: url(ephy-resource:///org/gnome/epiphany/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.8);
+    background: url(ephy-resource:///com/oculusdesktop/web/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.8);
 }
 
 .overview-pin-button:active {
@@ -459,11 +433,11 @@ html.epiphany-html {
 }
 
 .overview-item-pinned .overview-pin-button {
-    background: url(ephy-resource:///org/gnome/epiphany/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.75);
+    background: url(ephy-resource:///com/oculusdesktop/web/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.75);
 }
 
 .overview-item-pinned .overview-pin-button:hover {
-    background: url(ephy-resource:///org/gnome/epiphany/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.85);
+    background: url(ephy-resource:///com/oculusdesktop/web/page-icons/overview-pin-item.svg) center no-repeat, rgba(0,0,0,.85);
 }
 
 .overview-removed .overview-pin-button {

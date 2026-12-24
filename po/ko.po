@@ -16,8 +16,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: epiphany\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/epiphany/issues/\n"
-"POT-Creation-Date: 2026-09-03 20:38+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2026-09-03 22:47-0700\n"
 "Last-Translator: ChangSeok Oh <changseok@gnome.org>\n"
 "Language-Team: GNOME Korea <gnome-kr@googlegroups.com>\n"
@@ -28,68 +28,90 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: data/org.gnome.Epiphany.desktop.in.in:2
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:6 embed/ephy-about-handler.c:206
-#: embed/ephy-about-handler.c:238 src/ephy-main.c:104 src/ephy-main.c:268
-#: src/ephy-main.c:429 src/window-commands.c:1231
-msgid "Web"
-msgstr "웹"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
-#: data/org.gnome.Epiphany.desktop.in.in:3
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "웹 브라우저"
 
-#: data/org.gnome.Epiphany.desktop.in.in:4
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:7
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "웹을 탐색합니다"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Epiphany.desktop.in.in:6
-msgid "web;browser;internet;epiphany;"
-msgstr "web;웹;browser;브라우저;internet;인터넷;epiphany;에피퍼니;"
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr "web;웹;browser;브라우저;internet;인터넷;에피퍼니;"
 
-#: data/org.gnome.Epiphany.desktop.in.in:20
+#: data/com.oculusdesktop.web.desktop.in.in:20
 msgid "New Window"
 msgstr "새 창"
 
-#: data/org.gnome.Epiphany.desktop.in.in:24
+#: data/com.oculusdesktop.web.desktop.in.in:24
 msgid "New Incognito Window"
 msgstr "새 익명 창"
 
-#: data/org.gnome.epiphany.gschema.xml:13
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr "브라우저 창"
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
+
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:12
 msgid "Browse with caret"
 msgstr "커서로 탐색하기"
 
-#: data/org.gnome.epiphany.gschema.xml:17
+#: data/com.oculusdesktop.web.gschema.xml:16
 msgid "Home page"
 msgstr "홈 페이지"
 
-#: data/org.gnome.epiphany.gschema.xml:18
+#: data/com.oculusdesktop.web.gschema.xml:17
 msgid "Address of the user’s home page."
 msgstr "사용자의 홈 페이지 주소."
 
-#: data/org.gnome.epiphany.gschema.xml:22
+#: data/com.oculusdesktop.web.gschema.xml:21
 msgid "Default search engine"
 msgstr "기본 검색 엔진"
 
-#: data/org.gnome.epiphany.gschema.xml:23
+#: data/com.oculusdesktop.web.gschema.xml:22
 msgid "Name of the search engine selected by default."
 msgstr "기본으로 선택한 검색 엔진 이름."
 
-#: data/org.gnome.epiphany.gschema.xml:27
+#: data/com.oculusdesktop.web.gschema.xml:26
 msgid "Incognito search engine"
 msgstr "익명 검색 엔진"
 
-#: data/org.gnome.epiphany.gschema.xml:28
+#: data/com.oculusdesktop.web.gschema.xml:27
 msgid "Name of the search engine selected in incognito mode."
 msgstr "익명 모드에서 선택한 검색 엔진의 이름."
 
-#: data/org.gnome.epiphany.gschema.xml:39
+#: data/com.oculusdesktop.web.gschema.xml:38
 msgid "List of the search engines."
 msgstr "검색 엔진 목록."
 
-#: data/org.gnome.epiphany.gschema.xml:40
+#: data/com.oculusdesktop.web.gschema.xml:39
 msgid ""
 "List of the search engines. It is an array of vardicts with each vardict "
 "corresponding to a search engine, and with the following supported keys: "
@@ -102,28 +124,28 @@ msgstr ""
 "바뀌는 %s가 들어있는 검색 URL입니다. \"bang\"은 검색 엔진의 \"bang\" (단축어)"
 "입니다."
 
-#: data/org.gnome.epiphany.gschema.xml:50
+#: data/com.oculusdesktop.web.gschema.xml:49
 msgid "Enable Search Suggestions"
 msgstr "검색 제안 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:51
+#: data/com.oculusdesktop.web.gschema.xml:50
 msgid "Whether to show Search Suggestion in url entry popdown."
 msgstr "URL 입력 팝다운 창에 검색 제안 표시 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:55
+#: data/com.oculusdesktop.web.gschema.xml:54
 msgid "Force new windows to be opened in tabs"
 msgstr "새 창을 탭에서 열도록 강제"
 
-#: data/org.gnome.epiphany.gschema.xml:56
+#: data/com.oculusdesktop.web.gschema.xml:55
 msgid ""
 "Force new window requests to be opened in tabs instead of using a new window."
 msgstr "새 창 요청을 하면 새 창을 열지 않고 탭에서 열도록 강제합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:63
+#: data/com.oculusdesktop.web.gschema.xml:62
 msgid "Whether to automatically restore the last session"
 msgstr "자동으로 마지막 세션을 복구할지 여부"
 
-#: data/org.gnome.epiphany.gschema.xml:64
+#: data/com.oculusdesktop.web.gschema.xml:63
 msgid ""
 "Defines how the session will be restored during startup. Allowed values are "
 "“always” (the previous state of the application is always restored) and "
@@ -132,13 +154,13 @@ msgstr ""
 "시작할 때 세션을 복구하는 방식을 지정합니다. 가능한 값은 “always” (앱의 이전 "
 "상태를 항상 복구), 그리고 “crashed” (앱이 충돌했을 경우에만 세션을 복구)."
 
-#: data/org.gnome.epiphany.gschema.xml:68
+#: data/com.oculusdesktop.web.gschema.xml:67
 msgid ""
 "Whether to delay loading of tabs that are not immediately visible on session "
 "restore"
 msgstr "세션 복구에서 당장 보이지 않는 탭 불러오기를 미룰지 여부"
 
-#: data/org.gnome.epiphany.gschema.xml:69
+#: data/com.oculusdesktop.web.gschema.xml:68
 msgid ""
 "When this option is set to true, tabs will not start loading until the user "
 "switches to them, upon session restore."
@@ -146,21 +168,21 @@ msgstr ""
 "이 옵션을 참으로 설정하면, 세션을 복구할 때 사용자가 해당 탭으로 전환하기 전"
 "에는 탭이 불러오기를 시작하지 않습니다."
 
-#: data/org.gnome.epiphany.gschema.xml:73
+#: data/com.oculusdesktop.web.gschema.xml:72
 msgid "List of adblock filters"
 msgstr "광고 차단 목록"
 
-#: data/org.gnome.epiphany.gschema.xml:74
+#: data/com.oculusdesktop.web.gschema.xml:73
 msgid ""
 "List of URLs with content filtering rules in JSON format to be used by the "
 "ad blocker."
 msgstr "광고 차단이 사용할 JSON 형태의 내용 여과 규칙과 URL 목록."
 
-#: data/org.gnome.epiphany.gschema.xml:78
+#: data/com.oculusdesktop.web.gschema.xml:77
 msgid "Whether to ask for setting browser as default"
 msgstr "브라우저를 기본값으로 설정할 것인지를 물어볼지 여부"
 
-#: data/org.gnome.epiphany.gschema.xml:79
+#: data/com.oculusdesktop.web.gschema.xml:78
 msgid ""
 "When this option is set to true, browser will ask for being default if it is "
 "not already set."
@@ -168,20 +190,20 @@ msgstr ""
 "이 옵션을 참으로 설정하면, 브라우저가 이미 기본으로 설정되어 있지 않을 경우 "
 "기본 브라우저로 설정할 것인지 물어봅니다."
 
-#: data/org.gnome.epiphany.gschema.xml:83
+#: data/com.oculusdesktop.web.gschema.xml:82
 msgid "Start in incognito mode"
 msgstr "익명 모드로 시작"
 
-#: data/org.gnome.epiphany.gschema.xml:84
+#: data/com.oculusdesktop.web.gschema.xml:83
 msgid ""
 "When this option is set to true, browser will always start in incognito mode"
 msgstr "이 옵션을 참으로 설정하면, 브라우저가 항상 익명 모드로 시작합니다"
 
-#: data/org.gnome.epiphany.gschema.xml:88
+#: data/com.oculusdesktop.web.gschema.xml:87
 msgid "Active clear data items."
 msgstr "활성화한 지우기 데이터 항목."
 
-#: data/org.gnome.epiphany.gschema.xml:89
+#: data/com.oculusdesktop.web.gschema.xml:88
 msgid ""
 "Selection (bitmask) which clear data items should be active by default. 1 = "
 "Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
@@ -194,11 +216,11 @@ msgstr ""
 "16 = IndexDB 데이터베이스, 32 = WebSQL 데이터베이스, 64 = 플러그인 데이터, "
 "128 = HSTS 정책 캐시, 256 = 지능형 추적 방지 데이터."
 
-#: data/org.gnome.epiphany.gschema.xml:95
+#: data/com.oculusdesktop.web.gschema.xml:94
 msgid "Expand tabs size to fill the available space on the tabs bar."
 msgstr "탭 크기를 탭 막대에서 가용한 공간을 채우도록 늘립니다."
 
-#: data/org.gnome.epiphany.gschema.xml:96
+#: data/com.oculusdesktop.web.gschema.xml:95
 msgid ""
 "If enabled the tabs will expand to use the entire available space in the "
 "tabs bar. This setting is ignored in Pantheon desktop."
@@ -206,19 +228,19 @@ msgstr ""
 "만약 켜져있다면, 탭이 탭 막대 내 전체 가용한 공간을 사용하도록 늘어납니다. "
 "이 설정은 판테온 데스크톱에서 무시합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:100
+#: data/com.oculusdesktop.web.gschema.xml:99
 msgid "Show url bar at bottom"
 msgstr "하단에 주소창 표시"
 
-#: data/org.gnome.epiphany.gschema.xml:101
+#: data/com.oculusdesktop.web.gschema.xml:100
 msgid "Whether to show url bar on bottom."
 msgstr "하단에 주소창을 표시할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:105
+#: data/com.oculusdesktop.web.gschema.xml:104
 msgid "The visibility policy for the tabs bar."
 msgstr "탭 막대에 대한 표시 정책."
 
-#: data/org.gnome.epiphany.gschema.xml:106
+#: data/com.oculusdesktop.web.gschema.xml:105
 msgid ""
 "Controls when the tabs bar is shown. Possible values are “always” (the tabs "
 "bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
@@ -230,19 +252,19 @@ msgstr ""
 "(탭 막대를 표시하지 않음). 이 설정은 판테온 데스크톱에서 무시하고, “always” "
 "값을 사용합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:110
+#: data/com.oculusdesktop.web.gschema.xml:109
 msgid "Keep window open when closing last tab"
 msgstr "마지막 탭을 닫을 때 창 열어두기"
 
-#: data/org.gnome.epiphany.gschema.xml:111
+#: data/com.oculusdesktop.web.gschema.xml:110
 msgid "If enabled application window is kept open when closing the last tab."
 msgstr "만약 켜져있다면, 마지막 탭을 닫을 때 앱 창을 열어둡니다."
 
-#: data/org.gnome.epiphany.gschema.xml:115
+#: data/com.oculusdesktop.web.gschema.xml:114
 msgid "Show the WebKit features preferences page."
 msgstr "WebKit 기능 기본 설정 페이지를 표시합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:116
+#: data/com.oculusdesktop.web.gschema.xml:115
 msgid ""
 "Controls whether the preferences window shows the page which allows toggling "
 "experimental and development WebKit features. This setting is ignored in "
@@ -252,11 +274,11 @@ msgstr ""
 "시할지 여부를 제어합니다. 이 설정은 기술 미리보기에서 무시하며, 항상 참으로 "
 "설정합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:120
+#: data/com.oculusdesktop.web.gschema.xml:119
 msgid "Show internal WebKit features in the features preferences page."
 msgstr "내부 WebKit 기능을 기본 설정 페이지 내에 표시합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:121
+#: data/com.oculusdesktop.web.gschema.xml:120
 msgid ""
 "Controls whether the features page in the preferences window shows internal "
 "WebKit features."
@@ -264,11 +286,11 @@ msgstr ""
 "기본 설정 창 내에 기능 페이지가 내부 WebKit 기능을 표시할지 여부를 제어합니"
 "다."
 
-#: data/org.gnome.epiphany.gschema.xml:127
+#: data/com.oculusdesktop.web.gschema.xml:126
 msgid "Reader mode article font style."
 msgstr "읽기 모드 기사 글꼴 모양."
 
-#: data/org.gnome.epiphany.gschema.xml:128
+#: data/com.oculusdesktop.web.gschema.xml:127
 msgid ""
 "Chooses the style of the main body text for articles in reader mode. "
 "Possible values are “sans” and “serif”."
@@ -276,11 +298,11 @@ msgstr ""
 "읽기 모드에서 기사의 본문 텍스트 모양을 선택합니다. 사용할 수 있는 값은 “산세"
 "리프”와 “세리프”."
 
-#: data/org.gnome.epiphany.gschema.xml:132
+#: data/com.oculusdesktop.web.gschema.xml:131
 msgid "Reader mode color scheme."
 msgstr "읽기 모드 색상 구성표."
 
-#: data/org.gnome.epiphany.gschema.xml:133
+#: data/com.oculusdesktop.web.gschema.xml:132
 msgid ""
 "Selects the style of colors for articles displayed in reader mode. Possible "
 "values are “light” (dark text on light background) and “dark” (light text on "
@@ -292,114 +314,116 @@ msgstr ""
 "그놈 42 이상과 같이 시스템 차원의 어두운 스타일 기본 설정을 제공하는 시스템"
 "은 이 설정을 무시합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:139
+#: data/com.oculusdesktop.web.gschema.xml:138
 msgid "Minimum font size"
 msgstr "최소 글꼴 크기"
 
-#: data/org.gnome.epiphany.gschema.xml:143
-msgid "Use GNOME fonts"
-msgstr "그놈 글꼴 사용"
+#: data/com.oculusdesktop.web.gschema.xml:142
+#, fuzzy
+msgid "Use system fonts"
+msgstr "사용자 맞춤 글꼴 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:144
-msgid "Use GNOME font settings."
+#: data/com.oculusdesktop.web.gschema.xml:143
+#, fuzzy
+msgid "Use the system font settings."
 msgstr "그놈 글꼴 설정 사용."
 
-#: data/org.gnome.epiphany.gschema.xml:148
+#: data/com.oculusdesktop.web.gschema.xml:147
 msgid "Custom sans-serif font"
 msgstr "사용자 맞춤 산세리프 글꼴"
 
-#: data/org.gnome.epiphany.gschema.xml:149
+#: data/com.oculusdesktop.web.gschema.xml:148
 msgid ""
 "A value to be used to override sans-serif desktop font when use-gnome-fonts "
 "is set."
 msgstr ""
 "use-gnome-fonts을 설정했을 때, 산세리프 데스크톱 글꼴 대신에 사용할 값."
 
-#: data/org.gnome.epiphany.gschema.xml:153
+#: data/com.oculusdesktop.web.gschema.xml:152
 msgid "Custom serif font"
 msgstr "사용자 맞춤 세리프 글꼴"
 
-#: data/org.gnome.epiphany.gschema.xml:154
+#: data/com.oculusdesktop.web.gschema.xml:153
 msgid ""
 "A value to be used to override serif desktop font when use-gnome-fonts is "
 "set."
 msgstr "use-gnome-fonts을 설정했을 때, 세리프 데스크톱 글꼴 대신에 사용할 값."
 
-#: data/org.gnome.epiphany.gschema.xml:158
+#: data/com.oculusdesktop.web.gschema.xml:157
 msgid "Custom monospace font"
 msgstr "사용자 맞춤 고정폭 글꼴"
 
-#: data/org.gnome.epiphany.gschema.xml:159
+#: data/com.oculusdesktop.web.gschema.xml:158
 msgid ""
 "A value to be used to override monospace desktop font when use-gnome-fonts "
 "is set."
 msgstr "use-gnome-fonts을 설정했을 때, 고정폭 데스크톱 글꼴 대신에 사용할 값."
 
-#: data/org.gnome.epiphany.gschema.xml:163
+#: data/com.oculusdesktop.web.gschema.xml:162
 msgid "Use a custom CSS"
 msgstr "사용자 맞춤 CSS 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:164
+#: data/com.oculusdesktop.web.gschema.xml:163
 msgid "Use a custom CSS file to modify websites own CSS."
 msgstr "웹페이지의 자체 CSS 대신 사용자 맞춤 CSS 파일을 사용합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:168
+#: data/com.oculusdesktop.web.gschema.xml:167
 msgid "Use a custom JS"
 msgstr "사용자 맞춤 자바스크립트 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:169
+#: data/com.oculusdesktop.web.gschema.xml:168
 msgid "Use a custom JS file to modify websites."
 msgstr "웹사이트를 수정려고 사용자 맞춤 자바스크립트 파일을 사용합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:173
+#: data/com.oculusdesktop.web.gschema.xml:172
 msgid "Enable spell checking"
 msgstr "맞춤법 검사 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:174
+#: data/com.oculusdesktop.web.gschema.xml:173
 msgid "Spell check any text typed in editable areas."
 msgstr "편집 가능 입력창에서 입력한 모든 텍스트에 대해 맞춤법 검사."
 
-#: data/org.gnome.epiphany.gschema.xml:178
+#: data/com.oculusdesktop.web.gschema.xml:177
 msgid "Default encoding"
 msgstr "기본 인코딩"
 
-#: data/org.gnome.epiphany.gschema.xml:179
+#: data/com.oculusdesktop.web.gschema.xml:178
 msgid ""
 "Default encoding. Accepted values are the ones WebKitGTK can understand."
 msgstr "기본 인코딩. WebKitGTK에서 받아들이는 값을 사용할 수 있습니다."
 
-#: data/org.gnome.epiphany.gschema.xml:183
+#: data/com.oculusdesktop.web.gschema.xml:182
 #: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "언어"
 
-#: data/org.gnome.epiphany.gschema.xml:184
+#: data/com.oculusdesktop.web.gschema.xml:183
 msgid ""
 "Preferred languages. Array of locale codes or “system” to use current locale."
 msgstr "선호하는 언어 모음. 지역 코드 배열 혹은 현재 지역를 사용할 “시스템”."
 
-#: data/org.gnome.epiphany.gschema.xml:188
+#: data/com.oculusdesktop.web.gschema.xml:187
 msgid "Allow popups"
 msgstr "팝업 창 허용"
 
-#: data/org.gnome.epiphany.gschema.xml:189
+#: data/com.oculusdesktop.web.gschema.xml:188
 msgid ""
 "Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
 msgstr "자바스크립트에서 새 창을 열 수 있게 허용(자바스크립트를 사용할 경우)."
 
-#: data/org.gnome.epiphany.gschema.xml:193
+#: data/com.oculusdesktop.web.gschema.xml:192
 msgid "Hide cookie banner"
 msgstr "쿠키 배너 숨기기"
 
-#: data/org.gnome.epiphany.gschema.xml:194
+#: data/com.oculusdesktop.web.gschema.xml:193
 msgid "Hide cookie banners."
 msgstr "쿠키 배너를 숨깁니다."
 
-#: data/org.gnome.epiphany.gschema.xml:198
+#: data/com.oculusdesktop.web.gschema.xml:197
 msgid "User agent"
 msgstr "사용자 에이전트"
 
-#: data/org.gnome.epiphany.gschema.xml:199
+#: data/com.oculusdesktop.web.gschema.xml:198
 msgid ""
 "String that will be used as user agent, to identify the browser to the web "
 "servers."
@@ -407,37 +431,37 @@ msgstr ""
 "사용자 에이전트로 사용할 문자열. 사용자 에이전트는 웹서버에 브라우저 종류를 "
 "알리는데 사용합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:203
+#: data/com.oculusdesktop.web.gschema.xml:202
 msgid "Enable adblock"
 msgstr "광고 차단 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:204
+#: data/com.oculusdesktop.web.gschema.xml:203
 msgid ""
 "Whether to block the embedded advertisements that web pages might want to "
 "show."
 msgstr "웹 페이지가 표시하려는 내장 광고를 차단할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:208
+#: data/com.oculusdesktop.web.gschema.xml:207
 msgid "Remember passwords"
 msgstr "암호 저장"
 
-#: data/org.gnome.epiphany.gschema.xml:209
+#: data/com.oculusdesktop.web.gschema.xml:208
 msgid "Whether to store and prefill passwords in websites."
 msgstr "웹사이트의 암호를 저장하고 미리 채울지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:213
+#: data/com.oculusdesktop.web.gschema.xml:212
 msgid "Autofill form data"
 msgstr "양식 데이터 자동 채우기"
 
-#: data/org.gnome.epiphany.gschema.xml:214
+#: data/com.oculusdesktop.web.gschema.xml:213
 msgid "Whether to auto fill form data in websites."
 msgstr "웹사이트에서 양식 데이터를 자동으로 채울지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:218
+#: data/com.oculusdesktop.web.gschema.xml:217
 msgid "Enable site-specific quirks"
 msgstr "사이트별 하위 호환 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:219
+#: data/com.oculusdesktop.web.gschema.xml:218
 msgid ""
 "Enable quirks to make specific websites work better. You might want to "
 "disable this setting if debugging a specific issue."
@@ -445,19 +469,19 @@ msgstr ""
 "특정 웹사이트를 더 잘 동작하게 하려면 하위 호환을 사용하세요. 만약 특정 문제"
 "를 디버깅하려면 이 설정을 비활성화해야 할 수도 있습니다."
 
-#: data/org.gnome.epiphany.gschema.xml:223
+#: data/com.oculusdesktop.web.gschema.xml:222
 msgid "Enable Intelligent Tracking Prevention (ITP)"
 msgstr "지능형 추적 방지 (ITP) 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:224
+#: data/com.oculusdesktop.web.gschema.xml:223
 msgid "Whether to enable Intelligent Tracking Prevention."
 msgstr "지능형 추적 방지 사용 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:228
+#: data/com.oculusdesktop.web.gschema.xml:227
 msgid "Allow websites to store local website data"
 msgstr "웹사이트가 로컬 웹사이트 데이터를 저장하도록 허용"
 
-#: data/org.gnome.epiphany.gschema.xml:229
+#: data/com.oculusdesktop.web.gschema.xml:228
 msgid ""
 "Whether to allow websites to store cookies, local storage data, and "
 "IndexedDB databases. Disabling this will break many websites."
@@ -465,23 +489,23 @@ msgstr ""
 "웹사이트가 쿠키, 로컬 저장소 데이터, 그리고 IndexedDB 데이터베이스를 저장하도"
 "록 허용할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:233
+#: data/com.oculusdesktop.web.gschema.xml:232
 msgid "Default zoom level for new pages"
 msgstr "새 페이지의 기본 확대/축소 단계"
 
-#: data/org.gnome.epiphany.gschema.xml:237
+#: data/com.oculusdesktop.web.gschema.xml:236
 msgid "Default reader mode zoom level."
 msgstr "읽기 모드 확대/축소 단계를 초기화합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:238
+#: data/com.oculusdesktop.web.gschema.xml:237
 msgid "Sets the zoom level for reader mode pages."
 msgstr "읽기 모드 페이지의 확대/축소 단계를 설정합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:242
+#: data/com.oculusdesktop.web.gschema.xml:241
 msgid "Enable autosearch"
 msgstr "자동 검색 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:243
+#: data/com.oculusdesktop.web.gschema.xml:242
 msgid ""
 "Whether to automatically search the web when something that does not look "
 "like a URL is entered in the address bar. If this setting is disabled, "
@@ -492,11 +516,11 @@ msgstr ""
 "여부. 만약 이 설정을 끄면, 드롭다운 메뉴에서 명시적으로 검색 엔진을 선택하지 "
 "않는 한 모든 것을 URL로서 불러옵니다."
 
-#: data/org.gnome.epiphany.gschema.xml:247
+#: data/com.oculusdesktop.web.gschema.xml:246
 msgid "Enable mouse gestures"
 msgstr "마우스 제스처 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:248
+#: data/com.oculusdesktop.web.gschema.xml:247
 msgid ""
 "Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
 "behaviour and are activated using the middle mouse button + gesture."
@@ -504,35 +528,35 @@ msgstr ""
 "마우스 제스처를 사용할지 여부. 마우스 제스처는 오페라 작동 방식에 기반하고 마"
 "우스 가운데 단추 + 제스처를 사용해서 활성화합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:252
+#: data/com.oculusdesktop.web.gschema.xml:251
 msgid "Enable navigation gestures"
 msgstr "탐색 제스처 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:253
+#: data/com.oculusdesktop.web.gschema.xml:252
 msgid "Whether to enable back and forward navigation gestures."
 msgstr "뒤로 및 앞으로 탐색 제스처를 사용할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:257
+#: data/com.oculusdesktop.web.gschema.xml:256
 msgid "Last upload directory"
 msgstr "마지막 업로드 디렉터리"
 
-#: data/org.gnome.epiphany.gschema.xml:258
+#: data/com.oculusdesktop.web.gschema.xml:257
 msgid "Keep track of last upload directory"
 msgstr "마지막 업로드 디렉터리 추적"
 
-#: data/org.gnome.epiphany.gschema.xml:262
+#: data/com.oculusdesktop.web.gschema.xml:261
 msgid "Last download directory"
 msgstr "마지막 다운로드 디렉터리"
 
-#: data/org.gnome.epiphany.gschema.xml:263
+#: data/com.oculusdesktop.web.gschema.xml:262
 msgid "Keep track of last download directory"
 msgstr "마지막 다운로드 디렉터리 추적"
 
-#: data/org.gnome.epiphany.gschema.xml:267
+#: data/com.oculusdesktop.web.gschema.xml:266
 msgid "Hardware acceleration policy"
 msgstr "하드웨어 가속 정책"
 
-#: data/org.gnome.epiphany.gschema.xml:268
+#: data/com.oculusdesktop.web.gschema.xml:267
 msgid ""
 "Whether to enable hardware acceleration. Possible values are “always” and "
 "“never”. Hardware acceleration may be required to achieve acceptable "
@@ -544,46 +568,27 @@ msgstr ""
 "메모리 사용 요구사항이 늘어나고 심각한 하드웨어 관련 그래픽 드라이버 버그를 "
 "노출할 수 있습니다."
 
-#: data/org.gnome.epiphany.gschema.xml:272
+#: data/com.oculusdesktop.web.gschema.xml:271
 msgid "Always ask for download directory"
 msgstr "항상 다운로드 디렉터리 물어보기"
 
-#: data/org.gnome.epiphany.gschema.xml:273
+#: data/com.oculusdesktop.web.gschema.xml:272
 msgid "Whether to present a directory chooser dialog for every download."
 msgstr "모든 다운로드에 대해 디렉터리 선택창을 표시할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:277
+#: data/com.oculusdesktop.web.gschema.xml:276
 msgid "Enable immediately switch to new open tab"
 msgstr "즉시 새로 열린 탭으로 전환 사용"
 
-#: data/org.gnome.epiphany.gschema.xml:278
+#: data/com.oculusdesktop.web.gschema.xml:277
 msgid "Whether to automatically switch to a new open tab."
 msgstr "자동으로 새로 열린 탭으로 전환할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:282
-msgid "Enable WebExtensions"
-msgstr "웹 확장 기능 사용"
-
-#: data/org.gnome.epiphany.gschema.xml:283
-msgid ""
-"Whether to enable WebExtensions. WebExtensions is a cross-browser system for "
-"extensions."
-msgstr ""
-"웹 확장 기능 사용 여부. 웹 확장 기능은 확장용 브라우저 간 시스템입니다."
-
-#: data/org.gnome.epiphany.gschema.xml:287
-msgid "Active WebExtensions"
-msgstr "활성화한 웹 확장 기능"
-
-#: data/org.gnome.epiphany.gschema.xml:288
-msgid "Indicates which WebExtensions are set to active."
-msgstr "어떤 웹 확장 기능를 활성화했는지 표시합니다."
-
-#: data/org.gnome.epiphany.gschema.xml:292
+#: data/com.oculusdesktop.web.gschema.xml:281
 msgid "Show developer actions"
 msgstr "개발자 작업 표시"
 
-#: data/org.gnome.epiphany.gschema.xml:293
+#: data/com.oculusdesktop.web.gschema.xml:282
 msgid ""
 "Whether to show developer context menu actions. This allows use of the Page "
 "Source and Inspect Element actions."
@@ -591,63 +596,63 @@ msgstr ""
 "개발자 컨텍스트 메뉴 작업 표시 여부. 이것은 페이지 소스 및 요소 검사 작업의 "
 "사용을 허용합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:297
+#: data/com.oculusdesktop.web.gschema.xml:286
 msgid "Always show full URL"
 msgstr "항상 전체 URL 표시"
 
-#: data/org.gnome.epiphany.gschema.xml:298
+#: data/com.oculusdesktop.web.gschema.xml:287
 msgid "Whether to show the full URL in the address bar even when unfocused."
 msgstr ""
 "심지어 포커스하고 있지 않을 때도 주소창에 전체 URL을(를) 표시할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:302
+#: data/com.oculusdesktop.web.gschema.xml:291
 msgid "Automatically open URIs"
 msgstr "URI 자동으로 열기(_U)"
 
-#: data/org.gnome.epiphany.gschema.xml:303
+#: data/com.oculusdesktop.web.gschema.xml:292
 msgid "This is a permission map of security origins to URL schemes."
 msgstr "이것은 URL 체계에 대한 보안 출처의 권한 맵입니다."
 
-#: data/org.gnome.epiphany.gschema.xml:309
+#: data/com.oculusdesktop.web.gschema.xml:298
 msgid "Web application additional URLs"
 msgstr "웹 앱 추가 URL 모음"
 
 # 웹 애플리케이션
-#: data/org.gnome.epiphany.gschema.xml:310
+#: data/com.oculusdesktop.web.gschema.xml:299
 msgid "The list of URLs that should be opened by the web application"
 msgstr "웹 앱이 열어야하는 URL 목록"
 
-#: data/org.gnome.epiphany.gschema.xml:314
+#: data/com.oculusdesktop.web.gschema.xml:303
 msgid "Show navigation buttons in WebApp"
 msgstr "웹앱 내에 탐색 단추를 표시"
 
-#: data/org.gnome.epiphany.gschema.xml:315
+#: data/com.oculusdesktop.web.gschema.xml:304
 msgid "Whether to show buttons for navigation in WebApp."
 msgstr "웹앱 내 탐색을 위한 단추를 표시할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:319
+#: data/com.oculusdesktop.web.gschema.xml:308
 msgid "Run in background"
 msgstr "백그라운드에서 실행"
 
-#: data/org.gnome.epiphany.gschema.xml:320
+#: data/com.oculusdesktop.web.gschema.xml:309
 msgid ""
 "If enabled, application continues running in the background after closing "
 "the window."
 msgstr "만약 켜져있다면, 창을 닫은 후에도 앱을 백그라운드에서 계속 실행합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:324
+#: data/com.oculusdesktop.web.gschema.xml:313
 msgid "WebApp is system-wide"
 msgstr "웹앱은 시스템 수준입니다"
 
-#: data/org.gnome.epiphany.gschema.xml:325
+#: data/com.oculusdesktop.web.gschema.xml:314
 msgid "If enabled, application cannot be edited or removed."
 msgstr "만약 켜져있다면, 앱을 편집하거나 제거할 수 없습니다."
 
-#: data/org.gnome.epiphany.gschema.xml:331
+#: data/com.oculusdesktop.web.gschema.xml:320
 msgid "The downloads folder"
 msgstr "다운로드 폴더"
 
-#: data/org.gnome.epiphany.gschema.xml:332
+#: data/com.oculusdesktop.web.gschema.xml:321
 msgid ""
 "The path of the folder where to download files to; or “Downloads” to use the "
 "default downloads folder, or “Desktop” to use the desktop folder."
@@ -655,41 +660,41 @@ msgstr ""
 "파일을 다운로드할 폴더의 경로. 설정하지 않으면 기본 다운로드 폴더로 사용하는 "
 "“다운로드”, 또는 바탕 화면 폴더로 사용하는 “바탕 화면”."
 
-#: data/org.gnome.epiphany.gschema.xml:339
+#: data/com.oculusdesktop.web.gschema.xml:328
 msgid "Window position"
 msgstr "창 위치"
 
-#: data/org.gnome.epiphany.gschema.xml:340
+#: data/com.oculusdesktop.web.gschema.xml:329
 msgid ""
 "The position to use for a new window that is not restored from a previous "
 "session."
 msgstr "이전 세션으로부터 복구하지 않은 새 창에 사용할 위치."
 
-#: data/org.gnome.epiphany.gschema.xml:344
+#: data/com.oculusdesktop.web.gschema.xml:333
 msgid "Window size"
 msgstr "창 크기"
 
-#: data/org.gnome.epiphany.gschema.xml:345
+#: data/com.oculusdesktop.web.gschema.xml:334
 msgid ""
 "The size to use for a new window that is not restored from a previous "
 "session."
 msgstr "이전 세션으로부터 복구하지 않은 새 창에 사용할 크기."
 
-#: data/org.gnome.epiphany.gschema.xml:349
+#: data/com.oculusdesktop.web.gschema.xml:338
 msgid "Is maximized"
 msgstr "최대화 됨"
 
-#: data/org.gnome.epiphany.gschema.xml:350
+#: data/com.oculusdesktop.web.gschema.xml:339
 msgid ""
 "Whether a new window that is not restored from a previous session should be "
 "initially maximized."
 msgstr "이전 세션으로부터 복구하지 않은 새 창을 초기에 최대화할지 여부."
 
-#: data/org.gnome.epiphany.gschema.xml:365
+#: data/com.oculusdesktop.web.gschema.xml:354
 msgid "Disable forward and back buttons"
 msgstr "앞으로 및 뒤로 단추 비활성화"
 
-#: data/org.gnome.epiphany.gschema.xml:366
+#: data/com.oculusdesktop.web.gschema.xml:355
 msgid ""
 "If set to “true”, forward and back buttons are disabled, preventing users "
 "from accessing immediate browser history"
@@ -697,169 +702,11 @@ msgstr ""
 "만약 “참”으로 설정하면, 앞으로 및 뒤로 단추를 비활성화해서 사용자가 직접적인 "
 "브라우저 기록에 접근하는 것을 방지합니다"
 
-#: data/org.gnome.epiphany.gschema.xml:384
-msgid "Firefox Sync Token Server URL"
-msgstr "파이어폭스 동기화 토큰 서버 URL"
-
-#: data/org.gnome.epiphany.gschema.xml:385
-msgid "URL to a custom Firefox Sync token server."
-msgstr "사용자 맞춤 파이어폭스 동기화 토큰 서버로의 URL."
-
-#: data/org.gnome.epiphany.gschema.xml:389
-msgid "Firefox Sync Accounts Server URL"
-msgstr "파이어폭스 동기화 계정 서버 URL"
-
-#: data/org.gnome.epiphany.gschema.xml:390
-msgid "URL to a custom Firefox Sync accounts server."
-msgstr "사용자 맞춤 파이어폭스 동기화 계정 서버로의 URL."
-
-#: data/org.gnome.epiphany.gschema.xml:394
-msgid "Currently signed in sync user"
-msgstr "현재 로그인한 동기화 사용자"
-
-#: data/org.gnome.epiphany.gschema.xml:395
-msgid ""
-"The email linked to the Mozilla account used to sync data with Mozilla’s "
-"servers."
-msgstr ""
-"전자메일이 모질라 서버와의 데이터 동기화에 사용한 모질라 계정과 연결됩니다."
-
-#: data/org.gnome.epiphany.gschema.xml:399
-msgid "Last sync timestamp"
-msgstr "마지막 동기화 타임스탬프"
-
-#: data/org.gnome.epiphany.gschema.xml:400
-msgid "The UNIX time at which last sync was made in seconds."
-msgstr "마지막 동기화를 수행했을 때의 초 단위 유닉스 시간."
-
-#: data/org.gnome.epiphany.gschema.xml:404
-msgid "Sync device ID"
-msgstr "동기화 장치 아이디"
-
-#: data/org.gnome.epiphany.gschema.xml:405
-msgid "The sync device ID of the current device."
-msgstr "현재 장치의 동기화 장치 아이디."
-
-#: data/org.gnome.epiphany.gschema.xml:409
-msgid "Sync device name"
-msgstr "동기화 장치 이름"
-
-#: data/org.gnome.epiphany.gschema.xml:410
-msgid "The sync device name of the current device."
-msgstr "현재 장치의 동기화 장치 이름."
-
-#: data/org.gnome.epiphany.gschema.xml:414
-msgid "The sync frequency in minutes"
-msgstr "동기화 분 단위 빈도"
-
-#: data/org.gnome.epiphany.gschema.xml:415
-msgid "The number of minutes between two consecutive syncs."
-msgstr "두 개의 연속한 동기화 사이의 분 단위 시간."
-
-#: data/org.gnome.epiphany.gschema.xml:419
-msgid "Sync data with Firefox"
-msgstr "파이어폭스와 데이터 동기화"
-
-#: data/org.gnome.epiphany.gschema.xml:420
-msgid ""
-"TRUE if Ephy collections should be synced with Firefox collections, FALSE "
-"otherwise."
-msgstr ""
-"에피퍼니 모음집을 파이어폭스 수집물과 동기화하려면 TRUE, 그렇지 않으면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:424
-msgid "Enable bookmarks sync"
-msgstr "책갈피 동기화 사용"
-
-#: data/org.gnome.epiphany.gschema.xml:425
-msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
-msgstr "책갈피 모음집을 동기화하려면 TRUE, 그렇지 않으면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:429
-msgid "Bookmarks sync timestamp"
-msgstr "책갈피 동기화 타임스탬프"
-
-#: data/org.gnome.epiphany.gschema.xml:430
-msgid "The timestamp at which last bookmarks sync was made."
-msgstr "마지막 동기화를 수행했을 때의 타임스탬프."
-
-#: data/org.gnome.epiphany.gschema.xml:434
-#: data/org.gnome.epiphany.gschema.xml:449
-#: data/org.gnome.epiphany.gschema.xml:464
-msgid "Initial sync or normal sync"
-msgstr "처음 동기화 혹은 일반 동기화"
-
-#: data/org.gnome.epiphany.gschema.xml:435
-msgid ""
-"TRUE if bookmarks collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr "책갈피 모음집을 처음으로 동기화해야한다면 TRUE, 그렇지않다면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:439
-msgid "Enable passwords sync"
-msgstr "암호 동기화 사용"
-
-#: data/org.gnome.epiphany.gschema.xml:440
-msgid "TRUE if passwords collection should be synced, FALSE otherwise."
-msgstr "암호 모음집을 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:444
-msgid "Passwords sync timestamp"
-msgstr "암호 동기화 타임스탬프"
-
-#: data/org.gnome.epiphany.gschema.xml:445
-msgid "The timestamp at which last passwords sync was made."
-msgstr "마지막 암호 동기화를 수행했을 때의 타임스탬프."
-
-#: data/org.gnome.epiphany.gschema.xml:450
-msgid ""
-"TRUE if passwords collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr "암호 모음집을 처음으로 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:454
-msgid "Enable history sync"
-msgstr "기록 동기화 사용"
-
-#: data/org.gnome.epiphany.gschema.xml:455
-msgid "TRUE if history collection should be synced, FALSE otherwise."
-msgstr "기록 모음집을 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:459
-msgid "History sync timestamp"
-msgstr "기록 동기화 타임스탬프"
-
-#: data/org.gnome.epiphany.gschema.xml:460
-msgid "The timestamp at which last history sync was made."
-msgstr "마지막 기록 동기화를 수행했을 때의 타임스탬프."
-
-#: data/org.gnome.epiphany.gschema.xml:465
-msgid ""
-"TRUE if history collection needs to be synced for the first time, FALSE "
-"otherwise."
-msgstr "기록 모음집을 처음으로 동기화해야한다면 TRUE, 그렇지않다면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:469
-msgid "Enable open tabs sync"
-msgstr "열린 탭 동기화 사용"
-
-#: data/org.gnome.epiphany.gschema.xml:470
-msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
-msgstr "열린 탭 모음집을 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
-
-#: data/org.gnome.epiphany.gschema.xml:474
-msgid "Open tabs sync timestamp"
-msgstr "열린 탭 동기화 타임스탬프"
-
-#: data/org.gnome.epiphany.gschema.xml:475
-msgid "The timestamp at which last open tabs sync was made."
-msgstr "마지막 열린 탭 동기화를 수행했을 때의 타임스탬프."
-
-#: data/org.gnome.epiphany.gschema.xml:486
+#: data/com.oculusdesktop.web.gschema.xml:378
 msgid "Decision to apply when microphone permission is requested for this host"
 msgstr "이 호스트에 대해 마이크 권한을 요청할 때 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:487
+#: data/com.oculusdesktop.web.gschema.xml:379
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s microphone. The “undecided” default means the browser "
@@ -871,12 +718,12 @@ msgstr ""
 "요청해야함을 의미하는 반면, “allow”과 “deny”은 요청에 따라 자동으로 결정하는 "
 "것을 말합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:491
+#: data/com.oculusdesktop.web.gschema.xml:383
 msgid ""
 "Decision to apply when geolocation permission is requested for this host"
 msgstr "이 호스트에 대해 지리적 위치 정보 권한을 요청할 때 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:492
+#: data/com.oculusdesktop.web.gschema.xml:384
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s location. The “undecided” default means the browser "
@@ -888,12 +735,12 @@ msgstr ""
 "을 요청해야함을 의미하는 반면, “allow”과 “deny”은 요청에 따라 자동으로 결정하"
 "는 것을 말합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:496
+#: data/com.oculusdesktop.web.gschema.xml:388
 msgid ""
 "Decision to apply when notification permission is requested for this host"
 msgstr "이 호스트에 대해 알림 권한을 요청할 때 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:497
+#: data/com.oculusdesktop.web.gschema.xml:389
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to show notifications. The “undecided” default means the browser needs to "
@@ -905,12 +752,12 @@ msgstr ""
 "을 의미하는 반면, “allow”과 “deny”은 요청에 따라 자동으로 결정하는 것을 말합"
 "니다."
 
-#: data/org.gnome.epiphany.gschema.xml:501
+#: data/com.oculusdesktop.web.gschema.xml:393
 msgid ""
 "Decision to apply when save password permission is requested for this host"
 msgstr "이 호스트에 대해 암호 저장 권한을 요청할 때 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:502
+#: data/com.oculusdesktop.web.gschema.xml:394
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to save passwords. The “undecided” default means the browser needs to ask "
@@ -921,11 +768,11 @@ msgstr ""
 "용합니다. 기본값 “undecided”은 브라우저가 유저에게 권한을 요청해야함을 의미하"
 "는 반면, “allow”과 “deny”은 요청에 따라 자동으로 결정하는 것을 말합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:506
+#: data/com.oculusdesktop.web.gschema.xml:398
 msgid "Decision to apply when webcam permission is requested for this host"
 msgstr "이 호스트에 대해 웹캠 권한을 요청할 때 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:507
+#: data/com.oculusdesktop.web.gschema.xml:399
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s webcam. The “undecided” default means the browser needs "
@@ -937,11 +784,11 @@ msgstr ""
 "을 의미하는 반면, “allow”과 “deny”은 요청에 따라 자동으로 결정하는 것을 말합"
 "니다."
 
-#: data/org.gnome.epiphany.gschema.xml:511
+#: data/com.oculusdesktop.web.gschema.xml:403
 msgid "Decision to apply when display permission is requested for this host"
 msgstr "이 호스트에 대해 화면 권한 요청 시 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:512
+#: data/com.oculusdesktop.web.gschema.xml:404
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to access the user’s display. The “undecided” default means the browser "
@@ -953,12 +800,12 @@ msgstr ""
 "청해야함을 의미하는 반면, “allow”과 “deny”은 요청에 따라 자동으로 결정하는 것"
 "을 말합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:516
+#: data/com.oculusdesktop.web.gschema.xml:408
 msgid ""
 "Decision to apply when advertisement permission is requested for this host"
 msgstr "이 호스트에 대해 광고 권한을 요청할 때 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:517
+#: data/com.oculusdesktop.web.gschema.xml:409
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to allow advertisements. The “undecided” default means the browser global "
@@ -969,11 +816,11 @@ msgstr ""
 "용합니다. 기본값 “undecided”은 브라우저의 전역 설정을 사용할 것을 의미하는 반"
 "면, “allow”과 “deny”은 요청에 대해 자동으로 결정하는 것을 말합니다."
 
-#: data/org.gnome.epiphany.gschema.xml:521
+#: data/com.oculusdesktop.web.gschema.xml:413
 msgid "Decision to apply when an autoplay policy is requested for this host"
 msgstr "이 호스트에 대해 자동 재생 정책을 요청할 때 적용할 결정"
 
-#: data/org.gnome.epiphany.gschema.xml:522
+#: data/com.oculusdesktop.web.gschema.xml:414
 msgid ""
 "This option is used to save whether a given host has been given permission "
 "to autoplay. The “undecided” default means to allow autoplay of muted media, "
@@ -985,78 +832,53 @@ msgstr ""
 "반면, “allow”과 “deny”은 모든 미디어의 자동 재생 요청에 대해 각각 허용 / 거절"
 "하는 것을 말합니다."
 
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:9
-msgid ""
-"The web browser for GNOME, featuring tight integration with the desktop and "
-"a simple and intuitive user interface that allows you to focus on your web "
-"pages. If you’re looking for a simple, clean, beautiful view of the web, "
-"this is the browser for you."
-msgstr ""
-"그놈 웹브라우저. 데스크톱과 잘 연동하며, 간단하고 직관적인 인터페이스 때문에 "
-"웹 페이지에 집중할 수 있습니다. 만약 간단하고, 명료하며, 아름다운 웹탐색기를 "
-"찾고 있다면, 이것이 당신에게 꼭 맞는 브라우저입니다."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:15
-msgid "Web is often referred to by its code name, Epiphany."
-msgstr "웹은 종종 에피퍼니라는 코드 네임으로 불립니다."
-
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:21
-msgid "A browser window"
-msgstr "브라우저 창"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:36
-#: data/org.gnome.Epiphany.metainfo.xml.in.in:38 src/window-commands.c:1241
-msgid "The GNOME Project"
-msgstr "그놈 프로젝트"
-
-#: embed/ephy-about-handler.c:117 embed/ephy-about-handler.c:119
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
 msgid "Memory usage"
 msgstr "메모리 사용"
 
-#: embed/ephy-about-handler.c:172
+#: embed/ephy-about-handler.vala:111
 #, c-format
 msgid "Version %s"
 msgstr "버전 %s"
 
-#: embed/ephy-about-handler.c:203
-msgid "About Web"
-msgstr "웹 정보"
+#: embed/ephy-about-handler.vala:113
+msgid "Oculus Web Technology Preview"
+msgstr ""
 
-#: embed/ephy-about-handler.c:208 src/window-commands.c:1233
-msgid "Epiphany Technology Preview"
-msgstr "에피퍼니 기술 미리보기"
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr "Oculus Web 정보"
 
-#: embed/ephy-about-handler.c:211
+#: embed/ephy-about-handler.vala:133
 msgid "A simple, clean, beautiful view of the web"
 msgstr "간단하고 깔끔하고 아름다운 웹 보기"
 
 #. Displayed when opening applications without any installed web apps.
-#: embed/ephy-about-handler.c:275 embed/ephy-about-handler.c:278
-#: embed/ephy-about-handler.c:346 embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
 msgid "Apps"
 msgstr "앱"
 
 # 웹 애플리케이션
-#: embed/ephy-about-handler.c:279
+#: embed/ephy-about-handler.vala:177
 msgid "List of installed web apps"
 msgstr "설치한 웹 앱 목록"
 
 #. Translators: Desktop notification when a new web app is created.
-#: embed/ephy-about-handler.c:331 src/window-commands.c:2026
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
 msgid "Launch"
 msgstr "시작"
 
-#: embed/ephy-about-handler.c:331
+#: embed/ephy-about-handler.vala:218
 msgid "Delete"
 msgstr "삭제"
 
 #. Note for translators: this refers to the installation date.
-#: embed/ephy-about-handler.c:333
+#: embed/ephy-about-handler.vala:220
 msgid "Installed on:"
 msgstr "설치 날짜:"
 
-#: embed/ephy-about-handler.c:372
+#: embed/ephy-about-handler.vala:241
 msgid ""
 "You can add your favorite website by clicking <b>Install as Web App…</b> "
 "within the page menu."
@@ -1065,37 +887,37 @@ msgstr ""
 "수 있습니다."
 
 #. Displayed when opening the browser for the first time.
-#: embed/ephy-about-handler.c:478
-msgid "Welcome to Web"
-msgstr "웹에 오신 것을 환영합니다"
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr "Oculus Web에 오신 것을 환영합니다"
 
-#: embed/ephy-about-handler.c:478
+#: embed/ephy-about-handler.vala:311
 msgid "Start browsing and your most-visited sites will appear here."
 msgstr ""
 "탐색을 시작하세요, 그러면 당신이 자주 방문하는 사이트가 여기에 나타납니다."
 
-#: embed/ephy-about-handler.c:514
+#: embed/ephy-about-handler.vala:337
 #: embed/web-process-extension/resources/js/overview.js:165
 msgid "Remove from overview"
 msgstr "개요에서 제거"
 
-#: embed/ephy-about-handler.c:515
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:313
 msgid "Unpin from overview"
 msgstr "개요에서 고정 해제"
 
-#: embed/ephy-about-handler.c:515
+#: embed/ephy-about-handler.vala:338
 #: embed/web-process-extension/resources/js/overview.js:174
 #: embed/web-process-extension/resources/js/overview.js:317
 msgid "Pin to overview"
 msgstr "개요에 고정"
 
-#: embed/ephy-about-handler.c:604 embed/ephy-about-handler.c:605
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
 msgid "Private Browsing"
 msgstr "비공개 탐색"
 
-#: embed/ephy-about-handler.c:606
+#: embed/ephy-about-handler.vala:395
 msgid ""
 "You are currently browsing incognito. Pages viewed in this mode will not "
 "show up in your browsing history and all stored information will be cleared "
@@ -1105,12 +927,12 @@ msgstr ""
 "나지 않고 저장한 정보는 창을 닫을 때 지워집니다. 다운로드한 파일은 유지합니"
 "다."
 
-#: embed/ephy-about-handler.c:610
+#: embed/ephy-about-handler.vala:396
 msgid ""
 "Incognito mode hides your activity only from people using this computer."
 msgstr "익명 모드는 이 컴퓨터를 사용하는 사람으로부터 당신의 활동을 숨깁니다."
 
-#: embed/ephy-about-handler.c:612
+#: embed/ephy-about-handler.vala:397
 msgid ""
 "It will not hide your activity from your employer if you are at work. Your "
 "internet service provider, your government, other governments, the websites "
@@ -1120,161 +942,149 @@ msgstr ""
 "다. 이러한 웹사이트에서 당신의 인터넷 서비스 제공자, 정부, 또 다른 정부, 당신"
 "이 방문한 웹사이트 그리고 광고업자는 여전히 당신을 추척하고 있을지 모릅니다."
 
-#: embed/ephy-client-certificate-manager.c:310
-msgid "PIN required"
-msgstr "PIN 필요함"
-
-#: embed/ephy-client-certificate-manager.c:313
+#: embed/ephy-client-certificate-manager.vala:242
 #, c-format
 msgid "Please enter PIN for %s, to authenticate at %s:%d."
 msgstr "%s에 대한 PIN을 입력하세요, %s:%d에 인증합니다."
 
-#: embed/ephy-client-certificate-manager.c:321
-#: embed/ephy-client-certificate-manager.c:445 embed/ephy-download.c:765
-#: embed/ephy-web-view.c:1334 src/ephy-history-dialog.c:860
-#: src/ephy-passwords-view.c:156 src/ephy-shell.c:418 src/ephy-window.c:275
-#: src/ephy-window.c:2348 src/preferences/autofill-view.c:365
-#: src/preferences/extension-view.c:115
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr "PIN 필요함"
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
 #: src/resources/gtk/bookmark-properties.blp:29
-#: src/resources/gtk/firefox-sync-dialog.blp:100
-#: src/resources/gtk/history-dialog.blp:55
-#: src/resources/gtk/prefs-lang-dialog.blp:16 src/window-commands.c:364
-#: src/window-commands.c:569 src/window-commands.c:935
-#: src/window-commands.c:1411 src/window-commands.c:2119
-#: src/window-commands.c:3229
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
 msgid "_Cancel"
 msgstr "취소(_C)"
 
-#: embed/ephy-client-certificate-manager.c:322
+#: embed/ephy-client-certificate-manager.vala:250
 msgid "_Login"
 msgstr "로그인(_L)"
 
-#: embed/ephy-client-certificate-manager.c:334
+#: embed/ephy-client-certificate-manager.vala:256
 msgid "PIN"
 msgstr "PIN"
 
-#: embed/ephy-client-certificate-manager.c:430
-msgid "Select certificate"
-msgstr "인증서 선택"
-
-#: embed/ephy-client-certificate-manager.c:434
+#: embed/ephy-client-certificate-manager.vala:338
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication "
 "for %s."
 msgstr "웹사이트 %s:%d이(가) %s에 대한 인증서 제공을 요청합니다."
 
-#: embed/ephy-client-certificate-manager.c:439
+#: embed/ephy-client-certificate-manager.vala:341
 #, c-format
 msgid ""
 "The website %s:%d requests that you provide a certificate for authentication."
 msgstr "웹사이트 %s:%d이(가) 인증서 제공을 요청합니다."
 
-#: embed/ephy-client-certificate-manager.c:446 src/window-commands.c:368
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr "인증서 선택"
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
 msgid "_Select"
 msgstr "선택(_S)"
 
-#: embed/ephy-client-certificate-manager.c:488
+#: embed/ephy-client-certificate-manager.vala:382
 msgid "Remember Decision"
 msgstr "결정 저장"
 
-#: embed/ephy-client-certificate-manager.c:491
+#: embed/ephy-client-certificate-manager.vala:385
 msgid "Never"
 msgstr "절대 안함"
 
-#: embed/ephy-client-certificate-manager.c:492
+#: embed/ephy-client-certificate-manager.vala:386
 msgid "For Session"
 msgstr "세션용"
 
-#: embed/ephy-client-certificate-manager.c:493
+#: embed/ephy-client-certificate-manager.vala:387
 msgid "Permanently"
 msgstr "영구적으로"
 
-#: embed/ephy-download.c:713 src/preferences/prefs-general-page.c:589
-msgid "Select a Directory"
-msgstr "디렉터리 선택"
-
-#: embed/ephy-download.c:721
-msgid "Select the Destination"
-msgstr "대상 선택"
-
-#: embed/ephy-download.c:763
+#: embed/ephy-download.vala:295
 msgid "Download Requested"
 msgstr "다운로드 요청함"
 
-#: embed/ephy-download.c:766
+#: embed/ephy-download.vala:299
 msgid "_Download"
 msgstr "다운로드(_D)"
 
 #. Type
-#: embed/ephy-download.c:794
+#: embed/ephy-download.vala:310
 #, c-format
 msgid "Type: %s (%s)"
 msgstr "종류: %s (%s)"
 
 #. Source
-#: embed/ephy-download.c:800
+#: embed/ephy-download.vala:318
 #, c-format
 msgid "Source: %s"
 msgstr "출처: %s"
 
 #. Question
-#: embed/ephy-download.c:806
+#: embed/ephy-download.vala:326
 msgid "Where do you want to save the file?"
 msgstr "파일을 어디에 저장하시겠습니까?"
 
 #. Translators: a desktop notification when a download finishes.
-#: embed/ephy-download.c:965
+#: embed/ephy-download.vala:440
 #, c-format
 msgid "Finished downloading %s"
 msgstr "%s 다운로드 완료"
 
 #. Translators: the title of the notification.
-#: embed/ephy-download.c:967 src/ephy-window.c:4141
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
 msgid "Download finished"
 msgstr "다운로드 완료"
 
-#. Translators: 'ESC' and 'F11' are keyboard keys.
-#: embed/ephy-embed.c:554
-#, c-format
-msgid "Press %s to exit fullscreen"
-msgstr "전체 화면을 나가려면 %s 키를 누르십시오"
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "디렉터리 선택"
 
-#: embed/ephy-embed.c:554
-msgid "ESC"
-msgstr "ESC"
+#: embed/ephy-download.vala:619
+msgid "Select the Destination"
+msgstr "대상 선택"
 
-#: embed/ephy-embed.c:554
-msgid "F11"
-msgstr "F11"
-
-#. Translators: this means WebDriver control.
-#: embed/ephy-embed.c:828
-msgid "Web is being controlled by automation"
-msgstr "웹을 자동화로 제어하고 있습니다"
-
-#: embed/ephy-embed-autofill.c:116
+#: embed/ephy-embed-autofill.vala:82
 msgid "Autofill All Fields"
 msgstr "모든 입력란 자동 채우기"
 
-#: embed/ephy-embed-autofill.c:125
+#: embed/ephy-embed-autofill.vala:87
 msgid "Autofill Personal Fields"
 msgstr "개인 입력란 자동 채우기"
 
-#: embed/ephy-embed-autofill.c:133
+#: embed/ephy-embed-autofill.vala:92
 msgid "Fill This Field"
 msgstr "이 입력란 채우기"
 
-#: embed/ephy-embed-autofill.c:141
+#: embed/ephy-embed-autofill.vala:96
 msgid "Do Not Autofill"
 msgstr "자동 채우기 중지"
 
-#: embed/ephy-embed-shell.c:708
-#, c-format
-msgid "URI %s not authorized to access Epiphany resource %s"
-msgstr "URI %s은(는) 에피퍼니 리소스 %s에 접근할 수 있는 권한이 없음"
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "빈 페이지"
 
-#: embed/ephy-embed-utils.c:74
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "새 탭"
+
+#: embed/ephy-embed-shell.vala:554
+#, c-format
+msgid "URI %s not authorized to access Oculus Web resource %s"
+msgstr ""
+
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr "“%s”에 전자메일 메시지를 보냅니다"
@@ -1287,309 +1097,319 @@ msgstr "“%s”에 전자메일 메시지를 보냅니다"
 #. * when you hover such link, at the same place as regular URLs when you hover
 #. * a link in a web page.
 #.
-#: embed/ephy-embed-utils.c:86
+#: embed/ephy-embed-utils.vala:84
 #, c-format
 msgid ", “%s”"
 msgstr ", “%s”"
 
-#: embed/ephy-embed-utils.h:32
-msgid "Blank page"
-msgstr "빈 페이지"
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr "Oculus Web을 자동화로 제어하고 있습니다"
 
-#. Title for the blank page
-#: embed/ephy-embed-utils.h:33 src/resources/gtk/action-bar-start.blp:104
-msgid "New Tab"
-msgstr "새 탭"
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr "전체 화면을 나가려면 %s 키를 누르십시오"
 
-#: embed/ephy-encodings.c:59
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr "ESC"
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr "F11"
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "아라비아어(_IBM-864)"
 
-#: embed/ephy-encodings.c:60
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "아라비아어(ISO-_8859-6)"
 
-#: embed/ephy-encodings.c:61
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "아라비아어(_MacArabic)"
 
-#: embed/ephy-encodings.c:62
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "아라비아어(_Windows-1256)"
 
-#: embed/ephy-encodings.c:63
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr "발트어(_ISO-8859-13)"
 
-#: embed/ephy-encodings.c:64
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr "발트어(I_SO-8859-4)"
 
-#: embed/ephy-encodings.c:65
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr "발트어(_Windows-1257)"
 
-#: embed/ephy-encodings.c:66
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr "아르메니아어(_ARMSCII-8)"
 
-#: embed/ephy-encodings.c:67
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr "그루지야어(_GEOSTD8)"
 
-#: embed/ephy-encodings.c:68
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr "중앙 유럽 언어(_IBM-852)"
 
-#: embed/ephy-encodings.c:69
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr "중앙 유럽 언어(I_SO-8859-2)"
 
-#: embed/ephy-encodings.c:70
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr "중앙 유럽 언어(_MacCE)"
 
-#: embed/ephy-encodings.c:71
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr "중앙 유럽 언어(_Windows-1250)"
 
-#: embed/ephy-encodings.c:72
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr "중국어 간체(_GB18030)"
 
-#: embed/ephy-encodings.c:73
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr "중국어 간체(G_B2312)"
 
-#: embed/ephy-encodings.c:74
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr "중국어 간체(GB_K)"
 
-#: embed/ephy-encodings.c:75
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr "중국어 간체(_HZ)"
 
-#: embed/ephy-encodings.c:76
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr "중국어 간체(_ISO-2022-CN)"
 
-#: embed/ephy-encodings.c:77
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr "중국어 번체(Big_5)"
 
-#: embed/ephy-encodings.c:78
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr "중국어 번체(Big5-HK_SCS)"
 
-#: embed/ephy-encodings.c:79
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr "중국어 번체(_EUC-TW)"
 
-#: embed/ephy-encodings.c:80
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr "키릴어(_IBM-855)"
 
-#: embed/ephy-encodings.c:81
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr "키릴어(I_SO-8859-5)"
 
-#: embed/ephy-encodings.c:82
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr "키릴어(IS_O-IR-111)"
 
-#: embed/ephy-encodings.c:83
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr "키릴어(_KOI8-R)"
 
-#: embed/ephy-encodings.c:84
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr "키릴어(_MacCyrillic)"
 
-#: embed/ephy-encodings.c:85
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr "키릴어(_Windows-1251)"
 
-#: embed/ephy-encodings.c:86
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr "키릴어/러시아어(IBM-866)(_R)"
 
-#: embed/ephy-encodings.c:87
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr "그리스어(_ISO-8859-7)"
 
-#: embed/ephy-encodings.c:88
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr "그리스어(_MacGreek)"
 
-#: embed/ephy-encodings.c:89
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr "그리스어(_Windows-1253)"
 
-#: embed/ephy-encodings.c:90
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr "구즈라트어(_MacGujarati)"
 
-#: embed/ephy-encodings.c:91
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr "펀잡어(Mac_Gurmukhi)"
 
-#: embed/ephy-encodings.c:92
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr "힌디어(Mac_Devanagari)"
 
-#: embed/ephy-encodings.c:93
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr "히브리어(_IBM-862)"
 
-#: embed/ephy-encodings.c:94
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr "히브리어(IS_O-8859-8-I)"
 
-#: embed/ephy-encodings.c:95
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr "히브리어(_MacHebrew)"
 
-#: embed/ephy-encodings.c:96
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr "히브리어(_Windows-1255)"
 
-#: embed/ephy-encodings.c:97
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr "히브리어 비주얼(ISO-8859-8)(_V)"
 
-#: embed/ephy-encodings.c:98
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr "일본어(_EUC-JP)"
 
-#: embed/ephy-encodings.c:99
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr "일본어(_ISO-2022-JP)"
 
-#: embed/ephy-encodings.c:100
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr "일본어(_Shift-JIS)"
 
-#: embed/ephy-encodings.c:101
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr "한국어(_EUC-KR)"
 
-#: embed/ephy-encodings.c:102
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr "한국어(_ISO-2022-KR)"
 
-#: embed/ephy-encodings.c:103
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr "한국어(_JOHAB)"
 
-#: embed/ephy-encodings.c:104
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr "한국어(_UHC)"
 
-#: embed/ephy-encodings.c:105
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr "켈트어(ISO-8859-14)(_C)"
 
-#: embed/ephy-encodings.c:106
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr "아이슬랜드어(Mac_Icelandic)"
 
-#: embed/ephy-encodings.c:107
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr "북유럽어(ISO-8859-10)(_N)"
 
-#: embed/ephy-encodings.c:108
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr "페르시아어(MacFarsi)(_P)"
 
-#: embed/ephy-encodings.c:109
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr "크로아티아어(Mac_Croatian"
 
-#: embed/ephy-encodings.c:110
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr "루마니아어(Mac_Romanian)"
 
-#: embed/ephy-encodings.c:111
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr "루마니아어(IS_O-8859-16)"
 
-#: embed/ephy-encodings.c:112
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr "남유럽어(ISO-8859-3)(_E)"
 
-#: embed/ephy-encodings.c:113
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr "타이어(TIS-_620)"
 
-#: embed/ephy-encodings.c:114
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr "타이어(IS_O-8859-11)"
 
-#: embed/ephy-encodings.c:115
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr "타이어(Windows-874)(_T)"
 
-#: embed/ephy-encodings.c:116
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr "터키어(_IBM-857)"
 
-#: embed/ephy-encodings.c:117
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr "터키어(I_SO-8859-9)"
 
-#: embed/ephy-encodings.c:118
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr "터키어(_MacTurkish)"
 
-#: embed/ephy-encodings.c:119
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr "터키어(_Windows-1254)"
 
-#: embed/ephy-encodings.c:120
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr "유니코드(UTF-_8)"
 
-#: embed/ephy-encodings.c:121
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr "키릴 문자/우크라이나어(_KOI8-U)"
 
-#: embed/ephy-encodings.c:122
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr "키릴 문자/우크라이나어(Mac_Ukrainian)"
 
-#: embed/ephy-encodings.c:123
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr "베트남어(_TCVN)"
 
-#: embed/ephy-encodings.c:124
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr "베트남어(_VISCII)"
 
-#: embed/ephy-encodings.c:125
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr "베트남어(V_PS)"
 
-#: embed/ephy-encodings.c:126
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr "베트남어(_Windows-1258)"
 
-#: embed/ephy-encodings.c:127
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr "서유럽 언어(_IBM-850)"
 
-#: embed/ephy-encodings.c:128
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr "서유럽 언어(_ISO-8859-1)"
 
-#: embed/ephy-encodings.c:129
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr "서유럽 언어(IS_O-8859-15)"
 
-#: embed/ephy-encodings.c:130
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr "서유럽 언어(_MacRoman)"
 
-#: embed/ephy-encodings.c:131
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr "서유럽 언어(_Windows-1252)"
 
@@ -1597,132 +1417,129 @@ msgstr "서유럽 언어(_Windows-1252)"
 #. * pollute the "related" part of the encodings menu with them, so we
 #. * set the language group to 0 here.
 #.
-#: embed/ephy-encodings.c:137
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr "영어(_US-ASCII)"
 
-#: embed/ephy-encodings.c:138
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "유니코드(UTF-_16 BE)"
 
-#: embed/ephy-encodings.c:139
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "유니코드(UTF-1_6 LE)"
 
-#: embed/ephy-encodings.c:140
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "유니코드(UTF-_32 BE)"
 
-#: embed/ephy-encodings.c:141
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "유니코드(UTF-3_2 LE)"
 
 #. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
-#: embed/ephy-encodings.c:220
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "알 수 없음(%s)"
 
-#: embed/ephy-find-toolbar.c:286
+#: embed/ephy-find-toolbar.vala:74
 msgid "Type to search…"
 msgstr "검색어 입력…"
 
-#: embed/ephy-find-toolbar.c:292
+#: embed/ephy-find-toolbar.vala:80
 msgid "Find previous occurrence of the search string"
 msgstr "이전에 나타난 단어나 문장을 찾습니다"
 
-#: embed/ephy-find-toolbar.c:299
+#: embed/ephy-find-toolbar.vala:87
 msgid "Find next occurrence of the search string"
 msgstr "다음에 나타난 단어나 문장을 찾습니다"
 
-#: embed/ephy-find-toolbar.c:319
+#: embed/ephy-find-toolbar.vala:107
 msgid "_Case Sensitive"
 msgstr "대소문자 구별(_C)"
 
-#: embed/ephy-find-toolbar.c:320
+#: embed/ephy-find-toolbar.vala:108
 msgid "Match Whole _Word Only"
 msgstr "전체 단어 일치만(_W)"
 
-#: embed/ephy-find-toolbar.c:323
+#: embed/ephy-find-toolbar.vala:110
 msgid "Search Options"
 msgstr "검색 옵션"
 
-#: embed/ephy-reader-handler.c:316 embed/ephy-view-source-handler.c:261
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
 msgid "%s is not a valid URI"
 msgstr "%s은(는) 유효한 URL이 아닙니다"
 
-#: embed/ephy-search-entry.c:491
+#: embed/ephy-search-entry.vala:109
 msgid "Text not found"
 msgstr "텍스트를 찾을 수 없음"
 
-#: embed/ephy-search-entry.c:495
+#: embed/ephy-search-entry.vala:113
 msgid "Search wrapped back to the top"
 msgstr "다시 맨 위부터 검색합니다"
 
-#: embed/ephy-web-view.c:247 lib/ephy-file-dialog-utils.c:76
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
 msgid "All files"
 msgstr "모든 파일"
 
-#: embed/ephy-web-view.c:256 lib/ephy-file-dialog-utils.c:64
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
 msgid "All supported types"
 msgstr "지원하는 모든 타입"
 
 #. Translators: Message appears when insecure password form is focused.
-#: embed/ephy-web-view.c:594
+#: embed/ephy-web-view.vala:672
 msgid "This form is not secure ‒ passwords will not be kept private"
 msgstr "주의: 이 양식은 안전하지 않습니다 ‒ 암호가 비공개로 유지되지 않습니다"
 
-#: embed/ephy-web-view.c:595 embed/ephy-web-view.c:3605
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
 msgid "_Dismiss"
 msgstr "해제(_D)"
 
-#: embed/ephy-web-view.c:770
+#: embed/ephy-web-view.vala:870
 msgid "Web process crashed"
 msgstr "충돌난 웹 프로세스"
 
-#: embed/ephy-web-view.c:773
+#: embed/ephy-web-view.vala:873
 msgid "Web process terminated due to exceeding memory limit"
 msgstr "메모리 제한 초과로 중단된 웹 프로세스"
 
-#: embed/ephy-web-view.c:776
+#: embed/ephy-web-view.vala:876
 msgid "Web process terminated by API request"
 msgstr "API 요청으로 중단된 웹 프로세스"
 
-#: embed/ephy-web-view.c:821
+#: embed/ephy-web-view.vala:922
 msgid "Page Unresponsive"
 msgstr "페이지 응답 없음"
 
-#: embed/ephy-web-view.c:824
+#: embed/ephy-web-view.vala:923
 #, c-format
 msgid "The current page “%s” is not responding"
 msgstr "현재 페이지 “%s”이(가) 응답하지 않습니다"
 
-#: embed/ephy-web-view.c:828
+#: embed/ephy-web-view.vala:926
 msgid "_Wait"
 msgstr "기다림(_W)"
 
-#: embed/ephy-web-view.c:829
+#: embed/ephy-web-view.vala:927
 msgid "Force _Stop"
 msgstr "강제 중지(_S)"
 
 #. translators: %s here is the address of the web page
-#: embed/ephy-web-view.c:1088
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr "“%s”을(를) 불러오는 중…"
 
-#: embed/ephy-web-view.c:1090 embed/ephy-web-view.c:1096
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "불러오는 중…"
 
-#: embed/ephy-web-view.c:1327
-msgid "Delete Web App?"
-msgstr "웹 앱을 삭제할까요?"
-
-#: embed/ephy-web-view.c:1330
+#: embed/ephy-web-view.vala:1495
 #, c-format
 msgid ""
 "“%s” will be removed. You will have to re-install the website as an app from "
@@ -1731,19 +1548,24 @@ msgstr ""
 "“%s”을(를) 제거합니다. 다시 사용하려면 메뉴에서 웹사이트를 앱으로 재설치해야 "
 "합니다."
 
-#: embed/ephy-web-view.c:1335 src/ephy-passwords-view.c:157
-#: src/preferences/autofill-view.c:366 src/resources/gtk/history-dialog.blp:144
+#: embed/ephy-web-view.vala:1497
+msgid "Delete Web App?"
+msgstr "웹 앱을 삭제할까요?"
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
 msgid "_Delete"
 msgstr "삭제(_D)"
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1763
+#: embed/ephy-web-view.vala:1891
 msgid ""
 "This website presented identification that belongs to a different website."
 msgstr "이 웹사이트는 다른 웹사이트의 신분증을 제시했습니다."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1768
+#: embed/ephy-web-view.vala:1896
 msgid ""
 "This website’s identification is too old to trust. Check the date on your "
 "computer’s calendar."
@@ -1752,20 +1574,20 @@ msgstr ""
 "를 확인하세요."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1773
+#: embed/ephy-web-view.vala:1901
 msgid "This website’s identification was not issued by a trusted organization."
 msgstr ""
 "이 웹사이트의 신분증은 신뢰할 수 있는 기관으로부터 발행된 것이 아닙니다."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1778
+#: embed/ephy-web-view.vala:1906
 msgid ""
 "This website’s identification could not be processed. It may be corrupted."
 msgstr ""
 "이 웹사이트의 신분증은 처리할 수 없습니다. 아마도 손상되었을 수 있습니다."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1783
+#: embed/ephy-web-view.vala:1911
 msgid ""
 "This website’s identification has been revoked by the trusted organization "
 "that issued it."
@@ -1773,14 +1595,14 @@ msgstr ""
 "이 웹사이트의 신분증은 이것을 발행한 신뢰할 수 있는 기관이 파기했습니다."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1788
+#: embed/ephy-web-view.vala:1916
 msgid ""
 "This website’s identification cannot be trusted because it uses very weak "
 "encryption."
 msgstr "이 웹사이트의 신분증은 매우 약한 암호화를 사용해서 신뢰할 수 없습니다."
 
 #. Possible error message when a site presents a bad certificate.
-#: embed/ephy-web-view.c:1793
+#: embed/ephy-web-view.vala:1921
 msgid ""
 "This website’s identification is only valid for future dates. Check the date "
 "on your computer’s calendar."
@@ -1788,26 +1610,50 @@ msgstr ""
 "이 웹사이트의 신분증은 오직 향후 날짜까지만 유효합니다. 컴퓨터의 달력에서 날"
 "짜를 확인하세요."
 
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr "다시 읽기"
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr "R"
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+msgid "Go Back"
+msgstr "뒤로 가기"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+msgctxt "back-access-key"
+msgid "B"
+msgstr "B"
+
 #. Page title when a site cannot be loaded due to a network error.
 #. Page title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1859 embed/ephy-web-view.c:1916
-#, c-format
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
 msgid "Problem Loading Page"
 msgstr "페이지를 불러오는 문제"
 
 #. Message title when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1862
+#: embed/ephy-web-view.vala:1984
 msgid "Unable to display this website"
 msgstr "이 웹사이트를 표시할 수 없음"
 
 #. Error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1867
+#: embed/ephy-web-view.vala:1988
 #, c-format
 msgid "The site at %s seems to be unavailable."
 msgstr "%s의 사이트가 이용할 수 없어 보입니다."
 
 #. Further error details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1871
+#: embed/ephy-web-view.vala:1990
 msgid ""
 "It may be temporarily inaccessible or moved to a new address. You may wish "
 "to verify that your internet connection is working correctly."
@@ -1816,59 +1662,40 @@ msgstr ""
 "모르니 인터넷 연결이 올바르게 동작하는지 확인해보세요."
 
 #. Technical details when a site cannot be loaded due to a network error.
-#: embed/ephy-web-view.c:1882
+#: embed/ephy-web-view.vala:1995
 #, c-format
 msgid "The precise error was: %s"
 msgstr "정확한 오류: %s"
 
-#. The button on the network error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the page crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the process crash error page. DO NOT ADD MNEMONICS HERE.
-#. The button on the unresponsive process error page. DO NOT ADD MNEMONICS HERE.
-#. Translators: tooltip for the refresh button
-#: embed/ephy-web-view.c:1887 embed/ephy-web-view.c:1940
-#: embed/ephy-web-view.c:1976 embed/ephy-web-view.c:2012
-#: src/ephy-action-bar-start.c:37 src/ephy-location-entry.c:1599
-msgid "Reload"
-msgstr "다시 읽기"
-
-#. Mnemonic for the Reload button on browser error pages.
-#: embed/ephy-web-view.c:1891 embed/ephy-web-view.c:1944
-#: embed/ephy-web-view.c:1980 embed/ephy-web-view.c:2016
-msgctxt "reload-access-key"
-msgid "R"
-msgstr "R"
-
 #. Message title when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1919
+#: embed/ephy-web-view.vala:2008
 msgid "Oops! There may be a problem"
 msgstr "앗! 문제가 있는 것같습니다"
 
 #. Error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1924
+#: embed/ephy-web-view.vala:2012
 #, c-format
-msgid "The page %s may have caused Web to close unexpectedly."
-msgstr "페이지 %s(으)로 인해 웹이 예상치 못하게 닫힐 수 있습니다."
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
+msgstr "페이지 %s(으)로 인해 Oculus Web이 예상치 못하게 닫힐 수 있습니다."
 
 #. Further error details when a site cannot be loaded due to a page crash error.
-#: embed/ephy-web-view.c:1931
+#: embed/ephy-web-view.vala:2016
 #, c-format
 msgid "If this happens again, please report the problem to the %s developers."
 msgstr "만약 이것이 다시 나타나면, %s 개발자에게 그 문제를 알려주세요."
 
 #. Page title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1965
-#, c-format
+#: embed/ephy-web-view.vala:2027
 msgid "Problem Displaying Page"
 msgstr "페이지를 표시하는 문제"
 
 #. Message title when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1968
+#: embed/ephy-web-view.vala:2030
 msgid "Oops!"
 msgstr "앗!"
 
 #. Error details when a site cannot be loaded due to a process crash error.
-#: embed/ephy-web-view.c:1971
+#: embed/ephy-web-view.vala:2033
 msgid ""
 "Something went wrong while displaying this page. Please reload or visit a "
 "different page to continue."
@@ -1877,18 +1704,17 @@ msgstr ""
 "이지를 방문하세요."
 
 #. Page title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2001
-#, c-format
+#: embed/ephy-web-view.vala:2043
 msgid "Unresponsive Page"
 msgstr "응답하지 않는 페이지"
 
 #. Message title when web content has become unresponsive.
-#: embed/ephy-web-view.c:2004
+#: embed/ephy-web-view.vala:2046
 msgid "Uh-oh!"
 msgstr "이런!"
 
 #. Error details when web content has become unresponsive.
-#: embed/ephy-web-view.c:2007
+#: embed/ephy-web-view.vala:2049
 msgid ""
 "This page has been unresponsive for too long. Please reload or visit a "
 "different page to continue."
@@ -1897,18 +1723,17 @@ msgstr ""
 "페이지를 방문하세요."
 
 #. Page title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2043
-#, c-format
+#: embed/ephy-web-view.vala:2059
 msgid "Security Violation"
 msgstr "보안 위배"
 
 #. Message title when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2046
+#: embed/ephy-web-view.vala:2062
 msgid "This Connection is Not Secure"
 msgstr "이 연결은 안전하지 않습니다"
 
 #. Error details when a site is not loaded due to an invalid TLS certificate.
-#: embed/ephy-web-view.c:2051
+#: embed/ephy-web-view.vala:2066
 #, c-format
 msgid ""
 "This does not look like the real %s. Attackers might be trying to steal or "
@@ -1917,45 +1742,30 @@ msgstr ""
 "진짜 %s이(가) 아닌 걸로 보입니다. 공격자가 이 사이트로 들어가거나 나오는 정보"
 "를 훔치거나 변경하려고 시도 중 일 수 있습니다."
 
-#. The button on the invalid TLS certificate error page. DO NOT ADD MNEMONICS HERE.
-#. The button on no such file error page. DO NOT ADD MNEMONICS HERE.
-#: embed/ephy-web-view.c:2061 embed/ephy-web-view.c:2111
-msgid "Go Back"
-msgstr "뒤로 가기"
-
-#. Mnemonic for the Go Back button on the invalid TLS certificate error page.
-#. Mnemonic for the Go Back button on the no such file error page.
-#: embed/ephy-web-view.c:2064 embed/ephy-web-view.c:2114
-msgctxt "back-access-key"
-msgid "B"
-msgstr "B"
-
 #. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
-#: embed/ephy-web-view.c:2067
+#: embed/ephy-web-view.vala:2074
 msgid "Accept Risk and Proceed"
 msgstr "위험을 감수하고 진행합니다"
 
 #. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
-#: embed/ephy-web-view.c:2071
+#: embed/ephy-web-view.vala:2077
 msgctxt "proceed-anyway-access-key"
 msgid "P"
 msgstr "P"
 
 #. Page title on no such file error page
 #. Message title on the no such file error page.
-#: embed/ephy-web-view.c:2094 embed/ephy-web-view.c:2097
-#, c-format
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
 msgid "File not found"
 msgstr "파일을 찾을 수 없음"
 
 # 웹 애플리케이션
-#: embed/ephy-web-view.c:2102
+#: embed/ephy-web-view.vala:2092
 #, c-format
 msgid "%s could not be found."
 msgstr "%s을(를) 찾을 수 없습니다."
 
-#: embed/ephy-web-view.c:2104
-#, c-format
+#: embed/ephy-web-view.vala:2093
 msgid ""
 "Please check the file name for capitalization or other typing errors. Also "
 "check if it has been moved, renamed, or deleted."
@@ -1963,99 +1773,159 @@ msgstr ""
 "대문자 혹은 다른 입력 오류가 있는지 파일 이름을 확인하세요. 또한 이동, 이름 "
 "변경 또는 삭제되었는지 확인하세요."
 
-#: embed/ephy-web-view.c:2167
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
+
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
+
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
+
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
+
+#: embed/ephy-web-view.vala:2147
 msgid "None specified"
 msgstr "지정하지 않음"
 
-#: embed/ephy-web-view.c:2281
+#: embed/ephy-web-view.vala:2207
 msgid "Technical information"
 msgstr "기술 정보"
 
-#: embed/web-process-extension/resources/js/ephy.js:182
-msgid "Use and Save Suggested Password"
-msgstr "제안한 암호 사용 및 저장"
-
-#: embed/web-process-extension/resources/js/ephy.js:196
-msgid "Generate new password"
-msgstr "새 암호 생성"
-
-#: lib/contrib/gnome-languages.c:719
+#: lib/contrib/gnome-languages.vala:411
 msgid "Unspecified"
 msgstr "미지정"
 
-#: lib/ephy-file-dialog-utils.c:68
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr "웹 페이지"
 
-#: lib/ephy-file-dialog-utils.c:72
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "그림"
 
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:121 lib/ephy-file-helpers.c:197
-#: src/resources/gtk/action-bar-end.blp:10 src/resources/gtk/action-bar.blp:83
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
 #: src/resources/gtk/prefs-general-page.blp:112
 msgid "Downloads"
 msgstr "다운로드"
 
 # XDG 폴더 이름, shared-mime-info에 있는 것처럼 "바탕화면"이라고 번역
 #. If we don't have XDG user dirs info, return an educated guess.
-#: lib/ephy-file-helpers.c:178 lib/ephy-file-helpers.c:194
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "바탕 화면"
 
-#: lib/ephy-file-helpers.c:191
+#: lib/ephy-file-helpers.vala:96
 msgid "Home"
 msgstr "홈"
 
-#: lib/ephy-file-helpers.c:428
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr "“%s”에서 임시 디렉터리를 만들 수 없습니다."
 
-#: lib/ephy-file-helpers.c:547
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr "“%s”(이)가 있습니다. 다른 곳으로 옮기십시오."
 
-#: lib/ephy-file-helpers.c:566
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr "디렉터리 “%s” 만들기 실패."
 
-#: lib/ephy-file-helpers.c:722
+#: lib/ephy-file-helpers.vala:398
 #, c-format
 msgid "Error removing file %s: %s"
 msgstr "파일 %s 제거 오류: %s"
 
-#: lib/ephy-file-helpers.c:740
+#: lib/ephy-file-helpers.vala:405
 #, c-format
 msgid "Error removing directory %s: %s"
 msgstr "디렉터리 %s 제거 오류: %s"
 
-#: lib/ephy-opensearch-engine.c:112
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
+#, fuzzy
+msgid "Unnamed Download"
+msgstr "다운로드(_D)"
+
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr "%s에 대한 검색 엔진 명세 파일을 다운로드할 수 없습니다: "
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, fuzzy, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr "%s에 대한 검색 엔진 명세 파일을 다운로드할 수 없습니다: "
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr "이름이나 값 속성이 없으므로 <Param> 태그를 건너뜀"
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
 #, c-format
 msgid "The %s search engine template URL can't be valid."
 msgstr "%s 검색 엔진 서식 URL이 유효하지 않습니다."
 
-#: lib/ephy-opensearch-engine.c:210
+#: lib/ephy-opensearch-engine.vala:197
 #, c-format
 msgid ""
 "Found unclosed URL template parameter curly bracket at pos %d of URL %s."
 msgstr ""
 "위치 %d, URL %s에서 닫히지 않은 URL 서식 매개변수 중괄호를 발견했습니다."
 
-#: lib/ephy-opensearch-engine.c:220
+#: lib/ephy-opensearch-engine.vala:204
 #, c-format
 msgid "Found URL template parameter at %d in URL %s, but without any name."
 msgstr "위치 %d, URL %s에서 URL 서식 매개변수를 찾았지만 이름이 없습니다."
 
-#: lib/ephy-opensearch-engine.c:243
+#: lib/ephy-opensearch-engine.vala:220
 #, c-format
 msgid "Found unknown URL template parameter %s in URL %s."
 msgstr "알 수 없는 URL 서식 매개변수 %s을(를) URL %s에서 발견했습니다."
 
-#: lib/ephy-opensearch-engine.c:262
+#: lib/ephy-opensearch-engine.vala:233
 #, c-format
 msgid ""
 "Parsing of URL template %s succeeded, but no search terms were found so it's "
@@ -2064,42 +1934,34 @@ msgstr ""
 "URL 서식 %s의 구문 분석은 성공했지만, 검색어를 찾을 수 없어 검색 엔진으로 유"
 "용하지 않습니다."
 
-#: lib/ephy-opensearch-engine.c:339
-#, c-format
-msgid "Skipping <Param> tag as it has no name or value attribute"
-msgstr "이름이나 값 속성이 없으므로 <Param> 태그를 건너뜀"
-
 #. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:447
+#: lib/ephy-opensearch-engine.vala:262
 #, c-format
 msgid "Couldn't parse search engine description file for %s: "
 msgstr "%s에 대한 검색 엔진 명세 파일을 구문 분석할 수 없습니다: "
 
-#: lib/ephy-opensearch-engine.c:459
-#, c-format
+#: lib/ephy-opensearch-engine.vala:268
 msgid ""
 "Couldn't create search engine as it did not provide sufficient information!"
 msgstr "충분한 정보를 제공하지 않아 검색 엔진을 만들 수 없습니다!"
 
-#. TRANSLATORS: The %s is the name of the search engine.
-#: lib/ephy-opensearch-engine.c:517
-#, c-format
-msgid "Couldn't download search engine description file for %s: "
-msgstr "%s에 대한 검색 엔진 명세 파일을 다운로드할 수 없습니다: "
+#: lib/ephy-search-engine.vala:146
+#, fuzzy, c-format
+msgid "Invalid search suggestions URL: %s"
+msgstr "URL 입력란에 검색 제안 사용"
 
 #. TRANSLATORS: The %s is the URL for the search suggestions.
-#: lib/ephy-search-engine.c:492
+#: lib/ephy-search-engine.vala:153
 #, c-format
 msgid "Couldn't load search engine suggestions from %s: "
 msgstr "%s에서 검색 엔진 제안을 로드할 수 없습니다: "
 
-#: lib/ephy-search-engine.c:501
+#: lib/ephy-search-engine.vala:160
 #, c-format
 msgid "No content provided, length %ld"
 msgstr "길이 %ld의 제공된 내용이 없음"
 
-#: lib/ephy-search-engine.c:520
-#, c-format
+#: lib/ephy-search-engine.vala:175
 msgid ""
 "Got empty JSON response or non-array root node or smaller than 2 elements "
 "array root node"
@@ -2108,627 +1970,566 @@ msgstr ""
 "를 받았습니다"
 
 #. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
-#: lib/ephy-search-engine.c:525 lib/ephy-search-engine.c:540
+#: lib/ephy-search-engine.vala:193
 #, c-format
 msgid "Could not parse JSON suggestions from %s with JSON %s: "
 msgstr "%s의 JSON 제안 사항을 JSON %s으(로) 구문 분석할 수 없습니다: "
 
-#. Translators: First %s is the name of the user currently logged in on the
-#. * machine. The second %s is the machine's name. You can use the variables
-#. * in a different order by changing them to %2$s and %1$s.
-#: lib/ephy-sync-utils.c:324
-#, c-format
-msgid "%s’s GNOME Web on %s"
-msgstr "%s의 그놈 웹 (%s)"
-
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
-#: lib/ephy-time-helpers.c:238
+#: lib/ephy-time-helpers.vala:160
 msgid "Today %I∶%M %p"
 msgstr "오늘 %p %I∶%M"
 
 #. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
-#: lib/ephy-time-helpers.c:241
+#: lib/ephy-time-helpers.vala:163
 msgid "Today %H∶%M"
 msgstr "오늘 %H∶%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:256
+#: lib/ephy-time-helpers.vala:176
 msgid "Yesterday %I∶%M %p"
 msgstr "어제 %p %I∶%M"
 
 #. Translators: "friendly time" string for the previous day,
 #. * strftime format. e.g. "Yesterday 15∶34"
 #.
-#: lib/ephy-time-helpers.c:261
+#: lib/ephy-time-helpers.vala:181
 msgid "Yesterday %H∶%M"
 msgstr "어제 %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:279
+#: lib/ephy-time-helpers.vala:196
 msgid "%a %I∶%M %p"
 msgstr "(%a) %p %I∶%M"
 
 #. Translators: "friendly time" string for a day in the current week,
 #. * strftime format. e.g. "Wed 15∶34"
 #.
-#: lib/ephy-time-helpers.c:284
+#: lib/ephy-time-helpers.vala:201
 msgid "%a %H∶%M"
 msgstr "%a %H∶%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 12∶34 am"
 #.
-#: lib/ephy-time-helpers.c:298
+#: lib/ephy-time-helpers.vala:215
 msgid "%b %d %I∶%M %p"
 msgstr "%b %d일 %p %I∶%M"
 
 #. Translators: "friendly time" string for a day in the current year,
 #. * strftime format. e.g. "Feb 12 15∶34"
 #.
-#: lib/ephy-time-helpers.c:303
+#: lib/ephy-time-helpers.vala:220
 msgid "%b %d %H∶%M"
 msgstr "%b %d일 %H∶%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
-#: lib/ephy-time-helpers.c:309
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%Y년 %b %d일"
 
 #. impossible time or broken locale settings
-#: lib/ephy-time-helpers.c:318
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "알 수 없음"
 
-#: lib/ephy-web-app-utils.c:372
-#, c-format
-msgid "Failed to get desktop filename for webapp id %s"
-msgstr "%s 웹앱 아이디의 데스크톱 파일 이름 가져오기 실패"
-
-#: lib/ephy-web-app-utils.c:396
+#: lib/ephy-web-app-utils.vala:248
 #, c-format
 msgid "Failed to install desktop file %s: "
 msgstr "%s 데스크톱 파일 설치 실패: "
 
-#: lib/ephy-web-app-utils.c:435
+#: lib/ephy-web-app-utils.vala:265
 #, c-format
 msgid "Profile directory %s already exists"
 msgstr "%s 프로파일 디렉터리가 이미 있습니다"
 
-#: lib/ephy-web-app-utils.c:442
+#: lib/ephy-web-app-utils.vala:271
 #, c-format
 msgid "Failed to create directory %s"
 msgstr "%s 디렉터리 만들기 실패"
 
-#: lib/ephy-web-app-utils.c:454
+#: lib/ephy-web-app-utils.vala:282
 #, c-format
 msgid "Failed to create .app file: %s"
 msgstr ".app 파일 만들기 실패: %s"
 
-#: lib/sync/ephy-password-export.c:123
+#: lib/passwords/ephy-password-export.vala:84
 msgid "Error in exporting passwords to a CSV file"
 msgstr "암호를 CSV 파일로 내보내는 중 오류"
 
-#: lib/sync/ephy-password-import.c:133
-#, c-format
-msgid "Cannot create SQLite connection. Close browser and try again."
-msgstr "SQLite에 연결할 수 없습니다. 브라우저를 닫고 다시 시도하세요."
-
-#: lib/sync/ephy-password-import.c:142 lib/sync/ephy-password-import.c:152
-#, c-format
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
 msgid ""
 "Browser password database could not be opened. Close browser and try again."
 msgstr ""
 "브라우저 암호 데이터베이스를 열 수 없습니다. 브라우저를 닫고 다시 시도하세요."
 
-#: lib/sync/ephy-password-import.c:361
+#: lib/passwords/ephy-password-import.vala:295
 msgid "Error in reading CSV file"
 msgstr "CSV 파일 읽기 중 오류"
 
 #. Translators: The first %s is the username and the second one is the
 #. * security origin where this is happening. Example: gnome@gmail.com and
 #. * https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:475
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
 msgid "Password for %s in a form in %s"
 msgstr "%s의 암호, 호스트 %s"
 
 #. Translators: The %s is the security origin where this is happening.
 #. * Example: https://mail.google.com.
-#: lib/sync/ephy-password-manager.c:479
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
 msgid "Password in a form in %s"
 msgstr "%s안의 폼의 암호"
 
-#: lib/sync/ephy-sync-service.c:724
-msgid "Response body is empty, do you need to install glib-networking?"
-msgstr "응답 본문이 비어 있습니다, glib-networking을(를) 설치할까요?"
+# 웹 애플리케이션
+#: lib/passwords/ephy-password-manager.vala:666
+#, fuzzy
+msgid "Password record not found"
+msgstr "%s을(를) 찾을 수 없습니다."
 
-#: lib/sync/ephy-sync-service.c:782
-msgid "Failed to obtain storage credentials."
-msgstr "저장소 인증서를 획득하는데 실패했습니다."
-
-#: lib/sync/ephy-sync-service.c:783 lib/sync/ephy-sync-service.c:1543
-msgid "Please visit Firefox Sync and sign in again to continue syncing."
-msgstr "동기화를 계속하려면 파이어폭스 싱크를 방문해서 다시 로그인하세요."
-
-#: lib/sync/ephy-sync-service.c:1568
-#, c-format
-msgid "The sync secrets for the current sync user are invalid: %s"
-msgstr "현재 동기화 사용자를 위한 동기화 암호가 유효하지 않습니다: %s"
-
-#: lib/sync/ephy-sync-service.c:1575
-#, c-format
-msgid "The sync secrets for the current sync user are not valid JSON: %s"
-msgstr "현재 동기화 사용자를 위한 동기화 암호가 유효한 JSON이 아닙니다: %s"
-
-#: lib/sync/ephy-sync-service.c:1602
-#, c-format
-msgid "Could not find the sync secrets for the current sync user: %s"
-msgstr "현재 동기화 사용자를 위한 동기화 암호를 찾을 수 없습니다: %s"
-
-#: lib/sync/ephy-sync-service.c:1608
-msgid "Could not find the sync secrets for the current sync user."
-msgstr "현재 동기화 사용자를 위한 동기화 암호를 찾을 수 없습니다."
-
-#: lib/sync/ephy-sync-service.c:1652
-msgid ""
-"Failed to store sync secrets (is the secret service or secrets portal "
-"broken?): "
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
 msgstr ""
-"동기화 암호를 저장하는데 실패했습니다 (암호 서비스나 암호 포털이 손상됐나"
-"요?): "
 
-#. Translators: %s is the email of the user.
-#: lib/sync/ephy-sync-service.c:1694
-#, c-format
-msgid "The sync secrets of %s"
-msgstr "%s의 동기화 암호"
-
-#: lib/sync/ephy-sync-service.c:1724
-msgid "Failed to upload client record."
-msgstr "고객 기록을 업로드하는데 실패했습니다."
-
-#: lib/sync/ephy-sync-service.c:1924
-msgid "Failed to upload crypto/keys record."
-msgstr "암호/키 기록을 업로드하는데 실패했습니다."
-
-#: lib/sync/ephy-sync-service.c:2064
-msgid "Failed to retrieve crypto keys."
-msgstr "비밀 키를 가져오는데 실패했습니다."
-
-#: lib/sync/ephy-sync-service.c:2118
-msgid "Failed to upload meta/global record."
-msgstr "메타/전역 기록을 업로드하는데 실패했습니다."
-
-#. Translators: the %d is the storage version, the \n is a newline character.
-#: lib/sync/ephy-sync-service.c:2240
-#, c-format
-msgid ""
-"Your Mozilla account uses storage version %d. Web only supports version %d."
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
 msgstr ""
-"당신의 모질라 계정은 저장소 버전 %d을(를) 사용합니다. 웹은 오직 버전 %d만 지"
-"원합니다."
 
-#: lib/sync/ephy-sync-service.c:2251
-msgid "Failed to verify storage version."
-msgstr "저장소 버전을 확인하는데 실패했습니다."
+#: oculus/ask.vala:101
+msgid "Summarize"
+msgstr ""
 
-#: src/bookmarks/ephy-bookmark-properties.c:148
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
+msgstr ""
+
+#: oculus/ask.vala:102
+msgid "Key points"
+msgstr ""
+
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain selection"
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate selection"
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
+msgstr ""
+
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
+msgstr "즐겨 찾기"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:201
 msgid "Select current tag"
 msgstr "현재 태그 선택하기"
 
-#: src/bookmarks/ephy-bookmark-properties.c:164
+#: src/bookmarks/ephy-bookmark-properties.vala:213
 msgid "Remove current tag"
 msgstr "현재 태그 제거하기"
 
-#: src/bookmarks/ephy-bookmark-properties.c:314
+#: src/bookmarks/ephy-bookmark-properties.vala:268
 msgid "Add Bookmark"
 msgstr "책갈피 추가"
 
-#: src/bookmarks/ephy-bookmark-properties.c:354
-#: src/preferences/prefs-search-engine-page.c:91
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
 msgid "This field is required"
 msgstr "이 입력란은 필요합니다"
 
-#: src/bookmarks/ephy-bookmark-properties.c:356
-#: src/preferences/prefs-search-engine-page.c:96
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
 msgid "Address must start with either http:// or https://"
 msgstr "주소는 반드시 http:// 혹은 https://로 시작해야 합니다"
 
-#: src/bookmarks/ephy-bookmark-properties.c:358
-#: src/preferences/prefs-search-engine-page.c:117
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
 msgid "Address is not a valid URL"
 msgstr "주소가 유효한 URL이 아닙니다"
 
-#: src/bookmarks/ephy-bookmarks-dialog.c:658
-#: src/resources/gtk/bookmark-row.blp:66 src/resources/gtk/lang-row.blp:34
-msgid "Move Controls"
-msgstr "이동 제어"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:663
-#: src/resources/gtk/bookmark-row.blp:7 src/resources/gtk/lang-row.blp:7
-msgid "Move Up"
-msgstr "위로 이동"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:664
-#: src/resources/gtk/bookmark-row.blp:12 src/resources/gtk/lang-row.blp:12
-msgid "Move Down"
-msgstr "아래로 이동"
-
-#: src/bookmarks/ephy-bookmarks-dialog.c:849
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
 msgid "Bookmark removed"
 msgstr "책갈피 제거됨"
 
 #. Undo, redo.
-#: src/bookmarks/ephy-bookmarks-dialog.c:851 src/ephy-window.c:1014
-#: src/preferences/prefs-features-page.c:277
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
 msgid "_Undo"
 msgstr "실행 취소(_U)"
 
-#: src/bookmarks/ephy-bookmarks-import.c:128
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing tags table"
-msgstr "파일이 유효한 에피퍼니 책갈피 파일이 아닙니다: 태그 목록 누락"
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
+msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:162
-#, c-format
-msgid "File is not a valid Epiphany bookmarks file: missing bookmarks table"
-msgstr "파일이 유효한 에피퍼니 책갈피 파일이 아닙니다: 책갈피 목록 누락"
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
+msgstr ""
 
-#: src/bookmarks/ephy-bookmarks-import.c:322
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
+msgstr "파이어폭스 책갈피 모음을 가져올 수 없습니다!"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr "모바일"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:261
 msgid ""
 "Firefox bookmarks database could not be opened. Close Firefox and try again."
 msgstr ""
 "파이어폭스 책갈피 데이터베이스를 열 수 없습니다. 파이어폭스를 닫고 다시 시도"
 "하세요."
 
-#: src/bookmarks/ephy-bookmarks-import.c:336
-#: src/bookmarks/ephy-bookmarks-import.c:372
-#, c-format
-msgid "Firefox bookmarks could not be retrieved!"
-msgstr "파이어폭스 책갈피 모음을 가져올 수 없습니다!"
-
-#: src/bookmarks/ephy-bookmarks-import.c:574
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
 msgid "HTML bookmarks database could not be opened: %s"
 msgstr "HTML 책갈피 데이터베이스를 열 수 없습니다: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:585
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
 msgid "HTML bookmarks database could not be read."
 msgstr "HTML 책갈피 데이터베이스를 읽을 수 없습니다."
 
-#: src/bookmarks/ephy-bookmarks-import.c:607
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
 msgid "HTML bookmarks database could not be parsed: %s"
 msgstr "HTML 책갈피 데이터베이스를 해석할 수 없습니다: %s"
 
-#: src/bookmarks/ephy-bookmarks-import.c:778
-#, c-format
+#: src/bookmarks/ephy-bookmarks-import.vala:533
 msgid "Bookmarks file could not be parsed:"
 msgstr "책갈피 파일을 해석할 수 없습니다:"
 
-#: src/bookmarks/ephy-bookmarks-manager.h:34
-msgid "Favorites"
-msgstr "즐겨 찾기"
-
-#: src/bookmarks/ephy-bookmarks-manager.h:35
-msgid "Mobile"
-msgstr "모바일"
-
-#: src/context-menu-commands.c:302
-msgid "Save Link As"
-msgstr "링크 다른 이름으로 저장"
-
-#: src/context-menu-commands.c:310
-msgid "Save Image As"
-msgstr "그림 다른 이름으로 저장"
-
-#: src/context-menu-commands.c:318
-msgid "Save Media As"
-msgstr "미디어를 다른 이름으로 저장"
-
 #. Translators: tooltip for the stop button
-#: src/ephy-action-bar-start.c:581 src/ephy-location-entry.c:1608
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
 msgid "Stop"
 msgstr "중지"
 
-#: src/ephy-certificate-dialog.c:178
-msgid "Show More"
-msgstr "더 보기"
-
-#: src/ephy-certificate-dialog.c:252
-msgid "The certificate does not match this website"
-msgstr "인증서가 이 웹사이트와 맞지 않습니다"
-
-#: src/ephy-certificate-dialog.c:255
-msgid "The certificate has expired"
-msgstr "인증서가 만료되었습니다"
-
-#: src/ephy-certificate-dialog.c:258
-msgid "The signing certificate authority is not known"
-msgstr "서명한 인증 기관이 알 수 없는 곳입니다"
-
-#: src/ephy-certificate-dialog.c:261
-msgid "The certificate contains errors"
-msgstr "인증서에 오류가 있습니다"
-
-#: src/ephy-certificate-dialog.c:264
-msgid "The certificate has been revoked"
-msgstr "인증서가 철회되었습니다"
-
-#: src/ephy-certificate-dialog.c:267
-msgid "The certificate is signed using a weak signature algorithm"
-msgstr "인증서가 취약한 서명 알고리즘으로 서명되었습니다"
-
-#: src/ephy-certificate-dialog.c:270
-msgid "The certificate activation time is still in the future"
-msgstr "인증서 활성화 시각이 아직 미래 시간입니다"
-
-#: src/ephy-certificate-dialog.c:312
+#: src/ephy-certificate-dialog.vala:100
 msgid "The identity of this website has been verified."
 msgstr "이 웹사이트의 신원이 확인되었습니다."
 
-#: src/ephy-certificate-dialog.c:313
+#: src/ephy-certificate-dialog.vala:101
 msgid "The identity of this website has not been verified."
 msgstr "이 웹사이트의 신원이 확인되지 않았습니다."
 
 #. Message on certificate dialog
-#: src/ephy-certificate-dialog.c:325
+#: src/ephy-certificate-dialog.vala:109
 msgid "No problems have been detected with your connection."
 msgstr "당신의 연결에 어떤 문제도 감지되지 않았습니다."
 
-#: src/ephy-certificate-dialog.c:328
-msgid ""
-"This certificate is valid. However, resources on this page were sent "
-"insecurely."
-msgstr ""
-"이 인증서는 유효합니다. 하지만, 이 페이지의 자료가 불안전하게 전송되었습니다."
+#: src/ephy-certificate-dialog.vala:190
+msgid "Show More"
+msgstr "더 보기"
 
-#: src/ephy-downloads-popover.c:214 src/resources/gtk/autofill-view.blp:13
-#: src/resources/gtk/passwords-view.blp:11
-msgid "_Clear All"
-msgstr "모두 지우기(_C)"
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
+msgstr "인증서가 이 웹사이트와 맞지 않습니다"
 
-#: src/ephy-download-widget.c:72
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr "인증서가 만료되었습니다"
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr "서명한 인증 기관이 알 수 없는 곳입니다"
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr "인증서에 오류가 있습니다"
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr "인증서가 철회되었습니다"
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr "인증서가 취약한 서명 알고리즘으로 서명되었습니다"
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr "인증서 활성화 시각이 아직 미래 시간입니다"
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
+#, c-format
+msgid "Error downloading: %s"
+msgstr "다운로드에 오류가 발생했습니다: %s"
+
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "완료"
+
+#: src/ephy-download-widget.vala:74
+msgid "Starting…"
+msgstr "시작하는 중…"
+
+#: src/ephy-download-widget.vala:130
 #, c-format
 msgid "%d second left"
 msgid_plural "%d seconds left"
 msgstr[0] "%d초 남음"
 
-#: src/ephy-download-widget.c:76
+#: src/ephy-download-widget.vala:133
 #, c-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] "%d분 남음"
 
-#: src/ephy-download-widget.c:80
+#: src/ephy-download-widget.vala:136
 #, c-format
 msgid "%d hour left"
 msgid_plural "%d hours left"
 msgstr[0] "%d시간 남음"
 
-#: src/ephy-download-widget.c:84
+#: src/ephy-download-widget.vala:139
 #, c-format
 msgid "%d day left"
 msgid_plural "%d days left"
 msgstr[0] "%d초 남음"
 
-#: src/ephy-download-widget.c:88
+#: src/ephy-download-widget.vala:142
 #, c-format
 msgid "%d week left"
 msgid_plural "%d weeks left"
 msgstr[0] "%d초 남음"
 
-#: src/ephy-download-widget.c:92
+#: src/ephy-download-widget.vala:145
 #, c-format
 msgid "%d month left"
 msgid_plural "%d months left"
 msgstr[0] "%d달 남음"
 
-#: src/ephy-download-widget.c:207 src/ephy-download-widget.c:393
-msgid "Finished"
-msgstr "완료"
-
-#: src/ephy-download-widget.c:216
+#: src/ephy-download-widget.vala:224
 msgid "Moved or deleted"
 msgstr "이동 혹은 삭제함"
 
-#: src/ephy-download-widget.c:231 src/ephy-download-widget.c:390
-#, c-format
-msgid "Error downloading: %s"
-msgstr "다운로드에 오류가 발생했습니다: %s"
-
-#: src/ephy-download-widget.c:256
+#: src/ephy-download-widget.vala:246
 msgid "Cancelling…"
 msgstr "취소 중…"
 
-#: src/ephy-download-widget.c:395
-msgid "Starting…"
-msgstr "시작하는 중…"
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
+msgstr "익명 모드에서 사용 불가"
 
-#. Translators: the %s refers to the time at which the last sync was made.
-#. * For example: Today 04:34 PM, Sun 11:25 AM, May 31 06:41 PM.
-#.
-#: src/ephy-firefox-sync-dialog.c:152
-#, c-format
-msgid "Last synchronized: %s"
-msgstr "마지막 동기화: %s"
+#: src/ephy-history-dialog.vala:159
+msgid "Clear History"
+msgstr "기록 지우기"
 
-#: src/ephy-firefox-sync-dialog.c:586 src/ephy-firefox-sync-dialog.c:763
-msgid "Something went wrong, please try again later."
-msgstr "뭔가 잘못되었습니다. 나중에 다시 시도하세요."
-
-#: src/ephy-firefox-sync-dialog.c:1019
-#, c-format
-msgid "%u min"
-msgid_plural "%u mins"
-msgstr[0] "%u분"
-
-#: src/ephy-header-bar.c:200
-msgid "Exit Fullscreen"
-msgstr "전체 화면 나가기"
-
-#: src/ephy-history-dialog.c:265
+#: src/ephy-history-dialog.vala:305
 msgid "Select _None"
 msgstr "선택 해제(_N)"
 
-#: src/ephy-history-dialog.c:268 src/ephy-window.c:1022
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
 #: src/resources/gtk/history-dialog.blp:47
 msgid "Select _All"
 msgstr "모두 선택(_A)"
 
-#: src/ephy-history-dialog.c:442
-msgid "Link copied"
-msgstr "링크 복사됨"
-
-#: src/ephy-history-dialog.c:531
-msgid "Remove the selected pages from history"
-msgstr "선택한 페이지 모음을 기록에서 제거"
-
-#: src/ephy-history-dialog.c:538
-msgid "Copy URL"
-msgstr "복사 URL"
-
-#: src/ephy-history-dialog.c:856
+#: src/ephy-history-dialog.vala:655
 msgid "Clear Browsing History?"
 msgstr "탐색 기록을 지우시겠습니까?"
 
-#: src/ephy-history-dialog.c:857
+#: src/ephy-history-dialog.vala:656
 msgid "All visible links will be permanently deleted"
 msgstr "모든 보이는 링크를 영구적으로 삭제합니다"
 
-#: src/ephy-history-dialog.c:861
+#: src/ephy-history-dialog.vala:659
 msgid "Cl_ear"
 msgstr "지우기(_E)"
 
-#: src/ephy-history-dialog.c:1076
-msgid "Unavailable in Incognito Mode"
-msgstr "익명 모드에서 사용 불가"
-
-#: src/ephy-history-dialog.c:1079
-msgid "Clear History"
-msgstr "기록 지우기"
-
-#: src/ephy-location-entry.c:352 src/resources/gtk/location-entry.blp:77
-msgid "Search for websites, bookmarks, and open tabs"
-msgstr "웹 사이트, 책갈피, 그리고 열린 탭을 검색"
-
-#: src/ephy-location-entry.c:377
-msgid "Not Secure — "
-msgstr "안전하지 않음 — "
-
-#: src/ephy-location-entry.c:1333
+#: src/ephy-location-entry.vala:77
 msgid "Secure Site"
 msgstr "안전한 사이트"
 
-#: src/ephy-location-entry.c:1335
+#: src/ephy-location-entry.vala:77
 msgid "Insecure Site"
 msgstr "안전하지 않은 사이트"
 
-#: src/ephy-main.c:114
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
+msgstr "웹 사이트, 책갈피, 그리고 열린 탭을 검색"
+
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
+msgstr "안전하지 않음 — "
+
+#: src/ephy-main.vala:76
 msgid "Open a new browser window instead of a new tab"
 msgstr "새 탭 대신 새 브라우저 창을 열기"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "Load the given session state file"
 msgstr "주어진 세션 상태 파일을 불러오기"
 
-#: src/ephy-main.c:118
+#: src/ephy-main.vala:78
 msgid "FILE"
 msgstr "파일"
 
 # 익명 모드와 똑같다
-#: src/ephy-main.c:122
+#: src/ephy-main.vala:80
 msgid "Start an instance with user data read-only"
 msgstr "읽기 전용 사용자 데이터로 인스턴스 시작하기"
 
-#: src/ephy-main.c:126
+#: src/ephy-main.vala:82
 msgid "Start a private instance with separate user data"
 msgstr "별도의 사용자 데이터로 개인 인스턴스 시작하기"
 
 # 웹 애플리케이션
-#: src/ephy-main.c:131
+#: src/ephy-main.vala:85
 msgid "Start a private instance in web application mode"
 msgstr "웹 앱 모드로 개인 인스턴스 시작하기"
 
-#: src/ephy-main.c:135
+#: src/ephy-main.vala:87
 msgid "Start a private instance for WebDriver control"
 msgstr "WebDriver 조절용 개인 인스턴스 시작하기"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "Custom profile directory for private instance"
 msgstr "개인 인스턴스용 맞춤 프로파일 디렉터리"
 
-#: src/ephy-main.c:139
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr "DIR"
 
-#: src/ephy-main.c:143
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "URL …"
 
-#: src/ephy-main.c:269
-msgid "Web options"
-msgstr "웹 옵션"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
+msgstr "Oculus Web 옵션"
 
-#: src/ephy-passwords-view.c:105
-msgid "Password copied"
-msgstr "암호 복사됨"
-
-#: src/ephy-passwords-view.c:152
+#: src/ephy-passwords-view.vala:137
 msgid "Delete All Passwords?"
 msgstr "모든 암호를 삭제하시겠습니까?"
 
-#: src/ephy-passwords-view.c:153
+#: src/ephy-passwords-view.vala:138
 msgid "This will clear all locally stored passwords, and can not be undone."
 msgstr "이것은 로컬에 저장한 모든 암호를 지울 것이고, 되돌릴 수 없습니다."
 
-#: src/ephy-passwords-view.c:253
+#: src/ephy-passwords-view.vala:209
+msgid "Password copied"
+msgstr "암호 복사됨"
+
+#: src/ephy-passwords-view.vala:264
 msgid "Copy password"
 msgstr "암호 복사"
 
-#: src/ephy-passwords-view.c:260 src/ephy-window.c:4236
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
 msgid "Username"
 msgstr "사용자 이름"
 
-#: src/ephy-passwords-view.c:271
+#: src/ephy-passwords-view.vala:278
 msgid "Copy username"
 msgstr "사용자 이름 복사"
 
-#: src/ephy-passwords-view.c:278 src/ephy-window.c:4243
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
 msgid "Password"
 msgstr "암호"
 
-#: src/ephy-passwords-view.c:291
+#: src/ephy-passwords-view.vala:297
 msgid "Remove Password"
 msgstr "암호 제거"
 
-#: src/ephy-privacy-report.c:65
+#: src/ephy-privacy-report.vala:99
 msgid "Blocked trackers on this site"
 msgstr "이 사이트에서 차단된 추적자"
 
-#: src/ephy-privacy-report.c:85
+#: src/ephy-privacy-report.vala:112
 msgid "Sites this tracker was found on"
 msgstr "이 추적자가 발견된 사이트"
 
-#: src/ephy-privacy-report.c:254
+#: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "GNOME Web prevented %u tracker from following you across websites"
+msgid "Oculus Web prevented %u tracker from following you across websites"
 msgid_plural ""
-"GNOME Web prevented %u trackers from following you across websites"
+"Oculus Web prevented %u trackers from following you across websites"
 msgstr[0] ""
-"그놈 웹이 %u 추적자가 여러 웹사이트에 걸쳐 당신을 따라다니는 것을 방지했습니"
-"다"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
+msgstr "광고"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+msgid "Notifications"
+msgstr "알림"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+msgid "Password Saving"
+msgstr "암호 저장 중"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr "위치 접근"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr "마이크 접근"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr "웹캠 접근"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr "화면 접근"
+
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr "미디어 자동 재생"
+
+#: src/ephy-security-dialog.vala:132
+msgid "Without Sound"
+msgstr "음소거"
+
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "허용"
+
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "거절"
+
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr "요청"
 
 #. Label in certificate dialog when site is untrusted. %s is a URL.
-#: src/ephy-security-dialog.c:185
+#: src/ephy-security-dialog.vala:221
 #, c-format
 msgid ""
 "This web site’s digital identification is not trusted. You may have "
@@ -2738,8 +2539,7 @@ msgstr ""
 "연결한 것일 수 있습니다"
 
 #. Label in certificate dialog when site uses HTTP. %s is a URL.
-#: src/ephy-security-dialog.c:192
-#, c-format
+#: src/ephy-security-dialog.vala:225
 msgid ""
 "This site has no security. An attacker could see any information you send, "
 "or control the content that you see"
@@ -2747,367 +2547,176 @@ msgstr ""
 "이 사이트는 안전하지 않습니다. 당신이 보내는 어떤 정보를 공격자가 훔쳐보거"
 "나, 혹은 당신이 보고 있는 내용을 조작할 수 있습니다"
 
-#. Label in certificate dialog when site sends mixed content.
-#: src/ephy-security-dialog.c:199
-msgid "This web site did not properly secure your connection"
-msgstr "이 웹사이트는 당신의 연결을 적절하게 보호하지 않았습니다"
-
 #. Label in certificate dialog on secure sites.
-#: src/ephy-security-dialog.c:204
+#: src/ephy-security-dialog.vala:229
 msgid "Your connection seems to be secure"
 msgstr "당신의 연결이 안전한 것처럼 보입니다"
 
-#: src/ephy-security-dialog.c:489
-msgid "Allow"
-msgstr "허용"
-
-#: src/ephy-security-dialog.c:490
-msgid "Deny"
-msgstr "거절"
-
-#: src/ephy-security-dialog.c:492
-msgid "Ask"
-msgstr "요청"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:515
-msgid "Advertisements"
-msgstr "광고"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:517
-msgid "Notifications"
-msgstr "알림"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:519
-msgid "Password Saving"
-msgstr "암호 저장 중"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:521
-msgid "Location Access"
-msgstr "위치 접근"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:523
-msgid "Microphone Access"
-msgstr "마이크 접근"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:525
-msgid "Webcam Access"
-msgstr "웹캠 접근"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:527
-msgid "Display Access"
-msgstr "화면 접근"
-
-#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
-#: src/ephy-security-dialog.c:529
-msgid "Media Autoplay"
-msgstr "미디어 자동 재생"
-
-#: src/ephy-security-dialog.c:529
-msgid "Without Sound"
-msgstr "음소거"
-
 # 웹 애플리케이션
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:442
 msgid "Uninstall Web App?"
 msgstr "웹 앱을 제거할까요?"
 
-#: src/ephy-shell.c:415
+#: src/ephy-shell.vala:443
 msgid "This web appʼs data will be permanently deleted"
 msgstr "이 웹 앱 데이터를 영구적으로 삭제합니다"
 
-#: src/ephy-shell.c:419
+#: src/ephy-shell.vala:446
 msgid "_Uninstall"
 msgstr "제거(_U)"
 
-#: src/ephy-site-menu-button.c:279 src/resources/gtk/site-menu-button.blp:36
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
 msgid "Edit _Bookmark…"
 msgstr "책갈피 편집(_B)…"
 
-#: src/ephy-site-menu-button.c:281
+#: src/ephy-site-menu-button.vala:133
 msgid "Add _Bookmark…"
 msgstr "책갈피 추가(_B)…"
 
-#: src/ephy-suggestion-model.c:663
+#: src/ephy-suggestion-model.vala:343
 #, c-format
 msgid "Could not load search engines suggestions: %s"
 msgstr "검색 엔진 제안을 불러올 수 없습니다: %s"
 
 #. Translators: tooltip for the new tab button
-#: src/ephy-tab-view.c:658
+#: src/ephy-tab-view.vala:408
 msgid "Open a new tab"
 msgstr "새 탭 열기"
 
-#: src/ephy-window.c:1015
-msgid "Re_do"
-msgstr "다시 실행(_D)"
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
+msgid "Leave Website?"
+msgstr "웹사이트를 떠나시겠습니까?"
 
-#. Edit.
-#: src/ephy-window.c:1018
-msgid "Cu_t"
-msgstr "잘라내기(_T)"
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
+msgid "A form was modified and has not been submitted"
+msgstr "양식이 수정되어서 제출하지 않았습니다"
 
-#: src/ephy-window.c:1019
-msgid "_Copy"
-msgstr "복사(_C)"
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
+msgid "_Discard Form"
+msgstr "양식 버리기(_D)"
 
-#: src/ephy-window.c:1020
-msgid "_Paste"
-msgstr "붙여넣기(_P)"
-
-#: src/ephy-window.c:1021
-msgid "_Paste Text Only"
-msgstr "텍스트만 붙여넣기(_P)"
-
-#: src/ephy-window.c:1023
-msgid "Generate _Password"
-msgstr "암호 생성(_P)"
-
-#: src/ephy-window.c:1025
-msgid "S_end Link by Email…"
-msgstr "링크를 메일로 보내기(_E)…"
-
-#: src/ephy-window.c:1026
-msgid "Add _Link to Bookmarks"
-msgstr "링크를 책갈피에 추가(_L)"
-
-#: src/ephy-window.c:1028
-msgid "_Reload"
-msgstr "다시 읽기(_R)"
-
-#: src/ephy-window.c:1029
-msgid "_Back"
-msgstr "뒤로(_B)"
-
-#: src/ephy-window.c:1030
-msgid "_Forward"
-msgstr "앞으로(_F)"
-
-#. Bookmarks
-#: src/ephy-window.c:1033
-msgid "Add Boo_kmark…"
-msgstr "책갈피 추가(_K)…"
-
-#. Links.
-#: src/ephy-window.c:1037
-msgid "Open Link in New _Window"
-msgstr "링크 새 창에서 열기(_W)"
-
-#: src/ephy-window.c:1038
-msgid "Open Link in New _Tab"
-msgstr "링크 새 탭에서 열기(_T)"
-
-#: src/ephy-window.c:1039
-msgid "Open Link in I_ncognito Window"
-msgstr "링크 익명 창에서 열기(_N)"
-
-#: src/ephy-window.c:1040
-msgid "_Save Link As…"
-msgstr "링크 다른 이름으로 저장(_S)…"
-
-#: src/ephy-window.c:1041
-msgid "_Copy Link Address"
-msgstr "링크 주소 복사(_C)"
-
-#: src/ephy-window.c:1042
-msgid "_Copy E-mail Address"
-msgstr "전자메일 주소 복사(_C)"
-
-#. Images.
-#: src/ephy-window.c:1046
-msgid "View _Image in New Tab"
-msgstr "새 탭에서 그림 보기(_I)"
-
-#: src/ephy-window.c:1047
-msgid "Copy I_mage Address"
-msgstr "그림 주소 복사(_M)"
-
-#: src/ephy-window.c:1048
-msgid "_Save Image As…"
-msgstr "그림을 다른 이름으로 저장(_S)…"
-
-#: src/ephy-window.c:1049
-msgid "Set as _Wallpaper"
-msgstr "바탕화면으로 설정(_W)"
-
-#. Video.
-#: src/ephy-window.c:1053
-msgid "Open Video in New _Window"
-msgstr "새 창에서 비디오 열기(_W)"
-
-#: src/ephy-window.c:1054
-msgid "Open Video in New _Tab"
-msgstr "새 탭에서 비디오 열기(_T)"
-
-#: src/ephy-window.c:1055
-msgid "_Save Video As…"
-msgstr "비디오를 다른 이름으로 저장(_S)…"
-
-#: src/ephy-window.c:1056
-msgid "_Copy Video Address"
-msgstr "비디오 주소 복사(_C)"
-
-#. Audio.
-#: src/ephy-window.c:1060
-msgid "Open Audio in New _Window"
-msgstr "새 창에서 오디오 열기(_W)"
-
-#: src/ephy-window.c:1061
-msgid "Open Audio in New _Tab"
-msgstr "새 탭에서 오디오 열기(_T)"
-
-#: src/ephy-window.c:1062
-msgid "_Save Audio As…"
-msgstr "오디오를 다른 이름으로 저장(_S)…"
-
-#: src/ephy-window.c:1063
-msgid "_Copy Audio Address"
-msgstr "오디오 주소 복사(_C)"
-
-#: src/ephy-window.c:1069
-msgid "Save Pa_ge As…"
-msgstr "페이지를 다른 이름으로 저장(_G)…"
-
-#: src/ephy-window.c:1070
-msgid "_Take Screenshot…"
-msgstr "스크린샷 찍기(_T)…"
-
-#: src/ephy-window.c:1071
-msgid "_Page Source"
-msgstr "페이지 소스(_P)"
-
-#: src/ephy-window.c:1451
+#: src/ephy-window.vala:911
 #, c-format
 msgid "Search the Web for “%s”"
 msgstr "웹에서 “%s” 검색"
 
-#: src/ephy-window.c:1480
+#: src/ephy-window.vala:937
 msgid "Open Link"
 msgstr "링크 열기"
 
-#: src/ephy-window.c:1482
+#: src/ephy-window.vala:939
 msgid "Open Link In New Tab"
 msgstr "링크를 새 탭에서 열기"
 
-#: src/ephy-window.c:1484
+#: src/ephy-window.vala:941
 msgid "Open Link In New Window"
 msgstr "링크를 새 창에서 열기"
 
-#: src/ephy-window.c:1486
+#: src/ephy-window.vala:943
 msgid "Open Link In Incognito Window"
 msgstr "링크를 익명 창에서 열기"
 
-#. Additional user interaction is required to prevent malicious websites
-#. * from launching URL handler application's on the user's computer without
-#. * explicit user consent. Notably, websites can download malicious files
-#. * without consent, so they should not be able to also open those files
-#. * without user interaction.
-#.
-#: src/ephy-window.c:2346
+#: src/ephy-window.vala:1473
 #, c-format
 msgid "Allow “%s” to open the “%s” link in an external app"
 msgstr "“%s”이(가) 외부 앱에서 “%s” 링크를 열도록 허용"
 
-#: src/ephy-window.c:2347
+#: src/ephy-window.vala:1474
 msgid "Open in External App?"
 msgstr "외부 앱에서 열까요?"
 
-#: src/ephy-window.c:2349
+#: src/ephy-window.vala:1478
 msgid "_Open Link"
 msgstr "링크 열기(_O)"
 
-#: src/ephy-window.c:2355
+#: src/ephy-window.vala:1484
 msgid "Always Allow"
 msgstr "항상 허용"
 
-#: src/ephy-window.c:2637
+#: src/ephy-window.vala:1713
 msgid "Search Engine Available"
 msgstr "검색 엔진 사용 가능"
 
 #. TRANSLATORS: %s is the name of the search engine for this row in the popover.
-#: src/ephy-window.c:2643
+#: src/ephy-window.vala:1718
 #, c-format
 msgid "Add “%s”"
 msgstr "“%s” 추가"
 
-#: src/ephy-window.c:2647 src/ephy-window.c:2655
-#: src/preferences/prefs-search-engine-page.c:307
-#: src/preferences/prefs-search-engine-page.c:309
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
 msgid "Add Search Engine"
 msgstr "검색 엔진 추가"
 
-#: src/ephy-window.c:3096
+#: src/ephy-window.vala:1992
 msgid "Reader Mode Available"
 msgstr "읽기 모드 사용 가능"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3195
+#: src/ephy-window.vala:2023
 msgid "Notification Request"
 msgstr "알림 요청"
 
 #. Translators: Notification policy for a specific site.
-#: src/ephy-window.c:3197
+#: src/ephy-window.vala:2025
 #, c-format
 msgid "The page at “%s” would like to send you notifications"
 msgstr "“%s”의 페이지가 당신에게 알림을 보내려고 합니다"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3202
+#: src/ephy-window.vala:2029
 msgid "Location Access Request"
 msgstr "위치 접근 요청"
 
 #. Translators: Geolocation policy for a specific site.
-#: src/ephy-window.c:3204
+#: src/ephy-window.vala:2031
 #, c-format
 msgid "The page at “%s” would like to know your location"
 msgstr "“%s”의 페이지가 당신의 위치를 알아내려고 합니다"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3209
+#: src/ephy-window.vala:2035
 msgid "Microphone Access Request"
 msgstr "마이크 접근 요청"
 
 #. Translators: Microphone policy for a specific site.
-#: src/ephy-window.c:3211
+#: src/ephy-window.vala:2037
 #, c-format
 msgid "The page at “%s” would like to use your microphone"
 msgstr "“%s”의 페이지가 당신의 마이크를 사용하려고 합니다"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3216
+#: src/ephy-window.vala:2041
 msgid "Webcam Access Request"
 msgstr "웹캠 접근 요청"
 
 #. Translators: Webcam policy for a specific site.
-#: src/ephy-window.c:3218
+#: src/ephy-window.vala:2043
 #, c-format
 msgid "The page at “%s” would like to use your webcam"
 msgstr "“%s”의 페이지가 당신의 웹캠을 사용하려고 합니다"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3223
+#: src/ephy-window.vala:2047
 msgid "Webcam and Microphone Access Request"
 msgstr "웹캠과 마이크 접근 요청"
 
 #. Translators: Webcam and microphone policy for a specific site.
-#: src/ephy-window.c:3225
+#: src/ephy-window.vala:2049
 #, c-format
 msgid "The page at “%s” would like to use your webcam and microphone"
 msgstr "“%s”의 페이지가 당신의 웹캠과 마이크를 사용하려고 합니다"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3239
+#: src/ephy-window.vala:2062
 msgid "Website Data Access Request"
 msgstr "웹사이트 데이터 접근 요청"
 
 #. Translators: Storage access policy for a specific site.
-#: src/ephy-window.c:3241
+#: src/ephy-window.vala:2064
 #, c-format
 msgid ""
 "The page at “%s” would like to access its own data (including cookies) while "
@@ -3118,292 +2727,414 @@ msgstr ""
 "합니다."
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3246
+#: src/ephy-window.vala:2069
 msgid "Clipboard Access Request"
 msgstr "클립보드 접근 요청"
 
 #. Translators: Clipboard policy for a specific site.
-#: src/ephy-window.c:3248
+#: src/ephy-window.vala:2071
 #, c-format
 msgid "The page at “%s” would like to access your clipboard"
 msgstr "“%s”의 페이지가 당신의 클립보드에 접근하려고 합니다"
 
-#: src/ephy-window.c:3276
+#: src/ephy-window.vala:2092
 msgid "_Ask Later"
 msgstr "다음에 물어보기(_A)"
 
-#: src/ephy-window.c:3277
+#: src/ephy-window.vala:2093
 msgid "_Deny"
 msgstr "거절(_D)"
 
-#: src/ephy-window.c:3278
+#: src/ephy-window.vala:2094
 msgid "_Allow"
 msgstr "허용(_A)"
 
-#: src/ephy-window.c:3484 src/ephy-window.c:5160
-msgid "Leave Website?"
-msgstr "웹사이트를 떠나시겠습니까?"
-
-#: src/ephy-window.c:3485 src/ephy-window.c:5161 src/window-commands.c:1408
-msgid "A form was modified and has not been submitted"
-msgstr "양식이 수정되어서 제출하지 않았습니다"
-
-#: src/ephy-window.c:3486 src/ephy-window.c:5162 src/window-commands.c:1412
-msgid "_Discard Form"
-msgstr "양식 버리기(_D)"
-
-#: src/ephy-window.c:3507
+#: src/ephy-window.vala:2275
 msgid "Download operation"
 msgstr "다운로드 작업"
 
-#: src/ephy-window.c:3509
+#: src/ephy-window.vala:2277
 msgid "Show details"
 msgstr "세부사항 표시"
 
-#: src/ephy-window.c:3511
+#: src/ephy-window.vala:2278
 #, c-format
 msgid "%d download operation active"
 msgid_plural "%d download operations active"
 msgstr[0] "%d 다운로드 작업 활성화"
 
-#: src/ephy-window.c:3789
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2434
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2436
 msgid "Set as Default Browser?"
 msgstr "웹을 기본 브라우저로 설정하시겠습니까?"
 
-#: src/ephy-window.c:3791
-msgid "Use Web as your default web browser and for opening external links"
-msgstr "웹을 기본 웹 브라우저로 사용하고 외부 링크를 여는 데 사용하세요"
-
-#: src/ephy-window.c:3793
-msgid ""
-"Use Epiphany Technology Preview as your default web browser and for opening "
-"external links"
-msgstr ""
-"에피퍼니 기술 미리보기를 당신의 기본 브라우저로 설정하고 외부 링크를 여는데 "
-"사용하세요"
-
-#: src/ephy-window.c:3797
+#: src/ephy-window.vala:2438
 msgid "_Ask Again Later"
 msgstr "다음에 다시 물어보기(_A)"
 
-#: src/ephy-window.c:3798
+#: src/ephy-window.vala:2439
 msgid "_No"
 msgstr "아니요(_N)"
 
-#: src/ephy-window.c:3799
+#: src/ephy-window.vala:2440
 msgid "_Yes"
 msgstr "네(_Y)"
 
-#: src/ephy-window.c:4129
+#: src/ephy-window.vala:2610
 msgid "Download started"
 msgstr "다운로드 시작됨"
 
-#: src/ephy-window.c:4217
+#: src/ephy-window.vala:2644
+#, fuzzy
+msgid "_Open Folder"
+msgstr "파일 열기"
+
+#: src/ephy-window.vala:2663
 msgid "Save Password?"
 msgstr "암호를 저장할까요?"
 
-#: src/ephy-window.c:4218
+#: src/ephy-window.vala:2664
 msgid "Passwords are saved only on your device and can be removed at any time."
 msgstr "암호를 당신의 장치에만 저장하며 언제든지 제거할 수 있습니다."
 
-#: src/ephy-window.c:4220
+#: src/ephy-window.vala:2666
 msgid "Not Now"
 msgstr "나중에"
 
-#: src/ephy-window.c:4221
+#: src/ephy-window.vala:2667
 msgid "Never Save"
 msgstr "저장하지 않음"
 
-#: src/ephy-window.c:4222
+#: src/ephy-window.vala:2668
 msgid "Save"
 msgstr "저장"
 
 # 애플리케이션
-#: src/ephy-window.c:4423
+#: src/ephy-window.vala:2816
 msgctxt "shortcuts dialog"
 msgid "Web App"
 msgstr "웹 앱"
 
 # 웹 애플리케이션
-#: src/ephy-window.c:4426
+#: src/ephy-window.vala:2817
 msgctxt "shortcuts dialog"
 msgid "Install Site as Web App"
 msgstr "사이트를 웹 앱으로 설치"
 
-#: src/ephy-window.c:4952
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
+msgid "Re_do"
+msgstr "다시 실행(_D)"
+
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "잘라내기(_T)"
+
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "복사(_C)"
+
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "붙여넣기(_P)"
+
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr "텍스트만 붙여넣기(_P)"
+
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
+
+#: src/ephy-window.vala:3034
+msgid "Generate _Password"
+msgstr "암호 생성(_P)"
+
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr "링크를 메일로 보내기(_E)…"
+
+#: src/ephy-window.vala:3037
+msgid "Add _Link to Bookmarks"
+msgstr "링크를 책갈피에 추가(_L)"
+
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr "다시 읽기(_R)"
+
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "뒤로(_B)"
+
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "앞으로(_F)"
+
+#. Bookmarks
+#: src/ephy-window.vala:3044
+msgid "Add Boo_kmark…"
+msgstr "책갈피 추가(_K)…"
+
+#. Links.
+#: src/ephy-window.vala:3047
+msgid "Open Link in New _Window"
+msgstr "링크 새 창에서 열기(_W)"
+
+#: src/ephy-window.vala:3048
+msgid "Open Link in New _Tab"
+msgstr "링크 새 탭에서 열기(_T)"
+
+#: src/ephy-window.vala:3049
+msgid "Open Link in I_ncognito Window"
+msgstr "링크 익명 창에서 열기(_N)"
+
+#: src/ephy-window.vala:3050
+msgid "_Save Link As…"
+msgstr "링크 다른 이름으로 저장(_S)…"
+
+#: src/ephy-window.vala:3051
+msgid "_Copy Link Address"
+msgstr "링크 주소 복사(_C)"
+
+#: src/ephy-window.vala:3052
+msgid "_Copy E-mail Address"
+msgstr "전자메일 주소 복사(_C)"
+
+#. Images.
+#: src/ephy-window.vala:3055
+msgid "View _Image in New Tab"
+msgstr "새 탭에서 그림 보기(_I)"
+
+#: src/ephy-window.vala:3056
+msgid "Copy I_mage Address"
+msgstr "그림 주소 복사(_M)"
+
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr "그림을 다른 이름으로 저장(_S)…"
+
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
+msgstr "바탕화면으로 설정(_W)"
+
+#. Video.
+#: src/ephy-window.vala:3061
+msgid "Open Video in New _Window"
+msgstr "새 창에서 비디오 열기(_W)"
+
+#: src/ephy-window.vala:3062
+msgid "Open Video in New _Tab"
+msgstr "새 탭에서 비디오 열기(_T)"
+
+#: src/ephy-window.vala:3063
+msgid "_Save Video As…"
+msgstr "비디오를 다른 이름으로 저장(_S)…"
+
+#: src/ephy-window.vala:3064
+msgid "_Copy Video Address"
+msgstr "비디오 주소 복사(_C)"
+
+#. Audio.
+#: src/ephy-window.vala:3067
+msgid "Open Audio in New _Window"
+msgstr "새 창에서 오디오 열기(_W)"
+
+#: src/ephy-window.vala:3068
+msgid "Open Audio in New _Tab"
+msgstr "새 탭에서 오디오 열기(_T)"
+
+#: src/ephy-window.vala:3069
+msgid "_Save Audio As…"
+msgstr "오디오를 다른 이름으로 저장(_S)…"
+
+#: src/ephy-window.vala:3070
+msgid "_Copy Audio Address"
+msgstr "오디오 주소 복사(_C)"
+
+#: src/ephy-window.vala:3076
+msgid "Save Pa_ge As…"
+msgstr "페이지를 다른 이름으로 저장(_G)…"
+
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
+msgstr "스크린샷 찍기(_T)…"
+
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr "페이지 소스(_P)"
+
+#: src/ephy-window.vala:3326
 msgid "Page URL copied"
 msgstr "페이지 URL 복사됨"
 
-#: src/ephy-window.c:5275
+#: src/ephy-window.vala:3495
 msgid "Close Multiple Tabs?"
 msgstr "여러 개의 탭을 닫겠습니까?"
 
-#: src/ephy-window.c:5276
+#: src/ephy-window.vala:3496
 msgid "If this window is closed, all open tabs will be lost"
 msgstr "만약 이 창이 닫히면, 열려있는 모든 탭이 사라집니다"
 
-#: src/ephy-window.c:5277
+#: src/ephy-window.vala:3497
 msgid "C_lose Tabs"
 msgstr "탭 닫기(_L)"
 
-#: src/ephy-window.c:5400
+#: src/ephy-window.vala:3619
 msgid "New tab opened"
 msgstr "새 탭 열림"
 
-#: src/ephy-window.c:5404
+#: src/ephy-window.vala:3624
 msgid "Switch"
 msgstr "전환"
 
-#: src/preferences/autofill-view.c:361
+#: src/preferences/autofill-view.vala:297
 msgid "Delete All Entries?"
 msgstr "모든 항목을 삭제할까요?"
 
-#: src/preferences/autofill-view.c:362
+#: src/preferences/autofill-view.vala:298
 msgid "This will clear all locally stored entries, and can not be undone."
 msgstr ""
 "로컬에 저장한 모든 항목을 지웁니다, 그리고 이 작업은 되돌릴 수 없습니다."
 
-#: src/preferences/clear-data-view.c:81
+#: src/preferences/clear-data-view.vala:63
 msgid "Cookies"
 msgstr "쿠키"
 
-#: src/preferences/clear-data-view.c:82
+#: src/preferences/clear-data-view.vala:64
 msgid "HTTP disk cache"
 msgstr "HTTP 디스크 캐시"
 
-#: src/preferences/clear-data-view.c:83
+#: src/preferences/clear-data-view.vala:65
 msgid "Local storage data"
 msgstr "로컬 저장소 데이터"
 
 # 웹 애플리케이션
-#: src/preferences/clear-data-view.c:84
+#: src/preferences/clear-data-view.vala:66
 msgid "Offline web application cache"
 msgstr "오프라인 웹 앱 캐시"
 
-#: src/preferences/clear-data-view.c:85
+#: src/preferences/clear-data-view.vala:67
 msgid "IndexedDB databases"
 msgstr "IndexedDB 데이터베이스"
 
-#: src/preferences/clear-data-view.c:86
+#: src/preferences/clear-data-view.vala:68
 msgid "HSTS policies cache"
 msgstr "HSTS 정책 캐시"
 
-#: src/preferences/clear-data-view.c:87
+#: src/preferences/clear-data-view.vala:69
 msgid "Intelligent Tracking Prevention data"
 msgstr "지능형 추적 방지 데이터"
 
-#: src/preferences/clear-data-view.c:88
+#: src/preferences/clear-data-view.vala:70
 msgid "MediaDevices device IDs"
 msgstr "미디어기기 장치 아이디"
 
-#: src/preferences/clear-data-view.c:89
+#: src/preferences/clear-data-view.vala:71
 msgid "ServiceWorker registrations"
 msgstr "서비스워커 등록"
 
-#: src/preferences/clear-data-view.c:90
+#: src/preferences/clear-data-view.vala:72
 msgid "CacheStorage data"
 msgstr "캐시저장소 데이터"
 
-#: src/preferences/clear-data-view.c:240
+#: src/preferences/clear-data-view.vala:262
 msgid "Data cleared"
 msgstr "데이터 지워짐"
 
-#: src/preferences/ephy-prefs-dialog.c:100
+#: src/preferences/ephy-prefs-dialog.vala:85
 msgid "New search engine"
 msgstr "새로운 검색 엔진"
 
-#: src/preferences/ephy-search-engine-listbox.c:86
+#: src/preferences/ephy-search-engine-listbox.vala:58
 msgid "A_dd Search Engine"
 msgstr "검색 엔진 추가(_D)"
 
-#: src/preferences/ephy-search-engine-row.c:126
+#: src/preferences/ephy-search-engine-row.vala:47
 msgid "No search suggestions"
 msgstr "검색 제안 없음"
 
-#: src/preferences/extension-view.c:111
-msgid "Remove Extension"
-msgstr "확장 기능 제거"
-
-#: src/preferences/extension-view.c:112
-msgid "Do you really want to remove this extension?"
-msgstr "이 확장 기능을 정말 제거하시겠습니까?"
-
-#: src/preferences/extension-view.c:116
-msgid "_Remove"
-msgstr "제거(_R)"
-
-#: src/preferences/prefs-appearance-page.c:67
+#: src/preferences/prefs-appearance-page.vala:91
 msgid "Sans"
 msgstr "산세리프"
 
-#: src/preferences/prefs-appearance-page.c:69
+#: src/preferences/prefs-appearance-page.vala:93
 msgid "Serif"
 msgstr "세리프"
 
-#: src/preferences/prefs-appearance-page.c:111
+#: src/preferences/prefs-appearance-page.vala:124
 msgid "Light"
 msgstr "밝게"
 
-#: src/preferences/prefs-appearance-page.c:113
+#: src/preferences/prefs-appearance-page.vala:126
 msgid "Dark"
 msgstr "어둡게"
 
-#: src/preferences/prefs-extensions-page.c:101
-msgid "Install WebExtension?"
-msgstr "웹 확장 기능을 설치할까요?"
-
-#: src/preferences/prefs-extensions-page.c:103
-#, c-format
-msgid "Do you want to install `%s`?"
-msgstr "`%s`을(를) 설치할까요?"
-
-#: src/preferences/prefs-extensions-page.c:105
-msgid "Cancel"
-msgstr "취소"
-
-#: src/preferences/prefs-extensions-page.c:106
-msgid "Install"
-msgstr "설치하기"
-
-#. Translators: this is the title of a file chooser dialog.
-#: src/preferences/prefs-extensions-page.c:147
-msgid "Open File (manifest.json/xpi)"
-msgstr "파일 열기 (manifest.json/xpi)"
-
-#: src/preferences/prefs-features-page.c:276
-msgid "All values reset"
-msgstr "모든 값 재설정"
-
-#: src/preferences/prefs-features-page.c:330
+#: src/preferences/prefs-features-page.vala:84
 msgid "Reset to default"
 msgstr "기본값으로 재설정"
 
-#: src/preferences/prefs-general-page.c:210
-#: src/resources/gtk/prefs-lang-dialog.blp:6
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr "모든 값 재설정"
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
 msgid "Add Language"
 msgstr "언어 추가"
 
-#: src/preferences/prefs-general-page.c:402
-#: src/preferences/prefs-general-page.c:554
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
 msgstr[0] "시스템 언어(%s)"
 
-#: src/preferences/prefs-general-page.c:766
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
+msgid "_Add"
+msgstr "추가(_A)"
+
+#: src/preferences/prefs-general-page.vala:667
 msgid "Supported Image Files"
 msgstr "지원하는 그림 파일"
 
-#: src/preferences/prefs-search-engine-page.c:108
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr "검색 엔진 편집"
+
+#: src/preferences/prefs-search-engine-page.vala:56
+msgid "Remove Search Engine"
+msgstr "검색 엔진 제거"
+
+#: src/preferences/prefs-search-engine-page.vala:105
 #, c-format
 msgid "Address must contain the search term represented by %s"
 msgstr "주소는 %s을(를) 표현하는 검색어가 반드시 들어있어야 합니다"
 
-#: src/preferences/prefs-search-engine-page.c:111
+#: src/preferences/prefs-search-engine-page.vala:108
 msgid "Address should not contain the search term several times"
 msgstr "주소는 검색어를 여러번 포함해서는 안됩니다"
 
-#: src/preferences/prefs-search-engine-page.c:122
+#: src/preferences/prefs-search-engine-page.vala:122
 #, c-format
 msgid ""
 "Address is not a valid URL. The address should look like https://"
@@ -3412,90 +3143,77 @@ msgstr ""
 "주소가 유효한 URL이 아닙니다. 주소는 https://www.example.com/search?q=%s처럼 "
 "보여야 합니다"
 
-#: src/preferences/prefs-search-engine-page.c:147
+#: src/preferences/prefs-search-engine-page.vala:143
 msgid "A name is required"
 msgstr "이름이 필요합니다"
 
-#: src/preferences/prefs-search-engine-page.c:149
+#: src/preferences/prefs-search-engine-page.vala:145
 msgid "This search engine already exists"
 msgstr "이 검색 엔진이 이미 존재합니다"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #, c-format
 msgid "Address (with search term as %s)"
 msgstr "주소 (검색어 %s 포함)"
 
-#: src/preferences/prefs-search-engine-page.c:193
+#: src/preferences/prefs-search-engine-page.vala:184
 #: src/resources/gtk/autofill-view.blp:56
 #: src/resources/gtk/bookmark-properties.blp:54
 #: src/resources/gtk/prefs-search-engine-page.blp:16
 msgid "Address"
 msgstr "주소"
 
-#: src/preferences/prefs-search-engine-page.c:206
+#: src/preferences/prefs-search-engine-page.vala:192
 msgid "This shortcut is already used."
 msgstr "이 바로 가기는 이미 사용 중 입니다."
 
-#: src/preferences/prefs-search-engine-page.c:208
+#: src/preferences/prefs-search-engine-page.vala:194
 msgid "Search shortcuts must not contain any space."
 msgstr "검색 바로 가기는 어떤 공백도 포함해서는 안됩니다."
 
-#: src/preferences/prefs-search-engine-page.c:216
+#: src/preferences/prefs-search-engine-page.vala:202
 msgid "Search shortcuts should start with a symbol such as !, # or @."
 msgstr "검색 바로 가기는 !, # or @와 같은 기호로 시작해야 합니다."
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 msgid "Shortcut (for example !ddg)"
 msgstr "바로 가기 (예: !ddg)"
 
-#: src/preferences/prefs-search-engine-page.c:226
+#: src/preferences/prefs-search-engine-page.vala:211
 #: src/resources/gtk/prefs-search-engine-page.blp:49
 msgid "Shortcut"
 msgstr "바로 가기"
 
-#: src/preferences/prefs-search-engine-page.c:312
-msgid "Edit Search Engine"
-msgstr "검색 엔진 편집"
-
-#: src/preferences/prefs-search-engine-page.c:314
-msgid "Remove Search Engine"
-msgstr "검색 엔진 제거"
-
-#: src/preferences/webapp-additional-urls-dialog.c:72
+#: src/preferences/webapp-additional-urls-dialog.vala:64
 msgid "Remove URL"
 msgstr "URL 제거"
 
-#: src/profile-migrator/ephy-profile-migrator.c:366
+#: src/profile-migrator/ephy-profile-migrator.vala:316
 msgid "Executes only the n-th migration step"
 msgstr "지정한 단계의 프로파일 이동 단계만 실행합니다"
 
-#: src/profile-migrator/ephy-profile-migrator.c:370
+#: src/profile-migrator/ephy-profile-migrator.vala:318
 msgid "Specifies the required version for the migrator"
 msgstr "프로파일 이동에 필요한 버전을 지정합니다"
 
-#: src/profile-migrator/ephy-profile-migrator.c:374
+#: src/profile-migrator/ephy-profile-migrator.vala:320
 msgid "Specifies the profile where the migrator should run"
 msgstr "프로파일 이동을 실행할 프로파일을 지정합니다"
 
-#: src/profile-migrator/ephy-profile-migrator.c:396
-msgid "Web profile migrator"
-msgstr "웹 프로파일 이동"
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr "Oculus Web 프로파일 이동"
 
-#: src/profile-migrator/ephy-profile-migrator.c:397
-msgid "Web profile migrator options"
-msgstr "웹 프로파일 이동 옵션"
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr "Oculus Web 프로파일 이동 옵션"
 
-#: src/resources/gtk/action-bar-end.blp:25
-#: src/resources/gtk/prefs-extensions-page.blp:6
-msgid "Extensions"
-msgstr "확장 기능"
-
-#: src/resources/gtk/action-bar-end.blp:93
+#: src/resources/gtk/action-bar-end.blp:28
 msgid "View Open Tabs"
 msgstr "열린 탭 보기"
 
-#: src/resources/gtk/action-bar-end.blp:101 src/resources/gtk/action-bar.blp:71
-#: src/resources/gtk/bookmarks-dialog.blp:55
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
 msgid "Bookmarks"
 msgstr "책갈피"
 
@@ -3510,7 +3228,6 @@ msgid "Forward"
 msgstr "앞으로"
 
 #: src/resources/gtk/action-bar-start.blp:88
-#: src/resources/gtk/extension-view.blp:52
 #: src/resources/gtk/prefs-general-page.blp:67
 msgid "Homepage"
 msgstr "홈페이지"
@@ -3518,6 +3235,12 @@ msgstr "홈페이지"
 #: src/resources/gtk/autofill-view.blp:5
 msgid "Autofill Data"
 msgstr "데이터 자동 채우기"
+
+#: src/resources/gtk/autofill-view.blp:13
+#: src/resources/gtk/downloads-popover.blp:23
+#: src/resources/gtk/passwords-view.blp:112
+msgid "_Clear All"
+msgstr "모두 지우기(_C)"
 
 #: src/resources/gtk/autofill-view.blp:24
 msgid "Personal"
@@ -3595,11 +3318,6 @@ msgstr "번호"
 msgid "Bookmark"
 msgstr "책갈피"
 
-#: src/resources/gtk/bookmark-properties.blp:37
-#: src/resources/gtk/prefs-lang-dialog.blp:24
-msgid "_Add"
-msgstr "추가(_A)"
-
 #: src/resources/gtk/bookmark-properties.blp:50
 #: src/resources/gtk/prefs-search-engine-page.blp:12
 msgid "Name"
@@ -3611,7 +3329,7 @@ msgid "Tags"
 msgstr "태그"
 
 #: src/resources/gtk/bookmark-properties.blp:73
-#: src/resources/gtk/bookmark-row.blp:43
+#: src/resources/gtk/bookmark-row.blp:44
 msgid "Remove"
 msgstr "제거"
 
@@ -3619,58 +3337,70 @@ msgstr "제거"
 msgid "Add Tag"
 msgstr "태그 추가"
 
-#: src/resources/gtk/bookmark-properties.blp:121
+#: src/resources/gtk/bookmark-properties.blp:122
 msgid "Add new tag"
 msgstr "새 태그 추가"
 
-#: src/resources/gtk/bookmarks-dialog.blp:18
+#: src/resources/gtk/bookmark-row.blp:7
+#: src/resources/gtk/bookmark-tag-row.blp:7 src/resources/gtk/lang-row.blp:7
+msgid "Move Up"
+msgstr "위로 이동"
+
+#: src/resources/gtk/bookmark-row.blp:12
+#: src/resources/gtk/bookmark-tag-row.blp:12 src/resources/gtk/lang-row.blp:12
+msgid "Move Down"
+msgstr "아래로 이동"
+
+#: src/resources/gtk/bookmark-row.blp:57
+msgid "Properties"
+msgstr "속성"
+
+#: src/resources/gtk/bookmark-row.blp:70
+#: src/resources/gtk/bookmark-tag-row.blp:49 src/resources/gtk/lang-row.blp:34
+msgid "Move Controls"
+msgstr "이동 제어"
+
+#: src/resources/gtk/bookmarks-dialog.blp:22
 #: src/resources/gtk/search-engine-row.blp:9
 msgid "Edit"
 msgstr "편집"
 
-#: src/resources/gtk/bookmarks-dialog.blp:26
+#: src/resources/gtk/bookmarks-dialog.blp:30
 msgid "Done"
 msgstr "완료"
 
-#: src/resources/gtk/bookmarks-dialog.blp:33
+#: src/resources/gtk/bookmarks-dialog.blp:37
 msgid "Close"
 msgstr "닫기"
 
-#: src/resources/gtk/bookmarks-dialog.blp:40 src/resources/gtk/data-view.blp:18
+#: src/resources/gtk/bookmarks-dialog.blp:44
+#: src/resources/gtk/passwords-view.blp:20
 msgid "Options"
 msgstr "옵션"
 
-#: src/resources/gtk/bookmarks-dialog.blp:70
+#: src/resources/gtk/bookmarks-dialog.blp:74
 msgid "Search bookmarks"
 msgstr "책갈피 검색"
 
-#: src/resources/gtk/bookmarks-dialog.blp:163
+#: src/resources/gtk/bookmarks-dialog.blp:182
 msgid "No Bookmarks"
 msgstr "책갈피 없음"
 
-#: src/resources/gtk/bookmarks-dialog.blp:164
+#: src/resources/gtk/bookmarks-dialog.blp:183
 msgid "Bookmarked pages will appear here"
 msgstr "책갈피한 페이지가 여기에 나타납니다"
 
-#: src/resources/gtk/bookmarks-dialog.blp:183
+#: src/resources/gtk/bookmarks-dialog.blp:201
 msgid "I_mport…"
 msgstr "가져오기(_M)…"
 
-#: src/resources/gtk/bookmarks-dialog.blp:188
+#: src/resources/gtk/bookmarks-dialog.blp:206
 msgid "E_xport…"
 msgstr "내보내기(_X)…"
 
 #: src/resources/gtk/clear-data-view.blp:5
 msgid "Website Data"
 msgstr "웹사이트 데이터"
-
-#: src/resources/gtk/clear-data-view.blp:6
-msgid "_Clear Data"
-msgstr "데이터 지우기(_C)"
-
-#: src/resources/gtk/clear-data-view.blp:7
-msgid "Remove selected website data"
-msgstr "선택한 웹사이트 데이터 제거"
 
 #: src/resources/gtk/clear-data-view.blp:8
 msgid "Search website data"
@@ -3685,8 +3415,8 @@ msgid "Website data will be listed here"
 msgstr "여기에 웹사이트 데이터를 열거합니다"
 
 #: src/resources/gtk/clear-data-view.blp:32
-msgid "Clear selected website data:"
-msgstr "선택한 웹사이트 데이터 지우기:"
+msgid "Clear selected website data"
+msgstr "선택한 웹사이트 데이터 지우기"
 
 #: src/resources/gtk/clear-data-view.blp:63
 msgid ""
@@ -3695,17 +3425,25 @@ msgid ""
 msgstr ""
 "이 동작은 취소할 수 없습니다. 비우려고 선택한 데이터는 영영 지워집니다."
 
+#: src/resources/gtk/clear-data-view.blp:78
+msgid "_Clear Data"
+msgstr "데이터 지우기(_C)"
+
+#: src/resources/gtk/clear-data-view.blp:80
+msgid "Remove Selected Website Data"
+msgstr "선택한 웹사이트 데이터 제거"
+
 #: src/resources/gtk/data-view.blp:12 src/resources/gtk/history-dialog.blp:37
 #: src/resources/gtk/history-dialog.blp:62
 #: src/resources/gtk/prefs-general-page.blp:158
 msgid "Search"
 msgstr "검색"
 
-#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:130
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
 msgid "No Results Found"
 msgstr "결과를 찾을 수 없음"
 
-#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:131
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
 msgid "Try a different search"
 msgstr "다른 검색 시도"
 
@@ -3729,95 +3467,17 @@ msgstr "관련 인코딩"
 msgid "Show All…"
 msgstr "모두 표시…"
 
-#: src/resources/gtk/extension-view.blp:7
-msgid "Open _Inspector"
-msgstr "검사기 열기(_I)"
+#: src/resources/gtk/header-bar.blp:14
+msgid "Exit Fullscreen"
+msgstr "전체 화면 나가기"
 
-#: src/resources/gtk/extension-view.blp:29
-msgid "Author"
-msgstr "작성자"
+#: src/resources/gtk/history-dialog-row.blp:18
+msgid "Remove the selected pages from history"
+msgstr "선택한 페이지 모음을 기록에서 제거"
 
-#: src/resources/gtk/extension-view.blp:40
-msgid "Version"
-msgstr "버전"
-
-#: src/resources/gtk/extension-view.blp:63
-msgid "Enabled"
-msgstr "사용"
-
-#: src/resources/gtk/extension-view.blp:70
-msgid "Remove Extension…"
-msgstr "확장 기능 제거…"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:9
-msgid "Firefox Sync"
-msgstr "파이어폭스 동기화"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:17
-msgid "Sync _Now"
-msgstr "지금 동기화(_N)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:28
-msgid ""
-"Sign in with your Mozilla account to sync your data with GNOME Web and "
-"Firefox on other computers. GNOME Web is not Firefox and is not produced or "
-"endorsed by Mozilla."
-msgstr ""
-"다른 컴퓨터의 그놈 웹 및 파이어폭스와 데이터를 동기화하려면 당신의 모질라 계"
-"정으로 로그인하세요. 그놈 웹은 파이어폭스가 아니며 모질라는 그놈 웹을 제작하"
-"거나 보증하지 않습니다."
-
-#: src/resources/gtk/firefox-sync-dialog.blp:43
-msgid "Mozilla Account"
-msgstr "모질라 계정"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:46
-msgid "Logged in"
-msgstr "로그인 했음"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:50
-msgid "Sign _Out"
-msgstr "로그 아웃(_O)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:59
-msgid "Sync Options"
-msgstr "동기화 옵션"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:62
-msgid "Sync _Bookmarks"
-msgstr "책갈피 동기화(_B)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:68
-msgid "Sync _Passwords"
-msgstr "암호 동기화(_P)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:73
-msgid "Sync _History"
-msgstr "기록 동기화(_H)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:78
-msgid "Sync Open _Tabs"
-msgstr "열린 탭 동기화(_T)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:82
-msgid "S_ynced Tabs"
-msgstr "동기화한 탭(_Y)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:90
-msgid "Frequency"
-msgstr "빈도"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:96
-msgid "Device name"
-msgstr "장치 이름"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:108
-msgid "_Save"
-msgstr "저장(_S)"
-
-#: src/resources/gtk/firefox-sync-dialog.blp:116
-msgid "_Change"
-msgstr "바꾸기(_C)"
+#: src/resources/gtk/history-dialog-row.blp:36
+msgid "Copy URL"
+msgstr "복사 URL"
 
 #: src/resources/gtk/history-dialog.blp:7
 msgid "History"
@@ -3835,15 +3495,19 @@ msgstr "항목 선택"
 msgid "Search history"
 msgstr "검색 기록"
 
-#: src/resources/gtk/history-dialog.blp:124
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr "링크 복사됨"
+
+#: src/resources/gtk/history-dialog.blp:130
 msgid "No History Found"
 msgstr "찾은 기록 없음"
 
-#: src/resources/gtk/history-dialog.blp:125
+#: src/resources/gtk/history-dialog.blp:131
 msgid "Visited pages will be listed here"
 msgstr "여기에 방문한 페이지를 열거합니다"
 
-#: src/resources/gtk/history-dialog.blp:155
+#: src/resources/gtk/history-dialog.blp:160
 msgid "_Open"
 msgstr "열기(_O)"
 
@@ -3855,47 +3519,6 @@ msgstr "언어 삭제"
 msgid "Paste and _Go"
 msgstr "붙여넣고 바로 이동(_G)"
 
-#: src/resources/gtk/notebook-context-menu.blp:6
-msgid "R_eload"
-msgstr "다시 읽기(_E)"
-
-#: src/resources/gtk/notebook-context-menu.blp:11
-msgid "Reload _All Tabs"
-msgstr "모든 탭 다시 읽기(_A)"
-
-#: src/resources/gtk/notebook-context-menu.blp:16
-msgid "_Duplicate"
-msgstr "복제(_D)"
-
-#: src/resources/gtk/notebook-context-menu.blp:23
-msgid "P_in Tab"
-msgstr "탭 고정(_I)"
-
-#: src/resources/gtk/notebook-context-menu.blp:29
-msgid "Unp_in Tab"
-msgstr "탭 고정 해제(_I)"
-
-#: src/resources/gtk/notebook-context-menu.blp:35
-#: src/resources/gtk/site-menu-button.blp:30
-msgid "_Mute Tab"
-msgstr "탭 음소거(_M)"
-
-#: src/resources/gtk/notebook-context-menu.blp:42
-msgid "Close Tabs to the _Left"
-msgstr "왼쪽의 탭 닫기(_L)"
-
-#: src/resources/gtk/notebook-context-menu.blp:47
-msgid "Close Tabs to the _Right"
-msgstr "오른쪽의 탭 닫기(_R)"
-
-#: src/resources/gtk/notebook-context-menu.blp:52
-msgid "Close _Other Tabs"
-msgstr "다른 탭을 닫기(_O)"
-
-#: src/resources/gtk/notebook-context-menu.blp:57 src/window-commands.c:295
-msgid "_Close"
-msgstr "닫기(_C)"
-
 #: src/resources/gtk/page-menu-button.blp:7
 msgid "Main Menu"
 msgstr "주 메뉴"
@@ -3905,18 +3528,15 @@ msgstr "주 메뉴"
 msgid "_Run in Background"
 msgstr "백그라운드에서 실행(_R)"
 
-#: src/resources/gtk/page-menu-button.blp:23
-#: src/resources/gtk/tab-overview-menu.blp:6
+#: src/resources/gtk/page-menu-button.blp:23 src/resources/gtk/window.blp:7
 msgid "_New Window"
 msgstr "새 창(_N)"
 
-#: src/resources/gtk/page-menu-button.blp:28
-#: src/resources/gtk/tab-overview-menu.blp:11
+#: src/resources/gtk/page-menu-button.blp:28 src/resources/gtk/window.blp:12
 msgid "New _Incognito Window"
 msgstr "새 익명 창(_I)"
 
-#: src/resources/gtk/page-menu-button.blp:33
-#: src/resources/gtk/tab-overview-menu.blp:18
+#: src/resources/gtk/page-menu-button.blp:33 src/resources/gtk/window.blp:19
 msgid "Reopen Closed _Tab"
 msgstr "닫은 탭 다시 열기(_T)"
 
@@ -3924,47 +3544,44 @@ msgstr "닫은 탭 다시 열기(_T)"
 msgid "_Fullscreen"
 msgstr "전체 화면(_F)"
 
-#: src/resources/gtk/page-menu-button.blp:45
+#: src/resources/gtk/page-menu-button.blp:46
 msgid "Histo_ry"
 msgstr "기록(_R)"
 
 # 애플리케이션
-#: src/resources/gtk/page-menu-button.blp:50
+#: src/resources/gtk/page-menu-button.blp:51
 msgid "_Web Apps"
 msgstr "웹 앱(_W)"
 
 # 웹 애플리케이션
-#: src/resources/gtk/page-menu-button.blp:55
+#: src/resources/gtk/page-menu-button.blp:56
 msgid "Install as _Web App…"
 msgstr "웹 앱으로 설치(_W)…"
 
-#: src/resources/gtk/page-menu-button.blp:60
+#: src/resources/gtk/page-menu-button.blp:62
 msgid "Manag_e Web Apps"
 msgstr "웹 앱 관리(_E)"
 
-#: src/resources/gtk/page-menu-button.blp:67
+#: src/resources/gtk/page-menu-button.blp:69
 msgid "Pri_vacy Report"
 msgstr "개인정보 보고서(_V)"
 
-#: src/resources/gtk/page-menu-button.blp:72
+#: src/resources/gtk/page-menu-button.blp:74
 msgid "Passw_ords"
 msgstr "암호(_O)"
 
-#: src/resources/gtk/page-menu-button.blp:79
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:89
 msgid "Pr_eferences"
 msgstr "기본 설정(_E)"
 
-#: src/resources/gtk/page-menu-button.blp:84
+#: src/resources/gtk/page-menu-button.blp:94
 msgid "_Keyboard Shortcuts"
 msgstr "키보드 바로 가기(_K)"
-
-#: src/resources/gtk/page-menu-button.blp:89
-msgid "_Help"
-msgstr "도움말(_H)"
-
-#: src/resources/gtk/page-menu-button.blp:94
-msgid "_About Web"
-msgstr "웹 정보(_A)"
 
 # 웹 애플리케이션
 #: src/resources/gtk/page-menu-button.blp:101
@@ -3975,39 +3592,68 @@ msgstr "웹 앱 제거(_U)"
 msgid "_Quit"
 msgstr "끝내기(_Q)"
 
-#: src/resources/gtk/passwords-view.blp:9
+#: src/resources/gtk/password-popover.blp:22
+#, fuzzy
+msgid "Saved Passwords"
+msgstr "암호를 저장할까요?"
+
+#: src/resources/gtk/password-popover.blp:56
+#, fuzzy
+msgid "Manage Passwords…"
+msgstr "암호를 저장할까요?"
+
+#: src/resources/gtk/password-popover.blp:95
+msgid "Use and Save Suggested Password"
+msgstr "제안한 암호 사용 및 저장"
+
+#: src/resources/gtk/password-popover.blp:119
+msgid "Generate new password"
+msgstr "새 암호 생성"
+
+#: src/resources/gtk/passwords-view.blp:7
+#: src/resources/gtk/prefs-privacy-page.blp:52
 msgid "Passwords"
 msgstr "암호"
 
-#: src/resources/gtk/passwords-view.blp:12
-msgid "Remove All Passwords"
-msgstr "모든 암호 제거"
-
-#: src/resources/gtk/passwords-view.blp:13
+#: src/resources/gtk/passwords-view.blp:10
 msgid "Search passwords"
 msgstr "암호 검색"
 
-#: src/resources/gtk/passwords-view.blp:14
+#: src/resources/gtk/passwords-view.blp:11
 msgid "No Passwords Found"
 msgstr "찾은 암호 없음"
 
-#: src/resources/gtk/passwords-view.blp:15
+#: src/resources/gtk/passwords-view.blp:12
 msgid "Saved passwords will be listed here"
 msgstr "여기에 저장한 암호를 열거합니다"
 
-#: src/resources/gtk/passwords-view.blp:53
+#: src/resources/gtk/passwords-view.blp:50
+#, fuzzy
+msgid "Current Website"
+msgstr "현재 관리자들"
+
+#: src/resources/gtk/passwords-view.blp:80
+#, fuzzy
+msgid "Other Passwords"
+msgstr "암호 필터"
+
+#: src/resources/gtk/passwords-view.blp:114
+msgid "Remove All Passwords"
+msgstr "모든 암호 제거"
+
+#: src/resources/gtk/passwords-view.blp:127
 msgid "_Copy Password"
 msgstr "암호 복사(_C)"
 
-#: src/resources/gtk/passwords-view.blp:58
+#: src/resources/gtk/passwords-view.blp:132
 msgid "C_opy Username"
 msgstr "사용자 이름 복사(_O)"
 
-#: src/resources/gtk/passwords-view.blp:67
+#: src/resources/gtk/passwords-view.blp:141
 msgid "_Import…"
 msgstr "가져오기(_I)…"
 
-#: src/resources/gtk/passwords-view.blp:72
+#: src/resources/gtk/passwords-view.blp:146
 msgid "_Export…"
 msgstr "내보내기(_E)…"
 
@@ -4062,28 +3708,6 @@ msgstr "사용자 맞춤 자바스크립트 사용"
 #: src/resources/gtk/prefs-appearance-page.blp:96
 msgid "Default Zoom Level"
 msgstr "기본 확대/축소 단계"
-
-#: src/resources/gtk/prefs-extensions-page.blp:11
-msgid "Add New Extension"
-msgstr "확장 기능 추가"
-
-#: src/resources/gtk/prefs-extensions-page.blp:12
-msgid "Extensions must be installed manually from their files"
-msgstr "확장 기능은 해당 파일에서 수동으로 설치해야합니다"
-
-#: src/resources/gtk/prefs-extensions-page.blp:26
-msgid ""
-"Epiphany is compatible with web extensions for Mozilla Firefox. To find and "
-"add web extensions, visit <a href=\"https://"
-"addons.mozilla.org\">addons.mozilla.org</a>"
-msgstr ""
-"에피퍼니는 모질라 파이어폭스용 웹 확장 기능과 호환합니다. 웹 확장 기능을 찾"
-"고 더하려면, <a href=\"https://addons.mozilla.org\">addons.mozilla.org</a>을"
-"(를) 방문하세요"
-
-#: src/resources/gtk/prefs-extensions-page.blp:55
-msgid "No Extensions Installed"
-msgstr "설치한 확장 기능 없음"
 
 #: src/resources/gtk/prefs-features-page.blp:6
 msgid "Features"
@@ -4147,11 +3771,12 @@ msgid "_Custom"
 msgstr "사용자 맞춤(_C)"
 
 #: src/resources/gtk/prefs-general-page.blp:115
-msgid "Ask o_n Download"
-msgstr "다운로드할 때 물어보기(_N)"
+msgid "Ask _Where to Save Files Before Downloading"
+msgstr ""
 
 #: src/resources/gtk/prefs-general-page.blp:121
-msgid "_Download Folder"
+#, fuzzy
+msgid "Default Download _Folder"
 msgstr "다운로드 폴더(_D)"
 
 #: src/resources/gtk/prefs-general-page.blp:161
@@ -4183,7 +3808,7 @@ msgid "Mouse _Gestures"
 msgstr "마우스 제스처(_G)"
 
 #: src/resources/gtk/prefs-general-page.blp:196
-msgid "S_witch Immediately to New Tabs"
+msgid "Switch Immediately to New _Tabs"
 msgstr "새 탭으로 즉시 전환(_W)"
 
 #: src/resources/gtk/prefs-general-page.blp:201
@@ -4206,7 +3831,7 @@ msgstr "개발자 작업 표시(_E)"
 msgid "Always Show Full _URL"
 msgstr "항상 전체 URL 표시(_U)"
 
-#: src/resources/gtk/prefs-lang-dialog.blp:43
+#: src/resources/gtk/prefs-lang-dialog.blp:13
 msgid "Choose a language"
 msgstr "언어를 고르세요"
 
@@ -4254,15 +3879,19 @@ msgstr "개인 데이터"
 msgid "Website _Data"
 msgstr "웹사이트 데이터(_D)"
 
-#: src/resources/gtk/prefs-privacy-page.blp:53
+#: src/resources/gtk/prefs-privacy-page.blp:55
+msgid "_Remember Passwords"
+msgstr "암호 저장(_R)"
+
+#: src/resources/gtk/prefs-privacy-page.blp:60
 msgid "Forms and Autofill"
 msgstr "양식 및 자동 채우기"
 
-#: src/resources/gtk/prefs-privacy-page.blp:56
+#: src/resources/gtk/prefs-privacy-page.blp:63
 msgid "_Autofill Forms"
 msgstr "양식 자동 채우기(_A)"
 
-#: src/resources/gtk/prefs-privacy-page.blp:62
+#: src/resources/gtk/prefs-privacy-page.blp:69
 msgid "Autofill _Data"
 msgstr "데이터 자동 채우기(_D)"
 
@@ -4291,18 +3920,18 @@ msgstr "웹사이트(_W)"
 msgid "_Trackers"
 msgstr "추적자(_T)"
 
-#: src/resources/gtk/privacy-report.blp:74
+#: src/resources/gtk/privacy-report.blp:73
 msgid "No Trackers Blocked"
 msgstr "추적자 차단 안됨"
 
-#: src/resources/gtk/privacy-report.blp:75
+#: src/resources/gtk/privacy-report.blp:74
 msgid ""
 "Trackers that tried to collect personal information across websites will "
 "appear here"
 msgstr ""
 "여러 웹사이트에 걸쳐 개인 정보 수집을 시도한 추적자가 여기에 나타납니다"
 
-#: src/resources/gtk/privacy-report.blp:83
+#: src/resources/gtk/privacy-report.blp:82
 msgid "Details"
 msgstr "세부사항"
 
@@ -4365,251 +3994,246 @@ msgstr "키보드 바로 가기"
 
 #: src/resources/gtk/shortcuts-dialog.blp:49
 msgctxt "shortcuts dialog"
-msgid "Help"
-msgstr "도움말"
-
-#: src/resources/gtk/shortcuts-dialog.blp:54
-msgctxt "shortcuts dialog"
 msgid "Open Menu"
 msgstr "메뉴 열기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:59
+#: src/resources/gtk/shortcuts-dialog.blp:54
 msgctxt "shortcuts dialog"
 msgid "Show Downloads List"
 msgstr "다운로드 목록 표시"
 
-#: src/resources/gtk/shortcuts-dialog.blp:65
+#: src/resources/gtk/shortcuts-dialog.blp:60
 msgid "Navigation"
 msgstr "탐색"
 
-#: src/resources/gtk/shortcuts-dialog.blp:68
+#: src/resources/gtk/shortcuts-dialog.blp:63
 msgctxt "shortcuts dialog"
 msgid "Go to Homepage"
 msgstr "홈페이지로 가기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:73
+#: src/resources/gtk/shortcuts-dialog.blp:68
 msgctxt "shortcuts dialog"
 msgid "Reload Current Page"
 msgstr "현재 페이지 다시 읽기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:78
+#: src/resources/gtk/shortcuts-dialog.blp:73
 msgctxt "shortcuts dialog"
 msgid "Reload Bypassing Cache"
 msgstr "캐시를 우회하여 다시 읽기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:78
 msgctxt "shortcuts dialog"
 msgid "Stop Loading Current Page"
 msgstr "현재 페이지 불러오기 중지"
 
-#: src/resources/gtk/shortcuts-dialog.blp:88
-#: src/resources/gtk/shortcuts-dialog.blp:94
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
 msgctxt "shortcuts dialog"
 msgid "Go Back to Previous Page"
 msgstr "이전 페이지로 뒤로 가기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:100
-#: src/resources/gtk/shortcuts-dialog.blp:106
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
 msgctxt "shortcuts dialog"
 msgid "Go Forward to Next Page"
 msgstr "다음 페이지로 앞으로 가기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:113
+#: src/resources/gtk/shortcuts-dialog.blp:108
 msgctxt "shortcuts dialog"
 msgid "Tabs"
 msgstr "탭"
 
-#: src/resources/gtk/shortcuts-dialog.blp:116
+#: src/resources/gtk/shortcuts-dialog.blp:111
 msgctxt "shortcuts dialog"
 msgid "New Tab"
 msgstr "새 탭"
 
-#: src/resources/gtk/shortcuts-dialog.blp:121
+#: src/resources/gtk/shortcuts-dialog.blp:116
 msgctxt "shortcuts dialog"
 msgid "Close Current Tab"
 msgstr "현재 탭 닫기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:126
+#: src/resources/gtk/shortcuts-dialog.blp:121
 msgctxt "shortcuts dialog"
 msgid "Reopen Closed Tab"
 msgstr "닫은 탭 다시 열기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:131
+#: src/resources/gtk/shortcuts-dialog.blp:126
 msgctxt "shortcuts dialog"
 msgid "Go to Next Tab"
 msgstr "다음 탭으로 가기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:136
+#: src/resources/gtk/shortcuts-dialog.blp:131
 msgctxt "shortcuts dialog"
 msgid "Go to Previous Tab"
 msgstr "이전 탭으로 가기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:141
+#: src/resources/gtk/shortcuts-dialog.blp:136
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Left"
 msgstr "현재 탭을 왼쪽으로 이동"
 
-#: src/resources/gtk/shortcuts-dialog.blp:146
+#: src/resources/gtk/shortcuts-dialog.blp:141
 msgctxt "shortcuts dialog"
 msgid "Move Current Tab to the Right"
 msgstr "현재 탭을 오른쪽으로 이동"
 
-#: src/resources/gtk/shortcuts-dialog.blp:151
+#: src/resources/gtk/shortcuts-dialog.blp:146
 msgctxt "shortcuts dialog"
 msgid "Duplicate Current Tab"
 msgstr "현재 탭 복제"
 
-#: src/resources/gtk/shortcuts-dialog.blp:156
+#: src/resources/gtk/shortcuts-dialog.blp:151
 msgctxt "shortcuts dialog"
 msgid "View Open Tabs"
 msgstr "열린 탭 보기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:162
+#: src/resources/gtk/shortcuts-dialog.blp:157
 msgctxt "shortcuts dialog"
 msgid "Miscellaneous"
 msgstr "잡동사니"
 
-#: src/resources/gtk/shortcuts-dialog.blp:165
+#: src/resources/gtk/shortcuts-dialog.blp:160
 msgctxt "shortcuts dialog"
 msgid "History"
 msgstr "기록"
 
-#: src/resources/gtk/shortcuts-dialog.blp:170
+#: src/resources/gtk/shortcuts-dialog.blp:165
 msgctxt "shortcuts dialog"
 msgid "Clear Website Data"
 msgstr "웹사이트 데이터 지우기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:175
+#: src/resources/gtk/shortcuts-dialog.blp:170
 msgctxt "shortcuts dialog"
 msgid "Preferences"
 msgstr "기본 설정"
 
-#: src/resources/gtk/shortcuts-dialog.blp:180
+#: src/resources/gtk/shortcuts-dialog.blp:175
 msgctxt "shortcuts dialog"
 msgid "Bookmark Current Page"
 msgstr "현재 페이지 책갈피하기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:185
+#: src/resources/gtk/shortcuts-dialog.blp:180
 msgctxt "shortcuts dialog"
 msgid "Show Bookmarks List"
 msgstr "책갈피 목록 표시"
 
-#: src/resources/gtk/shortcuts-dialog.blp:190
+#: src/resources/gtk/shortcuts-dialog.blp:185
 msgctxt "shortcuts dialog"
 msgid "Import Bookmarks"
 msgstr "책갈피 가져오기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:195
+#: src/resources/gtk/shortcuts-dialog.blp:190
 msgctxt "shortcuts dialog"
 msgid "Export Bookmarks"
 msgstr "책갈피 내보내기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:200
+#: src/resources/gtk/shortcuts-dialog.blp:195
 msgctxt "shortcuts dialog"
 msgid "Toggle Caret Browsing"
 msgstr "커서 탐색 전환"
 
-#: src/resources/gtk/shortcuts-dialog.blp:206
+#: src/resources/gtk/shortcuts-dialog.blp:201
 msgctxt "shortcuts dialog"
 msgid "View"
 msgstr "보기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:209
+#: src/resources/gtk/shortcuts-dialog.blp:204
 msgctxt "shortcuts dialog"
 msgid "Zoom In"
 msgstr "확대"
 
-#: src/resources/gtk/shortcuts-dialog.blp:214
+#: src/resources/gtk/shortcuts-dialog.blp:209
 msgctxt "shortcuts dialog"
 msgid "Zoom Out"
 msgstr "축소"
 
-#: src/resources/gtk/shortcuts-dialog.blp:219
+#: src/resources/gtk/shortcuts-dialog.blp:214
 msgctxt "shortcuts dialog"
 msgid "Reset Zoom"
 msgstr "확대/축소 재설정"
 
-#: src/resources/gtk/shortcuts-dialog.blp:224
+#: src/resources/gtk/shortcuts-dialog.blp:219
 msgctxt "shortcuts dialog"
 msgid "Fullscreen"
 msgstr "전체 화면"
 
-#: src/resources/gtk/shortcuts-dialog.blp:229
+#: src/resources/gtk/shortcuts-dialog.blp:224
 msgctxt "shortcuts dialog"
 msgid "View Page Source"
 msgstr "페이지 소스 보기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:234
+#: src/resources/gtk/shortcuts-dialog.blp:229
 msgctxt "shortcuts dialog"
 msgid "Toggle Inspector"
 msgstr "검사기 전환"
 
-#: src/resources/gtk/shortcuts-dialog.blp:239
+#: src/resources/gtk/shortcuts-dialog.blp:234
 msgctxt "shortcuts dialog"
 msgid "Toggle Reader Mode"
 msgstr "읽기 모드 전환"
 
-#: src/resources/gtk/shortcuts-dialog.blp:245
+#: src/resources/gtk/shortcuts-dialog.blp:240
 msgctxt "shortcuts dialog"
 msgid "Editing"
 msgstr "편집하기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:248
+#: src/resources/gtk/shortcuts-dialog.blp:243
 msgctxt "shortcuts dialog"
 msgid "Cut"
 msgstr "잘라내기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:253
+#: src/resources/gtk/shortcuts-dialog.blp:248
 msgctxt "shortcuts dialog"
 msgid "Copy"
 msgstr "복사"
 
-#: src/resources/gtk/shortcuts-dialog.blp:258
+#: src/resources/gtk/shortcuts-dialog.blp:253
 msgctxt "shortcuts dialog"
 msgid "Paste"
 msgstr "붙여넣기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:263
+#: src/resources/gtk/shortcuts-dialog.blp:258
 msgctxt "shortcuts dialog"
 msgid "Undo"
 msgstr "실행 취소"
 
-#: src/resources/gtk/shortcuts-dialog.blp:268
+#: src/resources/gtk/shortcuts-dialog.blp:263
 msgctxt "shortcuts dialog"
 msgid "Redo"
 msgstr "다시 실행"
 
-#: src/resources/gtk/shortcuts-dialog.blp:273
+#: src/resources/gtk/shortcuts-dialog.blp:268
 msgctxt "shortcuts dialog"
 msgid "Select All"
 msgstr "모두 선택"
 
-#: src/resources/gtk/shortcuts-dialog.blp:278
+#: src/resources/gtk/shortcuts-dialog.blp:273
 msgctxt "shortcuts dialog"
 msgid "Select Page URL"
 msgstr "페이지 URL 선택"
 
-#: src/resources/gtk/shortcuts-dialog.blp:283
+#: src/resources/gtk/shortcuts-dialog.blp:278
 msgctxt "shortcuts dialog"
 msgid "Copy Page URL"
 msgstr "페이지 URL 복사"
 
-#: src/resources/gtk/shortcuts-dialog.blp:288
+#: src/resources/gtk/shortcuts-dialog.blp:283
 msgctxt "shortcuts dialog"
 msgid "Search With Default Search Engine"
 msgstr "기본 검색 엔진으로 검색"
 
-#: src/resources/gtk/shortcuts-dialog.blp:293
+#: src/resources/gtk/shortcuts-dialog.blp:288
 msgctxt "shortcuts dialog"
 msgid "Find"
 msgstr "찾기"
 
-#: src/resources/gtk/shortcuts-dialog.blp:298
+#: src/resources/gtk/shortcuts-dialog.blp:293
 msgctxt "shortcuts dialog"
 msgid "Next Find Result"
 msgstr "다음 찾기 결과"
 
-#: src/resources/gtk/shortcuts-dialog.blp:303
+#: src/resources/gtk/shortcuts-dialog.blp:298
 msgctxt "shortcuts dialog"
 msgid "Previous Find Result"
 msgstr "이전 찾기 결과"
@@ -4618,61 +4242,83 @@ msgstr "이전 찾기 결과"
 msgid "_Reader Mode"
 msgstr "읽기 모드(_R)"
 
-#: src/resources/gtk/site-menu-button.blp:20
+#: src/resources/gtk/site-menu-button.blp:21
 msgid "_Find…"
 msgstr "찾기(_F)…"
 
-#: src/resources/gtk/site-menu-button.blp:25
+#: src/resources/gtk/site-menu-button.blp:27
 msgid "_Print…"
 msgstr "인쇄(_P)…"
 
-#: src/resources/gtk/site-menu-button.blp:41
+#: src/resources/gtk/site-menu-button.blp:33 src/resources/gtk/tab-view.blp:38
+msgid "_Mute Tab"
+msgstr "탭 음소거(_M)"
+
+#: src/resources/gtk/site-menu-button.blp:46
 msgid "Add Search _Engine…"
 msgstr "검색 엔진 추가…(_E)"
 
-#: src/resources/gtk/site-menu-button.blp:47
+#: src/resources/gtk/site-menu-button.blp:52
 msgid "Text Enco_ding…"
 msgstr "텍스트 인코딩(_D)…"
 
-#: src/resources/gtk/site-menu-button.blp:52
+#: src/resources/gtk/site-menu-button.blp:57
 msgid "_Security & Permissions"
 msgstr "보안 및 권한(_S)"
 
-#: src/resources/gtk/site-menu-button.blp:71
+#: src/resources/gtk/site-menu-button.blp:76
 msgctxt "tooltip"
 msgid "Zoom Out"
 msgstr "축소"
 
-#: src/resources/gtk/site-menu-button.blp:77
+#: src/resources/gtk/site-menu-button.blp:82
 msgid "Restore Zoom"
 msgstr "확대/축소 복구"
 
-#: src/resources/gtk/site-menu-button.blp:86
+#: src/resources/gtk/site-menu-button.blp:91
 msgctxt "tooltip"
 msgid "Zoom In"
 msgstr "확대"
 
-#: src/resources/gtk/site-menu-button.blp:94
+#: src/resources/gtk/site-menu-button.blp:99
 msgid "Site Menu"
 msgstr "사이트 메뉴"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:9
-msgid "Synced Tabs"
-msgstr "동기화한 탭"
+#: src/resources/gtk/tab-view.blp:7
+msgid "R_eload"
+msgstr "다시 읽기(_E)"
 
-#: src/resources/gtk/synced-tabs-dialog.blp:27
-msgid ""
-"Below are the synced open tabs of your other devices that use Firefox Sync "
-"with this account. Open a tab by double clicking its name (tabs under Local "
-"Tabs cannot be opened)."
-msgstr ""
-"아래는 이 계정으로 파이어폭스 동기화를 사용하는 당신의 다른 장치에서 열린 동"
-"기화된 탭입니다. 이름을 더블 클릭해서 탭을 여세요 (로컬 탭에서는 탭은 열 수 "
-"없습니다)."
+#: src/resources/gtk/tab-view.blp:13
+msgid "Reload _All Tabs"
+msgstr "모든 탭 다시 읽기(_A)"
 
-#: src/resources/gtk/tab-overview-menu.blp:23
-msgid "Close _All Tabs"
-msgstr "모든 탭 닫기(_A)"
+#: src/resources/gtk/tab-view.blp:18
+msgid "_Duplicate"
+msgstr "복제(_D)"
+
+#: src/resources/gtk/tab-view.blp:26
+msgid "P_in Tab"
+msgstr "탭 고정(_I)"
+
+#: src/resources/gtk/tab-view.blp:32
+msgid "Unp_in Tab"
+msgstr "탭 고정 해제(_I)"
+
+#: src/resources/gtk/tab-view.blp:46
+msgid "Close Tabs to the _Left"
+msgstr "왼쪽의 탭 닫기(_L)"
+
+#: src/resources/gtk/tab-view.blp:51
+msgid "Close Tabs to the _Right"
+msgstr "오른쪽의 탭 닫기(_R)"
+
+#: src/resources/gtk/tab-view.blp:56
+msgid "Close _Other Tabs"
+msgstr "다른 탭을 닫기(_O)"
+
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
+msgid "_Close"
+msgstr "닫기(_C)"
 
 #: src/resources/gtk/webapp-additional-urls-dialog.blp:5
 msgid "Additional URLs"
@@ -4693,247 +4339,207 @@ msgstr "기본 도메인"
 msgid "Add URL"
 msgstr "URL 추가"
 
-#: src/search-provider/ephy-search-provider.c:217
+#: src/resources/gtk/window.blp:24
+msgid "Close _All Tabs"
+msgstr "모든 탭 닫기(_A)"
+
+#: src/search-provider/ephy-search-provider.vala:67
 #, c-format
 msgid "Search the web for “%s”"
 msgstr "웹에서 “%s” 검색"
 
-#: src/search-provider/ephy-search-provider.c:227
+#: src/search-provider/ephy-search-provider.vala:71
 #, c-format
 msgid "Load “%s”"
 msgstr "“%s” 불러오기"
 
-#: src/synced-tabs-dialog.c:136
-msgid "Local Tabs"
-msgstr "로컬 탭"
-
-#: src/webapp-provider/ephy-webapp-provider.c:120
+#: src/webapp-provider/ephy-webapp-provider.vala:65
 msgid "The install_token is required for the Install() method"
 msgstr "Install() 메서드를 위한 install_token이 필요합니다"
 
-#: src/webapp-provider/ephy-webapp-provider.c:126
+#: src/webapp-provider/ephy-webapp-provider.vala:70
 #, c-format
 msgid "The url passed was not valid: ‘%s’"
 msgstr "전달한 URL이 유효하지 않습니다: ‘%s’"
 
-#: src/webapp-provider/ephy-webapp-provider.c:132
+#: src/webapp-provider/ephy-webapp-provider.vala:74
 msgid "The name passed was not valid"
 msgstr "전달한 이름이 유효하지 않습니다"
 
 # 웹 애플리케이션
-#: src/webapp-provider/ephy-webapp-provider.c:144
+#: src/webapp-provider/ephy-webapp-provider.vala:81
 #, c-format
 msgid "Installing the web application ‘%s’ (%s) failed: %s"
 msgstr "웹 앱 ‘%s’ (%s) 설치를 실패했습니다: %s"
 
-#: src/webapp-provider/ephy-webapp-provider.c:176
+#: src/webapp-provider/ephy-webapp-provider.vala:100
 #, c-format
 msgid "The desktop file ID passed ‘%s’ was not valid"
 msgstr "전달한 '%s' 데스크톱 파일 아이디가 유효하지 않습니다"
 
 # 웹 애플리케이션
-#: src/webapp-provider/ephy-webapp-provider.c:185
+#: src/webapp-provider/ephy-webapp-provider.vala:107
 #, c-format
 msgid "The web application ‘%s’ does not exist"
 msgstr "‘%s’ 웹 앱이 이미 있습니다"
 
 # 웹 애플리케이션
-#: src/webapp-provider/ephy-webapp-provider.c:190
+#: src/webapp-provider/ephy-webapp-provider.vala:110
 #, c-format
 msgid "The web application ‘%s’ could not be deleted"
 msgstr "‘%s’ 웹 앱을 삭제할 수 없습니다"
 
-#: src/webextension/api/runtime.c:161
-#, c-format
-msgid "Options for %s"
-msgstr "%s에 대한 옵션"
-
-#: src/webextension/ephy-web-extension.c:888
-#: src/webextension/ephy-web-extension.c:900
-#, c-format
-msgid "Failed to parse manifest.json: %s"
-msgstr "manifest.json 구문 분석 실패: %s"
-
-#: src/webextension/ephy-web-extension.c:894
-#, c-format
-msgid "manifest.json not found"
-msgstr "manifest.json을(를) 찾을 수 없음"
-
-#: src/webextension/ephy-web-extension.c:906
-#: src/webextension/ephy-web-extension.c:912
-#, c-format
-msgid "manifest.json invalid"
-msgstr "유효하지 않은 manifest.json"
-
-#: src/webextension/ephy-web-extension-manager.c:297
-#, c-format
-msgid "Failed to determine initiating URI"
-msgstr "시작 URI를 결정하는데 실패했습니다"
-
-#: src/window-commands.c:132
+#: src/window-commands.vala:38
 msgid "HTML File"
 msgstr "HTML 파일"
 
-#: src/window-commands.c:133
+#: src/window-commands.vala:38
 msgid "Firefox"
 msgstr "파이어폭스"
 
-#: src/window-commands.c:134 src/window-commands.c:736
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chrome"
 msgstr "크롬"
 
-#: src/window-commands.c:135 src/window-commands.c:737
+#: src/window-commands.vala:38 src/window-commands.vala:42
 msgid "Chromium"
 msgstr "크로미움"
 
-#: src/window-commands.c:177 src/window-commands.c:573
-#: src/window-commands.c:899 src/window-commands.c:939
-msgid "_Select File"
-msgstr "파일 선택(_S)"
-
-#: src/window-commands.c:179 src/window-commands.c:901
-msgid "I_mport"
-msgstr "가져오기(_M)"
-
-#: src/window-commands.c:332 src/window-commands.c:421
-#: src/window-commands.c:465 src/window-commands.c:488
-#: src/window-commands.c:504
-msgid "Bookmarks successfully imported!"
-msgstr "책갈피 모음을 성공적으로 가져왔습니다!"
-
-#: src/window-commands.c:351
-msgid "Select Profile"
-msgstr "프로파일 선택"
-
-#: src/window-commands.c:432 src/window-commands.c:694
-#: src/window-commands.c:820 src/window-commands.c:1042
-msgid "Choose File"
-msgstr "파일 고르기"
-
-#: src/window-commands.c:559
-msgid "Import Bookmarks"
-msgstr "책갈피 가져오기"
-
-#: src/window-commands.c:587 src/window-commands.c:953
-msgid "File Type"
-msgstr "파일 유형"
-
-#: src/window-commands.c:651
-msgid "Bookmarks successfully exported!"
-msgstr "책갈피 모음을 성공적으로 내보냈습니다!"
-
-#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
-#: src/window-commands.c:705
-msgid "bookmarks.html"
-msgstr "책갈피.html"
-
-#: src/window-commands.c:735
+#: src/window-commands.vala:42
 msgid "CSV File"
 msgstr "CSV 파일"
 
-#: src/window-commands.c:783 src/window-commands.c:809
+#: src/window-commands.vala:146
+msgid "File Type"
+msgstr "파일 유형"
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+msgid "_Select File"
+msgstr "파일 선택(_S)"
+
+#: src/window-commands.vala:179
+msgid "I_mport"
+msgstr "가져오기(_M)"
+
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
+msgid "Bookmarks successfully imported!"
+msgstr "책갈피 모음을 성공적으로 가져왔습니다!"
+
+#: src/window-commands.vala:223
+msgid "Select Profile"
+msgstr "프로파일 선택"
+
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
+msgid "Choose File"
+msgstr "파일 고르기"
+
+#: src/window-commands.vala:374
+msgid "Import Bookmarks"
+msgstr "책갈피 가져오기"
+
+#: src/window-commands.vala:396 src/window-commands.vala:431
 msgid "Passwords successfully imported!"
 msgstr "암호를 성공적으로 가져왔습니다!"
 
-#: src/window-commands.c:925
+#: src/window-commands.vala:482
 msgid "Import Passwords"
 msgstr "암호 가져오기"
 
-#: src/window-commands.c:1001
-msgid "Passwords successfully exported!"
-msgstr "암호를 성공적으로 내보냈습니다!"
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+msgid "bookmarks.html"
+msgstr "책갈피.html"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
+msgstr "책갈피 모음을 성공적으로 내보냈습니다!"
 
 #. Translators: Only translate the part before ".csv" (e.g. "passwords")
-#: src/window-commands.c:1052
+#: src/window-commands.vala:544
 msgid "passwords.csv"
 msgstr "passwords.csv"
 
-#: src/window-commands.c:1228
-msgid "Epiphany Canary"
-msgstr "에피퍼니 카나리아"
-
-#: src/window-commands.c:1251
-msgid "translator-credits"
-msgstr ""
-"차영호 <ganadist@gmail.com>\n"
-"류창우 <cwryu@debian.org>\n"
-"오창석 <changseok@gnome.org>"
-
-#: src/window-commands.c:1407
-msgid "Reload Website?"
-msgstr "웹사이트 다시 읽을까요?"
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
+msgstr "암호를 성공적으로 내보냈습니다!"
 
 # 애플리케이션
-#: src/window-commands.c:1955
+#: src/window-commands.vala:819
 msgid "New Web App"
 msgstr "새 웹 앱"
 
 # 웹 애플리케이션
-#: src/window-commands.c:2008
+#: src/window-commands.vala:863
 #, c-format
 msgid "The app “%s” is ready to be used"
 msgstr "“%s” 앱을 사용할 준비가 되었습니다"
 
 # 웹 애플리케이션
-#: src/window-commands.c:2011
+#: src/window-commands.vala:865
 #, c-format
 msgid "The app “%s” could not be created"
 msgstr "“%s” 앱을 만들 수 없습니다"
 
-#: src/window-commands.c:2112
-msgid "Replace Existing Web App?"
-msgstr "기존 웹 앱을 교체하시겠습니까?"
-
 # 웹 애플리케이션
-#: src/window-commands.c:2115
+#: src/window-commands.vala:941
 #, c-format
 msgid ""
 "An application named “%s” already exists, replacing it will overwrite it"
 msgstr ""
 "같은 이름의 “%s” 앱이 이미 존재하므로, 교체하면 기존 것을 덮어쓰게 됩니다"
 
-#: src/window-commands.c:2120
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
+msgstr "기존 웹 앱을 교체하시겠습니까?"
+
+#: src/window-commands.vala:946
 msgid "_Replace"
 msgstr "바꾸기(_R)"
 
-#: src/window-commands.c:2426
+#: src/window-commands.vala:1209
+msgid "Reload Website?"
+msgstr "웹사이트 다시 읽을까요?"
+
+#: src/window-commands.vala:1285
 msgid "Screenshot finished"
 msgstr "스크린샷 완료"
 
-#: src/window-commands.c:2548
-msgid "HTML"
-msgstr "HTML"
-
-#: src/window-commands.c:2552
-msgid "MHTML"
-msgstr "MHTML"
-
-#: src/window-commands.c:2598
-msgid "PNG"
-msgstr "PNG"
-
-#: src/window-commands.c:2646
-msgid "Item removed from overview"
-msgstr "개요에서 항목 제거됨"
-
-#: src/window-commands.c:2648
-msgid "Undo"
-msgstr "실행 취소"
-
-#: src/window-commands.c:2961
+#: src/window-commands.vala:1363
 #, c-format
 msgid "Search engine “%s” added"
 msgstr "검색 엔진 “%s” 추가됨"
 
-#: src/window-commands.c:2987
+#: src/window-commands.vala:1388
 msgid "Show"
 msgstr "표시"
 
-#: src/window-commands.c:3224
+#: src/window-commands.vala:1635
+msgid "HTML"
+msgstr "HTML"
+
+#: src/window-commands.vala:1639
+msgid "MHTML"
+msgstr "MHTML"
+
+#: src/window-commands.vala:1658
+msgid "PNG"
+msgstr "PNG"
+
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr "개요에서 항목 제거됨"
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "실행 취소"
+
+#: src/window-commands.vala:1913
 msgid "Enable Caret Browsing Mode?"
 msgstr "커서 탐색 모드를 사용하시겠습니까?"
 
-#: src/window-commands.c:3225
+#: src/window-commands.vala:1914
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
@@ -4943,9 +4549,432 @@ msgstr ""
 "있는 커서를 표시하고, 키보드로 이동할 수 있게 합니다. 커서 탐색 모드를 사용하"
 "시겠습니까?"
 
-#: src/window-commands.c:3230
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "사용(_E)"
+
+#~ msgid "Use GNOME fonts"
+#~ msgstr "그놈 글꼴 사용"
+
+#~ msgid "Enable WebExtensions"
+#~ msgstr "웹 확장 기능 사용"
+
+#~ msgid ""
+#~ "Whether to enable WebExtensions. WebExtensions is a cross-browser system "
+#~ "for extensions."
+#~ msgstr ""
+#~ "웹 확장 기능 사용 여부. 웹 확장 기능은 확장용 브라우저 간 시스템입니다."
+
+#~ msgid "Active WebExtensions"
+#~ msgstr "활성화한 웹 확장 기능"
+
+#~ msgid "Indicates which WebExtensions are set to active."
+#~ msgstr "어떤 웹 확장 기능를 활성화했는지 표시합니다."
+
+#~ msgid "Firefox Sync Token Server URL"
+#~ msgstr "파이어폭스 동기화 토큰 서버 URL"
+
+#~ msgid "URL to a custom Firefox Sync token server."
+#~ msgstr "사용자 맞춤 파이어폭스 동기화 토큰 서버로의 URL."
+
+#~ msgid "Firefox Sync Accounts Server URL"
+#~ msgstr "파이어폭스 동기화 계정 서버 URL"
+
+#~ msgid "URL to a custom Firefox Sync accounts server."
+#~ msgstr "사용자 맞춤 파이어폭스 동기화 계정 서버로의 URL."
+
+#~ msgid "Currently signed in sync user"
+#~ msgstr "현재 로그인한 동기화 사용자"
+
+#~ msgid ""
+#~ "The email linked to the Mozilla account used to sync data with Mozilla’s "
+#~ "servers."
+#~ msgstr ""
+#~ "전자메일이 모질라 서버와의 데이터 동기화에 사용한 모질라 계정과 연결됩니"
+#~ "다."
+
+#~ msgid "Last sync timestamp"
+#~ msgstr "마지막 동기화 타임스탬프"
+
+#~ msgid "The UNIX time at which last sync was made in seconds."
+#~ msgstr "마지막 동기화를 수행했을 때의 초 단위 유닉스 시간."
+
+#~ msgid "Sync device ID"
+#~ msgstr "동기화 장치 아이디"
+
+#~ msgid "The sync device ID of the current device."
+#~ msgstr "현재 장치의 동기화 장치 아이디."
+
+#~ msgid "Sync device name"
+#~ msgstr "동기화 장치 이름"
+
+#~ msgid "The sync device name of the current device."
+#~ msgstr "현재 장치의 동기화 장치 이름."
+
+#~ msgid "The sync frequency in minutes"
+#~ msgstr "동기화 분 단위 빈도"
+
+#~ msgid "The number of minutes between two consecutive syncs."
+#~ msgstr "두 개의 연속한 동기화 사이의 분 단위 시간."
+
+#~ msgid "Sync data with Firefox"
+#~ msgstr "파이어폭스와 데이터 동기화"
+
+#~ msgid ""
+#~ "TRUE if Ephy collections should be synced with Firefox collections, FALSE "
+#~ "otherwise."
+#~ msgstr ""
+#~ "에피퍼니 모음집을 파이어폭스 수집물과 동기화하려면 TRUE, 그렇지 않으면 "
+#~ "FALSE."
+
+#~ msgid "Enable bookmarks sync"
+#~ msgstr "책갈피 동기화 사용"
+
+#~ msgid "TRUE if bookmarks collection should be synced, FALSE otherwise."
+#~ msgstr "책갈피 모음집을 동기화하려면 TRUE, 그렇지 않으면 FALSE."
+
+#~ msgid "Bookmarks sync timestamp"
+#~ msgstr "책갈피 동기화 타임스탬프"
+
+#~ msgid "The timestamp at which last bookmarks sync was made."
+#~ msgstr "마지막 동기화를 수행했을 때의 타임스탬프."
+
+#~ msgid "Initial sync or normal sync"
+#~ msgstr "처음 동기화 혹은 일반 동기화"
+
+#~ msgid ""
+#~ "TRUE if bookmarks collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr "책갈피 모음집을 처음으로 동기화해야한다면 TRUE, 그렇지않다면 FALSE."
+
+#~ msgid "Enable passwords sync"
+#~ msgstr "암호 동기화 사용"
+
+#~ msgid "TRUE if passwords collection should be synced, FALSE otherwise."
+#~ msgstr "암호 모음집을 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
+
+#~ msgid "Passwords sync timestamp"
+#~ msgstr "암호 동기화 타임스탬프"
+
+#~ msgid "The timestamp at which last passwords sync was made."
+#~ msgstr "마지막 암호 동기화를 수행했을 때의 타임스탬프."
+
+#~ msgid ""
+#~ "TRUE if passwords collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr "암호 모음집을 처음으로 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
+
+#~ msgid "Enable history sync"
+#~ msgstr "기록 동기화 사용"
+
+#~ msgid "TRUE if history collection should be synced, FALSE otherwise."
+#~ msgstr "기록 모음집을 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
+
+#~ msgid "History sync timestamp"
+#~ msgstr "기록 동기화 타임스탬프"
+
+#~ msgid "The timestamp at which last history sync was made."
+#~ msgstr "마지막 기록 동기화를 수행했을 때의 타임스탬프."
+
+#~ msgid ""
+#~ "TRUE if history collection needs to be synced for the first time, FALSE "
+#~ "otherwise."
+#~ msgstr "기록 모음집을 처음으로 동기화해야한다면 TRUE, 그렇지않다면 FALSE."
+
+#~ msgid "Enable open tabs sync"
+#~ msgstr "열린 탭 동기화 사용"
+
+#~ msgid "TRUE if open tabs collection should be synced, FALSE otherwise."
+#~ msgstr "열린 탭 모음집을 동기화해야 한다면 TRUE, 그렇지 않다면 FALSE."
+
+#~ msgid "Open tabs sync timestamp"
+#~ msgstr "열린 탭 동기화 타임스탬프"
+
+#~ msgid "The timestamp at which last open tabs sync was made."
+#~ msgstr "마지막 열린 탭 동기화를 수행했을 때의 타임스탬프."
+
+#~ msgid ""
+#~ "The web browser for GNOME, featuring tight integration with the desktop "
+#~ "and a simple and intuitive user interface that allows you to focus on "
+#~ "your web pages. If you’re looking for a simple, clean, beautiful view of "
+#~ "the web, this is the browser for you."
+#~ msgstr ""
+#~ "그놈 웹브라우저. 데스크톱과 잘 연동하며, 간단하고 직관적인 인터페이스 때문"
+#~ "에 웹 페이지에 집중할 수 있습니다. 만약 간단하고, 명료하며, 아름다운 웹탐"
+#~ "색기를 찾고 있다면, 이것이 당신에게 꼭 맞는 브라우저입니다."
+
+#~ msgid "Web is often referred to by its code name, Epiphany."
+#~ msgstr "웹은 종종 에피퍼니라는 코드 네임으로 불립니다."
+
+#~ msgid "The GNOME Project"
+#~ msgstr "그놈 프로젝트"
+
+#, c-format
+#~ msgid "%s’s GNOME Web on %s"
+#~ msgstr "%s의 그놈 웹 (%s)"
+
+#, c-format
+#~ msgid "Failed to get desktop filename for webapp id %s"
+#~ msgstr "%s 웹앱 아이디의 데스크톱 파일 이름 가져오기 실패"
+
+#, c-format
+#~ msgid "Cannot create SQLite connection. Close browser and try again."
+#~ msgstr "SQLite에 연결할 수 없습니다. 브라우저를 닫고 다시 시도하세요."
+
+#~ msgid "Response body is empty, do you need to install glib-networking?"
+#~ msgstr "응답 본문이 비어 있습니다, glib-networking을(를) 설치할까요?"
+
+#~ msgid "Failed to obtain storage credentials."
+#~ msgstr "저장소 인증서를 획득하는데 실패했습니다."
+
+#~ msgid "Please visit Firefox Sync and sign in again to continue syncing."
+#~ msgstr "동기화를 계속하려면 파이어폭스 싱크를 방문해서 다시 로그인하세요."
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are invalid: %s"
+#~ msgstr "현재 동기화 사용자를 위한 동기화 암호가 유효하지 않습니다: %s"
+
+#, c-format
+#~ msgid "The sync secrets for the current sync user are not valid JSON: %s"
+#~ msgstr "현재 동기화 사용자를 위한 동기화 암호가 유효한 JSON이 아닙니다: %s"
+
+#, c-format
+#~ msgid "Could not find the sync secrets for the current sync user: %s"
+#~ msgstr "현재 동기화 사용자를 위한 동기화 암호를 찾을 수 없습니다: %s"
+
+#~ msgid "Could not find the sync secrets for the current sync user."
+#~ msgstr "현재 동기화 사용자를 위한 동기화 암호를 찾을 수 없습니다."
+
+#~ msgid ""
+#~ "Failed to store sync secrets (is the secret service or secrets portal "
+#~ "broken?): "
+#~ msgstr ""
+#~ "동기화 암호를 저장하는데 실패했습니다 (암호 서비스나 암호 포털이 손상됐나"
+#~ "요?): "
+
+#, c-format
+#~ msgid "The sync secrets of %s"
+#~ msgstr "%s의 동기화 암호"
+
+#~ msgid "Failed to upload client record."
+#~ msgstr "고객 기록을 업로드하는데 실패했습니다."
+
+#~ msgid "Failed to upload crypto/keys record."
+#~ msgstr "암호/키 기록을 업로드하는데 실패했습니다."
+
+#~ msgid "Failed to retrieve crypto keys."
+#~ msgstr "비밀 키를 가져오는데 실패했습니다."
+
+#~ msgid "Failed to upload meta/global record."
+#~ msgstr "메타/전역 기록을 업로드하는데 실패했습니다."
+
+#, c-format
+#~ msgid ""
+#~ "Your Mozilla account uses storage version %d. Web only supports version "
+#~ "%d."
+#~ msgstr ""
+#~ "당신의 모질라 계정은 저장소 버전 %d을(를) 사용합니다. 웹은 오직 버전 %d만 "
+#~ "지원합니다."
+
+#~ msgid "Failed to verify storage version."
+#~ msgstr "저장소 버전을 확인하는데 실패했습니다."
+
+#~ msgid "Save Link As"
+#~ msgstr "링크 다른 이름으로 저장"
+
+#~ msgid "Save Image As"
+#~ msgstr "그림 다른 이름으로 저장"
+
+#~ msgid "Save Media As"
+#~ msgstr "미디어를 다른 이름으로 저장"
+
+#~ msgid ""
+#~ "This certificate is valid. However, resources on this page were sent "
+#~ "insecurely."
+#~ msgstr ""
+#~ "이 인증서는 유효합니다. 하지만, 이 페이지의 자료가 불안전하게 전송되었습니"
+#~ "다."
+
+#, c-format
+#~ msgid "Last synchronized: %s"
+#~ msgstr "마지막 동기화: %s"
+
+#~ msgid "Something went wrong, please try again later."
+#~ msgstr "뭔가 잘못되었습니다. 나중에 다시 시도하세요."
+
+#, c-format
+#~ msgid "%u min"
+#~ msgid_plural "%u mins"
+#~ msgstr[0] "%u분"
+
+#~ msgid "This web site did not properly secure your connection"
+#~ msgstr "이 웹사이트는 당신의 연결을 적절하게 보호하지 않았습니다"
+
+#~ msgid "Remove Extension"
+#~ msgstr "확장 기능 제거"
+
+#~ msgid "Do you really want to remove this extension?"
+#~ msgstr "이 확장 기능을 정말 제거하시겠습니까?"
+
+#~ msgid "_Remove"
+#~ msgstr "제거(_R)"
+
+#~ msgid "Install WebExtension?"
+#~ msgstr "웹 확장 기능을 설치할까요?"
+
+#, c-format
+#~ msgid "Do you want to install `%s`?"
+#~ msgstr "`%s`을(를) 설치할까요?"
+
+#~ msgid "Cancel"
+#~ msgstr "취소"
+
+#~ msgid "Install"
+#~ msgstr "설치하기"
+
+#~ msgid "Open File (manifest.json/xpi)"
+#~ msgstr "파일 열기 (manifest.json/xpi)"
+
+#~ msgid "Extensions"
+#~ msgstr "확장 기능"
+
+#~ msgid "Open _Inspector"
+#~ msgstr "검사기 열기(_I)"
+
+#~ msgid "Author"
+#~ msgstr "작성자"
+
+#~ msgid "Version"
+#~ msgstr "버전"
+
+#~ msgid "Enabled"
+#~ msgstr "사용"
+
+#~ msgid "Remove Extension…"
+#~ msgstr "확장 기능 제거…"
+
+#~ msgid "Firefox Sync"
+#~ msgstr "파이어폭스 동기화"
+
+#~ msgid "Sync _Now"
+#~ msgstr "지금 동기화(_N)"
+
+#~ msgid ""
+#~ "Sign in with your Mozilla account to sync your data with GNOME Web and "
+#~ "Firefox on other computers. GNOME Web is not Firefox and is not produced "
+#~ "or endorsed by Mozilla."
+#~ msgstr ""
+#~ "다른 컴퓨터의 그놈 웹 및 파이어폭스와 데이터를 동기화하려면 당신의 모질라 "
+#~ "계정으로 로그인하세요. 그놈 웹은 파이어폭스가 아니며 모질라는 그놈 웹을 제"
+#~ "작하거나 보증하지 않습니다."
+
+#~ msgid "Mozilla Account"
+#~ msgstr "모질라 계정"
+
+#~ msgid "Logged in"
+#~ msgstr "로그인 했음"
+
+#~ msgid "Sign _Out"
+#~ msgstr "로그 아웃(_O)"
+
+#~ msgid "Sync Options"
+#~ msgstr "동기화 옵션"
+
+#~ msgid "Sync _Bookmarks"
+#~ msgstr "책갈피 동기화(_B)"
+
+#~ msgid "Sync _Passwords"
+#~ msgstr "암호 동기화(_P)"
+
+#~ msgid "Sync _History"
+#~ msgstr "기록 동기화(_H)"
+
+#~ msgid "Sync Open _Tabs"
+#~ msgstr "열린 탭 동기화(_T)"
+
+#~ msgid "S_ynced Tabs"
+#~ msgstr "동기화한 탭(_Y)"
+
+#~ msgid "Frequency"
+#~ msgstr "빈도"
+
+#~ msgid "Device name"
+#~ msgstr "장치 이름"
+
+#~ msgid "_Save"
+#~ msgstr "저장(_S)"
+
+#~ msgid "_Change"
+#~ msgstr "바꾸기(_C)"
+
+#~ msgid "_Help"
+#~ msgstr "도움말(_H)"
+
+#~ msgid "Add New Extension"
+#~ msgstr "확장 기능 추가"
+
+#~ msgid "Extensions must be installed manually from their files"
+#~ msgstr "확장 기능은 해당 파일에서 수동으로 설치해야합니다"
+
+#~ msgid ""
+#~ "Epiphany is compatible with web extensions for Mozilla Firefox. To find "
+#~ "and add web extensions, visit <a href=\"https://"
+#~ "addons.mozilla.org\">addons.mozilla.org</a>"
+#~ msgstr ""
+#~ "에피퍼니는 모질라 파이어폭스용 웹 확장 기능과 호환합니다. 웹 확장 기능을 "
+#~ "찾고 더하려면, <a href=\"https://addons.mozilla.org\">addons.mozilla.org</"
+#~ "a>을(를) 방문하세요"
+
+#~ msgid "No Extensions Installed"
+#~ msgstr "설치한 확장 기능 없음"
+
+#~ msgid "Ask o_n Download"
+#~ msgstr "다운로드할 때 물어보기(_N)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Help"
+#~ msgstr "도움말"
+
+#~ msgid "Synced Tabs"
+#~ msgstr "동기화한 탭"
+
+#~ msgid ""
+#~ "Below are the synced open tabs of your other devices that use Firefox "
+#~ "Sync with this account. Open a tab by double clicking its name (tabs "
+#~ "under Local Tabs cannot be opened)."
+#~ msgstr ""
+#~ "아래는 이 계정으로 파이어폭스 동기화를 사용하는 당신의 다른 장치에서 열린 "
+#~ "동기화된 탭입니다. 이름을 더블 클릭해서 탭을 여세요 (로컬 탭에서는 탭은 "
+#~ "열 수 없습니다)."
+
+#~ msgid "Local Tabs"
+#~ msgstr "로컬 탭"
+
+#, c-format
+#~ msgid "Options for %s"
+#~ msgstr "%s에 대한 옵션"
+
+#, c-format
+#~ msgid "Failed to parse manifest.json: %s"
+#~ msgstr "manifest.json 구문 분석 실패: %s"
+
+#, c-format
+#~ msgid "manifest.json not found"
+#~ msgstr "manifest.json을(를) 찾을 수 없음"
+
+#, c-format
+#~ msgid "manifest.json invalid"
+#~ msgstr "유효하지 않은 manifest.json"
+
+#, c-format
+#~ msgid "Failed to determine initiating URI"
+#~ msgstr "시작 URI를 결정하는데 실패했습니다"
+
+#~ msgid "translator-credits"
+#~ msgstr ""
+#~ "차영호 <ganadist@gmail.com>\n"
+#~ "류창우 <cwryu@debian.org>\n"
+#~ "오창석 <changseok@gnome.org>"
 
 #~ msgid "The password of your Mozilla account seems to have been changed."
 #~ msgstr "당신의 모질라 계정의 암호가 바뀐 것으로 보입니다."
@@ -5026,9 +5055,6 @@ msgstr "사용(_E)"
 #~ msgid "Passwords can be removed at any time in Preferences"
 #~ msgstr "암호를 기본 설정에서 언제든지 제거할 수 있습니다"
 
-#~ msgid "Properties"
-#~ msgstr "속성"
-
 #~ msgid "Clear"
 #~ msgstr "지우기"
 
@@ -5064,9 +5090,6 @@ msgstr "사용(_E)"
 
 #~ msgid "_Passwords"
 #~ msgstr "암호(_P)"
-
-#~ msgid "_Remember Passwords"
-#~ msgstr "암호 저장(_R)"
 
 #~ msgid "Selects Default Search Engine"
 #~ msgstr "기본 검색 엔진을 선택합니다"
@@ -5374,9 +5397,6 @@ msgstr "사용(_E)"
 #~ msgid "Toggle reader mode"
 #~ msgstr "읽기 모드 전환"
 
-#~ msgid "Bookmark this page"
-#~ msgstr "이 페이지 책갈피하기"
-
 #~ msgid "Open Inspector for debugging Background Page"
 #~ msgstr "배경 페이지 디버깅을 위한 검사기 열기"
 
@@ -5679,9 +5699,6 @@ msgstr "사용(_E)"
 #~ msgid "No data found"
 #~ msgstr "데이터를 찾을 수 없음"
 
-#~ msgid "Filter passwords"
-#~ msgstr "암호 필터"
-
 #~ msgid "Enable mouse _gesture"
 #~ msgstr "마우스 제스처 사용(_G)"
 
@@ -5768,9 +5785,6 @@ msgstr "사용(_E)"
 
 #~ msgid "_60 min"
 #~ msgstr "60분(_6)"
-
-#~ msgid "Current maintainers"
-#~ msgstr "현재 관리자들"
 
 #~ msgid "Past maintainers"
 #~ msgstr "지난 관리자들"
@@ -5886,9 +5900,6 @@ msgstr "사용(_E)"
 
 #~ msgid "Date"
 #~ msgstr "날짜"
-
-#~ msgid "Open the selected pages in new tabs"
-#~ msgstr "선택한 페이지 모음을 새 탭으로 모두 열기"
 
 #~ msgid "Text _Encoding"
 #~ msgstr "텍스트 인코딩(_E)"
@@ -6183,12 +6194,6 @@ msgstr "사용(_E)"
 
 #~ msgid "Close the bookmarks window"
 #~ msgstr "책갈피 창을 닫습니다"
-
-#~ msgid "Cut the selection"
-#~ msgstr "선택한 것을 잘라냅니다"
-
-#~ msgid "Copy the selection"
-#~ msgstr "선택한 것을 복사합니다"
 
 #~ msgid "Paste the clipboard"
 #~ msgstr "클립보드의 내용을 붙여넣습니다"

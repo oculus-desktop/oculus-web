@@ -83,7 +83,12 @@ template $EphyHistoryDialog: Adw.Dialog {
       }
     }
 
-    content: Adw.ToastOverlay toast_overlay {
+    content: Overlay {
+      [overlay]
+      $GraniteToast link_copied_toast {
+        title: _("Link copied");
+      }
+
       child: Stack history_presentation_stack {
         vexpand: true;
 
@@ -121,13 +126,12 @@ template $EphyHistoryDialog: Adw.Dialog {
           height-request: 32;
         }
 
-        Adw.StatusPage empty_history_message {
+        $GranitePlaceholder empty_history_message {
           title: _("No History Found");
           description: _("Visited pages will be listed here");
         }
 
-        Adw.StatusPage no_search_results_message {
-          icon-name: "edit-find-symbolic";
+        $GranitePlaceholder no_search_results_message {
           title: _("No Results Found");
           description: _("Try a different search");
         }

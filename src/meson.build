@@ -1,80 +1,63 @@
-types_headers = [
-  'bookmarks/ephy-bookmark-properties.h',
-  'ephy-link.h',
-  'ephy-session.h',
-  'ephy-shell.h',
-  'ephy-window.h'
-]
-
-enums = gnome.mkenums_simple('ephy-type-builtins',
-  sources: types_headers
-)
-
-subdir('webextension')
-
 libephymain_sources = [
-  'bookmarks/ephy-bookmark.c',
-  'bookmarks/ephy-bookmark-properties.c',
-  'bookmarks/ephy-bookmark-row.c',
-  'bookmarks/ephy-bookmark-tag-row.c',
-  'bookmarks/ephy-bookmarks-dialog.c',
-  'bookmarks/ephy-bookmarks-export.c',
-  'bookmarks/ephy-bookmarks-import.c',
-  'bookmarks/ephy-bookmarks-manager.c',
-  'ephy-action-bar.c',
-  'ephy-action-bar-end.c',
-  'ephy-action-bar-start.c',
-  'ephy-action-helper.c',
-  'ephy-certificate-dialog.c',
-  'ephy-desktop-utils.c',
-  'ephy-downloads-paintable.c',
-  'ephy-downloads-popover.c',
-  'ephy-download-widget.c',
-  'ephy-encoding-dialog.c',
-  'ephy-encoding-row.c',
-  'ephy-firefox-sync-dialog.c',
-  'ephy-fullscreen-box.c',
-  'ephy-header-bar.c',
-  'ephy-history-dialog.c',
-  'ephy-history-dialog-row.c',
-  'ephy-link.c',
-  'ephy-location-controller.c',
-  'ephy-location-entry.c',
-  'ephy-lockdown.c',
-  'ephy-mouse-gesture-controller.c',
-  'ephy-page-menu-button.c',
-  'ephy-passwords-view.c',
-  'ephy-privacy-report.c',
-  'ephy-security-dialog.c',
-  'ephy-session.c',
-  'ephy-shell.c',
-  'ephy-site-menu-button.c',
-  'ephy-suggestion-model.c',
-  'ephy-tab-view.c',
-  'ephy-title-box.c',
-  'ephy-title-widget.c',
-  'ephy-window.c',
-  'context-menu-commands.c',
-  'preferences/autofill-view.c',
-  'preferences/clear-data-view.c',
-  'preferences/ephy-data-view.c',
-  'preferences/ephy-lang-row.c',
-  'preferences/ephy-prefs-dialog.c',
-  'preferences/extension-view.c',
-  'preferences/ephy-search-engine-listbox.c',
-  'preferences/ephy-search-engine-row.c',
-  'preferences/prefs-appearance-page.c',
-  'preferences/prefs-extensions-page.c',
-  'preferences/prefs-features-page.c',
-  'preferences/prefs-general-page.c',
-  'preferences/prefs-privacy-page.c',
-  'preferences/prefs-search-engine-page.c',
-  'preferences/webapp-additional-urls-dialog.c',
-  'synced-tabs-dialog.c',
-  'window-commands.c',
-  ephywebextension_src,
-  compile_schemas,
-  enums
+  'bookmarks/ephy-bookmark.vala',
+  'bookmarks/ephy-bookmark-properties.vala',
+  'bookmarks/ephy-bookmark-row.vala',
+  'bookmarks/ephy-bookmark-tag-row.vala',
+  'bookmarks/ephy-bookmarks-dialog.vala',
+  'bookmarks/ephy-bookmarks-export.vala',
+  'bookmarks/ephy-bookmarks-import.vala',
+  'bookmarks/ephy-bookmarks-manager.vala',
+  'ephy-action-bar.vala',
+  'ephy-action-bar-end.vala',
+  'ephy-action-bar-start.vala',
+  'ephy-action-helper.vala',
+  'ephy-certificate-dialog.vala',
+  'ephy-desktop-utils.vala',
+  'ephy-downloads-paintable.vala',
+  'ephy-downloads-popover.vala',
+  'ephy-download-widget.vala',
+  'ephy-encoding-dialog.vala',
+  'ephy-encoding-row.vala',
+  'ephy-fullscreen-box.vala',
+  'ephy-header-bar.vala',
+  'ephy-history-dialog.vala',
+  'ephy-history-dialog-row.vala',
+  'ephy-link.vala',
+  'ephy-location-controller.vala',
+  'ephy-location-entry.vala',
+  'ephy-lockdown.vala',
+  'ephy-mouse-gesture-controller.vala',
+  'ephy-navigation-history-menu.vala',
+  'ephy-page-menu-button.vala',
+  'ephy-passwords-view.vala',
+  'ephy-privacy-report.vala',
+  'ephy-security-dialog.vala',
+  'ephy-session.vala',
+  'ephy-shell.vala',
+  'ephy-site-menu-button.vala',
+  'ephy-suggestion-model.vala',
+  'ephy-tab-view.vala',
+  'ephy-title-box.vala',
+  'ephy-title-widget.vala',
+  'ephy-toolbar-utils.vala',
+  'ephy-window.vala',
+  ask_sources,
+  'context-menu-commands.vala',
+  'preferences/autofill-view.vala',
+  'preferences/clear-data-view.vala',
+  'preferences/ephy-data-view.vala',
+  'preferences/ephy-lang-row.vala',
+  'preferences/ephy-prefs-dialog.vala',
+  'preferences/ephy-search-engine-listbox.vala',
+  'preferences/ephy-search-engine-row.vala',
+  'preferences/prefs-appearance-page.vala',
+  'preferences/prefs-features-page.vala',
+  'preferences/prefs-general-page.vala',
+  'preferences/prefs-privacy-page.vala',
+  'preferences/prefs-search-engine-page.vala',
+  'preferences/webapp-additional-urls-dialog.vala',
+  'window-commands.vala',
+  compile_schemas
 ]
 
 blueprints = custom_target('blueprints',
@@ -87,15 +70,12 @@ blueprints = custom_target('blueprints',
     'resources/gtk/bookmark-row.blp',
     'resources/gtk/bookmark-tag-row.blp',
     'resources/gtk/bookmarks-dialog.blp',
-    'resources/gtk/browser-action-row.blp',
     'resources/gtk/clear-data-view.blp',
     'resources/gtk/data-view.blp',
     'resources/gtk/download-widget.blp',
     'resources/gtk/downloads-popover.blp',
     'resources/gtk/encoding-dialog.blp',
     'resources/gtk/encoding-row.blp',
-    'resources/gtk/extension-view.blp',
-    'resources/gtk/firefox-sync-dialog.blp',
     'resources/gtk/header-bar.blp',
     'resources/gtk/fullscreen-box.blp',
     'resources/gtk/history-dialog.blp',
@@ -108,7 +88,6 @@ blueprints = custom_target('blueprints',
     'resources/gtk/passwords-view.blp',
     'resources/gtk/prefs-appearance-page.blp',
     'resources/gtk/prefs-dialog.blp',
-    'resources/gtk/prefs-extensions-page.blp',
     'resources/gtk/prefs-features-page.blp',
     'resources/gtk/prefs-general-page.blp',
     'resources/gtk/prefs-lang-dialog.blp',
@@ -120,7 +99,6 @@ blueprints = custom_target('blueprints',
     'resources/gtk/security-dialog.blp',
     'resources/gtk/shortcuts-dialog.blp',
     'resources/gtk/site-menu-button.blp',
-    'resources/gtk/synced-tabs-dialog.blp',
     'resources/gtk/tab-view.blp',
     'resources/gtk/title-box.blp',
     'resources/gtk/webapp-additional-urls-dialog.blp',
@@ -134,13 +112,11 @@ libephymain_deps = [
   config_h,
   ephyembed_dep,
   ephymisc_dep,
-  ephysync_dep,
   gcr_dep,
   gdk_pixbuf_dep,
   granite_dep,
   gstreamer_dep,
   gvdb_dep,
-  libarchive_dep,
   libadwaita_dep,
   libsoup_dep,
   marble_dep,
@@ -155,15 +131,17 @@ libephymain_includes = include_directories(
   '../lib/contrib',
   'bookmarks',
   'preferences',
-  'webextension',
-  'webextension/api',
 )
 
 libephymain = shared_library('ephymain',
   libephymain_sources,
-  oculus_ask,
   dependencies: libephymain_deps,
-  c_args: ['-DGETTEXT_PACKAGE="epiphany"'],  # for the Vala code, which does not include config.h
+  c_args: vala_c_args + ['-DGETTEXT_PACKAGE="oculus-web"', '-DGCR_API_SUBJECT_TO_CHANGE'],  # the Vala code does not include config.h
+  vala_args: vala_args + ['--pkg=posix', '--pkg=ephy-embed-c', '--pkg=ephy-bookmarks-c', '--pkg=ephy-gvdb',
+                          '--pkg=ephy-dialogs-c', '--pkg=ephy-prefs-c',
+                          '--pkg=ephy-commands-c', '--pkg=ephy-toolbar-c', '--pkg=marble-core-1'],  # for the types in the embed and Marble vapis
+  vala_header: 'ephy-main-vala.h',
+  vala_vapi: 'ephy-main.vapi',
   include_directories: libephymain_includes,
   install: true,
   install_dir: pkglibdir,
@@ -173,55 +151,41 @@ libephymain = shared_library('ephymain',
 ephymain_dep = declare_dependency(
   link_with: libephymain,
   include_directories: libephymain_includes,
-  dependencies: libephymain_deps,
-  sources: enums
+  dependencies: libephymain_deps
 )
 
 
+# The helper programs are Vala
+helper_vala_args = vala_args + ['--pkg=ephy-bookmarks-c', '--pkg=ephy-dialogs-c', '--pkg=ephy-prefs-c', '--pkg=ephy-gvdb', '--pkg=posix', '--pkg=marble-core-1', '--pkg=ephy-embed-c', '--pkg=ephy-toolbar-c']
+
 ephy_profile_migrator = executable('ephy-profile-migrator',
-  'profile-migrator/ephy-profile-migrator.c',
+  'profile-migrator/ephy-profile-migrator.vala',
   dependencies: ephymain_dep,
+  c_args: vala_c_args,
+  vala_args: helper_vala_args,
   install: true,
   install_dir: pkglibexecdir,
   install_rpath: pkglibdir
 )
 
 
-search_provider_codegen = gnome.gdbus_codegen('ephy-shell-search-provider-generated',
-  'search-provider/org.gnome.ShellSearchProvider2.xml',
-  interface_prefix: 'org.gnome',
-  namespace: 'Ephy'
-)
-
-search_provider_sources = [
-  'search-provider/ephy-search-provider.c',
-  'search-provider/ephy-search-provider-main.c',
-  search_provider_codegen
-]
-
-executable('epiphany-search-provider',
-  search_provider_sources,
+executable('oculus-web-search-provider',
+  'search-provider/ephy-search-provider.vala',
+  'search-provider/ephy-search-provider-main.vala',
   dependencies: ephymain_dep,
+  c_args: vala_c_args,
+  vala_args: helper_vala_args,
   install: true,
   install_dir: libexecdir,
   install_rpath: pkglibdir
 )
 
-webapp_codegen = gnome.gdbus_codegen('ephy-webapp-provider-generated',
-  'webapp-provider/org.gnome.Epiphany.WebAppProvider.xml',
-  interface_prefix: 'org.gnome.Epiphany',
-  namespace: 'Ephy'
-)
-
-webapp_provider_sources = [
-  'webapp-provider/ephy-webapp-provider.c',
-  'webapp-provider/ephy-webapp-provider-main.c',
-  webapp_codegen
-]
-
-executable('epiphany-webapp-provider',
-  webapp_provider_sources,
+executable('oculus-web-webapp-provider',
+  'webapp-provider/ephy-webapp-provider.vala',
+  'webapp-provider/ephy-webapp-provider-main.vala',
   dependencies: ephymain_dep,
+  c_args: vala_c_args,
+  vala_args: helper_vala_args,
   install: true,
   install_dir: libexecdir,
   install_rpath: pkglibdir
@@ -230,14 +194,14 @@ executable('epiphany-webapp-provider',
 gresource_conf = configuration_data()
 gresource_conf.set('appid', application_id)
 resource_files = configure_file(
-  input: 'resources/epiphany.gresource.xml.in',
-  output: 'epiphany.gresource.xml',
+  input: 'resources/oculus-web.gresource.xml.in',
+  output: 'oculus-web.gresource.xml',
   configuration: gresource_conf
 )
-resources = gnome.compile_resources('epiphany-resources',
+resources = gnome.compile_resources('oculus-web-resources',
     resource_files,
-    c_name: 'epiphany',
-    dependencies: [blueprints, metainfo],
+    c_name: 'oculus_web',
+    dependencies: [blueprints],
     source_dir: [
       'resources',
       meson.project_source_root() / 'src' / 'resources',
@@ -245,16 +209,21 @@ resources = gnome.compile_resources('epiphany-resources',
     ]
 )
 
-epiphany_sources = [
-  'ephy-main.c',
+oculus_web_sources = [
+  'ephy-main.vala',
   resources,
   highlightjs_resources,
   readability_resources
 ]
 
-epiphany = executable('epiphany',
-  epiphany_sources,
+# Web app launchers written by Oculus Web 51.2 still start the browser by its old name
+install_symlink('epiphany', install_dir: get_option('prefix') / get_option('bindir'), pointing_to: 'oculus-web')
+
+oculus_web = executable('oculus-web',
+  oculus_web_sources,
   dependencies: ephymain_dep,
+  c_args: vala_c_args,
+  vala_args: helper_vala_args,
   install: true,
   install_rpath: pkglibdir
 )

@@ -47,7 +47,8 @@ public class Shots : Object {
                 save (top, path);
                 n++;
             }
-            GLib.Application.get_default ().quit ();
+            // As Ctrl+Q does: the browser does not shut down while it has windows, so they are closed first
+            GLib.Application.get_default ().activate_action ("quit", null);
             return Source.REMOVE;
         });
     }

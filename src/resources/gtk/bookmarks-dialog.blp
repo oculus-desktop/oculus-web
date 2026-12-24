@@ -178,13 +178,11 @@ template $EphyBookmarksDialog: Adw.Bin {
               StackPage {
                 name: "empty-state";
 
-                child: Adw.StatusPage {
-                  icon-name: "ephy-starred-symbolic";
+                child: $GranitePlaceholder empty_placeholder {
                   title: _("No Bookmarks");
                   description: _("Bookmarked pages will appear here");
 
                   styles [
-                    "compact",
                     "dim-label",
                   ]
                 };

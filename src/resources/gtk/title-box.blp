@@ -9,7 +9,7 @@ template $EphyTitleBox: Adw.Bin {
     Label title {
       single-line-mode: true;
       ellipsize: end;
-      label: bind $g_get_application_name();
+      label: bind $get_application_name_cb();
 
       styles [
         "title",

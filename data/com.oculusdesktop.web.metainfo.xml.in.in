@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2013, 2015, 2019 Epiphany contributors; 2026 Oculus Desktop -->
+<component type="desktop-application">
+  <id>@appid@</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name translate="no">Oculus Web</name>
+  <summary>Browse the web</summary>
+  <description>
+    <p>
+      The web browser of Oculus Desktop: a simple, clean, beautiful view of the
+      web, with parental controls, activity history and questions about the page
+      you are reading, answered on your computer.
+    </p>
+    <p>
+      Oculus Web is based on GNOME Web.
+    </p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A browser window</caption>
+      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-web/main/data/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <project_license>GPL-3.0+</project_license>
+  <developer id="com.oculusdesktop">
+    <name translate="no">Oculus Desktop</name>
+  </developer>
+  <url type="homepage">https://github.com/oculus-desktop/oculus-web</url>
+  <url type="bugtracker">https://github.com/oculus-desktop/os-image/issues</url>
+  <url type="vcs-browser">https://github.com/oculus-desktop/oculus-web</url>
+  <translation type="gettext">oculus-web</translation>
+  <provides>
+    <binary>oculus-web</binary>
+  </provides>
+  <launchable type="desktop-id">@appid@.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <recommends>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </recommends>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <releases>
+    <release date="2026-12-24" version="27.0">
+      <description>
+        <p>The browser is now called Oculus Web everywhere, and its version follows the Oculus Platform.</p>
+        <p>Firefox Sync and web extensions are no longer part of it.</p>
+      </description>
+    </release>
+  </releases>
+</component>

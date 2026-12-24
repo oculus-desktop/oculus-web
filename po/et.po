@@ -13,9 +13,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Epiphany Web Browser MASTER\n"
-"Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?"
-"product=epiphany&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2012-03-08 20:43+0000\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:21-0500\n"
 "PO-Revision-Date: 2012-03-09 11:06+0200\n"
 "Last-Translator: Mattias Põldaru <mahfiaz@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -25,1777 +24,5369 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
-msgid "Search the web"
-msgstr "Otsi internetist"
+#: data/com.oculusdesktop.web.desktop.in.in:2
+msgid "Oculus Web"
+msgstr "Oculus Web"
 
-#. Translators you should change these links to respect your locale.
-#. For instance in .nl these should be
-#. "http://www.google.nl" and "http://www.google.nl/search?q=%s"
-msgid "http://www.google.com"
-msgstr "http://www.google.ee"
-
-#. Translators you should change these links to respect your locale.
-#. For instance in .nl these should be
-#. "http://www.google.nl" and "http://www.google.nl/search?q=%s"
-#, no-c-format
-msgid "http://www.google.com/search?q=%s&amp;ie=UTF-8&amp;oe=UTF-8"
-msgstr "http://www.google.ee/search?q=%s&amp;ie=UTF-8&amp;oe=UTF-8"
-
-msgid "Web"
-msgstr "Veeb"
-
+#: data/com.oculusdesktop.web.desktop.in.in:3
 msgid "Web Browser"
 msgstr "Veebisirvija"
 
-msgid "Epiphany Web Browser"
-msgstr "Epiphany veebisirvija"
-
+#: data/com.oculusdesktop.web.desktop.in.in:4
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:7
 msgid "Browse the web"
 msgstr "Veebi sirvimine"
 
-msgid "_New Window"
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/com.oculusdesktop.web.desktop.in.in:6
+msgid "web;browser;internet;"
+msgstr ""
+
+#: data/com.oculusdesktop.web.desktop.in.in:20
+msgid "New Window"
+msgstr "Uus aken"
+
+#: data/com.oculusdesktop.web.desktop.in.in:24
+#, fuzzy
+msgid "New Incognito Window"
 msgstr "_Uus aken"
 
-#. Toplevel
-msgid "_Bookmarks"
-msgstr "_Järjehoidjad"
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:9
+msgid ""
+"The web browser of Oculus Desktop: a simple, clean, beautiful view of the "
+"web, with parental controls, activity history and questions about the page "
+"you are reading, answered on your computer."
+msgstr ""
 
-msgid "_History"
-msgstr "_Ajalugu"
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:14
+msgid "Oculus Web is based on GNOME Web."
+msgstr ""
 
-msgid "Preferences"
-msgstr "Eelistused"
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:20
+msgid "A browser window"
+msgstr ""
 
-msgid "Personal Data"
-msgstr "Isiklikud andmed"
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:48
+msgid ""
+"The browser is now called Oculus Web everywhere, and its version follows the "
+"Oculus Platform."
+msgstr ""
 
-msgid "_Help"
-msgstr "A_bi"
+#: data/com.oculusdesktop.web.metainfo.xml.in.in:49
+msgid "Firefox Sync and web extensions are no longer part of it."
+msgstr ""
 
-msgid "_About"
-msgstr "_Programmist lähemalt"
+#: data/com.oculusdesktop.web.gschema.xml:12
+#, fuzzy
+msgid "Browse with caret"
+msgstr "Veebi sirvimine"
 
-msgid "_Quit"
-msgstr "_Lõpeta"
+#: data/com.oculusdesktop.web.gschema.xml:16
+#, fuzzy
+msgid "Home page"
+msgstr "Veebilehed"
 
-msgid "Cookie properties"
-msgstr "Küpsise omadused"
+#: data/com.oculusdesktop.web.gschema.xml:17
+msgid "Address of the user’s home page."
+msgstr ""
 
-msgid "Content:"
-msgstr "Sisu:"
+#: data/com.oculusdesktop.web.gschema.xml:21
+msgid "Default search engine"
+msgstr ""
 
-msgid "Path:"
-msgstr "Asukoht:"
+#: data/com.oculusdesktop.web.gschema.xml:22
+msgid "Name of the search engine selected by default."
+msgstr ""
 
-msgid "Send for:"
-msgstr "Saada:"
+#: data/com.oculusdesktop.web.gschema.xml:26
+msgid "Incognito search engine"
+msgstr ""
 
-msgid "Expires:"
-msgstr "Aegub:"
+#: data/com.oculusdesktop.web.gschema.xml:27
+msgid "Name of the search engine selected in incognito mode."
+msgstr ""
 
-msgid "Text Encoding"
-msgstr "Teksti kodeering"
+#: data/com.oculusdesktop.web.gschema.xml:38
+msgid "List of the search engines."
+msgstr ""
 
-msgid "<b>_Automatic</b>"
-msgstr "<b>_Automaatne</b>"
+#: data/com.oculusdesktop.web.gschema.xml:39
+msgid ""
+"List of the search engines. It is an array of vardicts with each vardict "
+"corresponding to a search engine, and with the following supported keys: "
+"\"name\" is the name of the search engine. \"url\" is the search URL with "
+"the search term replaced with %s. \"bang\" is the bang (shortcut word) of "
+"the search engine."
+msgstr ""
 
-msgid "Use the encoding specified by the document"
-msgstr "Dokumendi poolt määratud kodeeringu kasutamine"
-
-msgid "<b>_Use a different encoding:</b>"
-msgstr "<b>Palun kas_uta mõnda teist kodeeringut:</b>"
-
-msgid "Cookies"
-msgstr "Küpsised"
-
-msgid "_Show passwords"
-msgstr "_Näita paroole"
-
-msgid "Passwords"
-msgstr "Paroolid"
-
-msgid "Add Language"
-msgstr "Lisa keel"
-
-msgid "Choose a l_anguage:"
-msgstr "Keele v_alimine:"
-
-#. If we don't have XDG user dirs info, return an educated guess.
-msgid "Downloads"
-msgstr "Allalaadimised"
-
-msgid "_Download folder:"
-msgstr "Allalaadimiste _kataloog:"
-
-msgid "A_utomatically open downloaded files"
-msgstr "_Allalaaditud failide automaatne avamine"
-
-msgid "General"
-msgstr "Üldine"
-
-msgid "Fonts"
-msgstr "Kirjatüübid"
-
-msgid "_Use system fonts"
-msgstr "_Süsteemi kirjatüüpide kasutamine"
-
-msgid "Sans serif font:"
-msgstr "Ilma seerifiteta kirjatüüp:"
-
-msgid "Serif font:"
-msgstr "Seerifitega kirjatüüp:"
-
-msgid "Monospace font:"
-msgstr "Kindla laiusega kirjatüüp:"
-
-msgid "Style"
-msgstr "Laad"
-
-msgid "Use custom _stylesheet"
-msgstr "Kasutatakse kohandatud _laaditabelit"
-
-msgid "_Edit Stylesheet…"
-msgstr "Laaditabeli _r_edigeerimine…"
-
-msgid "Fonts & Style"
-msgstr "Kirjatüübid ja laadid"
-
-msgid "Web Content"
-msgstr "Veebisisu"
-
-msgid "Allow popup _windows"
-msgstr "_Hüpikakende lubamine"
-
-msgid "Enable _plugins"
+#: data/com.oculusdesktop.web.gschema.xml:49
+#, fuzzy
+msgid "Enable Search Suggestions"
 msgstr "_Pluginate lubamine"
 
-msgid "Enable Java_Script"
-msgstr "Java_Script lubatud"
+#: data/com.oculusdesktop.web.gschema.xml:50
+msgid "Whether to show Search Suggestion in url entry popdown."
+msgstr ""
 
-msgid "_Always accept"
-msgstr "_Alati lubatud"
+#: data/com.oculusdesktop.web.gschema.xml:54
+msgid "Force new windows to be opened in tabs"
+msgstr ""
 
-msgid "Only _from sites you visit"
-msgstr "Ainult _külastatavatelt saitidelt"
+#: data/com.oculusdesktop.web.gschema.xml:55
+msgid ""
+"Force new window requests to be opened in tabs instead of using a new window."
+msgstr ""
 
-#. Refers to "Only from sites you visit" option under Cookies.
-msgid "<small>For example, not from advertisers on these sites</small>"
-msgstr "<small>Näiteks mitte nendel saitidel reklaamijailt</small>"
+#: data/com.oculusdesktop.web.gschema.xml:62
+msgid "Whether to automatically restore the last session"
+msgstr ""
 
-msgid "_Never accept"
-msgstr "Pole _lubatud"
+#: data/com.oculusdesktop.web.gschema.xml:63
+msgid ""
+"Defines how the session will be restored during startup. Allowed values are "
+"“always” (the previous state of the application is always restored) and "
+"“crashed” (the session is only restored if the application crashes)."
+msgstr ""
 
-msgid "_Remember passwords"
-msgstr "Paroolide _meeldejätmine"
+#: data/com.oculusdesktop.web.gschema.xml:67
+msgid ""
+"Whether to delay loading of tabs that are not immediately visible on session "
+"restore"
+msgstr ""
 
-msgid "Temporary Files"
-msgstr "Ajutised failid"
+#: data/com.oculusdesktop.web.gschema.xml:68
+msgid ""
+"When this option is set to true, tabs will not start loading until the user "
+"switches to them, upon session restore."
+msgstr ""
 
-msgid "_Disk space:"
-msgstr "Ketta_ruum:"
+#: data/com.oculusdesktop.web.gschema.xml:72
+msgid "List of adblock filters"
+msgstr ""
 
-msgid "MB"
-msgstr "MB"
+#: data/com.oculusdesktop.web.gschema.xml:73
+msgid ""
+"List of URLs with content filtering rules in JSON format to be used by the "
+"ad blocker."
+msgstr ""
 
-#. Translators: the mnemonic shouldn't conflict with any of the
-#. * standard items in the GtkEntry context menu (Cut, Copy, Paste, Delete,
-#. * Select All, Input Methods and Insert Unicode control character.)
-#.
-msgid "Cl_ear"
-msgstr "P_uhasta"
+#: data/com.oculusdesktop.web.gschema.xml:77
+msgid "Whether to ask for setting browser as default"
+msgstr ""
 
-msgid "Privacy"
-msgstr "Privaatsus"
+#: data/com.oculusdesktop.web.gschema.xml:78
+msgid ""
+"When this option is set to true, browser will ask for being default if it is "
+"not already set."
+msgstr ""
 
-msgid "Encodings"
-msgstr "Kodeeringud"
+#: data/com.oculusdesktop.web.gschema.xml:82
+#, fuzzy
+msgid "Start in incognito mode"
+msgstr "Käivita sirvija rakendusrežiimis"
 
-msgid "De_fault:"
-msgstr "_Vaikimisi:"
+#: data/com.oculusdesktop.web.gschema.xml:83
+msgid ""
+"When this option is set to true, browser will always start in incognito mode"
+msgstr ""
 
+#: data/com.oculusdesktop.web.gschema.xml:87
+msgid "Active clear data items."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:88
+msgid ""
+"Selection (bitmask) which clear data items should be active by default. 1 = "
+"Cookies, 2 = HTTP disk cache, 4 = Local storage data, 8 = Offline web "
+"application cache, 16 = IndexDB databases, 32 = WebSQL databases, 64 = "
+"Plugins data, 128 = HSTS policies cache, 256 = Intelligent Tracking "
+"Prevention data."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:94
+msgid "Expand tabs size to fill the available space on the tabs bar."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:95
+msgid ""
+"If enabled the tabs will expand to use the entire available space in the "
+"tabs bar. This setting is ignored in Pantheon desktop."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:99
+msgid "Show url bar at bottom"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:100
+msgid "Whether to show url bar on bottom."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:104
+msgid "The visibility policy for the tabs bar."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:105
+msgid ""
+"Controls when the tabs bar is shown. Possible values are “always” (the tabs "
+"bar is always shown), “more-than-one” (the tabs bar is only shown if there’s "
+"two or more tabs) and “never” (the tabs bar is never shown). This setting is "
+"ignored in Pantheon desktop, and “always” value is used."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:109
+msgid "Keep window open when closing last tab"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:110
+msgid "If enabled application window is kept open when closing the last tab."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:114
+msgid "Show the WebKit features preferences page."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:115
+msgid ""
+"Controls whether the preferences window shows the page which allows toggling "
+"experimental and development WebKit features. This setting is ignored in "
+"Tech Preview, and true is always used."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:119
+msgid "Show internal WebKit features in the features preferences page."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:120
+msgid ""
+"Controls whether the features page in the preferences window shows internal "
+"WebKit features."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:126
+msgid "Reader mode article font style."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:127
+msgid ""
+"Chooses the style of the main body text for articles in reader mode. "
+"Possible values are “sans” and “serif”."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:131
+msgid "Reader mode color scheme."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:132
+msgid ""
+"Selects the style of colors for articles displayed in reader mode. Possible "
+"values are “light” (dark text on light background) and “dark” (light text on "
+"dark background). This setting is ignored on systems that provide a system-"
+"wide dark style preference, such as GNOME 42 and newer."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:138
+msgid "Minimum font size"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:142
+msgid "Use system fonts"
+msgstr "Süsteemi kirjatüüpide kasutamine"
+
+#: data/com.oculusdesktop.web.gschema.xml:143
+#, fuzzy
+msgid "Use the system font settings."
+msgstr "_Süsteemi kirjatüüpide kasutamine"
+
+#: data/com.oculusdesktop.web.gschema.xml:147
+#, fuzzy
+msgid "Custom sans-serif font"
+msgstr "Ilma seerifiteta kirjatüüp:"
+
+#: data/com.oculusdesktop.web.gschema.xml:148
+msgid ""
+"A value to be used to override sans-serif desktop font when use-gnome-fonts "
+"is set."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:152
+#, fuzzy
+msgid "Custom serif font"
+msgstr "Ilma seerifiteta kirjatüüp:"
+
+#: data/com.oculusdesktop.web.gschema.xml:153
+msgid ""
+"A value to be used to override serif desktop font when use-gnome-fonts is "
+"set."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:157
+#, fuzzy
+msgid "Custom monospace font"
+msgstr "Kindla laiusega kirjatüüp:"
+
+#: data/com.oculusdesktop.web.gschema.xml:158
+msgid ""
+"A value to be used to override monospace desktop font when use-gnome-fonts "
+"is set."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:162
+msgid "Use a custom CSS"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:163
+msgid "Use a custom CSS file to modify websites own CSS."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:167
+msgid "Use a custom JS"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:168
+msgid "Use a custom JS file to modify websites."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:172
+msgid "Enable spell checking"
+msgstr "Õigekirjakontrolli lubamine"
+
+#: data/com.oculusdesktop.web.gschema.xml:173
+msgid "Spell check any text typed in editable areas."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:177
+#, fuzzy
+msgid "Default encoding"
+msgstr "Teksti kodeering"
+
+#: data/com.oculusdesktop.web.gschema.xml:178
+msgid ""
+"Default encoding. Accepted values are the ones WebKitGTK can understand."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:182
+#: src/resources/gtk/prefs-general-page.blp:207
 msgid "Languages"
 msgstr "Keeled"
 
-msgid "Spell checking"
-msgstr "Õigekirjakontroll"
+#: data/com.oculusdesktop.web.gschema.xml:183
+msgid ""
+"Preferred languages. Array of locale codes or “system” to use current locale."
+msgstr ""
 
-msgid "_Enable spell checking"
-msgstr "Õ_igekirjakontrolli lubamine"
+#: data/com.oculusdesktop.web.gschema.xml:187
+#, fuzzy
+msgid "Allow popups"
+msgstr "_Hüpikakende lubamine"
 
-msgid "Language"
-msgstr "Keel"
+#: data/com.oculusdesktop.web.gschema.xml:188
+msgid ""
+"Allow sites to open new windows using JavaScript (if JavaScript is enabled)."
+msgstr ""
 
-msgctxt "file type"
-msgid "Unknown"
-msgstr "Tundmatu"
+#: data/com.oculusdesktop.web.gschema.xml:192
+msgid "Hide cookie banner"
+msgstr ""
 
-msgid "Web Inspector"
-msgstr "Veebiinspektor"
+#: data/com.oculusdesktop.web.gschema.xml:193
+msgid "Hide cookie banners."
+msgstr ""
 
-msgid "Epiphany can't be used now. Initialization failed."
-msgstr "Epiphany kasutamine pole hetkel võimalik. Tõrge lähtestamisel."
+#: data/com.oculusdesktop.web.gschema.xml:197
+#, fuzzy
+msgid "User agent"
+msgstr "Kasutajanimi"
 
+#: data/com.oculusdesktop.web.gschema.xml:198
+msgid ""
+"String that will be used as user agent, to identify the browser to the web "
+"servers."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:202
+#, fuzzy
+msgid "Enable adblock"
+msgstr "Lubatud"
+
+#: data/com.oculusdesktop.web.gschema.xml:203
+msgid ""
+"Whether to block the embedded advertisements that web pages might want to "
+"show."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:207
+msgid "Remember passwords"
+msgstr "Paroolide meeldejätmine"
+
+#: data/com.oculusdesktop.web.gschema.xml:208
+msgid "Whether to store and prefill passwords in websites."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:212
+msgid "Autofill form data"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:213
+msgid "Whether to auto fill form data in websites."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:217
+msgid "Enable site-specific quirks"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:218
+msgid ""
+"Enable quirks to make specific websites work better. You might want to "
+"disable this setting if debugging a specific issue."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:222
+msgid "Enable Intelligent Tracking Prevention (ITP)"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:223
+msgid "Whether to enable Intelligent Tracking Prevention."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:227
+msgid "Allow websites to store local website data"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:228
+msgid ""
+"Whether to allow websites to store cookies, local storage data, and "
+"IndexedDB databases. Disabling this will break many websites."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:232
+msgid "Default zoom level for new pages"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:236
+msgid "Default reader mode zoom level."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:237
+msgid "Sets the zoom level for reader mode pages."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:241
+msgid "Enable autosearch"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:242
+msgid ""
+"Whether to automatically search the web when something that does not look "
+"like a URL is entered in the address bar. If this setting is disabled, "
+"everything will be loaded as a URL unless a search engine is explicitly "
+"selected from the dropdown menu."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:246
+msgid "Enable mouse gestures"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:247
+msgid ""
+"Whether to enable mouse gestures. Mouse gestures are based on Opera’s "
+"behaviour and are activated using the middle mouse button + gesture."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:251
+msgid "Enable navigation gestures"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:252
+msgid "Whether to enable back and forward navigation gestures."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:256
+#, fuzzy
+msgid "Last upload directory"
+msgstr "Kataloogi valimine"
+
+#: data/com.oculusdesktop.web.gschema.xml:257
+msgid "Keep track of last upload directory"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:261
+msgid "Last download directory"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:262
+msgid "Keep track of last download directory"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:266
+msgid "Hardware acceleration policy"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:267
+msgid ""
+"Whether to enable hardware acceleration. Possible values are “always” and "
+"“never”. Hardware acceleration may be required to achieve acceptable "
+"performance on embedded devices, but increases memory usage requirements and "
+"could expose severe hardware-specific graphics driver bugs."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:271
+msgid "Always ask for download directory"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:272
+msgid "Whether to present a directory chooser dialog for every download."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:276
+msgid "Enable immediately switch to new open tab"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:277
+msgid "Whether to automatically switch to a new open tab."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:281
+msgid "Show developer actions"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:282
+msgid ""
+"Whether to show developer context menu actions. This allows use of the Page "
+"Source and Inspect Element actions."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:286
+msgid "Always show full URL"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:287
+msgid "Whether to show the full URL in the address bar even when unfocused."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:291
+#, fuzzy
+msgid "Automatically open URIs"
+msgstr "_Allalaaditud failide automaatne avamine"
+
+#: data/com.oculusdesktop.web.gschema.xml:292
+msgid "This is a permission map of security origins to URL schemes."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:298
+msgid "Web application additional URLs"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:299
+#, fuzzy
+msgid "The list of URLs that should be opened by the web application"
+msgstr "Paigaldatud veebirakenduste loend"
+
+#: data/com.oculusdesktop.web.gschema.xml:303
+msgid "Show navigation buttons in WebApp"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:304
+msgid "Whether to show buttons for navigation in WebApp."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:308
+msgid "Run in background"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:309
+msgid ""
+"If enabled, application continues running in the background after closing "
+"the window."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:313
+msgid "WebApp is system-wide"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:314
+msgid "If enabled, application cannot be edited or removed."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:320
+#, fuzzy
+msgid "The downloads folder"
+msgstr "Allalaadimiste _kataloog:"
+
+#: data/com.oculusdesktop.web.gschema.xml:321
+msgid ""
+"The path of the folder where to download files to; or “Downloads” to use the "
+"default downloads folder, or “Desktop” to use the desktop folder."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:328
+msgid "Window position"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:329
+msgid ""
+"The position to use for a new window that is not restored from a previous "
+"session."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:333
+msgid "Window size"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:334
+msgid ""
+"The size to use for a new window that is not restored from a previous "
+"session."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:338
+msgid "Is maximized"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:339
+msgid ""
+"Whether a new window that is not restored from a previous session should be "
+"initially maximized."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:354
+msgid "Disable forward and back buttons"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:355
+msgid ""
+"If set to “true”, forward and back buttons are disabled, preventing users "
+"from accessing immediate browser history"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:378
+msgid "Decision to apply when microphone permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:379
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to access the user’s microphone. The “undecided” default means the browser "
+"needs to ask the user for permission, while “allow” and “deny” tell it to "
+"automatically make the decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:383
+msgid ""
+"Decision to apply when geolocation permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:384
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to access the user’s location. The “undecided” default means the browser "
+"needs to ask the user for permission, while “allow” and “deny” tell it to "
+"automatically make the decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:388
+msgid ""
+"Decision to apply when notification permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:389
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to show notifications. The “undecided” default means the browser needs to "
+"ask the user for permission, while “allow” and “deny” tell it to "
+"automatically make the decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:393
+msgid ""
+"Decision to apply when save password permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:394
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to save passwords. The “undecided” default means the browser needs to ask "
+"the user for permission, while “allow” and “deny” tell it to automatically "
+"make the decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:398
+msgid "Decision to apply when webcam permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:399
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to access the user’s webcam. The “undecided” default means the browser needs "
+"to ask the user for permission, while “allow” and “deny” tell it to "
+"automatically make the decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:403
+msgid "Decision to apply when display permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:404
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to access the user’s display. The “undecided” default means the browser "
+"needs to ask the user for permission, while “allow” and “deny” tell it to "
+"automatically make the decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:408
+msgid ""
+"Decision to apply when advertisement permission is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:409
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to allow advertisements. The “undecided” default means the browser global "
+"setting is used, while “allow” and “deny” tell it to automatically make the "
+"decision upon request."
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:413
+msgid "Decision to apply when an autoplay policy is requested for this host"
+msgstr ""
+
+#: data/com.oculusdesktop.web.gschema.xml:414
+msgid ""
+"This option is used to save whether a given host has been given permission "
+"to autoplay. The “undecided” default means to allow autoplay of muted media, "
+"while “allow” and “deny” tell it to allow / deny all requests to autoplay "
+"media respectively."
+msgstr ""
+
+#: embed/ephy-about-handler.vala:93 embed/ephy-about-handler.vala:95
+msgid "Memory usage"
+msgstr "Mälukasutus"
+
+#: embed/ephy-about-handler.vala:111
+#, c-format
+msgid "Version %s"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:113
+msgid "Oculus Web Technology Preview"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:129
+msgid "About Oculus Web"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:133
+msgid "A simple, clean, beautiful view of the web"
+msgstr ""
+
+#. Displayed when opening applications without any installed web apps.
+#: embed/ephy-about-handler.vala:173 embed/ephy-about-handler.vala:176
+#: embed/ephy-about-handler.vala:229 embed/ephy-about-handler.vala:241
+msgid "Apps"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:177
+#, fuzzy
+msgid "List of installed web apps"
+msgstr "Paigaldatud veebirakenduste loend"
+
+#. Translators: Desktop notification when a new web app is created.
+#: embed/ephy-about-handler.vala:218 src/window-commands.vala:879
+msgid "Launch"
+msgstr "Käivita"
+
+#: embed/ephy-about-handler.vala:218
+msgid "Delete"
+msgstr "Kustuta"
+
+#. Note for translators: this refers to the installation date.
+#: embed/ephy-about-handler.vala:220
+msgid "Installed on:"
+msgstr "Paigaldatud:"
+
+#: embed/ephy-about-handler.vala:241
+msgid ""
+"You can add your favorite website by clicking <b>Install as Web App…</b> "
+"within the page menu."
+msgstr ""
+
+#. Displayed when opening the browser for the first time.
+#: embed/ephy-about-handler.vala:311
+msgid "Welcome to Oculus Web"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:311
+msgid "Start browsing and your most-visited sites will appear here."
+msgstr ""
+
+#: embed/ephy-about-handler.vala:337
+#: embed/web-process-extension/resources/js/overview.js:165
+#, fuzzy
+msgid "Remove from overview"
+msgstr "Kustuta see selle teema alt"
+
+#: embed/ephy-about-handler.vala:338
+#: embed/web-process-extension/resources/js/overview.js:174
+#: embed/web-process-extension/resources/js/overview.js:313
+msgid "Unpin from overview"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:338
+#: embed/web-process-extension/resources/js/overview.js:174
+#: embed/web-process-extension/resources/js/overview.js:317
+msgid "Pin to overview"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:393 embed/ephy-about-handler.vala:394
+msgid "Private Browsing"
+msgstr ""
+
+#: embed/ephy-about-handler.vala:395
+msgid ""
+"You are currently browsing incognito. Pages viewed in this mode will not "
+"show up in your browsing history and all stored information will be cleared "
+"when you close the window. Files you download will be kept."
+msgstr ""
+
+#: embed/ephy-about-handler.vala:396
+msgid ""
+"Incognito mode hides your activity only from people using this computer."
+msgstr ""
+
+#: embed/ephy-about-handler.vala:397
+msgid ""
+"It will not hide your activity from your employer if you are at work. Your "
+"internet service provider, your government, other governments, the websites "
+"that you visit, and advertisers on these websites may still be tracking you."
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:242
+#, c-format
+msgid "Please enter PIN for %s, to authenticate at %s:%d."
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:246
+msgid "PIN required"
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:249
+#: embed/ephy-client-certificate-manager.vala:348 embed/ephy-download.vala:298
+#: embed/ephy-web-view.vala:1499 src/ephy-history-dialog.vala:658
+#: src/ephy-passwords-view.vala:141 src/ephy-shell.vala:445
+#: src/ephy-window.vala:458 src/ephy-window.vala:1477
+#: src/preferences/autofill-view.vala:301
+#: src/preferences/prefs-general-page.vala:433
+#: src/resources/gtk/bookmark-properties.blp:29
+#: src/resources/gtk/history-dialog.blp:55 src/window-commands.vala:150
+#: src/window-commands.vala:235 src/window-commands.vala:945
+#: src/window-commands.vala:1212 src/window-commands.vala:1916
+msgid "_Cancel"
+msgstr "Tühista"
+
+#: embed/ephy-client-certificate-manager.vala:250
+msgid "_Login"
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:256
+msgid "PIN"
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:338
+#, c-format
+msgid ""
+"The website %s:%d requests that you provide a certificate for authentication "
+"for %s."
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:341
+#, c-format
+msgid ""
+"The website %s:%d requests that you provide a certificate for authentication."
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:345
+msgid "Select certificate"
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:349 src/window-commands.vala:239
+#, fuzzy
+msgid "_Select"
+msgstr "_Vali kõik"
+
+#: embed/ephy-client-certificate-manager.vala:382
+#, fuzzy
+msgid "Remember Decision"
+msgstr "Paroolide _meeldejätmine"
+
+#: embed/ephy-client-certificate-manager.vala:385
+msgid "Never"
+msgstr ""
+
+#: embed/ephy-client-certificate-manager.vala:386
+#, fuzzy
+msgid "For Session"
+msgstr "_Taasta seanss"
+
+#: embed/ephy-client-certificate-manager.vala:387
+msgid "Permanently"
+msgstr ""
+
+#: embed/ephy-download.vala:295
+#, fuzzy
+msgid "Download Requested"
+msgstr "Allalaadimised"
+
+#: embed/ephy-download.vala:299
+#, fuzzy
+msgid "_Download"
+msgstr "Allalaadimised"
+
+#. Type
+#: embed/ephy-download.vala:310
+#, fuzzy, c-format
+msgid "Type: %s (%s)"
+msgstr "%s (%s)"
+
+#. Source
+#: embed/ephy-download.vala:318
+#, c-format
+msgid "Source: %s"
+msgstr ""
+
+#. Question
+#: embed/ephy-download.vala:326
+msgid "Where do you want to save the file?"
+msgstr ""
+
+#. Translators: a desktop notification when a download finishes.
+#: embed/ephy-download.vala:440
+#, fuzzy, c-format
+msgid "Finished downloading %s"
+msgstr "Viga allalaadimisel: %s"
+
+#. Translators: the title of the notification.
+#: embed/ephy-download.vala:442 src/ephy-window.vala:2635
+#, fuzzy
+msgid "Download finished"
+msgstr "Laadi link alla"
+
+#: embed/ephy-download.vala:610 src/preferences/prefs-general-page.vala:561
+msgid "Select a Directory"
+msgstr "Kataloogi valimine"
+
+#: embed/ephy-download.vala:619
+#, fuzzy
+msgid "Select the Destination"
+msgstr "Kataloogi valimine"
+
+#: embed/ephy-embed-autofill.vala:82
+msgid "Autofill All Fields"
+msgstr ""
+
+#: embed/ephy-embed-autofill.vala:87
+msgid "Autofill Personal Fields"
+msgstr ""
+
+#: embed/ephy-embed-autofill.vala:92
+msgid "Fill This Field"
+msgstr ""
+
+#: embed/ephy-embed-autofill.vala:96
+msgid "Do Not Autofill"
+msgstr ""
+
+#. Titles of the blank and new tab pages
+#: embed/ephy-embed-defines.vala:17
+msgid "Blank page"
+msgstr "Tühi leht"
+
+#: embed/ephy-embed-defines.vala:18 src/resources/gtk/action-bar-start.blp:104
+msgid "New Tab"
+msgstr "Uus kaart"
+
+#: embed/ephy-embed-shell.vala:554
+#, c-format
+msgid "URI %s not authorized to access Oculus Web resource %s"
+msgstr ""
+
+#: embed/ephy-embed-utils.vala:73
 #, c-format
 msgid "Send an email message to “%s”"
 msgstr "E-posti saatmine aadressile „%s“"
 
+#. TRANSLATORS: This string is part of the previous translatable string.
+#. * It is appended for each extraneous mailto: URI email address. For
+#. * example if you have mailto:foo@example.com,bar@example.com,baz@example.com
+#. * it will show
+#. * Send an email to “foo@example.com”, “bar@example.com”, “baz@example.com”
+#. * when you hover such link, at the same place as regular URLs when you hover
+#. * a link in a web page.
+#.
+#: embed/ephy-embed-utils.vala:84
+#, fuzzy, c-format
+msgid ", “%s”"
+msgstr "Näita „%s“"
+
+#. Translators: this means WebDriver control.
+#: embed/ephy-embed.vala:149
+msgid "Oculus Web is being controlled by automation"
+msgstr ""
+
+#. Translators: 'ESC' and 'F11' are keyboard keys.
+#: embed/ephy-embed.vala:368
+#, c-format
+msgid "Press %s to exit fullscreen"
+msgstr ""
+
+#: embed/ephy-embed.vala:368
+msgid "ESC"
+msgstr ""
+
+#: embed/ephy-embed.vala:368
+msgid "F11"
+msgstr ""
+
+#: embed/ephy-encodings.vala:40
 msgid "Arabic (_IBM-864)"
 msgstr "Araabia (_IBM-864)"
 
+#: embed/ephy-encodings.vala:41
 msgid "Arabic (ISO-_8859-6)"
 msgstr "Araabia (ISO-_8859-6)"
 
+#: embed/ephy-encodings.vala:42
 msgid "Arabic (_MacArabic)"
 msgstr "Araabia (_MacArabic)"
 
+#: embed/ephy-encodings.vala:43
 msgid "Arabic (_Windows-1256)"
 msgstr "Araabia (_Windows-1256)"
 
+#: embed/ephy-encodings.vala:44
 msgid "Baltic (_ISO-8859-13)"
 msgstr "Balti (_ISO-8859-13)"
 
+#: embed/ephy-encodings.vala:45
 msgid "Baltic (I_SO-8859-4)"
 msgstr "Balti (I_SO-8859-4)"
 
+#: embed/ephy-encodings.vala:46
 msgid "Baltic (_Windows-1257)"
 msgstr "Balti (_Windows-1257)"
 
+#: embed/ephy-encodings.vala:47
 msgid "_Armenian (ARMSCII-8)"
 msgstr "_Armeenia (ARMSCII-8)"
 
+#: embed/ephy-encodings.vala:48
 msgid "_Georgian (GEOSTD8)"
 msgstr "_Gruusia (GEOSTD8)"
 
+#: embed/ephy-encodings.vala:49
 msgid "Central European (_IBM-852)"
 msgstr "Kesk-Euroopa (_IBM-852)"
 
+#: embed/ephy-encodings.vala:50
 msgid "Central European (I_SO-8859-2)"
 msgstr "Kesk-Euroopa (I_SO-8859-2)"
 
+#: embed/ephy-encodings.vala:51
 msgid "Central European (_MacCE)"
 msgstr "Kesk-Euroopa (_MacCE)"
 
+#: embed/ephy-encodings.vala:52
 msgid "Central European (_Windows-1250)"
 msgstr "Kesk-Euroopa (_Windows-1250)"
 
+#: embed/ephy-encodings.vala:53
 msgid "Chinese Simplified (_GB18030)"
 msgstr "Hiina lihtsustatud (_GB18030)"
 
+#: embed/ephy-encodings.vala:54
 msgid "Chinese Simplified (G_B2312)"
 msgstr "Hiina lihtsustatud (G_B2312)"
 
+#: embed/ephy-encodings.vala:55
 msgid "Chinese Simplified (GB_K)"
 msgstr "Hiina lihtsustatud (GB_K)"
 
+#: embed/ephy-encodings.vala:56
 msgid "Chinese Simplified (_HZ)"
 msgstr "Hiina lihtsustatud (_HZ)"
 
+#: embed/ephy-encodings.vala:57
 msgid "Chinese Simplified (_ISO-2022-CN)"
 msgstr "Hiina lihtsustatud (_ISO-2022-CN)"
 
+#: embed/ephy-encodings.vala:58
 msgid "Chinese Traditional (Big_5)"
 msgstr "Hiina traditsiooniline (Big_5)"
 
+#: embed/ephy-encodings.vala:59
 msgid "Chinese Traditional (Big5-HK_SCS)"
 msgstr "Hiina traditsiooniline (Big5-HK_SCS)"
 
+#: embed/ephy-encodings.vala:60
 msgid "Chinese Traditional (_EUC-TW)"
 msgstr "Hiina traditsiooniline (_EUC-TW)"
 
+#: embed/ephy-encodings.vala:61
 msgid "Cyrillic (_IBM-855)"
 msgstr "Kirillitsa (_IBM-855)"
 
+#: embed/ephy-encodings.vala:62
 msgid "Cyrillic (I_SO-8859-5)"
 msgstr "Kirillitsa (I_SO-8859-5)"
 
+#: embed/ephy-encodings.vala:63
 msgid "Cyrillic (IS_O-IR-111)"
 msgstr "Kirillitsa (IS_O-IR-111)"
 
+#: embed/ephy-encodings.vala:64
 msgid "Cyrillic (_KOI8-R)"
 msgstr "Kirillitsa (_KOI8-R)"
 
+#: embed/ephy-encodings.vala:65
 msgid "Cyrillic (_MacCyrillic)"
 msgstr "Kirillits (_MacCyrillic)"
 
+#: embed/ephy-encodings.vala:66
 msgid "Cyrillic (_Windows-1251)"
 msgstr "Kirillitsa (_Windows-1251)"
 
+#: embed/ephy-encodings.vala:67
 msgid "Cyrillic/_Russian (IBM-866)"
 msgstr "Kirillitsa/_Vene (IBM-866)"
 
+#: embed/ephy-encodings.vala:68
 msgid "Greek (_ISO-8859-7)"
 msgstr "Kreeka (_ISO-8859-7)"
 
+#: embed/ephy-encodings.vala:69
 msgid "Greek (_MacGreek)"
 msgstr "Kreeka (_MacGreek)"
 
+#: embed/ephy-encodings.vala:70
 msgid "Greek (_Windows-1253)"
 msgstr "Kreeka (_Windows-1253)"
 
+#: embed/ephy-encodings.vala:71
 msgid "Gujarati (_MacGujarati)"
 msgstr "Gujarati (_MacGujarati)"
 
+#: embed/ephy-encodings.vala:72
 msgid "Gurmukhi (Mac_Gurmukhi)"
 msgstr "Gurmuki (Mac_Gurmukhi)"
 
+#: embed/ephy-encodings.vala:73
 msgid "Hindi (Mac_Devanagari)"
 msgstr "Hindi (Mac_Devanagari)"
 
+#: embed/ephy-encodings.vala:74
 msgid "Hebrew (_IBM-862)"
 msgstr "Heebrea (_IBM-862"
 
+#: embed/ephy-encodings.vala:75
 msgid "Hebrew (IS_O-8859-8-I)"
 msgstr "Heebrea (IS_O-8859-8-I)"
 
+#: embed/ephy-encodings.vala:76
 msgid "Hebrew (_MacHebrew)"
 msgstr "Heebrea (_MacHebrew)"
 
+#: embed/ephy-encodings.vala:77
 msgid "Hebrew (_Windows-1255)"
 msgstr "Heebrea (_Windows-1255)"
 
+#: embed/ephy-encodings.vala:78
 msgid "_Visual Hebrew (ISO-8859-8)"
 msgstr "_Visuaalne Heebrea (ISO-8859-8)"
 
+#: embed/ephy-encodings.vala:79
 msgid "Japanese (_EUC-JP)"
 msgstr "Jaapani (_EUC-JP)"
 
+#: embed/ephy-encodings.vala:80
 msgid "Japanese (_ISO-2022-JP)"
 msgstr "Jaapani (_ISO-2022-JP)"
 
+#: embed/ephy-encodings.vala:81
 msgid "Japanese (_Shift-JIS)"
 msgstr "Jaapani (_Shift-JIS)"
 
+#: embed/ephy-encodings.vala:82
 msgid "Korean (_EUC-KR)"
 msgstr "Korea (_EUC-KR)"
 
+#: embed/ephy-encodings.vala:83
 msgid "Korean (_ISO-2022-KR)"
 msgstr "Korea (_ISO-2022-KR)"
 
+#: embed/ephy-encodings.vala:84
 msgid "Korean (_JOHAB)"
 msgstr "Korea (_JOHAB)"
 
+#: embed/ephy-encodings.vala:85
 msgid "Korean (_UHC)"
 msgstr "Korea (_UHC)"
 
+#: embed/ephy-encodings.vala:86
 msgid "_Celtic (ISO-8859-14)"
 msgstr "_Keldi (ISO-8859-14)"
 
+#: embed/ephy-encodings.vala:87
 msgid "_Icelandic (MacIcelandic)"
 msgstr "_Islandi (MacIcelandic)"
 
+#: embed/ephy-encodings.vala:88
 msgid "_Nordic (ISO-8859-10)"
 msgstr "_Põhjamaade (ISO-8859-10)"
 
+#: embed/ephy-encodings.vala:89
 msgid "_Persian (MacFarsi)"
 msgstr "_Pärsia (MacFarsi)"
 
+#: embed/ephy-encodings.vala:90
 msgid "Croatian (Mac_Croatian)"
 msgstr "Horvaatia (Mac_Croatian)"
 
+#: embed/ephy-encodings.vala:91
 msgid "_Romanian (MacRomanian)"
 msgstr "_Rumeenia (MacRomanian)"
 
+#: embed/ephy-encodings.vala:92
 msgid "R_omanian (ISO-8859-16)"
 msgstr "Ru_meenia (ISO-8859-16)"
 
+#: embed/ephy-encodings.vala:93
 msgid "South _European (ISO-8859-3)"
 msgstr "Lõuna-_Euroopa (ISO-8859-3)"
 
+#: embed/ephy-encodings.vala:94
 msgid "Thai (TIS-_620)"
 msgstr "Tai (TIS-_620)"
 
+#: embed/ephy-encodings.vala:95
 msgid "Thai (IS_O-8859-11)"
 msgstr "Tai (IS_O-8859-11)"
 
+#: embed/ephy-encodings.vala:96
 msgid "_Thai (Windows-874)"
 msgstr "_Tai (Windows-874)"
 
+#: embed/ephy-encodings.vala:97
 msgid "Turkish (_IBM-857)"
 msgstr "Türgi (_IBM-857)"
 
+#: embed/ephy-encodings.vala:98
 msgid "Turkish (I_SO-8859-9)"
 msgstr "Türgi (I_SO-8859-9)"
 
+#: embed/ephy-encodings.vala:99
 msgid "Turkish (_MacTurkish)"
 msgstr "Türgi (_MacTurkish)"
 
+#: embed/ephy-encodings.vala:100
 msgid "Turkish (_Windows-1254)"
 msgstr "Türgi (_Windows-1254)"
 
+#: embed/ephy-encodings.vala:101
 msgid "Unicode (UTF-_8)"
 msgstr "Unikood (UTF-_8)"
 
+#: embed/ephy-encodings.vala:102
 msgid "Cyrillic/Ukrainian (_KOI8-U)"
 msgstr "Kirillits/Ukraina (_KOI8-U)"
 
+#: embed/ephy-encodings.vala:103
 msgid "Cyrillic/Ukrainian (Mac_Ukrainian)"
 msgstr "Kirillits/Ukraina (Mac_Ukrainian)"
 
+#: embed/ephy-encodings.vala:104
 msgid "Vietnamese (_TCVN)"
 msgstr "Vietnami (_TCVN)"
 
+#: embed/ephy-encodings.vala:105
 msgid "Vietnamese (_VISCII)"
 msgstr "Vietnami (_VISCII)"
 
+#: embed/ephy-encodings.vala:106
 msgid "Vietnamese (V_PS)"
 msgstr "Vietnami (V_PS)"
 
+#: embed/ephy-encodings.vala:107
 msgid "Vietnamese (_Windows-1258)"
 msgstr "Vietnami (_Windows-1258)"
 
+#: embed/ephy-encodings.vala:108
 msgid "Western (_IBM-850)"
 msgstr "Lääne (_IBM-850)"
 
+#: embed/ephy-encodings.vala:109
 msgid "Western (_ISO-8859-1)"
 msgstr "Lääne (_ISO-8859-1)"
 
+#: embed/ephy-encodings.vala:110
 msgid "Western (IS_O-8859-15)"
 msgstr "Lääne (IS_O-8859-15)"
 
+#: embed/ephy-encodings.vala:111
 msgid "Western (_MacRoman)"
 msgstr "Lääne (_MacRoman)"
 
+#: embed/ephy-encodings.vala:112
 msgid "Western (_Windows-1252)"
 msgstr "Lääne (_Windows-1252)"
 
-#. the following encodings are so rarely used that we don't want to pollute the "related"
-#. * part of the encodings menu with them, so we set the language group to 0 here
+#. The following encodings are so rarely used that we don't want to
+#. * pollute the "related" part of the encodings menu with them, so we
+#. * set the language group to 0 here.
 #.
+#: embed/ephy-encodings.vala:117
 msgid "English (_US-ASCII)"
 msgstr "Inglise (_US-ASCII)"
 
+#: embed/ephy-encodings.vala:118
 msgid "Unicode (UTF-_16 BE)"
 msgstr "Unikood (UTF-_16 BE)"
 
+#: embed/ephy-encodings.vala:119
 msgid "Unicode (UTF-1_6 LE)"
 msgstr "Unikood (UTF-1_6 LE )"
 
+#: embed/ephy-encodings.vala:120
 msgid "Unicode (UTF-_32 BE)"
 msgstr "Unikood (UTF-_32 BE)"
 
+#: embed/ephy-encodings.vala:121
 msgid "Unicode (UTF-3_2 LE)"
 msgstr "Unikood (UTF-3_2 LE)"
 
-#. translators: this is the title that an unknown encoding will
+#. Translators: this is the title that an unknown encoding will
 #. * be displayed as.
 #.
+#: embed/ephy-encodings.vala:177
 #, c-format
 msgid "Unknown (%s)"
 msgstr "Tundmatu (%s)"
 
-msgid "All"
-msgstr "Kõik"
-
-msgid "Others"
-msgstr "Teised"
-
-msgid "Local files"
-msgstr "Kohalikud failid"
-
-msgid "Installed plugins"
-msgstr "Paigaldatud pluginad"
-
-msgid "Enabled"
-msgstr "Lubatud"
-
-msgid "Yes"
-msgstr "Jah"
-
-msgid "No"
-msgstr "Ei"
-
-msgid "MIME type"
-msgstr "MIME tüüp"
-
-msgid "Description"
-msgstr "Kirjeldus"
-
-msgid "Suffixes"
-msgstr "Sufiksid"
-
-msgid "Memory usage"
-msgstr "Mälukasutus"
-
-msgid "Applications"
-msgstr "Rakendused"
-
-msgid "List of installed web applications"
-msgstr "Paigaldatud veebirakenduste loend"
-
-#. Note for translators: this refers to the installation date.
-msgid "Installed on:"
-msgstr "Paigaldatud:"
-
-#. characters
-#. ms
-#. RELOAD_DELAY * RELOAD_DELAY_MAX_TICKS = 10 s
-msgid "Blank page"
-msgstr "Tühi leht"
-
-msgid "_Not now"
-msgstr "_Mitte praegu"
-
-msgid "_Store password"
-msgstr "_Salvesta parool"
-
-# pisut naljakas paistab see "Kas soovid salvestada parooli kasutajale gnome@gmail.com serveris mail.google.com?
-# enne oli "Kas soovid kasutaja gnome@gmail.com jaoks mail.google.com parooli salvestada?"
-#. Translators: The first %s is the username and the second one is the
-#. * hostname where this is happening. Example: gnome@gmail.com and
-#. * mail.google.com.
-#.
-#, c-format
-msgid ""
-"<big>Would you like to store the password for <b>%s</b> in <b>%s</b>?</big>"
+#: embed/ephy-find-toolbar.vala:74
+msgid "Type to search…"
 msgstr ""
-"<big>Kas soovid salvestada parooli kasutajale <b>%s</b> serveris <b>%s</b>?</"
-"big>"
 
-#. Translators: Geolocation policy for a specific site.
-msgid "Deny"
-msgstr "Keela"
+#: embed/ephy-find-toolbar.vala:80
+msgid "Find previous occurrence of the search string"
+msgstr "Otsi otsingufraasi eelmist esinemist"
 
-#. Translators: Geolocation policy for a specific site.
-msgid "Allow"
-msgstr "Luba"
+#: embed/ephy-find-toolbar.vala:87
+msgid "Find next occurrence of the search string"
+msgstr "Otsi otsingufraasi järgmist esinemist"
 
-#, c-format
-msgid "The page at <b>%s</b> wants to know your location."
-msgstr "Aadressil <b>%s</b> asuv leht soovib teada sinu asukohta."
+#: embed/ephy-find-toolbar.vala:107
+msgid "_Case Sensitive"
+msgstr "_Tõstutundlik"
 
-msgid "None specified"
-msgstr "Pole määratud"
-
-#, c-format
-msgid "Oops! Error loading %s"
-msgstr "Uups! Viga %s laadimisel"
-
-msgid "Oops! It was not possible to show this website"
-msgstr "Uups! Selle veebilehe näitamine osutus võimatuks"
-
-#, c-format
-msgid ""
-"<p>The website at <strong>%s</strong> seems to be unavailable. The precise "
-"error was:</p><p><em>%s</em></p><p>It could be temporarily switched off or "
-"moved to a new address. Don't forget to check that your internet connection "
-"is working correctly.</p>"
+#: embed/ephy-find-toolbar.vala:108
+msgid "Match Whole _Word Only"
 msgstr ""
-"<p>Veebisait aadressil <strong>%s</strong> ei pruugi olla saadaval, täpne "
-"veateade oli:</p><p><em>%s</em>.</p><p>Leht võib olla ajutiselt välja "
-"lülitatud või on muudetud selle aadressi. Igaks juhuks kontrolli kas "
-"internetiühendus töötab korralikult.</p>"
 
-msgid "Try again"
-msgstr "Proovi uuesti"
-
-msgid "Oops! This site might have caused the web browser to close unexpectedly"
-msgstr "Uups! See sait võis põhjustata veebilehitseja ootamatu sulgumise"
-
-#, c-format
-msgid ""
-"<p>This page was loading when the web browser closed unexpectedly.</"
-"p><p>This might happen again if you reload the page. If it does, please "
-"report the problem to the <strong>%s</strong> developers.</p>"
+#: embed/ephy-find-toolbar.vala:110
+msgid "Search Options"
 msgstr ""
-"<p>Veebisirvija sulgus ootamatult selle lehe laadimise ajal.</p><p>See võib "
-"selle lehe uuestilaadimise ajal jälle juhtuda. Juhul kui nii läheb, siis "
-"palun teavita probleemist <strong>%s</strong> arendajaid.</p>"
 
-msgid "Load again anyway"
-msgstr "Laadi ikkagi uuesti"
-
+#. Can't assert because user could theoretically input something weird
+#: embed/ephy-reader-handler.vala:211 embed/ephy-view-source-handler.vala:155
 #, c-format
-msgid "http://www.google.com/search?q=%s&ie=UTF-8&oe=UTF-8"
-msgstr "http://www.google.ee/search?q=%s&ie=UTF-8&oe=UTF-8&hl=et"
+msgid "%s is not a valid URI"
+msgstr ""
 
-msgid "Plugins"
-msgstr "Pluginad"
+#: embed/ephy-search-entry.vala:109
+#, fuzzy
+msgid "Text not found"
+msgstr "Ei leitud"
+
+#: embed/ephy-search-entry.vala:113
+msgid "Search wrapped back to the top"
+msgstr ""
+
+#: embed/ephy-web-view.vala:419 lib/ephy-file-dialog-utils.vala:43
+msgid "All files"
+msgstr "Kõik failid"
+
+#: embed/ephy-web-view.vala:425 lib/ephy-file-dialog-utils.vala:31
+msgid "All supported types"
+msgstr "Kõik toetatud tüübid"
+
+#. Translators: Message appears when insecure password form is focused.
+#: embed/ephy-web-view.vala:672
+msgid "This form is not secure ‒ passwords will not be kept private"
+msgstr ""
+
+#: embed/ephy-web-view.vala:673 embed/ephy-web-view.vala:2884
+msgid "_Dismiss"
+msgstr ""
+
+#: embed/ephy-web-view.vala:870
+msgid "Web process crashed"
+msgstr ""
+
+#: embed/ephy-web-view.vala:873
+msgid "Web process terminated due to exceeding memory limit"
+msgstr ""
+
+#: embed/ephy-web-view.vala:876
+msgid "Web process terminated by API request"
+msgstr ""
+
+#: embed/ephy-web-view.vala:922
+msgid "Page Unresponsive"
+msgstr ""
+
+#: embed/ephy-web-view.vala:923
+#, c-format
+msgid "The current page “%s” is not responding"
+msgstr ""
+
+#: embed/ephy-web-view.vala:926
+msgid "_Wait"
+msgstr ""
+
+#: embed/ephy-web-view.vala:927
+#, fuzzy
+msgid "Force _Stop"
+msgstr "_Peata"
 
 #. translators: %s here is the address of the web page
+#: embed/ephy-web-view.vala:1134
 #, c-format
 msgid "Loading “%s”…"
 msgstr "„%s“ laadimine…"
 
+#: embed/ephy-web-view.vala:1136 embed/ephy-web-view.vala:1139
 msgid "Loading…"
 msgstr "Laadimine…"
 
-#. Translators: this is the directory name to store auxilary files
-#. * when saving html files.
-#.
+#: embed/ephy-web-view.vala:1495
 #, c-format
-msgid "%s Files"
-msgstr "%s failid"
+msgid ""
+"“%s” will be removed. You will have to re-install the website as an app from "
+"the menu to use it again."
+msgstr ""
 
+#: embed/ephy-web-view.vala:1497
+#, fuzzy
+msgid "Delete Web App?"
+msgstr "Kustutada see teema?"
+
+#: embed/ephy-web-view.vala:1500 src/ephy-passwords-view.vala:142
+#: src/preferences/autofill-view.vala:302
+#: src/resources/gtk/history-dialog.blp:149
+msgid "_Delete"
+msgstr "_Kustuta"
+
+#. Possible error message when a site presents a bad certificate.
+#: embed/ephy-web-view.vala:1891
+msgid ""
+"This website presented identification that belongs to a different website."
+msgstr ""
+
+#. Possible error message when a site presents a bad certificate.
+#: embed/ephy-web-view.vala:1896
+msgid ""
+"This website’s identification is too old to trust. Check the date on your "
+"computer’s calendar."
+msgstr ""
+
+#. Possible error message when a site presents a bad certificate.
+#: embed/ephy-web-view.vala:1901
+msgid "This website’s identification was not issued by a trusted organization."
+msgstr ""
+
+#. Possible error message when a site presents a bad certificate.
+#: embed/ephy-web-view.vala:1906
+msgid ""
+"This website’s identification could not be processed. It may be corrupted."
+msgstr ""
+
+#. Possible error message when a site presents a bad certificate.
+#: embed/ephy-web-view.vala:1911
+msgid ""
+"This website’s identification has been revoked by the trusted organization "
+"that issued it."
+msgstr ""
+
+#. Possible error message when a site presents a bad certificate.
+#: embed/ephy-web-view.vala:1916
+msgid ""
+"This website’s identification cannot be trusted because it uses very weak "
+"encryption."
+msgstr ""
+
+#. Possible error message when a site presents a bad certificate.
+#: embed/ephy-web-view.vala:1921
+msgid ""
+"This website’s identification is only valid for future dates. Check the date "
+"on your computer’s calendar."
+msgstr ""
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#. Combined_stop_reload
+#. Translators: tooltip for the refresh button
+#: embed/ephy-web-view.vala:1960 src/ephy-action-bar-start.vala:58
+#: src/ephy-action-bar-start.vala:154 src/ephy-location-entry.vala:1076
+msgid "Reload"
+msgstr "Laadi uuesti"
+
+#. Mnemonic for the Reload button on browser error pages.
+#: embed/ephy-web-view.vala:1964
+msgctxt "reload-access-key"
+msgid "R"
+msgstr ""
+
+#. The button on the error page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:1969
+#, fuzzy
+msgid "Go Back"
+msgstr "Tagasi"
+
+#. Mnemonic for the Go Back button on the error page.
+#: embed/ephy-web-view.vala:1972
+#, fuzzy
+msgctxt "back-access-key"
+msgid "B"
+msgstr "MB"
+
+#. Page title when a site cannot be loaded due to a network error.
+#. Page title when a site cannot be loaded due to a page crash error.
+#: embed/ephy-web-view.vala:1981 embed/ephy-web-view.vala:2005
+msgid "Problem Loading Page"
+msgstr ""
+
+#. Message title when a site cannot be loaded due to a network error.
+#: embed/ephy-web-view.vala:1984
+msgid "Unable to display this website"
+msgstr ""
+
+#. Error details when a site cannot be loaded due to a network error.
+#: embed/ephy-web-view.vala:1988
 #, c-format
-msgid "File is not a valid .desktop file"
-msgstr "Fail pole korrektne .desktop fail"
+msgid "The site at %s seems to be unavailable."
+msgstr ""
 
+#. Further error details when a site cannot be loaded due to a network error.
+#: embed/ephy-web-view.vala:1990
+msgid ""
+"It may be temporarily inaccessible or moved to a new address. You may wish "
+"to verify that your internet connection is working correctly."
+msgstr ""
+
+#. Technical details when a site cannot be loaded due to a network error.
+#: embed/ephy-web-view.vala:1995
 #, c-format
-msgid "Unrecognized desktop file Version '%s'"
-msgstr "Töölauafaili tundmatu versioon '%s'"
+msgid "The precise error was: %s"
+msgstr ""
 
+#. Message title when a site cannot be loaded due to a page crash error.
+#: embed/ephy-web-view.vala:2008
+msgid "Oops! There may be a problem"
+msgstr ""
+
+#. Error details when a site cannot be loaded due to a page crash error.
+#: embed/ephy-web-view.vala:2012
+#, fuzzy, c-format
+msgid "The page %s may have caused Oculus Web to close unexpectedly."
+msgstr "Uups! See sait võis põhjustata veebilehitseja ootamatu sulgumise"
+
+#. Further error details when a site cannot be loaded due to a page crash error.
+#: embed/ephy-web-view.vala:2016
 #, c-format
-msgid "Starting %s"
-msgstr "Käivitamine: %s"
+msgid "If this happens again, please report the problem to the %s developers."
+msgstr ""
 
+#. Page title when a site cannot be loaded due to a process crash error.
+#: embed/ephy-web-view.vala:2027
+msgid "Problem Displaying Page"
+msgstr ""
+
+#. Message title when a site cannot be loaded due to a process crash error.
+#: embed/ephy-web-view.vala:2030
+msgid "Oops!"
+msgstr ""
+
+#. Error details when a site cannot be loaded due to a process crash error.
+#: embed/ephy-web-view.vala:2033
+msgid ""
+"Something went wrong while displaying this page. Please reload or visit a "
+"different page to continue."
+msgstr ""
+
+#. Page title when web content has become unresponsive.
+#: embed/ephy-web-view.vala:2043
+msgid "Unresponsive Page"
+msgstr ""
+
+#. Message title when web content has become unresponsive.
+#: embed/ephy-web-view.vala:2046
+msgid "Uh-oh!"
+msgstr ""
+
+#. Error details when web content has become unresponsive.
+#: embed/ephy-web-view.vala:2049
+msgid ""
+"This page has been unresponsive for too long. Please reload or visit a "
+"different page to continue."
+msgstr ""
+
+#. Page title when a site is not loaded due to an invalid TLS certificate.
+#: embed/ephy-web-view.vala:2059
+msgid "Security Violation"
+msgstr ""
+
+#. Message title when a site is not loaded due to an invalid TLS certificate.
+#: embed/ephy-web-view.vala:2062
+msgid "This Connection is Not Secure"
+msgstr ""
+
+#. Error details when a site is not loaded due to an invalid TLS certificate.
+#: embed/ephy-web-view.vala:2066
 #, c-format
-msgid "Application does not accept documents on command line"
-msgstr "Rakendus ei toeta käsurealt antud dokumente"
+msgid ""
+"This does not look like the real %s. Attackers might be trying to steal or "
+"alter information going to or from this site."
+msgstr ""
 
+#. The hidden button on the invalid TLS certificate error page. Do not add mnemonics here.
+#: embed/ephy-web-view.vala:2074
+msgid "Accept Risk and Proceed"
+msgstr ""
+
+#. Mnemonic for the Accept Risk and Proceed button on the invalid TLS certificate error page.
+#: embed/ephy-web-view.vala:2077
+msgctxt "proceed-anyway-access-key"
+msgid "P"
+msgstr ""
+
+#. Page title on no such file error page
+#. Message title on the no such file error page.
+#: embed/ephy-web-view.vala:2085 embed/ephy-web-view.vala:2088
+#, fuzzy
+msgid "File not found"
+msgstr "Ei leitud"
+
+#: embed/ephy-web-view.vala:2092
 #, c-format
-msgid "Unrecognized launch option: %d"
-msgstr "Tundmatu käivitusvalik: %d"
+msgid "%s could not be found."
+msgstr ""
 
-#, c-format
-msgid "Can't pass document URIs to a 'Type=Link' desktop entry"
-msgstr "Dokumendi URI-sid pole võimalik 'Liik=Viit' töölauakirjele edastada"
+#: embed/ephy-web-view.vala:2093
+msgid ""
+"Please check the file name for capitalization or other typing errors. Also "
+"check if it has been moved, renamed, or deleted."
+msgstr ""
 
-#, c-format
-msgid "Not a launchable item"
-msgstr "Pole käivitatav kirje"
+#. Page title on the page shown for a website blocked by parental controls
+#: embed/ephy-web-view.vala:2108
+msgid "Website blocked"
+msgstr ""
 
-msgid "Disable connection to session manager"
-msgstr "Seansihalduriga ühendumise keelamine"
+#: embed/ephy-web-view.vala:2109
+msgid "This site is blocked"
+msgstr ""
 
-msgid "Specify file containing saved configuration"
-msgstr "Salvestatud seadistusi sisaldava faili määramine"
+#: embed/ephy-web-view.vala:2113
+msgid "Waiting for your parent. This page opens by itself when they allow it."
+msgstr ""
 
-msgid "FILE"
-msgstr "FAIL"
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2115
+msgid "Check Again"
+msgstr ""
 
-msgid "Specify session management ID"
-msgstr "Seansihalduse ID määramine"
+#: embed/ephy-web-view.vala:2118
+msgid "Your parent said no."
+msgstr ""
 
-msgid "ID"
-msgstr "ID"
+#. The button on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2120
+msgid "Ask Again"
+msgstr ""
 
-msgid "Session management options:"
-msgstr "Seansihalduse valikud:"
+#. The buttons on the blocked website page. DO NOT ADD MNEMONICS HERE.
+#: embed/ephy-web-view.vala:2124
+msgid "Allow This Website…"
+msgstr ""
 
-msgid "Show session management options"
-msgstr "Seansihalduse valikute näitamine"
+#: embed/ephy-web-view.vala:2124
+msgid "Ask a Parent"
+msgstr ""
 
-msgid "All supported types"
-msgstr "Kõik toetatud tüübid"
+#. Mnemonic for the button on the blocked website page.
+#: embed/ephy-web-view.vala:2129
+msgctxt "allow-access-key"
+msgid "A"
+msgstr ""
 
+#: embed/ephy-web-view.vala:2147
+msgid "None specified"
+msgstr "Pole määratud"
+
+#: embed/ephy-web-view.vala:2207
+msgid "Technical information"
+msgstr ""
+
+#: lib/contrib/gnome-languages.vala:411
+#, fuzzy
+msgid "Unspecified"
+msgstr "Pole määratud"
+
+#: lib/ephy-file-dialog-utils.vala:35
 msgid "Web pages"
 msgstr "Veebilehed"
 
+#: lib/ephy-file-dialog-utils.vala:39
 msgid "Images"
 msgstr "Pildid"
 
-msgid "All files"
-msgstr "Kõik failid"
+#. If we don't have XDG user dirs info, return an educated guess.
+#: lib/ephy-file-helpers.vala:65 lib/ephy-file-helpers.vala:102
+#: src/resources/gtk/action-bar-end.blp:11 src/resources/gtk/action-bar.blp:83
+#: src/resources/gtk/prefs-general-page.blp:112
+msgid "Downloads"
+msgstr "Allalaadimised"
 
 #. If we don't have XDG user dirs info, return an educated guess.
+#: lib/ephy-file-helpers.vala:89 lib/ephy-file-helpers.vala:99
 msgid "Desktop"
 msgstr "Töölaud"
 
+#: lib/ephy-file-helpers.vala:96
+msgid "Home"
+msgstr ""
+
+#: lib/ephy-file-helpers.vala:208
 #, c-format
 msgid "Could not create a temporary directory in “%s”."
 msgstr "Ajutist kataloogi pole võimalik „%s” alla luua."
 
+#: lib/ephy-file-helpers.vala:290
 #, c-format
 msgid "The file “%s” exists. Please move it out of the way."
 msgstr "Fail „%s” on juba olemas, palun tõsta see eest ära."
 
+#: lib/ephy-file-helpers.vala:304
 #, c-format
 msgid "Failed to create directory “%s”."
 msgstr "Tõrge kataloogi „%s” loomisel."
 
+#: lib/ephy-file-helpers.vala:398
 #, c-format
-msgid "Directory “%s” is not writable"
-msgstr "Kataloogi „%s” jaoks pole kirjutusõigust"
-
-msgid "You do not have permission to create files in this directory."
-msgstr "Sul ei ole öiguseid selles kaustas faile luua."
-
-msgid "Directory not Writable"
-msgstr "Kataloog pole kirjutatav"
-
-#, c-format
-msgid "Cannot overwrite existing file “%s”"
-msgstr "Olemasolevat faili „%s” pole võimalik üle kirjutada"
-
-msgid ""
-"A file with this name already exists and you don't have permission to "
-"overwrite it."
+msgid "Error removing file %s: %s"
 msgstr ""
-"Selle nimega fail on juba olemas ja sul ei ole õigust selle ülekirjutamiseks."
 
-msgid "Cannot Overwrite File"
-msgstr "Faili pole võimalik üle kirjutada"
-
+#: lib/ephy-file-helpers.vala:405
 #, c-format
-msgid "Could not display help: %s"
-msgstr "Abiteavet pole võimalik kuvada: %s"
-
-msgid "Master password needed"
-msgstr "Vaja on ülemparooli"
-
-msgid ""
-"The passwords from the previous version (Gecko) are locked with a master "
-"password. If you want Epiphany to import them, please enter your master "
-"password below."
+msgid "Error removing directory %s: %s"
 msgstr ""
-"Eelmise versiooni (Gecko) paroolid on kaitstud ülemparooliga. Kui sa tahad "
-"neid Epiphany jaoks importida, siis pead sa sisestama selle ülemparooli."
 
-msgid "Failed to copy cookies file from Mozilla."
-msgstr "Tõrge Mozillast küpsiste kopeerimisel."
+#: lib/ephy-file-helpers.vala:417 lib/ephy-file-helpers.vala:422
+#, fuzzy
+msgid "Unnamed Download"
+msgstr "Allalaadimised"
 
-#. Translators: "friendly time" string for the current day, strftime format. like "Today 12:34 am"
-msgid "Today %I:%M %p"
+#: lib/ephy-opensearch-autodiscovery-link.vala:27
+msgid "Invalid OpenSearch URL"
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:34
+#, c-format
+msgid "Couldn't download search engine description file for %s: "
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-autodiscovery-link.vala:41
+#, c-format
+msgid "Couldn't download search engine description file for %s: file is empty"
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:84
+msgid "Skipping <Param> tag as it has no name or value attribute"
+msgstr ""
+
+#. No path means there isn't a {searchTerms} anywhere, so useless.
+#: lib/ephy-opensearch-engine.vala:154
+#, c-format
+msgid "The %s search engine template URL can't be valid."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:197
+#, c-format
+msgid ""
+"Found unclosed URL template parameter curly bracket at pos %d of URL %s."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:204
+#, c-format
+msgid "Found URL template parameter at %d in URL %s, but without any name."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:220
+#, c-format
+msgid "Found unknown URL template parameter %s in URL %s."
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:233
+#, c-format
+msgid ""
+"Parsing of URL template %s succeeded, but no search terms were found so it's "
+"not useful as a search engine."
+msgstr ""
+
+#. TRANSLATORS: The %s is the name of the search engine.
+#: lib/ephy-opensearch-engine.vala:262
+#, c-format
+msgid "Couldn't parse search engine description file for %s: "
+msgstr ""
+
+#: lib/ephy-opensearch-engine.vala:268
+msgid ""
+"Couldn't create search engine as it did not provide sufficient information!"
+msgstr ""
+
+#: lib/ephy-search-engine.vala:146
+#, c-format
+msgid "Invalid search suggestions URL: %s"
+msgstr ""
+
+#. TRANSLATORS: The %s is the URL for the search suggestions.
+#: lib/ephy-search-engine.vala:153
+#, c-format
+msgid "Couldn't load search engine suggestions from %s: "
+msgstr ""
+
+#: lib/ephy-search-engine.vala:160
+#, c-format
+msgid "No content provided, length %ld"
+msgstr ""
+
+#: lib/ephy-search-engine.vala:175
+msgid ""
+"Got empty JSON response or non-array root node or smaller than 2 elements "
+"array root node"
+msgstr ""
+
+#. TRANSLATORS: The first %s is the URL for the search suggestions and the second one is raw JSON content.
+#: lib/ephy-search-engine.vala:193
+#, c-format
+msgid "Could not parse JSON suggestions from %s with JSON %s: "
+msgstr ""
+
+#. Translators: "friendly time" string for the current day, strftime format. like "Today 12∶34 am"
+#: lib/ephy-time-helpers.vala:160
+#, fuzzy
+msgid "Today %I∶%M %p"
+msgstr "Täna %H:%M"
+
+#. Translators: "friendly time" string for the current day, strftime format. like "Today 15∶34"
+#: lib/ephy-time-helpers.vala:163
+#, fuzzy
+msgid "Today %H∶%M"
 msgstr "Täna %H:%M"
 
 #. Translators: "friendly time" string for the previous day,
-#. * strftime format. e.g. "Yesterday 12:34 am"
+#. * strftime format. e.g. "Yesterday 12∶34 am"
 #.
-msgid "Yesterday %I:%M %p"
+#: lib/ephy-time-helpers.vala:176
+#, fuzzy
+msgid "Yesterday %I∶%M %p"
+msgstr "Eile %H:%M"
+
+#. Translators: "friendly time" string for the previous day,
+#. * strftime format. e.g. "Yesterday 15∶34"
+#.
+#: lib/ephy-time-helpers.vala:181
+#, fuzzy
+msgid "Yesterday %H∶%M"
 msgstr "Eile %H:%M"
 
 #. Translators: "friendly time" string for a day in the current week,
-#. * strftime format. e.g. "Wed 12:34 am"
+#. * strftime format. e.g. "Wed 12∶34 am"
 #.
-msgid "%a %I:%M %p"
+#: lib/ephy-time-helpers.vala:196
+#, fuzzy
+msgid "%a %I∶%M %p"
 msgstr "%a, %H:%M"
 
-#. Translators: "friendly time" string for a day in the current year,
-#. * strftime format. e.g. "Feb 12 12:34 am"
+#. Translators: "friendly time" string for a day in the current week,
+#. * strftime format. e.g. "Wed 15∶34"
 #.
-msgid "%b %d %I:%M %p"
+#: lib/ephy-time-helpers.vala:201
+msgid "%a %H∶%M"
+msgstr ""
+
+#. Translators: "friendly time" string for a day in the current year,
+#. * strftime format. e.g. "Feb 12 12∶34 am"
+#.
+#: lib/ephy-time-helpers.vala:215
+#, fuzzy
+msgid "%b %d %I∶%M %p"
+msgstr "%d. %b %H:%M"
+
+#. Translators: "friendly time" string for a day in the current year,
+#. * strftime format. e.g. "Feb 12 15∶34"
+#.
+#: lib/ephy-time-helpers.vala:220
+#, fuzzy
+msgid "%b %d %H∶%M"
 msgstr "%d. %b %H:%M"
 
 #. Translators: "friendly time" string for a day in a different year,
 #. * strftime format. e.g. "Feb 12 1997"
 #.
+#: lib/ephy-time-helpers.vala:226
 msgid "%b %d %Y"
 msgstr "%d. %b %Y"
 
 #. impossible time or broken locale settings
+#: lib/ephy-time-helpers.vala:236
 msgid "Unknown"
 msgstr "Tundmatu"
 
-msgid "50%"
-msgstr "50%"
+#: lib/ephy-web-app-utils.vala:248
+#, fuzzy, c-format
+msgid "Failed to install desktop file %s: "
+msgstr "Fail pole korrektne .desktop fail"
 
-msgid "75%"
-msgstr "75%"
+#: lib/ephy-web-app-utils.vala:265
+#, fuzzy, c-format
+msgid "Profile directory %s already exists"
+msgstr "Privaatinstantsi jaoks määratud profiili kataloog"
 
-msgid "100%"
-msgstr "100%"
+#: lib/ephy-web-app-utils.vala:271
+#, fuzzy, c-format
+msgid "Failed to create directory %s"
+msgstr "Tõrge kataloogi „%s” loomisel."
 
-msgid "125%"
-msgstr "125%"
+#: lib/ephy-web-app-utils.vala:282
+#, fuzzy, c-format
+msgid "Failed to create .app file: %s"
+msgstr "Tõrge kataloogi „%s” loomisel."
 
-msgid "150%"
-msgstr "150%"
+#: lib/passwords/ephy-password-export.vala:84
+msgid "Error in exporting passwords to a CSV file"
+msgstr ""
 
-msgid "175%"
-msgstr "175%"
+#: lib/passwords/ephy-password-import.vala:106
+#: lib/passwords/ephy-password-import.vala:116
+msgid ""
+"Browser password database could not be opened. Close browser and try again."
+msgstr ""
 
-msgid "200%"
-msgstr "200%"
+#: lib/passwords/ephy-password-import.vala:295
+msgid "Error in reading CSV file"
+msgstr ""
 
-msgid "300%"
-msgstr "300%"
-
-msgid "400%"
-msgstr "400%"
-
+#. Translators: The first %s is the username and the second one is the
+#. * security origin where this is happening. Example: gnome@gmail.com and
+#. * https://mail.google.com.
+#: lib/passwords/ephy-password-manager.vala:224
 #, c-format
-msgid "%u:%02u hour left"
-msgid_plural "%u:%02u hours left"
-msgstr[0] "veel %u:%02u tundi"
-msgstr[1] "veel %u:%02u tundi"
+msgid "Password for %s in a form in %s"
+msgstr ""
 
+#. Translators: The %s is the security origin where this is happening.
+#. * Example: https://mail.google.com.
+#: lib/passwords/ephy-password-manager.vala:228
 #, c-format
-msgid "%u hour left"
-msgid_plural "%u hours left"
-msgstr[0] "veel %u tund"
-msgstr[1] "veel %u tundi"
+msgid "Password in a form in %s"
+msgstr ""
 
+#: lib/passwords/ephy-password-manager.vala:666
+msgid "Password record not found"
+msgstr ""
+
+#: oculus/ask.vala:96
+msgid "Ask about this page…"
+msgstr ""
+
+#: oculus/ask.vala:99
+msgid "Select some text on the page first."
+msgstr ""
+
+#: oculus/ask.vala:101
+msgid "Summarize"
+msgstr ""
+
+#: oculus/ask.vala:101
+msgid "Summarize this page in a few sentences."
+msgstr ""
+
+#: oculus/ask.vala:102
+msgid "Key points"
+msgstr ""
+
+#: oculus/ask.vala:102
+msgid "List the key points of this page as short bullet points."
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain selection"
+msgstr ""
+
+#: oculus/ask.vala:103
+msgid "Explain the selected text in simple words."
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate selection"
+msgstr ""
+
+#: oculus/ask.vala:104
+msgid "Translate the selected text into English."
+msgstr ""
+
+#: oculus/ask.vala:244
+msgid "Your next question is about the selected text."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:193
+#: src/bookmarks/ephy-bookmark.vala:198 src/bookmarks/ephy-bookmark.vala:225
+#: src/bookmarks/ephy-bookmark-tag-row.vala:56
+#: src/bookmarks/ephy-bookmarks-manager.vala:51
+#: src/bookmarks/ephy-bookmarks-manager.vala:247
+msgid "Favorites"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:201
+#, fuzzy
+msgid "Select current tag"
+msgstr "Tekstivalikukursor"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:213
+msgid "Remove current tag"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:268
+#, fuzzy
+msgid "Add Bookmark"
+msgstr "_Lisa järjehoidja…"
+
+#: src/bookmarks/ephy-bookmark-properties.vala:305
+#: src/preferences/prefs-search-engine-page.vala:89
+msgid "This field is required"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:307
+#: src/preferences/prefs-search-engine-page.vala:94
+msgid "Address must start with either http:// or https://"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmark-properties.vala:309
+#: src/preferences/prefs-search-engine-page.vala:116
+msgid "Address is not a valid URL"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmarks-dialog.vala:505
+#, fuzzy
+msgid "Bookmark removed"
+msgstr "Järjehoidja"
+
+#. Undo, redo.
+#: src/bookmarks/ephy-bookmarks-dialog.vala:507 src/ephy-window.vala:3024
+#: src/preferences/prefs-features-page.vala:238
+msgid "_Undo"
+msgstr "_Võta tagasi"
+
+#: src/bookmarks/ephy-bookmarks-import.vala:83
+msgid "File is not a valid Oculus Web bookmarks file: missing tags table"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmarks-import.vala:103
+msgid "File is not a valid Oculus Web bookmarks file: missing bookmarks table"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmarks-import.vala:207
+#: src/bookmarks/ephy-bookmarks-import.vala:236
+msgid "Firefox bookmarks could not be retrieved!"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmarks-import.vala:227
+msgid "Mobile"
+msgstr ""
+
+#: src/bookmarks/ephy-bookmarks-import.vala:261
+msgid ""
+"Firefox bookmarks database could not be opened. Close Firefox and try again."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmarks-import.vala:421
 #, c-format
-msgid "%u:%02u minute left"
-msgid_plural "%u:%02u minutes left"
-msgstr[0] "veel %u:%02u minutit"
-msgstr[1] "veel %u:%02u minutit"
+msgid "HTML bookmarks database could not be opened: %s"
+msgstr ""
 
+#: src/bookmarks/ephy-bookmarks-import.vala:427
+#: src/bookmarks/ephy-bookmarks-import.vala:436
+msgid "HTML bookmarks database could not be read."
+msgstr ""
+
+#: src/bookmarks/ephy-bookmarks-import.vala:447
 #, c-format
-msgid "%u second left"
-msgid_plural "%u seconds left"
-msgstr[0] "veel %u sekund"
-msgstr[1] "veel %u sekundit"
+msgid "HTML bookmarks database could not be parsed: %s"
+msgstr ""
 
-msgid "Finished"
-msgstr "Valmis"
+#: src/bookmarks/ephy-bookmarks-import.vala:533
+msgid "Bookmarks file could not be parsed:"
+msgstr ""
 
+#. Translators: tooltip for the stop button
+#: src/ephy-action-bar-start.vala:150 src/ephy-location-entry.vala:1072
+msgid "Stop"
+msgstr "Peata"
+
+#: src/ephy-certificate-dialog.vala:100
+msgid "The identity of this website has been verified."
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:101
+msgid "The identity of this website has not been verified."
+msgstr ""
+
+#. Message on certificate dialog
+#: src/ephy-certificate-dialog.vala:109
+msgid "No problems have been detected with your connection."
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:190
+#, fuzzy
+msgid "Show More"
+msgstr "Näita kaustas"
+
+#: src/ephy-certificate-dialog.vala:228
+msgid "The certificate does not match this website"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:231
+msgid "The certificate has expired"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:234
+msgid "The signing certificate authority is not known"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:237
+msgid "The certificate contains errors"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:240
+msgid "The certificate has been revoked"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:243
+msgid "The certificate is signed using a weak signature algorithm"
+msgstr ""
+
+#: src/ephy-certificate-dialog.vala:246
+msgid "The certificate activation time is still in the future"
+msgstr ""
+
+#: src/ephy-download-widget.vala:70 src/ephy-download-widget.vala:235
 #, c-format
 msgid "Error downloading: %s"
 msgstr "Viga allalaadimisel: %s"
 
-msgid "Cancel"
-msgstr "Tühista"
+#: src/ephy-download-widget.vala:72 src/ephy-download-widget.vala:219
+msgid "Finished"
+msgstr "Valmis"
 
-msgid "Open"
-msgstr "Ava"
-
-msgid "Show in folder"
-msgstr "Näita kaustas"
-
+#: src/ephy-download-widget.vala:74
 msgid "Starting…"
 msgstr "Käivitamine…"
 
-msgid "All sites"
-msgstr "Kõik saidid"
+#: src/ephy-download-widget.vala:130
+#, fuzzy, c-format
+msgid "%d second left"
+msgid_plural "%d seconds left"
+msgstr[0] "veel %u sekund"
+msgstr[1] "veel %u sekundit"
 
-msgid "Sites"
-msgstr "Saidid"
+#: src/ephy-download-widget.vala:133
+#, fuzzy, c-format
+msgid "%d minute left"
+msgid_plural "%d minutes left"
+msgstr[0] "veel %u:%02u minutit"
+msgstr[1] "veel %u:%02u minutit"
 
-msgid "Drag and drop this icon to create a link to this page"
-msgstr "Sellele lehele viida loomiseks lohista seda ikooni"
+#: src/ephy-download-widget.vala:136
+#, fuzzy, c-format
+msgid "%d hour left"
+msgid_plural "%d hours left"
+msgstr[0] "veel %u tund"
+msgstr[1] "veel %u tundi"
 
-msgid "Clear"
-msgstr "Puhasta"
+#: src/ephy-download-widget.vala:139
+#, fuzzy, c-format
+msgid "%d day left"
+msgid_plural "%d days left"
+msgstr[0] "veel %u sekund"
+msgstr[1] "veel %u sekundit"
 
-msgid "Title"
-msgstr "Pealkiri"
+#: src/ephy-download-widget.vala:142
+#, fuzzy, c-format
+msgid "%d week left"
+msgid_plural "%d weeks left"
+msgstr[0] "veel %u sekund"
+msgstr[1] "veel %u sekundit"
 
-msgid "Address"
-msgstr "Aadress"
+#: src/ephy-download-widget.vala:145
+#, fuzzy, c-format
+msgid "%d month left"
+msgid_plural "%d months left"
+msgstr[0] "veel %u sekund"
+msgstr[1] "veel %u sekundit"
 
-msgid "Date"
-msgstr "Kuupäev"
-
-#. Translators: This string is used when counting bookmarks that
-#. * are similar to each other
-#, c-format
-msgid "%d _Similar"
-msgid_plural "%d _Similar"
-msgstr[0] "%d _sarnane"
-msgstr[1] "%d _sarnast"
-
-#, c-format
-msgid "_Unify With %d Identical Bookmark"
-msgid_plural "_Unify With %d Identical Bookmarks"
-msgstr[0] "_Unifitseeri %d identse järjehoidjaga"
-msgstr[1] "_Unifitseeri %d identse järjehoidjaga"
-
-#, c-format
-msgid "Show “%s”"
-msgstr "Näita „%s“"
-
-#, c-format
-msgid "“%s” Properties"
-msgstr "„%s“ omadused"
-
-msgid "_Title:"
-msgstr "_Pealkiri:"
-
-msgid "A_ddress:"
-msgstr "_Aadress:"
-
-msgid "T_opics:"
-msgstr "_Teemad:"
-
-msgid "Sho_w all topics"
-msgstr "Näita _kõiki teemasid"
-
-msgid "Entertainment"
-msgstr "Meelelahutus"
-
-msgid "News"
-msgstr "Uudised"
-
-msgid "Shopping"
-msgstr "Šoppamine"
-
-msgid "Sports"
-msgstr "Sport"
-
-msgid "Travel"
-msgstr "Reisimine"
-
-msgid "Work"
-msgstr "Töö"
-
-#. Translators: this topic contains all bookmarks
-msgctxt "bookmarks"
-msgid "All"
-msgstr "Kõik"
-
-#. Translators: this topic contains the not categorized
-#. bookmarks
-msgctxt "bookmarks"
-msgid "Not Categorized"
-msgstr "Liigitamata"
-
-#. Translators: this is an automatic topic containing local
-#. * websites bookmarks autodiscovered with zeroconf.
-msgctxt "bookmarks"
-msgid "Nearby Sites"
-msgstr "Lähedalasuvad saidid"
-
-msgid "Untitled"
-msgstr "Nimetu"
-
-msgid "Epiphany (RDF)"
-msgstr "Epiphany (RDF)"
-
-msgid "Mozilla (HTML)"
-msgstr "Mozilla (HTML)"
-
-msgid "Remove from this topic"
-msgstr "Kustuta see selle teema alt"
-
-#. Toplevel
-msgid "_File"
-msgstr "_Fail"
-
-msgid "_Edit"
-msgstr "_Redaktor"
-
-msgid "_View"
-msgstr "_Vaade"
-
-#. File Menu
-msgid "_New Topic"
-msgstr "_Uus teema"
-
-msgid "Create a new topic"
-msgstr "Loo uus teema"
-
-#. File Menu
-msgid "Open in New _Window"
-msgid_plural "Open in New _Windows"
-msgstr[0] "_Ava uues aknas"
-msgstr[1] "_Ava uutes akendes"
-
-msgid "Open the selected bookmark in a new window"
-msgstr "Avab valitud järjehoidja uues aknas"
-
-msgid "Open in New _Tab"
-msgid_plural "Open in New _Tabs"
-msgstr[0] "A_va uuel kaardil"
-msgstr[1] "A_va uutel kaartidel"
-
-msgid "Open the selected bookmark in a new tab"
-msgstr "Valitud järjehoidja avamine uuel kaardil"
-
-msgid "_Rename…"
-msgstr "_Muuda nime…"
-
-msgid "Rename the selected bookmark or topic"
-msgstr "Valitud järjehoidja või teema nime muutmine"
-
-msgid "_Properties"
-msgstr "_Omadused"
-
-msgid "View or modify the properties of the selected bookmark"
-msgstr "Valitud järjehoidja omaduste vaatamine või muutmine"
-
-msgid "_Import Bookmarks…"
-msgstr "_Impordi järjehoidjad…"
-
-msgid "Import bookmarks from another browser or a bookmarks file"
+#: src/ephy-download-widget.vala:224
+msgid "Moved or deleted"
 msgstr ""
-"Järjehoidjate importimine mõnest teisest sirvijast või järjehoidjate failist"
 
-msgid "_Export Bookmarks…"
-msgstr "_Ekspordi järjehoidjad…"
+#: src/ephy-download-widget.vala:246
+#, fuzzy
+msgid "Cancelling…"
+msgstr "Tühista"
 
-msgid "Export bookmarks to a file"
-msgstr "Järjehoidjate eksportimine faili"
-
-msgid "_Close"
-msgstr "_Sulge"
-
-msgid "Close the bookmarks window"
-msgstr "Järjehoidjate akna sulgemine"
-
-#. Edit Menu
-msgid "Cu_t"
-msgstr "_Lõika"
-
-msgid "Cut the selection"
-msgstr "Lõika valik"
-
-msgid "_Copy"
-msgstr "_Kopeeri"
-
-msgid "Copy the selection"
-msgstr "Kopeeri valik"
-
-msgid "_Paste"
-msgstr "_Aseta"
-
-msgid "Paste the clipboard"
-msgstr "Kleebib lõikepuhvri sisu"
-
-msgid "_Delete"
-msgstr "_Kustuta"
-
-msgid "Delete the selected bookmark or topic"
-msgstr "Valitud järjehoidja või teema kustutamine"
-
-msgid "Select _All"
-msgstr "_Vali kõik"
-
-msgid "Select all bookmarks or text"
-msgstr "Vali kõik järjehoidjad või tekst"
-
-#. Help Menu
-msgid "_Contents"
-msgstr "_Sisu"
-
-msgid "Display bookmarks help"
-msgstr "Näita järjehoidjate kohta abimaterjale"
-
-msgid "Display credits for the web browser creators"
-msgstr "Veebisirvija loojate andmete kuvamine"
-
-#. View Menu
-msgid "_Title"
-msgstr "_Pealkiri"
-
-msgid "Show the title column"
-msgstr "Pealkirjaveeru näitamine"
-
-msgid "Show the address column"
-msgstr "Aadressiveeru näitamine"
-
-msgid "Type a topic"
-msgstr "_Uus teema"
-
-#, c-format
-msgid "Delete topic “%s”?"
-msgstr "Kas kustutada teema „%s“?"
-
-msgid "Delete this topic?"
-msgstr "Kustutada see teema?"
-
-msgid ""
-"Deleting this topic will cause all its bookmarks to become uncategorized, "
-"unless they also belong to other topics. The bookmarks will not be deleted."
+#: src/ephy-history-dialog.vala:156
+msgid "Unavailable in Incognito Mode"
 msgstr ""
-"Selle teema kustutamisel jäävad selle teema alla kuuluvad järjehoidjad "
-"kategoriseerimata, välja arvatud juhul, kui nad lisaks kuuluvad veel "
-"teistesse teemadesse. Järjehoidjad ei kustutata."
 
-msgid "_Delete Topic"
-msgstr "_Kustuta teema"
-
-#. FIXME: proper i18n after freeze
-msgid "Firefox"
-msgstr "Firefox"
-
-msgid "Firebird"
-msgstr "Firebird"
-
-#. Translators: The %s is the name of a Mozilla profile.
-#, c-format
-msgid "Mozilla “%s” profile"
-msgstr "Mozilla „%s“ profiil"
-
-msgid "Galeon"
-msgstr "Galeon"
-
-msgid "Konqueror"
-msgstr "Konqueror"
-
-msgid "Import failed"
-msgstr "Tõrge importimisel"
-
-msgid "Import Failed"
-msgstr "Tõrge importimisel"
-
-#, c-format
-msgid ""
-"The bookmarks from “%s” could not be imported because the file is corrupted "
-"or of an unsupported type."
-msgstr ""
-"Järjehoidjad “%s”-st pole võimalik importida kuna faili on rikutud või pole "
-"selle faili tüüo toetatud."
-
-msgid "Import Bookmarks from File"
-msgstr "Järjehoidjate importimine failist"
-
-msgid "Firefox/Mozilla bookmarks"
-msgstr "Firefoxi/Mozilla järjehoidjad"
-
-msgid "Galeon/Konqueror bookmarks"
-msgstr "Galeoni/Konquerori järjehoidjad"
-
-msgid "Epiphany bookmarks"
-msgstr "Epiphany järjehoidjad"
-
-msgid "Export Bookmarks"
-msgstr "Järjehoidjate eksportimine"
-
-msgid "Bookmarks"
-msgstr "Järjehoidjad"
-
-#. Make a format selection combo & label
-msgid "File f_ormat:"
-msgstr "Failiv_orming:"
-
-msgid "Import Bookmarks"
-msgstr "Järjehoidjate importimine"
-
-msgid "I_mport"
-msgstr "_Impordi"
-
-msgid "Import bookmarks from:"
-msgstr "Kust järjehoidjad imporditakse:"
-
-msgid "File"
-msgstr "Fail"
-
-msgid "_Copy Address"
-msgstr "K_opeeri lehe aadress"
-
-msgid "_Search:"
-msgstr "_Otsi:"
-
-msgid "Topics"
-msgstr "Teemad"
-
-#. FIXME !!!!
-msgid "Open in New _Tabs"
-msgstr "A_va uuel kaardil"
-
-msgid "Open the bookmarks in this topic in new tabs"
-msgstr "Selle teema järjehoidjate avamine uutel kaartidel"
-
-#, c-format
-msgid "Create topic “%s”"
-msgstr "Kas luua teema „%s“?"
-
-msgid "Stop"
-msgstr "Peata"
-
-msgid "Stop current data transfer"
-msgstr "Peata aktiivne allalaadimine"
-
-msgid "_Reload"
-msgstr "_Laadi uuesti"
-
-msgid "Display the latest content of the current page"
-msgstr "Praeguse lehe värskeima versiooni kuvamine"
-
-msgid "_Other…"
-msgstr "Üle_jäänud…"
-
-msgid "Other encodings"
-msgstr "Teised kodeeringud"
-
-msgid "_Automatic"
-msgstr "_Automaatne"
-
-msgid "Not found"
-msgstr "Ei leitud"
-
-msgid "Wrapped"
-msgstr "Murtud"
-
-msgid "Find links:"
-msgstr "Viitade otsing:"
-
-msgid "Find:"
-msgstr "Otsing:"
-
-#. Create a menu item, and sync it
-#. Case sensitivity
-msgid "_Case sensitive"
-msgstr "_Tõstutundlik"
-
-msgid "Find Previous"
-msgstr "Otsi eelmist"
-
-msgid "Find previous occurrence of the search string"
-msgstr "Otsi otsingufraasi eelmist esinemist"
-
-msgid "Find Next"
-msgstr "Otsi järgmist"
-
-msgid "Find next occurrence of the search string"
-msgstr "Otsi otsingufraasi järgmist esinemist"
-
-#. exit button
-msgid "Leave Fullscreen"
-msgstr "Välju täisekraanvaatest"
-
-msgid "Open the selected history link in a new window"
-msgstr "Valitud ajalooviida avamine uues aknas"
-
-msgid "Open the selected history link in a new tab"
-msgstr "Valitud ajalooviida avamine uuel kaardil"
-
-msgid "Add _Bookmark…"
-msgstr "Lisa _järjehoidja…"
-
-msgid "Bookmark the selected history link"
-msgstr "Lisa valitud viit järjehoidjatesse"
-
-msgid "Close the history window"
-msgstr "Sulge külastatud lehtede aken"
-
-msgid "Delete the selected history link"
-msgstr "Valitud viida kustutamine"
-
-msgid "Select all history links or text"
-msgstr "Vali kõik ajaloo viidad või tekst"
-
-msgid "Clear _History"
-msgstr "_Puhasta ajalugu"
-
-msgid "Clear your browsing history"
-msgstr "Puhasta oma sirvimise ajalugu"
-
-msgid "Display history help"
-msgstr "Näita ajaloo abi"
-
-msgid "_Address"
-msgstr "_Aadress"
-
-msgid "_Date and Time"
-msgstr "_Kuupäev ja kellaaeg"
-
-msgid "Show the date and time column"
-msgstr "Kuupäeva- ja kellaajaveeru näitamine"
-
-msgid "Clear browsing history?"
-msgstr "Puhasta sirvimise ajalugu?"
-
-msgid ""
-"Clearing the browsing history will cause all history links to be permanently "
-"deleted."
-msgstr ""
-"Sirvimise ajaloo puhastamine toob kaasa kõigi sirvitud linkide jääva "
-"kustutamise."
-
+#: src/ephy-history-dialog.vala:159
 msgid "Clear History"
 msgstr "Ajaloo puhastamine"
 
-msgid "Last 30 minutes"
-msgstr "Viimase 30 minuti jooksul"
+#: src/ephy-history-dialog.vala:305
+#, fuzzy
+msgid "Select _None"
+msgstr "_Vali kõik"
 
-msgid "Today"
-msgstr "Täna"
+#: src/ephy-history-dialog.vala:307 src/ephy-window.vala:3032
+#: src/resources/gtk/history-dialog.blp:47
+msgid "Select _All"
+msgstr "_Vali kõik"
 
-#. keep this in sync with embed/ephy-history.c's
-#. * HISTORY_PAGE_OBSOLETE_DAYS
-#, c-format
-msgid "Last %d day"
-msgid_plural "Last %d days"
-msgstr[0] "Viimase %d päeva jooksul"
-msgstr[1] "Viimase %d päeva jooksul"
+#: src/ephy-history-dialog.vala:655
+msgid "Clear Browsing History?"
+msgstr "Puhasta sirvimise ajalugu?"
 
-msgid "All history"
-msgstr "Kogu ajalugu"
+#: src/ephy-history-dialog.vala:656
+msgid "All visible links will be permanently deleted"
+msgstr ""
 
-msgid "History"
-msgstr "Ajalugu"
+#: src/ephy-history-dialog.vala:659
+msgid "Cl_ear"
+msgstr "P_uhasta"
 
-msgid "Open a new tab in an existing browser window"
-msgstr "Uue kaardi avamine sirvija olemasolevas aknas"
+#: src/ephy-location-entry.vala:77
+#, fuzzy
+msgid "Secure Site"
+msgstr "Lähedalasuvad saidid"
 
-msgid "Open a new browser window"
+#: src/ephy-location-entry.vala:77
+msgid "Insecure Site"
+msgstr ""
+
+#: src/ephy-location-entry.vala:376 src/resources/gtk/location-entry.blp:77
+msgid "Search for websites, bookmarks, and open tabs"
+msgstr ""
+
+#: src/ephy-location-entry.vala:415
+msgid "Not Secure — "
+msgstr ""
+
+#: src/ephy-main.vala:76
+#, fuzzy
+msgid "Open a new browser window instead of a new tab"
 msgstr "Sirvija uue akna avamine"
 
-msgid "Launch the bookmarks editor"
-msgstr "Järjehoidjaredaktori avamine"
-
-msgid "Import bookmarks from the given file"
-msgstr "Järjehoidjate importimine määratud failist"
-
-msgid "Load the given session file"
+#: src/ephy-main.vala:78
+#, fuzzy
+msgid "Load the given session state file"
 msgstr "Valitud seansifaili laadimine"
 
-msgid "Add a bookmark"
-msgstr "Järjehoidja lisamine"
+#: src/ephy-main.vala:78
+msgid "FILE"
+msgstr "FAIL"
 
-msgid "URL"
-msgstr "URL"
+#: src/ephy-main.vala:80
+msgid "Start an instance with user data read-only"
+msgstr ""
 
-msgid "Start a private instance"
+#: src/ephy-main.vala:82
+#, fuzzy
+msgid "Start a private instance with separate user data"
 msgstr "Privaatinstantsi käivitamine"
 
-msgid "Start the browser in application mode"
+#: src/ephy-main.vala:85
+#, fuzzy
+msgid "Start a private instance in web application mode"
 msgstr "Käivita sirvija rakendusrežiimis"
 
-msgid "Profile directory to use in the private instance"
+#: src/ephy-main.vala:87
+#, fuzzy
+msgid "Start a private instance for WebDriver control"
+msgstr "Privaatinstantsi käivitamine"
+
+#: src/ephy-main.vala:89
+#, fuzzy
+msgid "Custom profile directory for private instance"
 msgstr "Privaatinstantsi jaoks määratud profiili kataloog"
 
+#: src/ephy-main.vala:89
 msgid "DIR"
 msgstr "KATALOOG"
 
+#: src/ephy-main.vala:91
 msgid "URL …"
 msgstr "URL …"
 
-msgid "Could not start Web"
-msgstr "Veebisirvijat pole võimalik käivitada"
-
-#, c-format
-msgid ""
-"Startup failed because of the following error:\n"
-"%s"
+#: src/ephy-main.vala:189
+msgid "Oculus Web options"
 msgstr ""
-"Tõrge käivitamisel järgneva vea tõttu:\n"
-"%s"
 
-msgid "Web options"
-msgstr "Veebisirvija valikud"
+#: src/ephy-passwords-view.vala:137
+#, fuzzy
+msgid "Delete All Passwords?"
+msgstr "Paroolid"
 
-msgid "Close tab"
-msgstr "Sulge kaart"
+#: src/ephy-passwords-view.vala:138
+msgid "This will clear all locally stored passwords, and can not be undone."
+msgstr ""
 
+#: src/ephy-passwords-view.vala:209
+#, fuzzy
+msgid "Password copied"
+msgstr "Paroolid"
+
+#: src/ephy-passwords-view.vala:264
+#, fuzzy
+msgid "Copy password"
+msgstr "_Näita paroole"
+
+#: src/ephy-passwords-view.vala:270 src/ephy-window.vala:2677
+#, fuzzy
+msgid "Username"
+msgstr "Kasutajanimi"
+
+#: src/ephy-passwords-view.vala:278
+msgid "Copy username"
+msgstr ""
+
+#: src/ephy-passwords-view.vala:284 src/ephy-window.vala:2686
+#, fuzzy
+msgid "Password"
+msgstr "Paroolid"
+
+#: src/ephy-passwords-view.vala:297
+#, fuzzy
+msgid "Remove Password"
+msgstr "Kasutaja parool"
+
+#: src/ephy-privacy-report.vala:99
+msgid "Blocked trackers on this site"
+msgstr ""
+
+#: src/ephy-privacy-report.vala:112
+msgid "Sites this tracker was found on"
+msgstr ""
+
+#: src/ephy-privacy-report.vala:188
 #, c-format
-msgid "Downloads will be aborted and logout proceed in %d second."
-msgid_plural "Downloads will be aborted and logout proceed in %d seconds."
+msgid "Oculus Web prevented %u tracker from following you across websites"
+msgid_plural ""
+"Oculus Web prevented %u trackers from following you across websites"
 msgstr[0] ""
-"Allalaadimised katkestatakase ja väljalogimisprotsess jätkub %d sekundi "
-"pärast."
 msgstr[1] ""
-"Allalaadimised katkestatakase ja väljalogimisprotsess jätkub %d sekundi "
-"pärast."
 
-msgid "Abort pending downloads?"
-msgstr "Kas katkestada käimasolevad allalaadimised?"
-
-msgid ""
-"There are still downloads pending. If you log out, they will be aborted and "
-"lost."
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:104
+msgid "Advertisements"
 msgstr ""
-"Praegu on veel osad allalaadimised käimas. Kui Sa praegu välja logid, siis "
-"need allalaadimised katkestatakse ja failid lähevad kaotsi."
 
-msgid "_Cancel Logout"
-msgstr "_Tühista väljalogimine"
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:108
+#, fuzzy
+msgid "Notifications"
+msgstr "Rakendused"
 
-msgid "_Abort Downloads"
-msgstr "_Katkesta allalaadimised"
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:112
+#, fuzzy
+msgid "Password Saving"
+msgstr "Paroolid"
 
-msgid "_Don't recover"
-msgstr "Ä_ra taasta"
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:116
+msgid "Location Access"
+msgstr ""
 
-msgid "_Recover session"
-msgstr "_Taasta seanss"
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:120
+msgid "Microphone Access"
+msgstr ""
 
-msgid "Do you want to recover the previous browser windows and tabs?"
-msgstr "Kas soovid taastada eelmise veebisirvimisseansi aknad ja kaardid?"
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:124
+msgid "Webcam Access"
+msgstr ""
 
-msgid "_Extensions"
-msgstr "_Laiendused"
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:128
+msgid "Display Access"
+msgstr ""
 
-#. File actions.
-msgid "_Open…"
-msgstr "_Ava…"
+#. TRANSLATORS: This is a permission toggle in the Security & Permissions dialog.
+#: src/ephy-security-dialog.vala:132
+msgid "Media Autoplay"
+msgstr ""
 
-msgid "Save _As…"
-msgstr "Salvesta _kui…"
+#: src/ephy-security-dialog.vala:132
+#, fuzzy
+msgid "Without Sound"
+msgstr "Ei leitud"
 
-msgid "Save As _Web Application…"
-msgstr "Salvesta kui _Veebirakendus…"
+#: src/ephy-security-dialog.vala:144
+msgid "Allow"
+msgstr "Luba"
 
-msgid "_Print…"
-msgstr "_Prindi…"
+#: src/ephy-security-dialog.vala:145
+msgid "Deny"
+msgstr "Keela"
 
-msgid "S_end Link by Email…"
-msgstr "Saa_da viit e-postiga…"
+#: src/ephy-security-dialog.vala:147
+msgid "Ask"
+msgstr ""
 
-#. Edit actions.
-msgid "_Undo"
-msgstr "_Võta tagasi"
+#. Label in certificate dialog when site is untrusted. %s is a URL.
+#: src/ephy-security-dialog.vala:221
+#, c-format
+msgid ""
+"This web site’s digital identification is not trusted. You may have "
+"connected to an attacker pretending to be %s"
+msgstr ""
 
+#. Label in certificate dialog when site uses HTTP. %s is a URL.
+#: src/ephy-security-dialog.vala:225
+msgid ""
+"This site has no security. An attacker could see any information you send, "
+"or control the content that you see"
+msgstr ""
+
+#. Label in certificate dialog on secure sites.
+#: src/ephy-security-dialog.vala:229
+msgid "Your connection seems to be secure"
+msgstr ""
+
+#: src/ephy-shell.vala:442
+msgid "Uninstall Web App?"
+msgstr ""
+
+#: src/ephy-shell.vala:443
+msgid "This web appʼs data will be permanently deleted"
+msgstr ""
+
+#: src/ephy-shell.vala:446
+msgid "_Uninstall"
+msgstr ""
+
+#: src/ephy-site-menu-button.vala:131 src/resources/gtk/site-menu-button.blp:40
+#, fuzzy
+msgid "Edit _Bookmark…"
+msgstr "Lisa _järjehoidja…"
+
+#: src/ephy-site-menu-button.vala:133
+msgid "Add _Bookmark…"
+msgstr "Lisa _järjehoidja…"
+
+#: src/ephy-suggestion-model.vala:343
+#, c-format
+msgid "Could not load search engines suggestions: %s"
+msgstr ""
+
+#. Translators: tooltip for the new tab button
+#: src/ephy-tab-view.vala:408
+#, fuzzy
+msgid "Open a new tab"
+msgstr "A_va uuel kaardil"
+
+#: src/ephy-window.vala:362 src/ephy-window.vala:2240 src/ephy-window.vala:3421
+#, fuzzy
+msgid "Leave Website?"
+msgstr "Veebisirvija veebileht"
+
+#: src/ephy-window.vala:363 src/ephy-window.vala:2241 src/ephy-window.vala:3422
+#: src/window-commands.vala:1210
+msgid "A form was modified and has not been submitted"
+msgstr ""
+
+#: src/ephy-window.vala:364 src/ephy-window.vala:2242 src/ephy-window.vala:3423
+#: src/window-commands.vala:1213
+msgid "_Discard Form"
+msgstr ""
+
+#: src/ephy-window.vala:911
+#, fuzzy, c-format
+msgid "Search the Web for “%s”"
+msgstr "Otsi internetist"
+
+#: src/ephy-window.vala:937
+msgid "Open Link"
+msgstr "Ava viit"
+
+#: src/ephy-window.vala:939
+msgid "Open Link In New Tab"
+msgstr "Ava viit uuel kaardil"
+
+#: src/ephy-window.vala:941
+msgid "Open Link In New Window"
+msgstr "Ava viit uues aknas"
+
+#: src/ephy-window.vala:943
+#, fuzzy
+msgid "Open Link In Incognito Window"
+msgstr "Ava _viit uues aknas"
+
+#: src/ephy-window.vala:1473
+#, c-format
+msgid "Allow “%s” to open the “%s” link in an external app"
+msgstr ""
+
+#: src/ephy-window.vala:1474
+msgid "Open in External App?"
+msgstr ""
+
+#: src/ephy-window.vala:1478
+msgid "_Open Link"
+msgstr "_Ava viit"
+
+#: src/ephy-window.vala:1484
+msgid "Always Allow"
+msgstr ""
+
+#: src/ephy-window.vala:1713
+msgid "Search Engine Available"
+msgstr ""
+
+#. TRANSLATORS: %s is the name of the search engine for this row in the popover.
+#: src/ephy-window.vala:1718
+#, fuzzy, c-format
+msgid "Add “%s”"
+msgstr "Näita „%s“"
+
+#: src/ephy-window.vala:1720 src/ephy-window.vala:1728
+#: src/preferences/prefs-search-engine-page.vala:49
+#: src/preferences/prefs-search-engine-page.vala:51
+msgid "Add Search Engine"
+msgstr ""
+
+#: src/ephy-window.vala:1992
+msgid "Reader Mode Available"
+msgstr ""
+
+#. Translators: Notification policy for a specific site.
+#: src/ephy-window.vala:2023
+msgid "Notification Request"
+msgstr ""
+
+#. Translators: Notification policy for a specific site.
+#: src/ephy-window.vala:2025
+#, fuzzy, c-format
+msgid "The page at “%s” would like to send you notifications"
+msgstr "Aadressil <b>%s</b> asuv leht soovib teada sinu asukohta."
+
+#. Translators: Geolocation policy for a specific site.
+#: src/ephy-window.vala:2029
+msgid "Location Access Request"
+msgstr ""
+
+#. Translators: Geolocation policy for a specific site.
+#: src/ephy-window.vala:2031
+#, fuzzy, c-format
+msgid "The page at “%s” would like to know your location"
+msgstr "Aadressil <b>%s</b> asuv leht soovib teada sinu asukohta."
+
+#. Translators: Microphone policy for a specific site.
+#: src/ephy-window.vala:2035
+msgid "Microphone Access Request"
+msgstr ""
+
+#. Translators: Microphone policy for a specific site.
+#: src/ephy-window.vala:2037
+#, c-format
+msgid "The page at “%s” would like to use your microphone"
+msgstr ""
+
+#. Translators: Webcam policy for a specific site.
+#: src/ephy-window.vala:2041
+msgid "Webcam Access Request"
+msgstr ""
+
+#. Translators: Webcam policy for a specific site.
+#: src/ephy-window.vala:2043
+#, c-format
+msgid "The page at “%s” would like to use your webcam"
+msgstr ""
+
+#. Translators: Webcam and microphone policy for a specific site.
+#: src/ephy-window.vala:2047
+msgid "Webcam and Microphone Access Request"
+msgstr ""
+
+#. Translators: Webcam and microphone policy for a specific site.
+#: src/ephy-window.vala:2049
+#, c-format
+msgid "The page at “%s” would like to use your webcam and microphone"
+msgstr ""
+
+#. Translators: Storage access policy for a specific site.
+#: src/ephy-window.vala:2062
+msgid "Website Data Access Request"
+msgstr ""
+
+#. Translators: Storage access policy for a specific site.
+#: src/ephy-window.vala:2064
+#, c-format
+msgid ""
+"The page at “%s” would like to access its own data (including cookies) while "
+"browsing “%s”. This will allow “%s” to track your activity on “%s”."
+msgstr ""
+
+#. Translators: Clipboard policy for a specific site.
+#: src/ephy-window.vala:2069
+msgid "Clipboard Access Request"
+msgstr ""
+
+#. Translators: Clipboard policy for a specific site.
+#: src/ephy-window.vala:2071
+#, c-format
+msgid "The page at “%s” would like to access your clipboard"
+msgstr ""
+
+#: src/ephy-window.vala:2092
+msgid "_Ask Later"
+msgstr ""
+
+#: src/ephy-window.vala:2093
+msgid "_Deny"
+msgstr "Keela"
+
+#: src/ephy-window.vala:2094
+msgid "_Allow"
+msgstr "Luba"
+
+#: src/ephy-window.vala:2275
+#, fuzzy
+msgid "Download operation"
+msgstr "Laadi link alla"
+
+#: src/ephy-window.vala:2277
+msgid "Show details"
+msgstr ""
+
+#: src/ephy-window.vala:2278
+#, c-format
+msgid "%d download operation active"
+msgid_plural "%d download operations active"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/ephy-window.vala:2432
+msgid ""
+"Use Oculus Web as your default web browser and for opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2434
+msgid ""
+"Use Oculus Web Technology Preview as your default web browser and for "
+"opening external links"
+msgstr ""
+
+#: src/ephy-window.vala:2436
+msgid "Set as Default Browser?"
+msgstr ""
+
+#: src/ephy-window.vala:2438
+msgid "_Ask Again Later"
+msgstr ""
+
+#: src/ephy-window.vala:2439
+msgid "_No"
+msgstr "Ei"
+
+#: src/ephy-window.vala:2440
+msgid "_Yes"
+msgstr "Jah"
+
+#: src/ephy-window.vala:2610
+#, fuzzy
+msgid "Download started"
+msgstr "_Allalaadimiste riba"
+
+#: src/ephy-window.vala:2644
+msgid "_Open Folder"
+msgstr ""
+
+#: src/ephy-window.vala:2663
+#, fuzzy
+msgid "Save Password?"
+msgstr "Salvestatud _paroolid"
+
+#: src/ephy-window.vala:2664
+msgid "Passwords are saved only on your device and can be removed at any time."
+msgstr ""
+
+#: src/ephy-window.vala:2666
+msgid "Not Now"
+msgstr "Mitte praegu"
+
+#: src/ephy-window.vala:2667
+#, fuzzy
+msgid "Never Save"
+msgstr "Pole _lubatud"
+
+#: src/ephy-window.vala:2668
+msgid "Save"
+msgstr "Salvesta"
+
+#: src/ephy-window.vala:2816
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Web App"
+msgstr "Veebilehed"
+
+#: src/ephy-window.vala:2817
+msgctxt "shortcuts dialog"
+msgid "Install Site as Web App"
+msgstr ""
+
+#: src/ephy-window.vala:2825
+msgctxt "shortcuts dialog"
+msgid "Ask"
+msgstr ""
+
+#: src/ephy-window.vala:2826
+msgctxt "shortcuts dialog"
+msgid "Ask About This Page"
+msgstr ""
+
+#: src/ephy-window.vala:3025
 msgid "Re_do"
 msgstr "_Tee uuesti"
 
-msgid "_Find…"
-msgstr "_Leia…"
+#. Edit.
+#: src/ephy-window.vala:3028
+msgid "Cu_t"
+msgstr "_Lõika"
 
-msgid "Find Ne_xt"
-msgstr "Leia _järgmine"
+#: src/ephy-window.vala:3029
+msgid "_Copy"
+msgstr "_Kopeeri"
 
-msgid "Find Pre_vious"
-msgstr "Leia _eelmine"
+#: src/ephy-window.vala:3030
+msgid "_Paste"
+msgstr "_Aseta"
 
-#. View actions.
-msgid "_Stop"
-msgstr "_Peata"
+#: src/ephy-window.vala:3031
+msgid "_Paste Text Only"
+msgstr ""
 
-msgid "_Larger Text"
-msgstr "_Suurem tekst"
+#: src/ephy-window.vala:3033
+msgid "As_k About Selection"
+msgstr ""
 
-msgid "S_maller Text"
-msgstr "_Väiksem tekst"
+#: src/ephy-window.vala:3034
+#, fuzzy
+msgid "Generate _Password"
+msgstr "Kasutaja parool"
 
-msgid "_Normal Size"
-msgstr "_Normaalsuurus"
+#: src/ephy-window.vala:3036
+msgid "S_end Link by Email…"
+msgstr "Saa_da viit e-postiga…"
 
-msgid "Text _Encoding"
-msgstr "Teksti _kodeering"
+#: src/ephy-window.vala:3037
+#, fuzzy
+msgid "Add _Link to Bookmarks"
+msgstr "Lisa _järjehoidja…"
 
-msgid "_Page Source"
-msgstr "_Lähtetekst"
+#: src/ephy-window.vala:3039
+msgid "_Reload"
+msgstr "_Laadi uuesti"
 
-#. Bookmarks actions.
-msgid "_Add Bookmark…"
-msgstr "_Lisa järjehoidja…"
+#: src/ephy-window.vala:3040
+msgid "_Back"
+msgstr "Tagasi"
 
-#. Go actions.
-msgid "_Location…"
-msgstr "_Asukoht…"
+#: src/ephy-window.vala:3041
+msgid "_Forward"
+msgstr "Edasi"
 
-#. Tabs actions.
-msgid "_Previous Tab"
-msgstr "_Eelmine kaart"
-
-msgid "_Next Tab"
-msgstr "_Järgmine kaart"
-
-msgid "Move Tab _Left"
-msgstr "Liiguta kaart _vasakule"
-
-msgid "Move Tab _Right"
-msgstr "Liiguta kaart _paremale"
-
-msgid "_Detach Tab"
-msgstr "_Haagi kaart lahti"
-
-#. File actions.
-msgid "_Work Offline"
-msgstr "Lülitu võrguvabasse _režiimi"
-
-#. View actions.
-msgid "_Downloads Bar"
-msgstr "_Allalaadimiste riba"
-
-msgid "_Fullscreen"
-msgstr "Täis_ekraanvaade"
-
-msgid "Popup _Windows"
-msgstr "Hü_pikaknad"
-
-msgid "Selection Caret"
-msgstr "Tekstivalikukursor"
-
-#. Document.
+#. Bookmarks
+#: src/ephy-window.vala:3044
 msgid "Add Boo_kmark…"
 msgstr "_Lisa järjehoidja…"
 
 #. Links.
-msgid "_Open Link"
-msgstr "_Ava viit"
-
+#: src/ephy-window.vala:3047
 msgid "Open Link in New _Window"
 msgstr "Ava _viit uues aknas"
 
+#: src/ephy-window.vala:3048
 msgid "Open Link in New _Tab"
 msgstr "Ava viit uuel _kaardil"
 
-msgid "_Download Link"
-msgstr "_Laadi viit alla"
+#: src/ephy-window.vala:3049
+#, fuzzy
+msgid "Open Link in I_ncognito Window"
+msgstr "Ava _viit uues aknas"
 
+#: src/ephy-window.vala:3050
 msgid "_Save Link As…"
 msgstr "_Salvesta viit kui…"
 
-msgid "_Bookmark Link…"
-msgstr "Lisa viit _järjehoidjatesse…"
-
+#: src/ephy-window.vala:3051
 msgid "_Copy Link Address"
 msgstr "K_opeeri viida aadress"
 
+#: src/ephy-window.vala:3052
+#, fuzzy
+msgid "_Copy E-mail Address"
+msgstr "K_opeeri viida aadress"
+
 #. Images.
-msgid "Open _Image"
-msgstr "Ava _pilt"
+#: src/ephy-window.vala:3055
+#, fuzzy
+msgid "View _Image in New Tab"
+msgstr "A_va uuel kaardil"
 
-msgid "_Save Image As…"
-msgstr "Salvesta p_ilt kui…"
-
-msgid "_Use Image As Background"
-msgstr "Kasuta pilti _taustana"
-
+#: src/ephy-window.vala:3056
 msgid "Copy I_mage Address"
 msgstr "Kop_eeri pildi aadress"
 
-msgid "St_art Animation"
-msgstr "Käivita _animatsioon"
+#: src/ephy-window.vala:3057
+msgid "_Save Image As…"
+msgstr "Salvesta p_ilt kui…"
 
-msgid "St_op Animation"
-msgstr "Seiska animatsio_on"
-
-#. Inspector.
-msgid "Inspect _Element"
-msgstr "_Uuri elementi"
-
-msgid "There are unsubmitted changes to form elements"
-msgstr "Vormiväljadel on postitamata andmeid"
-
-msgid "If you close the document anyway, you will lose that information."
+#: src/ephy-window.vala:3058
+msgid "Set as _Wallpaper"
 msgstr ""
-"Kui sa dokumendi siiski sulged, siis lähevad seal olevad andmed kaotsi."
 
-msgid "Close _Document"
-msgstr "_Sulge dokument"
+#. Video.
+#: src/ephy-window.vala:3061
+#, fuzzy
+msgid "Open Video in New _Window"
+msgstr "_Ava uues aknas"
 
-msgid "There are ongoing downloads in this window"
-msgstr "Sellel aknal on pooleliolevaid allalaadimisi"
+#: src/ephy-window.vala:3062
+#, fuzzy
+msgid "Open Video in New _Tab"
+msgstr "A_va uuel kaardil"
 
-msgid "If you close this window, the downloads will be cancelled"
-msgstr "Selle akna sulgemisega katkevad ka allalaadimised"
+#: src/ephy-window.vala:3063
+#, fuzzy
+msgid "_Save Video As…"
+msgstr "_Salvesta viit kui…"
 
-msgid "Close window and cancel downloads"
-msgstr "Akna sulgemine ja allalaadimiste katkestamine"
+#: src/ephy-window.vala:3064
+#, fuzzy
+msgid "_Copy Video Address"
+msgstr "K_opeeri lehe aadress"
 
-msgid "Save As"
-msgstr "Salvestamine kui"
+#. Audio.
+#: src/ephy-window.vala:3067
+#, fuzzy
+msgid "Open Audio in New _Window"
+msgstr "_Ava uues aknas"
 
-msgid "Save As Application"
-msgstr "Salvesta kui rakendus"
+#: src/ephy-window.vala:3068
+#, fuzzy
+msgid "Open Audio in New _Tab"
+msgstr "A_va uuel kaardil"
 
-msgid "Print"
-msgstr "Printimine"
+#: src/ephy-window.vala:3069
+#, fuzzy
+msgid "_Save Audio As…"
+msgstr "_Salvesta viit kui…"
 
-msgid "Bookmark"
-msgstr "Järjehoidja"
+#: src/ephy-window.vala:3070
+#, fuzzy
+msgid "_Copy Audio Address"
+msgstr "K_opeeri lehe aadress"
 
-msgid "Find"
-msgstr "Otsing"
+#: src/ephy-window.vala:3076
+#, fuzzy
+msgid "Save Pa_ge As…"
+msgstr "Salvesta p_ilt kui…"
 
-#. Translators: This refers to text size
-msgid "Larger"
-msgstr "Suurem"
-
-#. Translators: This refers to text size
-msgid "Smaller"
-msgstr "Väiksem"
-
-msgid "Back"
-msgstr "Tagasi"
-
-msgid "Forward"
-msgstr "Edasi"
-
-msgid "Zoom"
-msgstr "Suurendus"
-
-msgid "New _Tab"
-msgstr "Uus kaar_t"
-
-msgid "<b>Select the personal data you want to clear</b>"
-msgstr "<b>Vali isiklikud andmed, mida soovid nullida</b>"
-
-msgid ""
-"You are about to clear personal data that is stored about the web pages you "
-"have visited. Before proceeding, check the types of information that you "
-"want to remove:"
+#: src/ephy-window.vala:3077
+msgid "_Take Screenshot…"
 msgstr ""
-"Sa proovid nullida sinu poolt külastatud veebilehtede kohta käivaid "
-"isiklikke andmeid. Enne jätkamist märgi palun need andmetüübid, mida sa "
-"soovid kustutada:"
 
-msgid "Clear All Personal Data"
-msgstr "Kõigi isiklike andmete nullimine"
+#: src/ephy-window.vala:3078
+msgid "_Page Source"
+msgstr "_Lähtetekst"
 
-#. Cookies
-msgid "C_ookies"
-msgstr "_Küpsised"
-
-#. Passwords
-msgid "Saved _passwords"
-msgstr "Salvestatud _paroolid"
-
-#. History
-msgid "Hi_story"
-msgstr "_Ajalugu"
-
-#. Cache
-msgid "_Temporary files"
-msgstr "A_jutised failid"
-
-msgid ""
-"<small><i><b>Note:</b> You cannot undo this action. The data you are "
-"choosing to clear will be deleted forever.</i></small>"
+#: src/ephy-window.vala:3326
+msgid "Page URL copied"
 msgstr ""
-"<small><i><b>Märkus:</b> Seda tegevust pole võimalik tagasi võtta. "
-"Nullitavad andmed kustutatakse igaveseks.</i></small>"
 
-msgid "Encrypted connections only"
-msgstr "Ainult krüptitud ühendustele"
+#: src/ephy-window.vala:3495
+#, fuzzy
+msgid "Close Multiple Tabs?"
+msgstr "Sulge kaart"
 
-msgid "Any type of connection"
-msgstr "Kõikidele ühendusetüüpidele"
+#: src/ephy-window.vala:3496
+msgid "If this window is closed, all open tabs will be lost"
+msgstr ""
 
-#. Session cookie
-msgid "End of current session"
-msgstr "Käesoleva seansi lõpp"
+#: src/ephy-window.vala:3497
+#, fuzzy
+msgid "C_lose Tabs"
+msgstr "Sulge kaart"
 
-msgid "Domain"
-msgstr "Domeen"
+#: src/ephy-window.vala:3619
+msgid "New tab opened"
+msgstr ""
 
-msgid "Name"
-msgstr "Nimi"
+#: src/ephy-window.vala:3624
+msgid "Switch"
+msgstr ""
 
-msgid "Host"
-msgstr "Server"
+#: src/preferences/autofill-view.vala:297
+msgid "Delete All Entries?"
+msgstr ""
 
-msgid "User Name"
-msgstr "Kasutajanimi"
+#: src/preferences/autofill-view.vala:298
+msgid "This will clear all locally stored entries, and can not be undone."
+msgstr ""
 
-msgid "User Password"
-msgstr "Kasutaja parool"
+#: src/preferences/clear-data-view.vala:63
+msgid "Cookies"
+msgstr "Küpsised"
 
-msgid "Download Link"
-msgstr "Laadi link alla"
+#: src/preferences/clear-data-view.vala:64
+msgid "HTTP disk cache"
+msgstr ""
 
-msgid "Save Link As"
-msgstr "Salvesta viit kui"
+#: src/preferences/clear-data-view.vala:65
+msgid "Local storage data"
+msgstr ""
 
-msgid "Save Image As"
-msgstr "Salvesta pilt kui"
+#: src/preferences/clear-data-view.vala:66
+#, fuzzy
+msgid "Offline web application cache"
+msgstr "Paigaldatud veebirakenduste loend"
 
-#. Translators: the first %s is the language name, and the
-#. * second %s is the locale name. Example:
-#. * "French (France)"
-#.
-#, c-format
-msgctxt "language"
-msgid "%s (%s)"
-msgstr "%s (%s)"
+#: src/preferences/clear-data-view.vala:67
+msgid "IndexedDB databases"
+msgstr ""
 
-#. Translators: this refers to a user-define language code
-#. * (one which isn't in our built-in list).
-#.
-#, c-format
-msgctxt "language"
-msgid "User defined (%s)"
-msgstr "Kasutaja kirjeldatud (%s)"
+#: src/preferences/clear-data-view.vala:68
+msgid "HSTS policies cache"
+msgstr ""
 
+#: src/preferences/clear-data-view.vala:69
+msgid "Intelligent Tracking Prevention data"
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:70
+msgid "MediaDevices device IDs"
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:71
+msgid "ServiceWorker registrations"
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:72
+msgid "CacheStorage data"
+msgstr ""
+
+#: src/preferences/clear-data-view.vala:262
+msgid "Data cleared"
+msgstr ""
+
+#: src/preferences/ephy-prefs-dialog.vala:85
+msgid "New search engine"
+msgstr ""
+
+#: src/preferences/ephy-search-engine-listbox.vala:58
+msgid "A_dd Search Engine"
+msgstr ""
+
+#: src/preferences/ephy-search-engine-row.vala:47
+msgid "No search suggestions"
+msgstr ""
+
+#: src/preferences/prefs-appearance-page.vala:91
+msgid "Sans"
+msgstr ""
+
+#: src/preferences/prefs-appearance-page.vala:93
+#, fuzzy
+msgid "Serif"
+msgstr "Seerifitega kirjatüüp:"
+
+#: src/preferences/prefs-appearance-page.vala:124
+msgid "Light"
+msgstr ""
+
+#: src/preferences/prefs-appearance-page.vala:126
+msgid "Dark"
+msgstr ""
+
+#: src/preferences/prefs-features-page.vala:84
+msgid "Reset to default"
+msgstr ""
+
+#: src/preferences/prefs-features-page.vala:237
+msgid "All values reset"
+msgstr ""
+
+#: src/preferences/prefs-general-page.vala:292
+#: src/preferences/prefs-general-page.vala:426
+msgid "Add Language"
+msgstr "Lisa keel"
+
+#: src/preferences/prefs-general-page.vala:413
 #, c-format
 msgid "System language (%s)"
 msgid_plural "System languages (%s)"
 msgstr[0] "Süsteemne keel (%s)"
 msgstr[1] "Süsteemsed keeled (%s)"
 
-msgid "Select a Directory"
-msgstr "Kataloogi valimine"
+#: src/preferences/prefs-general-page.vala:434
+#: src/resources/gtk/bookmark-properties.blp:37
+#, fuzzy
+msgid "_Add"
+msgstr "_Aadress"
 
-msgid "Save"
-msgstr "Salvesta"
+#: src/preferences/prefs-general-page.vala:667
+msgid "Supported Image Files"
+msgstr ""
 
+#: src/preferences/prefs-search-engine-page.vala:54
+msgid "Edit Search Engine"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:56
+msgid "Remove Search Engine"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:105
 #, c-format
-msgid "A web application named '%s' already exists. Do you want to replace it?"
-msgstr "Veebirakendus nimega '%s' on juba olemas. Kas soovid seda asendada?"
+msgid "Address must contain the search term represented by %s"
+msgstr ""
 
-msgid "Replace"
-msgstr "Asenda"
+#: src/preferences/prefs-search-engine-page.vala:108
+msgid "Address should not contain the search term several times"
+msgstr ""
 
+#: src/preferences/prefs-search-engine-page.vala:122
+#, c-format
 msgid ""
-"An application with the same name already exists. Replacing it will "
-"overwrite it."
+"Address is not a valid URL. The address should look like https://"
+"www.example.com/search?q=%s"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:143
+msgid "A name is required"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:145
+msgid "This search engine already exists"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:184
+#, c-format
+msgid "Address (with search term as %s)"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:184
+#: src/resources/gtk/autofill-view.blp:56
+#: src/resources/gtk/bookmark-properties.blp:54
+#: src/resources/gtk/prefs-search-engine-page.blp:16
+msgid "Address"
+msgstr "Aadress"
+
+#: src/preferences/prefs-search-engine-page.vala:192
+msgid "This shortcut is already used."
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:194
+msgid "Search shortcuts must not contain any space."
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:202
+msgid "Search shortcuts should start with a symbol such as !, # or @."
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:211
+msgid "Shortcut (for example !ddg)"
+msgstr ""
+
+#: src/preferences/prefs-search-engine-page.vala:211
+#: src/resources/gtk/prefs-search-engine-page.blp:49
+msgid "Shortcut"
+msgstr ""
+
+#: src/preferences/webapp-additional-urls-dialog.vala:64
+msgid "Remove URL"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:316
+msgid "Executes only the n-th migration step"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:318
+msgid "Specifies the required version for the migrator"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:320
+msgid "Specifies the profile where the migrator should run"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:325
+msgid "Oculus Web profile migrator"
+msgstr ""
+
+#: src/profile-migrator/ephy-profile-migrator.vala:326
+msgid "Oculus Web profile migrator options"
+msgstr ""
+
+#: src/resources/gtk/action-bar-end.blp:28
+msgid "View Open Tabs"
+msgstr ""
+
+#: src/resources/gtk/action-bar-end.blp:36 src/resources/gtk/action-bar.blp:71
+#: src/resources/gtk/bookmarks-dialog.blp:59
+msgid "Bookmarks"
+msgstr "Järjehoidjad"
+
+#: src/resources/gtk/action-bar-start.blp:17
+#: src/resources/gtk/action-bar.blp:15
+msgid "Back"
+msgstr "Tagasi"
+
+#: src/resources/gtk/action-bar-start.blp:42
+#: src/resources/gtk/action-bar.blp:40
+msgid "Forward"
+msgstr "Edasi"
+
+#: src/resources/gtk/action-bar-start.blp:88
+#: src/resources/gtk/prefs-general-page.blp:67
+msgid "Homepage"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:5
+msgid "Autofill Data"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:13
+#: src/resources/gtk/downloads-popover.blp:23
+#: src/resources/gtk/passwords-view.blp:112
+#, fuzzy
+msgid "_Clear All"
+msgstr "Puhasta"
+
+#: src/resources/gtk/autofill-view.blp:24
+#, fuzzy
+msgid "Personal"
+msgstr "Isiklikud andmed"
+
+#: src/resources/gtk/autofill-view.blp:27
+#, fuzzy
+msgid "First Name"
+msgstr "Kasutajanimi"
+
+#: src/resources/gtk/autofill-view.blp:31
+#, fuzzy
+msgid "Last Name"
+msgstr "Kasutajanimi"
+
+#: src/resources/gtk/autofill-view.blp:35
+#, fuzzy
+msgid "Full Name"
+msgstr "Nimi"
+
+#: src/resources/gtk/autofill-view.blp:40
+#, fuzzy
+msgid "Contact"
+msgstr "Võta meiega ühendust:"
+
+#: src/resources/gtk/autofill-view.blp:43
+msgid "User Name"
+msgstr "Kasutajanimi"
+
+#: src/resources/gtk/autofill-view.blp:47
+msgid "E-Mail"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:51
+msgid "Phone"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:59
+msgid "Street"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:63
+msgid "Organization"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:67
+msgid "Postal Code"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:71
+msgid "State"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:75
+msgid "City"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:79
+msgid "Country"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:86
+msgid "Credit Card"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:89
+msgid "Type"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:93
+msgid "Owner"
+msgstr ""
+
+#: src/resources/gtk/autofill-view.blp:97
+msgid "Number"
+msgstr ""
+
+#: src/resources/gtk/bookmark-properties.blp:18
+msgid "Bookmark"
+msgstr "Järjehoidja"
+
+#: src/resources/gtk/bookmark-properties.blp:50
+#: src/resources/gtk/prefs-search-engine-page.blp:12
+msgid "Name"
+msgstr "Nimi"
+
+#: src/resources/gtk/bookmark-properties.blp:60
+#: src/resources/gtk/bookmark-properties.blp:86
+msgid "Tags"
+msgstr ""
+
+#: src/resources/gtk/bookmark-properties.blp:73
+#: src/resources/gtk/bookmark-row.blp:44
+msgid "Remove"
+msgstr ""
+
+#: src/resources/gtk/bookmark-properties.blp:109
+#, fuzzy
+msgid "Add Tag"
+msgstr "Lisa keel"
+
+#: src/resources/gtk/bookmark-properties.blp:122
+#, fuzzy
+msgid "Add new tag"
+msgstr "Lisa keel"
+
+#: src/resources/gtk/bookmark-row.blp:7
+#: src/resources/gtk/bookmark-tag-row.blp:7 src/resources/gtk/lang-row.blp:7
+msgid "Move Up"
+msgstr ""
+
+#: src/resources/gtk/bookmark-row.blp:12
+#: src/resources/gtk/bookmark-tag-row.blp:12 src/resources/gtk/lang-row.blp:12
+msgid "Move Down"
+msgstr ""
+
+#: src/resources/gtk/bookmark-row.blp:57
+msgid "Properties"
+msgstr "Omadused"
+
+#: src/resources/gtk/bookmark-row.blp:70
+#: src/resources/gtk/bookmark-tag-row.blp:49 src/resources/gtk/lang-row.blp:34
+msgid "Move Controls"
+msgstr ""
+
+#: src/resources/gtk/bookmarks-dialog.blp:22
+#: src/resources/gtk/search-engine-row.blp:9
+msgid "Edit"
+msgstr "Redaktor"
+
+#: src/resources/gtk/bookmarks-dialog.blp:30
+msgid "Done"
+msgstr ""
+
+#: src/resources/gtk/bookmarks-dialog.blp:37
+msgid "Close"
+msgstr "Sulge"
+
+#: src/resources/gtk/bookmarks-dialog.blp:44
+#: src/resources/gtk/passwords-view.blp:20
+#, fuzzy
+msgid "Options"
+msgstr "Rakendused"
+
+#: src/resources/gtk/bookmarks-dialog.blp:74
+#, fuzzy
+msgid "Search bookmarks"
+msgstr "Järjehoidja lisamine"
+
+#: src/resources/gtk/bookmarks-dialog.blp:182
+#, fuzzy
+msgid "No Bookmarks"
+msgstr "Järjehoidjad"
+
+#: src/resources/gtk/bookmarks-dialog.blp:183
+msgid "Bookmarked pages will appear here"
+msgstr ""
+
+#: src/resources/gtk/bookmarks-dialog.blp:201
+#, fuzzy
+msgid "I_mport…"
+msgstr "_Impordi"
+
+#: src/resources/gtk/bookmarks-dialog.blp:206
+#, fuzzy
+msgid "E_xport…"
+msgstr "_Ekspordi järjehoidjad…"
+
+#: src/resources/gtk/clear-data-view.blp:5
+#, fuzzy
+msgid "Website Data"
+msgstr "Veebisirvija veebileht"
+
+#: src/resources/gtk/clear-data-view.blp:8
+#, fuzzy
+msgid "Search website data"
+msgstr "Otsi internetist"
+
+#: src/resources/gtk/clear-data-view.blp:9
+msgid "No Website Data Found"
+msgstr ""
+
+#: src/resources/gtk/clear-data-view.blp:10
+msgid "Website data will be listed here"
+msgstr ""
+
+#: src/resources/gtk/clear-data-view.blp:32
+msgid "Clear selected website data"
+msgstr ""
+
+#: src/resources/gtk/clear-data-view.blp:63
+#, fuzzy
+msgid ""
+"You cannot undo this action. The data you are choosing to clear will be "
+"removed forever."
+msgstr ""
+"<small><i><b>Märkus:</b> Seda tegevust pole võimalik tagasi võtta. "
+"Nullitavad andmed kustutatakse igaveseks.</i></small>"
+
+#: src/resources/gtk/clear-data-view.blp:78
+#, fuzzy
+msgid "_Clear Data"
+msgstr "Puhasta"
+
+#: src/resources/gtk/clear-data-view.blp:80
+msgid "Remove Selected Website Data"
+msgstr ""
+
+#: src/resources/gtk/data-view.blp:12 src/resources/gtk/history-dialog.blp:37
+#: src/resources/gtk/history-dialog.blp:62
+#: src/resources/gtk/prefs-general-page.blp:158
+#, fuzzy
+msgid "Search"
+msgstr "_Otsi:"
+
+#: src/resources/gtk/data-view.blp:64 src/resources/gtk/history-dialog.blp:135
+#, fuzzy
+msgid "No Results Found"
+msgstr "Ei leitud"
+
+#: src/resources/gtk/data-view.blp:65 src/resources/gtk/history-dialog.blp:136
+msgid "Try a different search"
+msgstr ""
+
+#: src/resources/gtk/encoding-dialog.blp:5
+msgid "Text Encoding"
+msgstr "Teksti kodeering"
+
+#: src/resources/gtk/encoding-dialog.blp:28
+#, fuzzy
+msgid "Use Encoding Specified by Document"
+msgstr "Dokumendi poolt määratud kodeeringu kasutamine"
+
+#: src/resources/gtk/encoding-dialog.blp:57
+#, fuzzy
+msgid "Recent Encodings"
+msgstr "Teksti kodeering"
+
+#: src/resources/gtk/encoding-dialog.blp:80
+#, fuzzy
+msgid "Related Encodings"
+msgstr "Teksti kodeering"
+
+#: src/resources/gtk/encoding-dialog.blp:100
+msgid "Show All…"
+msgstr ""
+
+#: src/resources/gtk/header-bar.blp:14
+#, fuzzy
+msgid "Exit Fullscreen"
+msgstr "Täis_ekraanvaade"
+
+#: src/resources/gtk/history-dialog-row.blp:18
+#, fuzzy
+msgid "Remove the selected pages from history"
+msgstr "Valitud viida kustutamine"
+
+#: src/resources/gtk/history-dialog-row.blp:36
+#, fuzzy
+msgid "Copy URL"
+msgstr "_Kopeeri"
+
+#: src/resources/gtk/history-dialog.blp:7
+msgid "History"
+msgstr "Ajalugu"
+
+#: src/resources/gtk/history-dialog.blp:18
+msgid "_Clear"
+msgstr "P_uhasta"
+
+#: src/resources/gtk/history-dialog.blp:30
+#, fuzzy
+msgid "Select Items"
+msgstr "_Vali kõik"
+
+#: src/resources/gtk/history-dialog.blp:79
+#, fuzzy
+msgid "Search history"
+msgstr "Ajaloo puhastamine"
+
+#: src/resources/gtk/history-dialog.blp:89
+msgid "Link copied"
+msgstr ""
+
+#: src/resources/gtk/history-dialog.blp:130
+#, fuzzy
+msgid "No History Found"
+msgstr "Ei leitud"
+
+#: src/resources/gtk/history-dialog.blp:131
+msgid "Visited pages will be listed here"
+msgstr ""
+
+#: src/resources/gtk/history-dialog.blp:160
+msgid "_Open"
+msgstr "Ava"
+
+#: src/resources/gtk/lang-row.blp:47
+#, fuzzy
+msgid "Delete Language"
+msgstr "Keel"
+
+#: src/resources/gtk/location-entry.blp:202
+msgid "Paste and _Go"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:7
+msgid "Main Menu"
+msgstr ""
+
+#. Translators: 'Run in Background' item is a toggle, not an action
+#: src/resources/gtk/page-menu-button.blp:15
+msgid "_Run in Background"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:23 src/resources/gtk/window.blp:7
+msgid "_New Window"
+msgstr "_Uus aken"
+
+#: src/resources/gtk/page-menu-button.blp:28 src/resources/gtk/window.blp:12
+msgid "New _Incognito Window"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:33 src/resources/gtk/window.blp:19
+msgid "Reopen Closed _Tab"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:38
+msgid "_Fullscreen"
+msgstr "Täis_ekraanvaade"
+
+#: src/resources/gtk/page-menu-button.blp:46
+msgid "Histo_ry"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:51
+msgid "_Web Apps"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:56
+msgid "Install as _Web App…"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:62
+msgid "Manag_e Web Apps"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:69
+msgid "Pri_vacy Report"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:74
+msgid "Passw_ords"
+msgstr ""
+
+#. Oculus: a side pane that answers questions about the page, with a model that runs on this computer
+#: src/resources/gtk/page-menu-button.blp:81
+msgid "_Ask About This Page"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:89
+msgid "Pr_eferences"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:94
+msgid "_Keyboard Shortcuts"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:101
+msgid "_Uninstall Web App"
+msgstr ""
+
+#: src/resources/gtk/page-menu-button.blp:107
+msgid "_Quit"
+msgstr "_Lõpeta"
+
+#: src/resources/gtk/password-popover.blp:22
+msgid "Saved Passwords"
+msgstr "Salvestatud paroolid"
+
+#: src/resources/gtk/password-popover.blp:56
+#, fuzzy
+msgid "Manage Passwords…"
+msgstr "Paroolid"
+
+#: src/resources/gtk/password-popover.blp:95
+msgid "Use and Save Suggested Password"
+msgstr ""
+
+#: src/resources/gtk/password-popover.blp:119
+#, fuzzy
+msgid "Generate new password"
+msgstr "_Salvesta parool"
+
+#: src/resources/gtk/passwords-view.blp:7
+#: src/resources/gtk/prefs-privacy-page.blp:52
+msgid "Passwords"
+msgstr "Paroolid"
+
+#: src/resources/gtk/passwords-view.blp:10
+#, fuzzy
+msgid "Search passwords"
+msgstr "_Näita paroole"
+
+#: src/resources/gtk/passwords-view.blp:11
+#, fuzzy
+msgid "No Passwords Found"
+msgstr "Paroolid"
+
+#: src/resources/gtk/passwords-view.blp:12
+msgid "Saved passwords will be listed here"
+msgstr ""
+
+#: src/resources/gtk/passwords-view.blp:50
+#, fuzzy
+msgid "Current Website"
+msgstr "Veebisirvija veebileht"
+
+#: src/resources/gtk/passwords-view.blp:80
+#, fuzzy
+msgid "Other Passwords"
+msgstr "Kasutaja parool"
+
+#: src/resources/gtk/passwords-view.blp:114
+#, fuzzy
+msgid "Remove All Passwords"
+msgstr "Paroolide _meeldejätmine"
+
+#: src/resources/gtk/passwords-view.blp:127
+#, fuzzy
+msgid "_Copy Password"
+msgstr "Paroolid"
+
+#: src/resources/gtk/passwords-view.blp:132
+#, fuzzy
+msgid "C_opy Username"
+msgstr "Kasutajanimi"
+
+#: src/resources/gtk/passwords-view.blp:141
+#, fuzzy
+msgid "_Import…"
+msgstr "_Impordi"
+
+#: src/resources/gtk/passwords-view.blp:146
+#, fuzzy
+msgid "_Export…"
+msgstr "_Ekspordi järjehoidjad…"
+
+#: src/resources/gtk/prefs-appearance-page.blp:6
+msgid "Appearance"
+msgstr ""
+
+#: src/resources/gtk/prefs-appearance-page.blp:9
+msgid "Fonts"
+msgstr "Kirjatüübid"
+
+#: src/resources/gtk/prefs-appearance-page.blp:13
+#, fuzzy
+msgid "Use Custom Fonts"
+msgstr "_Süsteemi kirjatüüpide kasutamine"
+
+#: src/resources/gtk/prefs-appearance-page.blp:17
+#, fuzzy
+msgid "Sans Serif Font"
+msgstr "Ilma seerifiteta kirjatüüp:"
+
+#: src/resources/gtk/prefs-appearance-page.blp:26
+#, fuzzy
+msgid "Serif Font"
+msgstr "Seerifitega kirjatüüp:"
+
+#: src/resources/gtk/prefs-appearance-page.blp:35
+#, fuzzy
+msgid "Monospace Font"
+msgstr "Kindla laiusega kirjatüüp:"
+
+#: src/resources/gtk/prefs-appearance-page.blp:45
+msgid "Reader Mode"
+msgstr ""
+
+#: src/resources/gtk/prefs-appearance-page.blp:48
+#, fuzzy
+msgid "Font Style"
+msgstr "Kirjatüübid ja laadid"
+
+#: src/resources/gtk/prefs-appearance-page.blp:57
+msgid "Color Scheme"
+msgstr ""
+
+#: src/resources/gtk/prefs-appearance-page.blp:67
+msgid "Style"
+msgstr "Laad"
+
+#: src/resources/gtk/prefs-appearance-page.blp:70
+msgid "Use Custom Stylesheet"
+msgstr "Kasutatakse kohandatud laaditabelit"
+
+#: src/resources/gtk/prefs-appearance-page.blp:83
+#, fuzzy
+msgid "Use Custom JavaScript"
+msgstr "Java_Script lubatud"
+
+#: src/resources/gtk/prefs-appearance-page.blp:96
+msgid "Default Zoom Level"
+msgstr ""
+
+#: src/resources/gtk/prefs-features-page.blp:6
+msgid "Features"
+msgstr ""
+
+#: src/resources/gtk/prefs-features-page.blp:10
+msgid "Reset All"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:6
+msgid "General"
+msgstr "Üldine"
+
+#: src/resources/gtk/prefs-general-page.blp:10
+#, fuzzy
+msgid "Web App"
+msgstr "Veebilehed"
+
+#: src/resources/gtk/prefs-general-page.blp:14
+msgid "_Icon"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:24
+msgid "_Homepage"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:30
+msgid "_Title"
+msgstr "_Pealkiri"
+
+#: src/resources/gtk/prefs-general-page.blp:37
+msgid "Additional _Domains"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:48
+msgid "Web Content"
+msgstr "Veebisisu"
+
+#: src/resources/gtk/prefs-general-page.blp:51
+msgid "Block _Advertisements"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:56
+#, fuzzy
+msgid "Block _Popup Windows"
+msgstr "Hü_pikaknad"
+
+#: src/resources/gtk/prefs-general-page.blp:61
+msgid "Block C_ookie Banners"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:71
+#, fuzzy
+msgid "Most _Visited Pages"
+msgstr "Enimkülastatud"
+
+#: src/resources/gtk/prefs-general-page.blp:82
+msgid "_Blank Page"
+msgstr "Tühi leht"
+
+#: src/resources/gtk/prefs-general-page.blp:94
+msgid "_Custom"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:115
+msgid "Ask _Where to Save Files Before Downloading"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:121
+#, fuzzy
+msgid "Default Download _Folder"
+msgstr "Allalaadimiste _kataloog:"
+
+#: src/resources/gtk/prefs-general-page.blp:161
+msgid "Search Engine"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:165
+msgid "Incognito Search Engine"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:174
+msgid "Session"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:177
+msgid "Start in _Incognito Mode"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:182
+msgid "_Restore Tabs on Startup"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:188
+msgid "Browsing"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:191
+msgid "Mouse _Gestures"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:196
+msgid "Switch Immediately to New _Tabs"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:201
+msgid "Touch _Navigation Gestures"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:220
+msgid "_Spell Checking"
+msgstr "Õigekirjakontroll"
+
+#: src/resources/gtk/prefs-general-page.blp:226
+#, fuzzy
+msgid "Developer"
+msgstr "Eelmised arendajad:"
+
+#: src/resources/gtk/prefs-general-page.blp:229
+msgid "Show D_eveloper Actions"
+msgstr ""
+
+#: src/resources/gtk/prefs-general-page.blp:234
+msgid "Always Show Full _URL"
+msgstr ""
+
+#: src/resources/gtk/prefs-lang-dialog.blp:13
+#, fuzzy
+msgid "Choose a language"
+msgstr "Keele v_alimine:"
+
+#: src/resources/gtk/prefs-privacy-page.blp:6
+msgid "Privacy"
+msgstr "Privaatsus"
+
+#: src/resources/gtk/prefs-privacy-page.blp:10
+msgid "Web Tracking"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:13
+msgid "Intelligent _Tracking Prevention"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:19
+msgid ""
+"Allow websites to store cookies, databases, and local storage data. "
+"Disabling website data storage will break many websites."
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:21
+msgid "_Website Data Storage"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:27
+msgid "Search Suggestions"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:30
+msgid "Enable search suggestions in the URL entry"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:31
+msgid "Search Su_ggestions"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:37
+msgid "Personal Data"
+msgstr "Isiklikud andmed"
+
+#: src/resources/gtk/prefs-privacy-page.blp:40
+msgid "Website _Data"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:55
+msgid "_Remember Passwords"
+msgstr "Paroolide _meeldejätmine"
+
+#: src/resources/gtk/prefs-privacy-page.blp:60
+msgid "Forms and Autofill"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:63
+msgid "_Autofill Forms"
+msgstr ""
+
+#: src/resources/gtk/prefs-privacy-page.blp:69
+msgid "Autofill _Data"
+msgstr ""
+
+#: src/resources/gtk/prefs-search-engine-page.blp:21
+msgid "More Information"
+msgstr ""
+
+#: src/resources/gtk/prefs-search-engine-page.blp:27
+#, c-format
+msgid ""
+"To determine the search address, perform a search using the search engine "
+"that you want to add and replace the search term with %s"
+msgstr ""
+
+#: src/resources/gtk/privacy-report.blp:10
+#, fuzzy
+msgid "Privacy Report"
+msgstr "Privaatsus"
+
+#: src/resources/gtk/privacy-report.blp:29
+#, fuzzy
+msgid "_Websites"
+msgstr "Veebisirvija veebileht"
+
+#: src/resources/gtk/privacy-report.blp:49
+msgid "_Trackers"
+msgstr ""
+
+#: src/resources/gtk/privacy-report.blp:73
+msgid "No Trackers Blocked"
+msgstr ""
+
+#: src/resources/gtk/privacy-report.blp:74
+msgid ""
+"Trackers that tried to collect personal information across websites will "
+"appear here"
+msgstr ""
+
+#: src/resources/gtk/privacy-report.blp:82
+msgid "Details"
+msgstr ""
+
+#: src/resources/gtk/security-dialog.blp:20
+msgid "_Security"
+msgstr ""
+
+#: src/resources/gtk/security-dialog.blp:26
+msgid "_View Certificate…"
+msgstr ""
+
+#: src/resources/gtk/security-dialog.blp:40
+#, fuzzy
+msgid "_Permissions"
+msgstr "_Laiendused"
+
+#: src/resources/gtk/shortcuts-dialog.blp:6
+msgctxt "shortcuts dialog"
+msgid "General"
+msgstr "Üldine"
+
+#: src/resources/gtk/shortcuts-dialog.blp:9
+msgctxt "shortcuts dialog"
+msgid "New Window"
+msgstr "Uus aken"
+
+#: src/resources/gtk/shortcuts-dialog.blp:14
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "New Incognito Window"
+msgstr "_Uus aken"
+
+#: src/resources/gtk/shortcuts-dialog.blp:19
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Open File"
+msgstr "_Ava viit"
+
+#: src/resources/gtk/shortcuts-dialog.blp:24
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Save Page"
+msgstr "Salvesta pilt kui"
+
+#: src/resources/gtk/shortcuts-dialog.blp:29
+msgctxt "shortcuts dialog"
+msgid "Take Screenshot"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:34
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Print Page"
+msgstr "Printimine"
+
+#: src/resources/gtk/shortcuts-dialog.blp:39
+msgctxt "shortcuts dialog"
+msgid "Quit"
+msgstr "Lõpeta"
+
+#: src/resources/gtk/shortcuts-dialog.blp:44
+msgctxt "shortcuts dialog"
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:49
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Open Menu"
+msgstr "_Ava viit"
+
+#: src/resources/gtk/shortcuts-dialog.blp:54
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Show Downloads List"
+msgstr "Laadi link alla"
+
+#: src/resources/gtk/shortcuts-dialog.blp:60
+msgid "Navigation"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:63
+msgctxt "shortcuts dialog"
+msgid "Go to Homepage"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:68
+msgctxt "shortcuts dialog"
+msgid "Reload Current Page"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:73
+msgctxt "shortcuts dialog"
+msgid "Reload Bypassing Cache"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:78
+msgctxt "shortcuts dialog"
+msgid "Stop Loading Current Page"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:83
+#: src/resources/gtk/shortcuts-dialog.blp:89
+msgctxt "shortcuts dialog"
+msgid "Go Back to Previous Page"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:95
+#: src/resources/gtk/shortcuts-dialog.blp:101
+msgctxt "shortcuts dialog"
+msgid "Go Forward to Next Page"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:108
+msgctxt "shortcuts dialog"
+msgid "Tabs"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:111
+msgctxt "shortcuts dialog"
+msgid "New Tab"
+msgstr "Uus kaart"
+
+#: src/resources/gtk/shortcuts-dialog.blp:116
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Close Current Tab"
+msgstr "Sulge kaart"
+
+#: src/resources/gtk/shortcuts-dialog.blp:121
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Reopen Closed Tab"
+msgstr "Sulge kaart"
+
+#: src/resources/gtk/shortcuts-dialog.blp:126
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Go to Next Tab"
+msgstr "_Järgmine kaart"
+
+#: src/resources/gtk/shortcuts-dialog.blp:131
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Go to Previous Tab"
+msgstr "_Eelmine kaart"
+
+#: src/resources/gtk/shortcuts-dialog.blp:136
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Move Current Tab to the Left"
+msgstr "Liiguta kaart _vasakule"
+
+#: src/resources/gtk/shortcuts-dialog.blp:141
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Move Current Tab to the Right"
+msgstr "Liiguta kaart _paremale"
+
+#: src/resources/gtk/shortcuts-dialog.blp:146
+msgctxt "shortcuts dialog"
+msgid "Duplicate Current Tab"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:151
+msgctxt "shortcuts dialog"
+msgid "View Open Tabs"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:157
+msgctxt "shortcuts dialog"
+msgid "Miscellaneous"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:160
+msgctxt "shortcuts dialog"
+msgid "History"
+msgstr "Ajalugu"
+
+#: src/resources/gtk/shortcuts-dialog.blp:165
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Clear Website Data"
+msgstr "Kõigi isiklike andmete nullimine"
+
+#: src/resources/gtk/shortcuts-dialog.blp:170
+msgctxt "shortcuts dialog"
+msgid "Preferences"
+msgstr "Eelistused"
+
+#: src/resources/gtk/shortcuts-dialog.blp:175
+msgctxt "shortcuts dialog"
+msgid "Bookmark Current Page"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:180
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Show Bookmarks List"
+msgstr "Järjehoidjad"
+
+#: src/resources/gtk/shortcuts-dialog.blp:185
+msgctxt "shortcuts dialog"
+msgid "Import Bookmarks"
+msgstr "Järjehoidjate importimine"
+
+#: src/resources/gtk/shortcuts-dialog.blp:190
+msgctxt "shortcuts dialog"
+msgid "Export Bookmarks"
+msgstr "Järjehoidjate eksportimine"
+
+#: src/resources/gtk/shortcuts-dialog.blp:195
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Toggle Caret Browsing"
+msgstr "Kas lubada kursoriga sirvimise režiim?"
+
+#: src/resources/gtk/shortcuts-dialog.blp:201
+msgctxt "shortcuts dialog"
+msgid "View"
+msgstr "Vaade"
+
+#: src/resources/gtk/shortcuts-dialog.blp:204
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Zoom In"
+msgstr "Suurendus"
+
+#: src/resources/gtk/shortcuts-dialog.blp:209
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Zoom Out"
+msgstr "Suurendus"
+
+#: src/resources/gtk/shortcuts-dialog.blp:214
+msgctxt "shortcuts dialog"
+msgid "Reset Zoom"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:219
+msgctxt "shortcuts dialog"
+msgid "Fullscreen"
+msgstr "Täisekraanvaade"
+
+#: src/resources/gtk/shortcuts-dialog.blp:224
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "View Page Source"
+msgstr "_Lähtetekst"
+
+#: src/resources/gtk/shortcuts-dialog.blp:229
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Toggle Inspector"
+msgstr "Veebiinspektor"
+
+#: src/resources/gtk/shortcuts-dialog.blp:234
+msgctxt "shortcuts dialog"
+msgid "Toggle Reader Mode"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:240
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Editing"
+msgstr "_Redaktor"
+
+#: src/resources/gtk/shortcuts-dialog.blp:243
+msgctxt "shortcuts dialog"
+msgid "Cut"
+msgstr "Lõika"
+
+#: src/resources/gtk/shortcuts-dialog.blp:248
+msgctxt "shortcuts dialog"
+msgid "Copy"
+msgstr "Kopeeri"
+
+#: src/resources/gtk/shortcuts-dialog.blp:253
+msgctxt "shortcuts dialog"
+msgid "Paste"
+msgstr "Aseta"
+
+#: src/resources/gtk/shortcuts-dialog.blp:258
+msgctxt "shortcuts dialog"
+msgid "Undo"
+msgstr "Võta tagasi"
+
+#: src/resources/gtk/shortcuts-dialog.blp:263
+msgctxt "shortcuts dialog"
+msgid "Redo"
+msgstr "Tee uuesti"
+
+#: src/resources/gtk/shortcuts-dialog.blp:268
+msgctxt "shortcuts dialog"
+msgid "Select All"
+msgstr "Vali kõik"
+
+#: src/resources/gtk/shortcuts-dialog.blp:273
+#, fuzzy
+msgctxt "shortcuts dialog"
+msgid "Select Page URL"
+msgstr "Tekstivalikukursor"
+
+#: src/resources/gtk/shortcuts-dialog.blp:278
+msgctxt "shortcuts dialog"
+msgid "Copy Page URL"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:283
+msgctxt "shortcuts dialog"
+msgid "Search With Default Search Engine"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:288
+msgctxt "shortcuts dialog"
+msgid "Find"
+msgstr "Otsing"
+
+#: src/resources/gtk/shortcuts-dialog.blp:293
+msgctxt "shortcuts dialog"
+msgid "Next Find Result"
+msgstr ""
+
+#: src/resources/gtk/shortcuts-dialog.blp:298
+msgctxt "shortcuts dialog"
+msgid "Previous Find Result"
+msgstr ""
+
+#: src/resources/gtk/site-menu-button.blp:12
+msgid "_Reader Mode"
+msgstr ""
+
+#: src/resources/gtk/site-menu-button.blp:21
+msgid "_Find…"
+msgstr "_Leia…"
+
+#: src/resources/gtk/site-menu-button.blp:27
+msgid "_Print…"
+msgstr "_Prindi…"
+
+#: src/resources/gtk/site-menu-button.blp:33 src/resources/gtk/tab-view.blp:38
+#, fuzzy
+msgid "_Mute Tab"
+msgstr "_Järgmine kaart"
+
+#: src/resources/gtk/site-menu-button.blp:46
+msgid "Add Search _Engine…"
+msgstr ""
+
+#: src/resources/gtk/site-menu-button.blp:52
+#, fuzzy
+msgid "Text Enco_ding…"
+msgstr "Teksti kodeering"
+
+#: src/resources/gtk/site-menu-button.blp:57
+msgid "_Security & Permissions"
+msgstr ""
+
+#: src/resources/gtk/site-menu-button.blp:76
+#, fuzzy
+msgctxt "tooltip"
+msgid "Zoom Out"
+msgstr "Suurendus"
+
+#: src/resources/gtk/site-menu-button.blp:82
+msgid "Restore Zoom"
+msgstr ""
+
+#: src/resources/gtk/site-menu-button.blp:91
+#, fuzzy
+msgctxt "tooltip"
+msgid "Zoom In"
+msgstr "Suurendus"
+
+#: src/resources/gtk/site-menu-button.blp:99
+msgid "Site Menu"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:7
+msgid "R_eload"
+msgstr "_Laadi uuesti"
+
+#: src/resources/gtk/tab-view.blp:13
+msgid "Reload _All Tabs"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:18
+msgid "_Duplicate"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:26
+msgid "P_in Tab"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:32
+msgid "Unp_in Tab"
+msgstr ""
+
+#: src/resources/gtk/tab-view.blp:46
+#, fuzzy
+msgid "Close Tabs to the _Left"
+msgstr "Liiguta kaart _vasakule"
+
+#: src/resources/gtk/tab-view.blp:51
+#, fuzzy
+msgid "Close Tabs to the _Right"
+msgstr "Liiguta kaart _paremale"
+
+#: src/resources/gtk/tab-view.blp:56
+#, fuzzy
+msgid "Close _Other Tabs"
+msgstr "Sulge kaart"
+
+#: src/resources/gtk/tab-view.blp:61 src/window-commands.vala:119
+msgid "_Close"
+msgstr "_Sulge"
+
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:5
+msgid "Additional URLs"
+msgstr ""
+
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:12
+msgid ""
+"URLs that start with the same base domain (example.com) will be opened by "
+"this web app"
+msgstr ""
+
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:16
+#, fuzzy
+msgid "Base Domain"
+msgstr "Domeen"
+
+#: src/resources/gtk/webapp-additional-urls-dialog.blp:24
+msgid "Add URL"
+msgstr ""
+
+#: src/resources/gtk/window.blp:24
+#, fuzzy
+msgid "Close _All Tabs"
+msgstr "Sulge kaart"
+
+#: src/search-provider/ephy-search-provider.vala:67
+#, fuzzy, c-format
+msgid "Search the web for “%s”"
+msgstr "Otsi internetist"
+
+#: src/search-provider/ephy-search-provider.vala:71
+#, fuzzy, c-format
+msgid "Load “%s”"
+msgstr "„%s“ laadimine…"
+
+#: src/webapp-provider/ephy-webapp-provider.vala:65
+msgid "The install_token is required for the Install() method"
+msgstr ""
+
+#: src/webapp-provider/ephy-webapp-provider.vala:70
+#, c-format
+msgid "The url passed was not valid: ‘%s’"
+msgstr ""
+
+#: src/webapp-provider/ephy-webapp-provider.vala:74
+msgid "The name passed was not valid"
+msgstr ""
+
+#: src/webapp-provider/ephy-webapp-provider.vala:81
+#, c-format
+msgid "Installing the web application ‘%s’ (%s) failed: %s"
+msgstr ""
+
+#: src/webapp-provider/ephy-webapp-provider.vala:100
+#, c-format
+msgid "The desktop file ID passed ‘%s’ was not valid"
+msgstr ""
+
+#: src/webapp-provider/ephy-webapp-provider.vala:107
+#, fuzzy, c-format
+msgid "The web application ‘%s’ does not exist"
+msgstr "Rakendust '%s' ei õnnestunud luua"
+
+#: src/webapp-provider/ephy-webapp-provider.vala:110
+#, fuzzy, c-format
+msgid "The web application ‘%s’ could not be deleted"
+msgstr "Rakendust '%s' ei õnnestunud luua"
+
+#: src/window-commands.vala:38
+#, fuzzy
+msgid "HTML File"
+msgstr "Fail"
+
+#: src/window-commands.vala:38
+msgid "Firefox"
+msgstr "Firefox"
+
+#: src/window-commands.vala:38 src/window-commands.vala:42
+msgid "Chrome"
+msgstr ""
+
+#: src/window-commands.vala:38 src/window-commands.vala:42
+msgid "Chromium"
+msgstr ""
+
+#: src/window-commands.vala:42
+#, fuzzy
+msgid "CSV File"
+msgstr "Fail"
+
+#: src/window-commands.vala:146
+#, fuzzy
+msgid "File Type"
+msgstr "Fail"
+
+#: src/window-commands.vala:151 src/window-commands.vala:177
+#, fuzzy
+msgid "_Select File"
+msgstr "_Vali kõik"
+
+#: src/window-commands.vala:179
+msgid "I_mport"
+msgstr "_Impordi"
+
+#: src/window-commands.vala:215 src/window-commands.vala:295
+#: src/window-commands.vala:314 src/window-commands.vala:333
+msgid "Bookmarks successfully imported!"
+msgstr ""
+
+#: src/window-commands.vala:223
+#, fuzzy
+msgid "Select Profile"
+msgstr "_Vali kõik"
+
+#: src/window-commands.vala:266 src/window-commands.vala:402
+#: src/window-commands.vala:493 src/window-commands.vala:534
+#, fuzzy
+msgid "Choose File"
+msgstr "%s failid"
+
+#: src/window-commands.vala:374
+msgid "Import Bookmarks"
+msgstr "Järjehoidjate importimine"
+
+#: src/window-commands.vala:396 src/window-commands.vala:431
+msgid "Passwords successfully imported!"
+msgstr ""
+
+#: src/window-commands.vala:482
+#, fuzzy
+msgid "Import Passwords"
+msgstr "Paroolid"
+
+#. Translators: Only translate the part before ".html" (e.g. "bookmarks")
+#: src/window-commands.vala:504
+#, fuzzy
+msgid "bookmarks.html"
+msgstr "Järjehoidjad"
+
+#: src/window-commands.vala:527
+msgid "Bookmarks successfully exported!"
+msgstr ""
+
+#. Translators: Only translate the part before ".csv" (e.g. "passwords")
+#: src/window-commands.vala:544
+#, fuzzy
+msgid "passwords.csv"
+msgstr "Paroolid"
+
+#: src/window-commands.vala:569
+msgid "Passwords successfully exported!"
+msgstr ""
+
+#: src/window-commands.vala:819
+msgid "New Web App"
+msgstr ""
+
+#: src/window-commands.vala:863
+#, fuzzy, c-format
+msgid "The app “%s” is ready to be used"
+msgstr "Rakendus '%s' on kasutusvalmis"
+
+#: src/window-commands.vala:865
+#, fuzzy, c-format
+msgid "The app “%s” could not be created"
+msgstr "Rakendust '%s' ei õnnestunud luua"
+
+#: src/window-commands.vala:941
+#, fuzzy, c-format
+msgid ""
+"An application named “%s” already exists, replacing it will overwrite it"
 msgstr ""
 "Sellise nimega rakendus on juba olemas ning sama nimega salvestamine "
 "kirjutab selle üle."
 
-#, c-format
-msgid "The application '%s' is ready to be used"
-msgstr "Rakendus '%s' on kasutusvalmis"
-
-#, c-format
-msgid "The application '%s' could not be created"
-msgstr "Rakendust '%s' ei õnnestunud luua"
-
-msgid "Launch"
-msgstr "Käivita"
-
-#. Show dialog with icon, title.
-msgid "Create Web Application"
-msgstr "Loo uus veebirakendus"
-
-msgid "C_reate"
-msgstr "_Loo"
-
-msgid ""
-"Web is free software; you can redistribute it and/or modify it under the "
-"terms of the GNU General Public License as published by the Free Software "
-"Foundation; either version 2 of the License, or (at your option) any later "
-"version."
+#: src/window-commands.vala:942
+msgid "Replace Existing Web App?"
 msgstr ""
-"Veebisirvija on vaba tarkvara. Te võite seda edasi levitada ja/või muuta "
-"vastavalt GNU Üldise Avaliku Litsentsi tingimustele, nagu need on Vaba "
-"Tarkvara Fondi poolt avaldatud; kas Litsentsi versioon number 2 või "
-"(vastavalt Teie valikule) ükskõik milline hilisem versioon."
 
-msgid ""
-"The GNOME Web Browser is distributed in the hope that it will be useful, but "
-"WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY "
-"or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
-"more details."
-msgstr ""
-"GNOME'i veebisirvijat levitatakse lootuses, et see on kasulik, kuid ILMA "
-"IGASUGUSE GARANTIITA; isegi KESKMISE/TAVALISE KVALITEEDI GARANTIITA või "
-"SOBIVUSELE TEATUD KINDLAKS EESMÄRGIKS.  Üksikasjade suhtes vaata GNU Üldist "
-"Avalikku Litsentsi ja Unicode autoriõiguseid."
+#: src/window-commands.vala:946
+msgid "_Replace"
+msgstr "Asenda"
 
-msgid ""
-"You should have received a copy of the GNU General Public License along with "
-"the GNOME Web Browser; if not, write to the Free Software Foundation, Inc., "
-"51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA"
-msgstr ""
-"Te peaks olema saanud GNU Üldise Avaliku Litsentsi koopia koos selle "
-"programmiga, kui ei, siis võtke ühendust Free Software Foundation'iga, 51 "
-"Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA"
-
-msgid "Contact us at:"
-msgstr "Võta meiega ühendust:"
-
-msgid "Contributors:"
-msgstr "Kaasautorid:"
-
-msgid "Past developers:"
-msgstr "Eelmised arendajad:"
-
-#, c-format
-msgid ""
-"Lets you view web pages and find information on the internet.\n"
-"Powered by WebKit %d.%d.%d"
-msgstr ""
-"Veebilehtede vaatamine ja andmete otsimine internetist.\n"
-"Mootoriks WebKit %d.%d.%d"
-
-#. Translators: This is a special message that shouldn't be translated
-#. * literally. It is used in the about box to give credits to
-#. * the translators.
-#. * Thus, you should translate it to your name and email address.
-#. * You should also include other translators who have contributed to
-#. * this translation; in that case, please write each of them on a separate
-#. * line seperated by newlines (\n).
-#.
-msgid "translator-credits"
-msgstr ""
-"Priit Laes <plaes plaes org>, 2003–2007, 2010-2012.\n"
-"Ivar Smolin <okul linux ee>, 2005–2011.\n"
-"Rene Pärts <rene87 hot ee>, 2010.\n"
-"Mattias Põldaru <mahfiaz gmail com>, 2012."
-
-msgid "Web Website"
+#: src/window-commands.vala:1209
+#, fuzzy
+msgid "Reload Website?"
 msgstr "Veebisirvija veebileht"
 
-msgid "Enable caret browsing mode?"
+#: src/window-commands.vala:1285
+msgid "Screenshot finished"
+msgstr ""
+
+#: src/window-commands.vala:1363
+#, c-format
+msgid "Search engine “%s” added"
+msgstr ""
+
+#: src/window-commands.vala:1388
+msgid "Show"
+msgstr ""
+
+#: src/window-commands.vala:1635
+msgid "HTML"
+msgstr ""
+
+#: src/window-commands.vala:1639
+msgid "MHTML"
+msgstr ""
+
+#: src/window-commands.vala:1658
+msgid "PNG"
+msgstr ""
+
+#: src/window-commands.vala:1685
+msgid "Item removed from overview"
+msgstr ""
+
+#: src/window-commands.vala:1687
+msgid "Undo"
+msgstr "Võta tagasi"
+
+#: src/window-commands.vala:1913
+msgid "Enable Caret Browsing Mode?"
 msgstr "Kas lubada kursoriga sirvimise režiim?"
 
+#: src/window-commands.vala:1914
+#, fuzzy
 msgid ""
 "Pressing F7 turns caret browsing on or off. This feature places a moveable "
 "cursor in web pages, allowing you to move around with your keyboard. Do you "
-"want to enable caret browsing on?"
+"want to enable caret browsing?"
 msgstr ""
 "Klahvi F7 vajutamine lülitab kursoriga sirvimise režiimi sisse ja välja. "
 "Kursoriga sirvimise režiimi puhul lisatakse veebilehtedele klaviatuuri abil "
 "juhitav tekstikursor. Kas soovid kursoriga sirvimise režiimi sisse lülitada?"
 
+#: src/window-commands.vala:1917
 msgid "_Enable"
 msgstr "_Luba"
+
+#~ msgid "http://www.google.com"
+#~ msgstr "http://www.google.ee"
+
+#, no-c-format
+#~ msgid "http://www.google.com/search?q=%s&amp;ie=UTF-8&amp;oe=UTF-8"
+#~ msgstr "http://www.google.ee/search?q=%s&amp;ie=UTF-8&amp;oe=UTF-8"
+
+#~ msgid "Epiphany Web Browser"
+#~ msgstr "Oculus Web veebisirvija"
+
+#~ msgid "_Bookmarks"
+#~ msgstr "_Järjehoidjad"
+
+#~ msgid "_History"
+#~ msgstr "_Ajalugu"
+
+#~ msgid "_Help"
+#~ msgstr "A_bi"
+
+#~ msgid "_About"
+#~ msgstr "_Programmist lähemalt"
+
+#~ msgid "Cookie properties"
+#~ msgstr "Küpsise omadused"
+
+#~ msgid "Content:"
+#~ msgstr "Sisu:"
+
+#~ msgid "Path:"
+#~ msgstr "Asukoht:"
+
+#~ msgid "Send for:"
+#~ msgstr "Saada:"
+
+#~ msgid "Expires:"
+#~ msgstr "Aegub:"
+
+#~ msgid "<b>_Automatic</b>"
+#~ msgstr "<b>_Automaatne</b>"
+
+#~ msgid "<b>_Use a different encoding:</b>"
+#~ msgstr "<b>Palun kas_uta mõnda teist kodeeringut:</b>"
+
+#~ msgid "_Edit Stylesheet…"
+#~ msgstr "Laaditabeli _r_edigeerimine…"
+
+#~ msgid "_Always accept"
+#~ msgstr "_Alati lubatud"
+
+#~ msgid "Only _from sites you visit"
+#~ msgstr "Ainult _külastatavatelt saitidelt"
+
+#~ msgid "<small>For example, not from advertisers on these sites</small>"
+#~ msgstr "<small>Näiteks mitte nendel saitidel reklaamijailt</small>"
+
+#~ msgid "Temporary Files"
+#~ msgstr "Ajutised failid"
+
+#~ msgid "_Disk space:"
+#~ msgstr "Ketta_ruum:"
+
+#~ msgid "Encodings"
+#~ msgstr "Kodeeringud"
+
+#~ msgid "De_fault:"
+#~ msgstr "_Vaikimisi:"
+
+#~ msgctxt "file type"
+#~ msgid "Unknown"
+#~ msgstr "Tundmatu"
+
+#~ msgid "Epiphany can't be used now. Initialization failed."
+#~ msgstr "Oculus Web kasutamine pole hetkel võimalik. Tõrge lähtestamisel."
+
+#~ msgid "All"
+#~ msgstr "Kõik"
+
+#~ msgid "Others"
+#~ msgstr "Teised"
+
+#~ msgid "Local files"
+#~ msgstr "Kohalikud failid"
+
+#~ msgid "Installed plugins"
+#~ msgstr "Paigaldatud pluginad"
+
+#~ msgid "Yes"
+#~ msgstr "Jah"
+
+#~ msgid "MIME type"
+#~ msgstr "MIME tüüp"
+
+#~ msgid "Description"
+#~ msgstr "Kirjeldus"
+
+#~ msgid "Suffixes"
+#~ msgstr "Sufiksid"
+
+# pisut naljakas paistab see "Kas soovid salvestada parooli kasutajale gnome@gmail.com serveris mail.google.com?
+# enne oli "Kas soovid kasutaja gnome@gmail.com jaoks mail.google.com parooli salvestada?"
+#, c-format
+#~ msgid ""
+#~ "<big>Would you like to store the password for <b>%s</b> in <b>%s</b>?</"
+#~ "big>"
+#~ msgstr ""
+#~ "<big>Kas soovid salvestada parooli kasutajale <b>%s</b> serveris <b>%s</"
+#~ "b>?</big>"
+
+#, c-format
+#~ msgid "Oops! Error loading %s"
+#~ msgstr "Uups! Viga %s laadimisel"
+
+#~ msgid "Oops! It was not possible to show this website"
+#~ msgstr "Uups! Selle veebilehe näitamine osutus võimatuks"
+
+#, c-format
+#~ msgid ""
+#~ "<p>The website at <strong>%s</strong> seems to be unavailable. The "
+#~ "precise error was:</p><p><em>%s</em></p><p>It could be temporarily "
+#~ "switched off or moved to a new address. Don't forget to check that your "
+#~ "internet connection is working correctly.</p>"
+#~ msgstr ""
+#~ "<p>Veebisait aadressil <strong>%s</strong> ei pruugi olla saadaval, täpne "
+#~ "veateade oli:</p><p><em>%s</em>.</p><p>Leht võib olla ajutiselt välja "
+#~ "lülitatud või on muudetud selle aadressi. Igaks juhuks kontrolli kas "
+#~ "internetiühendus töötab korralikult.</p>"
+
+#~ msgid "Try again"
+#~ msgstr "Proovi uuesti"
+
+#, c-format
+#~ msgid ""
+#~ "<p>This page was loading when the web browser closed unexpectedly.</"
+#~ "p><p>This might happen again if you reload the page. If it does, please "
+#~ "report the problem to the <strong>%s</strong> developers.</p>"
+#~ msgstr ""
+#~ "<p>Veebisirvija sulgus ootamatult selle lehe laadimise ajal.</p><p>See "
+#~ "võib selle lehe uuestilaadimise ajal jälle juhtuda. Juhul kui nii läheb, "
+#~ "siis palun teavita probleemist <strong>%s</strong> arendajaid.</p>"
+
+#~ msgid "Load again anyway"
+#~ msgstr "Laadi ikkagi uuesti"
+
+#, c-format
+#~ msgid "http://www.google.com/search?q=%s&ie=UTF-8&oe=UTF-8"
+#~ msgstr "http://www.google.ee/search?q=%s&ie=UTF-8&oe=UTF-8&hl=et"
+
+#~ msgid "Plugins"
+#~ msgstr "Pluginad"
+
+#, c-format
+#~ msgid "Unrecognized desktop file Version '%s'"
+#~ msgstr "Töölauafaili tundmatu versioon '%s'"
+
+#, c-format
+#~ msgid "Starting %s"
+#~ msgstr "Käivitamine: %s"
+
+#, c-format
+#~ msgid "Application does not accept documents on command line"
+#~ msgstr "Rakendus ei toeta käsurealt antud dokumente"
+
+#, c-format
+#~ msgid "Unrecognized launch option: %d"
+#~ msgstr "Tundmatu käivitusvalik: %d"
+
+#, c-format
+#~ msgid "Can't pass document URIs to a 'Type=Link' desktop entry"
+#~ msgstr "Dokumendi URI-sid pole võimalik 'Liik=Viit' töölauakirjele edastada"
+
+#, c-format
+#~ msgid "Not a launchable item"
+#~ msgstr "Pole käivitatav kirje"
+
+#~ msgid "Disable connection to session manager"
+#~ msgstr "Seansihalduriga ühendumise keelamine"
+
+#~ msgid "Specify file containing saved configuration"
+#~ msgstr "Salvestatud seadistusi sisaldava faili määramine"
+
+#~ msgid "Specify session management ID"
+#~ msgstr "Seansihalduse ID määramine"
+
+#~ msgid "ID"
+#~ msgstr "ID"
+
+#~ msgid "Session management options:"
+#~ msgstr "Seansihalduse valikud:"
+
+#~ msgid "Show session management options"
+#~ msgstr "Seansihalduse valikute näitamine"
+
+#, c-format
+#~ msgid "Directory “%s” is not writable"
+#~ msgstr "Kataloogi „%s” jaoks pole kirjutusõigust"
+
+#~ msgid "You do not have permission to create files in this directory."
+#~ msgstr "Sul ei ole öiguseid selles kaustas faile luua."
+
+#~ msgid "Directory not Writable"
+#~ msgstr "Kataloog pole kirjutatav"
+
+#, c-format
+#~ msgid "Cannot overwrite existing file “%s”"
+#~ msgstr "Olemasolevat faili „%s” pole võimalik üle kirjutada"
+
+#~ msgid ""
+#~ "A file with this name already exists and you don't have permission to "
+#~ "overwrite it."
+#~ msgstr ""
+#~ "Selle nimega fail on juba olemas ja sul ei ole õigust selle "
+#~ "ülekirjutamiseks."
+
+#~ msgid "Cannot Overwrite File"
+#~ msgstr "Faili pole võimalik üle kirjutada"
+
+#, c-format
+#~ msgid "Could not display help: %s"
+#~ msgstr "Abiteavet pole võimalik kuvada: %s"
+
+#~ msgid "Master password needed"
+#~ msgstr "Vaja on ülemparooli"
+
+#~ msgid ""
+#~ "The passwords from the previous version (Gecko) are locked with a master "
+#~ "password. If you want Epiphany to import them, please enter your master "
+#~ "password below."
+#~ msgstr ""
+#~ "Eelmise versiooni (Gecko) paroolid on kaitstud ülemparooliga. Kui sa "
+#~ "tahad neid Oculus Web jaoks importida, siis pead sa sisestama selle "
+#~ "ülemparooli."
+
+#~ msgid "Failed to copy cookies file from Mozilla."
+#~ msgstr "Tõrge Mozillast küpsiste kopeerimisel."
+
+#~ msgid "50%"
+#~ msgstr "50%"
+
+#~ msgid "75%"
+#~ msgstr "75%"
+
+#~ msgid "100%"
+#~ msgstr "100%"
+
+#~ msgid "125%"
+#~ msgstr "125%"
+
+#~ msgid "150%"
+#~ msgstr "150%"
+
+#~ msgid "175%"
+#~ msgstr "175%"
+
+#~ msgid "200%"
+#~ msgstr "200%"
+
+#~ msgid "300%"
+#~ msgstr "300%"
+
+#~ msgid "400%"
+#~ msgstr "400%"
+
+#, c-format
+#~ msgid "%u:%02u hour left"
+#~ msgid_plural "%u:%02u hours left"
+#~ msgstr[0] "veel %u:%02u tundi"
+#~ msgstr[1] "veel %u:%02u tundi"
+
+#~ msgid "All sites"
+#~ msgstr "Kõik saidid"
+
+#~ msgid "Sites"
+#~ msgstr "Saidid"
+
+#~ msgid "Drag and drop this icon to create a link to this page"
+#~ msgstr "Sellele lehele viida loomiseks lohista seda ikooni"
+
+#~ msgid "Title"
+#~ msgstr "Pealkiri"
+
+#~ msgid "Date"
+#~ msgstr "Kuupäev"
+
+#, c-format
+#~ msgid "%d _Similar"
+#~ msgid_plural "%d _Similar"
+#~ msgstr[0] "%d _sarnane"
+#~ msgstr[1] "%d _sarnast"
+
+#, c-format
+#~ msgid "_Unify With %d Identical Bookmark"
+#~ msgid_plural "_Unify With %d Identical Bookmarks"
+#~ msgstr[0] "_Unifitseeri %d identse järjehoidjaga"
+#~ msgstr[1] "_Unifitseeri %d identse järjehoidjaga"
+
+#, c-format
+#~ msgid "“%s” Properties"
+#~ msgstr "„%s“ omadused"
+
+#~ msgid "_Title:"
+#~ msgstr "_Pealkiri:"
+
+#~ msgid "A_ddress:"
+#~ msgstr "_Aadress:"
+
+#~ msgid "T_opics:"
+#~ msgstr "_Teemad:"
+
+#~ msgid "Sho_w all topics"
+#~ msgstr "Näita _kõiki teemasid"
+
+#~ msgid "Entertainment"
+#~ msgstr "Meelelahutus"
+
+#~ msgid "News"
+#~ msgstr "Uudised"
+
+#~ msgid "Shopping"
+#~ msgstr "Šoppamine"
+
+#~ msgid "Sports"
+#~ msgstr "Sport"
+
+#~ msgid "Travel"
+#~ msgstr "Reisimine"
+
+#~ msgid "Work"
+#~ msgstr "Töö"
+
+#~ msgctxt "bookmarks"
+#~ msgid "All"
+#~ msgstr "Kõik"
+
+#~ msgctxt "bookmarks"
+#~ msgid "Not Categorized"
+#~ msgstr "Liigitamata"
+
+#~ msgid "Untitled"
+#~ msgstr "Nimetu"
+
+#~ msgid "Epiphany (RDF)"
+#~ msgstr "Oculus Web (RDF)"
+
+#~ msgid "Mozilla (HTML)"
+#~ msgstr "Mozilla (HTML)"
+
+#~ msgid "_File"
+#~ msgstr "_Fail"
+
+#~ msgid "_New Topic"
+#~ msgstr "_Uus teema"
+
+#~ msgid "Create a new topic"
+#~ msgstr "Loo uus teema"
+
+#~ msgid "Open the selected bookmark in a new window"
+#~ msgstr "Avab valitud järjehoidja uues aknas"
+
+#~ msgid "Open the selected bookmark in a new tab"
+#~ msgstr "Valitud järjehoidja avamine uuel kaardil"
+
+#~ msgid "_Rename…"
+#~ msgstr "_Muuda nime…"
+
+#~ msgid "Rename the selected bookmark or topic"
+#~ msgstr "Valitud järjehoidja või teema nime muutmine"
+
+#~ msgid "View or modify the properties of the selected bookmark"
+#~ msgstr "Valitud järjehoidja omaduste vaatamine või muutmine"
+
+#~ msgid "_Import Bookmarks…"
+#~ msgstr "_Impordi järjehoidjad…"
+
+#~ msgid "Import bookmarks from another browser or a bookmarks file"
+#~ msgstr ""
+#~ "Järjehoidjate importimine mõnest teisest sirvijast või järjehoidjate "
+#~ "failist"
+
+#~ msgid "Export bookmarks to a file"
+#~ msgstr "Järjehoidjate eksportimine faili"
+
+#~ msgid "Close the bookmarks window"
+#~ msgstr "Järjehoidjate akna sulgemine"
+
+#~ msgid "Paste the clipboard"
+#~ msgstr "Kleebib lõikepuhvri sisu"
+
+#~ msgid "Delete the selected bookmark or topic"
+#~ msgstr "Valitud järjehoidja või teema kustutamine"
+
+#~ msgid "Select all bookmarks or text"
+#~ msgstr "Vali kõik järjehoidjad või tekst"
+
+#~ msgid "_Contents"
+#~ msgstr "_Sisu"
+
+#~ msgid "Display bookmarks help"
+#~ msgstr "Näita järjehoidjate kohta abimaterjale"
+
+#~ msgid "Display credits for the web browser creators"
+#~ msgstr "Veebisirvija loojate andmete kuvamine"
+
+#~ msgid "Show the title column"
+#~ msgstr "Pealkirjaveeru näitamine"
+
+#~ msgid "Show the address column"
+#~ msgstr "Aadressiveeru näitamine"
+
+#~ msgid "Type a topic"
+#~ msgstr "_Uus teema"
+
+#, c-format
+#~ msgid "Delete topic “%s”?"
+#~ msgstr "Kas kustutada teema „%s“?"
+
+#~ msgid ""
+#~ "Deleting this topic will cause all its bookmarks to become uncategorized, "
+#~ "unless they also belong to other topics. The bookmarks will not be "
+#~ "deleted."
+#~ msgstr ""
+#~ "Selle teema kustutamisel jäävad selle teema alla kuuluvad järjehoidjad "
+#~ "kategoriseerimata, välja arvatud juhul, kui nad lisaks kuuluvad veel "
+#~ "teistesse teemadesse. Järjehoidjad ei kustutata."
+
+#~ msgid "_Delete Topic"
+#~ msgstr "_Kustuta teema"
+
+#~ msgid "Firebird"
+#~ msgstr "Firebird"
+
+#, c-format
+#~ msgid "Mozilla “%s” profile"
+#~ msgstr "Mozilla „%s“ profiil"
+
+#~ msgid "Galeon"
+#~ msgstr "Galeon"
+
+#~ msgid "Konqueror"
+#~ msgstr "Konqueror"
+
+#~ msgid "Import failed"
+#~ msgstr "Tõrge importimisel"
+
+#~ msgid "Import Failed"
+#~ msgstr "Tõrge importimisel"
+
+#, c-format
+#~ msgid ""
+#~ "The bookmarks from “%s” could not be imported because the file is "
+#~ "corrupted or of an unsupported type."
+#~ msgstr ""
+#~ "Järjehoidjad “%s”-st pole võimalik importida kuna faili on rikutud või "
+#~ "pole selle faili tüüo toetatud."
+
+#~ msgid "Import Bookmarks from File"
+#~ msgstr "Järjehoidjate importimine failist"
+
+#~ msgid "Firefox/Mozilla bookmarks"
+#~ msgstr "Firefoxi/Mozilla järjehoidjad"
+
+#~ msgid "Galeon/Konqueror bookmarks"
+#~ msgstr "Galeoni/Konquerori järjehoidjad"
+
+#~ msgid "Epiphany bookmarks"
+#~ msgstr "Oculus Web järjehoidjad"
+
+#~ msgid "File f_ormat:"
+#~ msgstr "Failiv_orming:"
+
+#~ msgid "Import bookmarks from:"
+#~ msgstr "Kust järjehoidjad imporditakse:"
+
+#~ msgid "Topics"
+#~ msgstr "Teemad"
+
+#~ msgid "Open in New _Tabs"
+#~ msgstr "A_va uuel kaardil"
+
+#~ msgid "Open the bookmarks in this topic in new tabs"
+#~ msgstr "Selle teema järjehoidjate avamine uutel kaartidel"
+
+#, c-format
+#~ msgid "Create topic “%s”"
+#~ msgstr "Kas luua teema „%s“?"
+
+#~ msgid "Stop current data transfer"
+#~ msgstr "Peata aktiivne allalaadimine"
+
+#~ msgid "Display the latest content of the current page"
+#~ msgstr "Praeguse lehe värskeima versiooni kuvamine"
+
+#~ msgid "_Other…"
+#~ msgstr "Üle_jäänud…"
+
+#~ msgid "Other encodings"
+#~ msgstr "Teised kodeeringud"
+
+#~ msgid "_Automatic"
+#~ msgstr "_Automaatne"
+
+#~ msgid "Wrapped"
+#~ msgstr "Murtud"
+
+#~ msgid "Find links:"
+#~ msgstr "Viitade otsing:"
+
+#~ msgid "Find:"
+#~ msgstr "Otsing:"
+
+#~ msgid "Find Previous"
+#~ msgstr "Otsi eelmist"
+
+#~ msgid "Find Next"
+#~ msgstr "Otsi järgmist"
+
+#~ msgid "Leave Fullscreen"
+#~ msgstr "Välju täisekraanvaatest"
+
+#~ msgid "Open the selected history link in a new window"
+#~ msgstr "Valitud ajalooviida avamine uues aknas"
+
+#~ msgid "Open the selected history link in a new tab"
+#~ msgstr "Valitud ajalooviida avamine uuel kaardil"
+
+#~ msgid "Bookmark the selected history link"
+#~ msgstr "Lisa valitud viit järjehoidjatesse"
+
+#~ msgid "Close the history window"
+#~ msgstr "Sulge külastatud lehtede aken"
+
+#~ msgid "Select all history links or text"
+#~ msgstr "Vali kõik ajaloo viidad või tekst"
+
+#~ msgid "Clear _History"
+#~ msgstr "_Puhasta ajalugu"
+
+#~ msgid "Clear your browsing history"
+#~ msgstr "Puhasta oma sirvimise ajalugu"
+
+#~ msgid "Display history help"
+#~ msgstr "Näita ajaloo abi"
+
+#~ msgid "_Date and Time"
+#~ msgstr "_Kuupäev ja kellaaeg"
+
+#~ msgid "Show the date and time column"
+#~ msgstr "Kuupäeva- ja kellaajaveeru näitamine"
+
+#~ msgid ""
+#~ "Clearing the browsing history will cause all history links to be "
+#~ "permanently deleted."
+#~ msgstr ""
+#~ "Sirvimise ajaloo puhastamine toob kaasa kõigi sirvitud linkide jääva "
+#~ "kustutamise."
+
+#~ msgid "Last 30 minutes"
+#~ msgstr "Viimase 30 minuti jooksul"
+
+#~ msgid "Today"
+#~ msgstr "Täna"
+
+#, c-format
+#~ msgid "Last %d day"
+#~ msgid_plural "Last %d days"
+#~ msgstr[0] "Viimase %d päeva jooksul"
+#~ msgstr[1] "Viimase %d päeva jooksul"
+
+#~ msgid "All history"
+#~ msgstr "Kogu ajalugu"
+
+#~ msgid "Open a new tab in an existing browser window"
+#~ msgstr "Uue kaardi avamine sirvija olemasolevas aknas"
+
+#~ msgid "Launch the bookmarks editor"
+#~ msgstr "Järjehoidjaredaktori avamine"
+
+#~ msgid "Import bookmarks from the given file"
+#~ msgstr "Järjehoidjate importimine määratud failist"
+
+#~ msgid "URL"
+#~ msgstr "URL"
+
+#~ msgid "Could not start Web"
+#~ msgstr "Veebisirvijat pole võimalik käivitada"
+
+#, c-format
+#~ msgid ""
+#~ "Startup failed because of the following error:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Tõrge käivitamisel järgneva vea tõttu:\n"
+#~ "%s"
+
+#, c-format
+#~ msgid "Downloads will be aborted and logout proceed in %d second."
+#~ msgid_plural "Downloads will be aborted and logout proceed in %d seconds."
+#~ msgstr[0] ""
+#~ "Allalaadimised katkestatakase ja väljalogimisprotsess jätkub %d sekundi "
+#~ "pärast."
+#~ msgstr[1] ""
+#~ "Allalaadimised katkestatakase ja väljalogimisprotsess jätkub %d sekundi "
+#~ "pärast."
+
+#~ msgid "Abort pending downloads?"
+#~ msgstr "Kas katkestada käimasolevad allalaadimised?"
+
+#~ msgid ""
+#~ "There are still downloads pending. If you log out, they will be aborted "
+#~ "and lost."
+#~ msgstr ""
+#~ "Praegu on veel osad allalaadimised käimas. Kui Sa praegu välja logid, "
+#~ "siis need allalaadimised katkestatakse ja failid lähevad kaotsi."
+
+#~ msgid "_Cancel Logout"
+#~ msgstr "_Tühista väljalogimine"
+
+#~ msgid "_Abort Downloads"
+#~ msgstr "_Katkesta allalaadimised"
+
+#~ msgid "_Don't recover"
+#~ msgstr "Ä_ra taasta"
+
+#~ msgid "Do you want to recover the previous browser windows and tabs?"
+#~ msgstr "Kas soovid taastada eelmise veebisirvimisseansi aknad ja kaardid?"
+
+#~ msgid "_Open…"
+#~ msgstr "_Ava…"
+
+#~ msgid "Save _As…"
+#~ msgstr "Salvesta _kui…"
+
+#~ msgid "Find Ne_xt"
+#~ msgstr "Leia _järgmine"
+
+#~ msgid "Find Pre_vious"
+#~ msgstr "Leia _eelmine"
+
+#~ msgid "_Larger Text"
+#~ msgstr "_Suurem tekst"
+
+#~ msgid "S_maller Text"
+#~ msgstr "_Väiksem tekst"
+
+#~ msgid "_Normal Size"
+#~ msgstr "_Normaalsuurus"
+
+#~ msgid "Text _Encoding"
+#~ msgstr "Teksti _kodeering"
+
+#~ msgid "_Location…"
+#~ msgstr "_Asukoht…"
+
+#~ msgid "_Detach Tab"
+#~ msgstr "_Haagi kaart lahti"
+
+#~ msgid "_Work Offline"
+#~ msgstr "Lülitu võrguvabasse _režiimi"
+
+#~ msgid "_Download Link"
+#~ msgstr "_Laadi viit alla"
+
+#~ msgid "_Bookmark Link…"
+#~ msgstr "Lisa viit _järjehoidjatesse…"
+
+#~ msgid "Open _Image"
+#~ msgstr "Ava _pilt"
+
+#~ msgid "St_art Animation"
+#~ msgstr "Käivita _animatsioon"
+
+#~ msgid "St_op Animation"
+#~ msgstr "Seiska animatsio_on"
+
+#~ msgid "Inspect _Element"
+#~ msgstr "_Uuri elementi"
+
+#~ msgid "There are unsubmitted changes to form elements"
+#~ msgstr "Vormiväljadel on postitamata andmeid"
+
+#~ msgid "If you close the document anyway, you will lose that information."
+#~ msgstr ""
+#~ "Kui sa dokumendi siiski sulged, siis lähevad seal olevad andmed kaotsi."
+
+#~ msgid "Close _Document"
+#~ msgstr "_Sulge dokument"
+
+#~ msgid "There are ongoing downloads in this window"
+#~ msgstr "Sellel aknal on pooleliolevaid allalaadimisi"
+
+#~ msgid "If you close this window, the downloads will be cancelled"
+#~ msgstr "Selle akna sulgemisega katkevad ka allalaadimised"
+
+#~ msgid "Close window and cancel downloads"
+#~ msgstr "Akna sulgemine ja allalaadimiste katkestamine"
+
+#~ msgid "Save As"
+#~ msgstr "Salvestamine kui"
+
+#~ msgid "Save As Application"
+#~ msgstr "Salvesta kui rakendus"
+
+#~ msgid "Larger"
+#~ msgstr "Suurem"
+
+#~ msgid "Smaller"
+#~ msgstr "Väiksem"
+
+#~ msgid "<b>Select the personal data you want to clear</b>"
+#~ msgstr "<b>Vali isiklikud andmed, mida soovid nullida</b>"
+
+#~ msgid ""
+#~ "You are about to clear personal data that is stored about the web pages "
+#~ "you have visited. Before proceeding, check the types of information that "
+#~ "you want to remove:"
+#~ msgstr ""
+#~ "Sa proovid nullida sinu poolt külastatud veebilehtede kohta käivaid "
+#~ "isiklikke andmeid. Enne jätkamist märgi palun need andmetüübid, mida sa "
+#~ "soovid kustutada:"
+
+#~ msgid "C_ookies"
+#~ msgstr "_Küpsised"
+
+#~ msgid "Hi_story"
+#~ msgstr "_Ajalugu"
+
+#~ msgid "_Temporary files"
+#~ msgstr "A_jutised failid"
+
+#~ msgid "Encrypted connections only"
+#~ msgstr "Ainult krüptitud ühendustele"
+
+#~ msgid "Any type of connection"
+#~ msgstr "Kõikidele ühendusetüüpidele"
+
+#~ msgid "End of current session"
+#~ msgstr "Käesoleva seansi lõpp"
+
+#~ msgid "Host"
+#~ msgstr "Server"
+
+#~ msgid "Save Link As"
+#~ msgstr "Salvesta viit kui"
+
+#, c-format
+#~ msgctxt "language"
+#~ msgid "User defined (%s)"
+#~ msgstr "Kasutaja kirjeldatud (%s)"
+
+#, c-format
+#~ msgid ""
+#~ "A web application named '%s' already exists. Do you want to replace it?"
+#~ msgstr "Veebirakendus nimega '%s' on juba olemas. Kas soovid seda asendada?"
+
+#~ msgid "Create Web Application"
+#~ msgstr "Loo uus veebirakendus"
+
+#~ msgid "C_reate"
+#~ msgstr "_Loo"
+
+#~ msgid ""
+#~ "Web is free software; you can redistribute it and/or modify it under the "
+#~ "terms of the GNU General Public License as published by the Free Software "
+#~ "Foundation; either version 2 of the License, or (at your option) any "
+#~ "later version."
+#~ msgstr ""
+#~ "Veebisirvija on vaba tarkvara. Te võite seda edasi levitada ja/või muuta "
+#~ "vastavalt GNU Üldise Avaliku Litsentsi tingimustele, nagu need on Vaba "
+#~ "Tarkvara Fondi poolt avaldatud; kas Litsentsi versioon number 2 või "
+#~ "(vastavalt Teie valikule) ükskõik milline hilisem versioon."
+
+#~ msgid ""
+#~ "The GNOME Web Browser is distributed in the hope that it will be useful, "
+#~ "but WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General "
+#~ "Public License for more details."
+#~ msgstr ""
+#~ "GNOME'i veebisirvijat levitatakse lootuses, et see on kasulik, kuid ILMA "
+#~ "IGASUGUSE GARANTIITA; isegi KESKMISE/TAVALISE KVALITEEDI GARANTIITA või "
+#~ "SOBIVUSELE TEATUD KINDLAKS EESMÄRGIKS.  Üksikasjade suhtes vaata GNU "
+#~ "Üldist Avalikku Litsentsi ja Unicode autoriõiguseid."
+
+#~ msgid ""
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with the GNOME Web Browser; if not, write to the Free Software "
+#~ "Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  "
+#~ "02110-1301  USA"
+#~ msgstr ""
+#~ "Te peaks olema saanud GNU Üldise Avaliku Litsentsi koopia koos selle "
+#~ "programmiga, kui ei, siis võtke ühendust Free Software Foundation'iga, 51 "
+#~ "Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA"
+
+#~ msgid "Contributors:"
+#~ msgstr "Kaasautorid:"
+
+#, c-format
+#~ msgid ""
+#~ "Lets you view web pages and find information on the internet.\n"
+#~ "Powered by WebKit %d.%d.%d"
+#~ msgstr ""
+#~ "Veebilehtede vaatamine ja andmete otsimine internetist.\n"
+#~ "Mootoriks WebKit %d.%d.%d"
+
+#~ msgid "translator-credits"
+#~ msgstr ""
+#~ "Priit Laes <plaes plaes org>, 2003–2007, 2010-2012.\n"
+#~ "Ivar Smolin <okul linux ee>, 2005–2011.\n"
+#~ "Rene Pärts <rene87 hot ee>, 2010.\n"
+#~ "Mattias Põldaru <mahfiaz gmail com>, 2012."
 
 #~ msgid "Update bookmark “%s”?"
 #~ msgstr "Kas uuendada järjehoidjat „%s“?"
@@ -1811,7 +5402,3 @@ msgstr "_Luba"
 
 #~ msgid "Update Bookmark?"
 #~ msgstr "Uuendada järjehoidjat?"
-
-#~ msgctxt "bookmarks"
-#~ msgid "Most Visited"
-#~ msgstr "Enimkülastatud"

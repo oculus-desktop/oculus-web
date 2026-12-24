@@ -1,33 +1,45 @@
-id: com.oculusdesktop.web
+app-id: com.oculusdesktop.web
 runtime: com.oculusdesktop.Platform
 runtime-version: '27.0'
 sdk: com.oculusdesktop.Sdk
-command: epiphany
+command: oculus-web
+
 finish-args:
-  - --device=dri
-  - --filesystem=xdg-download
   - --share=ipc
   - --share=network
+  - --socket=wayland
   - --socket=fallback-x11
   - --socket=pulseaudio
-  - --socket=wayland
+  - --device=dri
+  - --filesystem=xdg-download
   - --system-talk-name=org.freedesktop.GeoClue2
-  - --own-name=org.gnome.Epiphany.WebAppProvider
-  # The old browser's data, read once on the first start to bring it across (ADR 0040); never written
+  # GNOME Web's data, read once on the first start to bring it across (ADR 0040); never written
   - --filesystem=~/.var/app/org.gnome.Epiphany:ro
-  # Parental controls and the activity history (the blocked page and the activity patches)
+  # Parental controls and the activity history
   - --talk-name=com.oculusdesktop.FamilyAgent
   - --talk-name=com.oculusdesktop.Activity1
   # Ask about this page talks to the model service that runs on this computer
   - --filesystem=xdg-run/oculus-models
   # Lets the AI gate start the model service when the setting is on
   - --talk-name=com.oculusdesktop.Models1
+
+cleanup:
+  - /include
+  - /lib/pkgconfig
+  - /lib64/pkgconfig
+  - /share/gir-1.0
+  - /share/vala
+  - '*.a'
+
 modules:
-  # Marble (the Ask panel and the model service client) and libpwquality come from the Oculus Platform and SDK, not from this manifest
-  - name: epiphany
+  # Granite, Marble (the Ask panel and the model service client) and libpwquality come from the Oculus Platform and SDK
+  - name: oculus-web
     buildsystem: meson
-    config-opts:
-      - -Dgranite=enabled
+    run-tests: false
     sources:
       - type: dir
         path: .
+        skip:
+          - .flatpak-builder
+          - build
+          - build-flatpak

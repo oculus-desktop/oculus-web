@@ -29,7 +29,12 @@ template $EphyDataView: Adw.Bin {
       }
     }
 
-    content: Adw.ToastOverlay toast_overlay {
+    content: Overlay {
+      [overlay]
+      $GraniteToast toast {
+        title: "";
+      }
+
       child: Stack stack {
         vexpand: true;
 
@@ -47,14 +52,15 @@ template $EphyDataView: Adw.Bin {
         StackPage {
           name: "empty";
 
-          child: Adw.StatusPage empty_page {};
+          child: $GranitePlaceholder empty_page {
+            title: "";
+          };
         }
 
         StackPage {
           name: "no-results";
 
-          child: Adw.StatusPage {
-            icon-name: "edit-find-symbolic";
+          child: $GranitePlaceholder no_results_page {
             title: _("No Results Found");
             description: _("Try a different search");
           };
