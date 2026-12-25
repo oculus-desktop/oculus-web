@@ -242,6 +242,7 @@ int main (string[] args) {
 
     /* Leave without tearing down the shell and its web processes, which now and then hangs */
     TestC.fflush (null);
+    TestC.flush_coverage ();
     TestC.exit_now (result);
     return result;
 }

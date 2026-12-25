@@ -2,6 +2,8 @@
 
 [CCode (lower_case_cprefix = "", cprefix = "")]
 namespace TestC {
+    [CCode (cname = "ephy_test_flush_coverage", cheader_filename = "ephy-test-coverage.h")]
+    public void flush_coverage ();
     [CCode (cname = "_exit", cheader_filename = "unistd.h")]
     public void exit_now (int status);
     [CCode (cheader_filename = "stdio.h")]

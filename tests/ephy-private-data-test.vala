@@ -15,12 +15,11 @@ private void test_private_permissions () {
     manager.set_permission (Ephy.PermissionType.SHOW_NOTIFICATIONS, origin, Ephy.Permission.PERMIT);
 
     /* The private session remembers its choices, and the profile's still apply to it */
-    assert_true (manager.get_permission (Ephy.PermissionType.ACCESS_WEBCAM, origin) == Ephy.Permission.PERMIT);
-    assert_true (manager.get_permission (Ephy.PermissionType.ACCESS_LOCATION, origin) == Ephy.Permission.DENY);
-    assert_true (manager.get_permission (Ephy.PermissionType.SHOW_NOTIFICATIONS, origin) == Ephy.Permission.PERMIT);
-    assert_true (manager.get_permission (Ephy.PermissionType.ACCESS_MICROPHONE, origin) == Ephy.Permission.UNDECIDED);
-    assert_true (manager.get_permission (Ephy.PermissionType.ACCESS_WEBCAM, "https://saved.example") ==
-                 Ephy.Permission.PERMIT);
+    assert_cmpint ((int) manager.get_permission (Ephy.PermissionType.ACCESS_WEBCAM, origin), CompareOperator.EQ, (int) Ephy.Permission.PERMIT);
+    assert_cmpint ((int) manager.get_permission (Ephy.PermissionType.ACCESS_LOCATION, origin), CompareOperator.EQ, (int) Ephy.Permission.DENY);
+    assert_cmpint ((int) manager.get_permission (Ephy.PermissionType.SHOW_NOTIFICATIONS, origin), CompareOperator.EQ, (int) Ephy.Permission.PERMIT);
+    assert_cmpint ((int) manager.get_permission (Ephy.PermissionType.ACCESS_MICROPHONE, origin), CompareOperator.EQ, (int) Ephy.Permission.UNDECIDED);
+    assert_cmpint ((int) manager.get_permission (Ephy.PermissionType.ACCESS_WEBCAM, "https://saved.example"), CompareOperator.EQ, (int) Ephy.Permission.PERMIT);
 
     string contents = "";
     try {
@@ -102,6 +101,7 @@ int main (string[] args) {
     }
 
     TestC.fflush (null);
+    TestC.flush_coverage ();
     TestC.exit_now (result);
     return result;
 }

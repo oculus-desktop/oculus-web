@@ -135,7 +135,7 @@ private void test_search_engine_manager () {
 
         assert_true (((Object) sort_engine) is Ephy.SearchEngine);
         assert_cmpstr (sort_engine.name, CompareOperator.EQ, expected_engines[i].name);
-        assert (sort_engine == expected_engines[i]);
+        assert_true (sort_engine == expected_engines[i]);
     }
 
     /* Save before removing the default engine, so we can actually check

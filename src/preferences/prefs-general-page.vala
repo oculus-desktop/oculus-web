@@ -258,8 +258,9 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
             if (lang_row == null)
                 continue;
 
-            lang_row.action_set_enabled ("row.move-up", i > 0);
-            lang_row.action_set_enabled ("row.move-down", i < (n_rows - 1));
+            /* i is already past this row */
+            lang_row.action_set_enabled ("row.move-up", i > 1);
+            lang_row.action_set_enabled ("row.move-down", i < n_rows);
             lang_row.set_movable (n_rows > 1);
         }
     }
@@ -327,6 +328,7 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
         lang_listbox.insert (moved, index);
 
         language_editor_update_pref ();
+        language_editor_update_rows_movable ();
     }
 
     private void language_editor_add (string code, string desc) {
@@ -905,11 +907,12 @@ public class PrefsGeneralPage : Adw.PreferencesPage {
         /* Session */
         settings.bind (Prefs.EPHY_PREFS_START_IN_INCOGNITO_MODE, start_in_incognito_mode_row, "active",
                        GLib.SettingsBindFlags.DEFAULT);
-        settings.bind (Prefs.EPHY_PREFS_START_IN_INCOGNITO_MODE, restore_session_row, "sensitive",
-                       GLib.SettingsBindFlags.INVERT_BOOLEAN);
         PrefsC.settings_bind_with_mapping (settings, Prefs.EPHY_PREFS_RESTORE_SESSION_POLICY, restore_session_row, "active",
                                     GLib.SettingsBindFlags.DEFAULT,
                                     restore_session_get_mapping, restore_session_set_mapping, null, null);
+        /* After the binding above, which ties "sensitive" to whether its key can be written and would replace this */
+        settings.bind (Prefs.EPHY_PREFS_START_IN_INCOGNITO_MODE, restore_session_row, "sensitive",
+                       GLib.SettingsBindFlags.GET | GLib.SettingsBindFlags.INVERT_BOOLEAN);
 
         /* Browsing */
         web.bind (Prefs.EPHY_PREFS_WEB_ENABLE_MOUSE_GESTURES, enable_mouse_gesture_row, "active", GLib.SettingsBindFlags.DEFAULT);

@@ -127,7 +127,7 @@ private void test_page_changes () {
     script (f.first, "location.hash = 'evening'");
     assert_true (f.first.uri.has_suffix ("#evening"));
     assert_true (f.host.panel == panel);
-    assert_true (answer_of (f.host.panel) != "");
+    assert_cmpstr (answer_of (f.host.panel), CompareOperator.NE, "");
 
     // Another address, without loading anything
     script (f.first, "history.pushState (null, '', '/moon')");
@@ -147,7 +147,7 @@ private void test_page_changes () {
     // The tab left behind no longer matters
     f.ask ("And now?");
     load (f.first, "http://page.test/elsewhere");
-    assert_true (answer_of (f.host.panel) != "");
+    assert_cmpstr (answer_of (f.host.panel), CompareOperator.NE, "");
 
     f.window.destroy ();
 }

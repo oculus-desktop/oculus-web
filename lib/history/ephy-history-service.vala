@@ -106,6 +106,7 @@ namespace Ephy {
         private void* history_thread;
         private void* queue;
         private bool scheduled_to_quit;
+        private int disposing;
         private uint queue_urls_visited_id;
         private SQLiteStatement?[] statements;
 
@@ -145,6 +146,8 @@ namespace Ephy {
         }
 
         public override void dispose () {
+            GLib.AtomicInt.set (ref disposing, 1);
+
             if (queue_urls_visited_id != 0) {
                 GLib.Source.remove (queue_urls_visited_id);
                 queue_urls_visited_id = 0;
@@ -359,6 +362,13 @@ namespace Ephy {
 
         // Runs @func on the main loop with a context that keeps the service alive and owns @user_data
         private void emit_in_idle (HistoryC.SourceFunc func, void* user_data, GLib.DestroyNotify destroy_func) {
+            /* Writes still queued when the last reference goes are flushed by the destructor: there is
+             * nobody left to tell, and a new reference would revive an object that is being finalized */
+            if (GLib.AtomicInt.get (ref disposing) != 0) {
+                destroy_func (user_data);
+                return;
+            }
+
             HistorySignalContext* context = GLib.malloc0 (sizeof (HistorySignalContext));
 
             context->service = this;

@@ -160,7 +160,7 @@ public class PrefsFeaturesPage : Adw.PreferencesPage {
             unowned Gtk.Switch switch_widget = (Gtk.Switch) parent.get_activatable_widget ();
             PrefsC.settings_set_feature_enabled (settings, feature, enabled);
             switch_widget.set_active (enabled);
-            button.set_sensitive (!enabled);
+            button.set_sensitive (false);
             self.non_default_values--;
             self.reset_all_row.set_sensitive (self.non_default_values != 0);
         }

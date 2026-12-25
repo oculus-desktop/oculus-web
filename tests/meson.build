@@ -7,7 +7,10 @@ envs = [
   'PATH=' + join_paths(meson.project_build_root(), 'src') + ':' + run_command('printenv', 'PATH', check: true).stdout().strip(),
 ]
 
-test_cargs = vala_c_args + ['-UG_DISABLE_ASSERT']
+test_cargs = vala_c_args + ['-UG_DISABLE_ASSERT', '-I' + meson.current_source_dir()]
+if get_option('b_coverage')
+  test_cargs += '-DEPHY_TEST_COVERAGE'
+endif
 # ephy-test-c.vapi binds the few C library calls the tests need
 test_vala_args = helper_vala_args + ['--vapidir=' + meson.current_source_dir(), '--pkg=ephy-test-c', '--pkg=posix']
 
@@ -345,4 +348,23 @@ if get_option('unit_tests').enabled()
        web_process_extension_test,
        env: envs
   )
+
+  # Windows and dialogs, driven through their widgets
+  foreach name, title : {'prefs': 'Preferences test', 'dialogs': 'Dialogs test',
+                         'window-actions': 'Window actions test'}
+    test(title,
+         executable('test-ephy-' + name,
+           'ephy-' + name + '-test.vala',
+           'ephy-ui-harness.vala',
+           resources,
+           readability_resources,
+           dependencies: ephymain_dep,
+           c_args: test_cargs,
+           vala_args: test_vala_args,
+           build_by_default: false,
+         ),
+         env: envs,
+         timeout: 120
+    )
+  endforeach
 endif

@@ -94,7 +94,7 @@ private void test_loading_does_not_save () {
     var second = new Ephy.BookmarksManager ();
     drain ();
     check (second, "https://example.com/", "Example", "one");
-    assert_true (inode_of (bookmarks_file ()) == saved);
+    TestC.assert_cmpuint64 (inode_of (bookmarks_file ()), CompareOperator.EQ, saved);
 }
 
 private void test_unreadable_file_is_kept () {
