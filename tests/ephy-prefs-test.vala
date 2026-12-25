@@ -338,7 +338,7 @@ private void test_privacy () {
     dialog = open_prefs ();
     dialog.show_clear_data_view ();
     Ui.spin (300);
-    assert_cmpstr (dialog.visible_page_name, CompareOperator.EQ, "privacy-page");
+    assert_cmpstr (((Marble.SettingsView) Ui.find (dialog, typeof (Marble.SettingsView))).visible_page_name, CompareOperator.EQ, "privacy-page");
     assert_nonnull (Ui.find (dialog, typeof (ClearDataView)));
     close_prefs (dialog);
 }
