@@ -486,15 +486,15 @@ private static void chrome_add_child (Json.Node element_node, GLib.Sequence<Ephy
 
     unowned string? title = object.get_string_member ("name");
     unowned string? type = object.get_string_member ("type");
-    unowned string? time = object.get_string_member ("date_added");
+    unowned string? time = object.has_member ("date_added") ? object.get_string_member ("date_added") : null;
 
     if (type == "url") {
         unowned string? url = object.get_string_member ("url");
 
-        if (title != null && url != null && !url.has_prefix ("chrome://") && time != null) {
+        if (title != null && url != null && !url.has_prefix ("chrome://")) {
             string guid = Ephy.Bookmark.generate_random_id ();
             var tags = new GLib.Sequence<string> ();
-            int64 time_added = int64.parse (time, 0);
+            int64 time_added = time != null ? int64.parse (time, 0) : 0;
 
             var bookmark = new Ephy.Bookmark (url, title, (owned) tags, guid);
             bookmark.time_added = time_added;

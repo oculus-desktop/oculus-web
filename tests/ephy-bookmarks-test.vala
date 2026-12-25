@@ -231,6 +231,20 @@ private void test_html_round_trip () {
     }
 }
 
+private void test_chrome_without_date () {
+    var manager = empty_manager ();
+    string path = Path.build_filename (Ephy.profile_dir (), "Bookmarks");
+    write_file (path, """{"roots":{"bar":{"type":"folder","name":"bar","children":[
+        {"type":"url","name":"Undated","url":"https://example.com/undated"}]}}}""");
+
+    try {
+        Ephy.bookmarks_import_from_chrome (manager, path);
+    } catch (Error e) {
+        assert_no_error (e);
+    }
+    check (manager, "https://example.com/undated", "Undated", "");
+}
+
 private void test_chrome_reimport () {
     var manager = empty_manager ();
     string path = Path.build_filename (Ephy.profile_dir (), "Bookmarks");
@@ -330,6 +344,7 @@ int main (string[] args) {
     Test.add_func ("/src/bookmarks/uncopyable_file_is_not_replaced", test_uncopyable_file_is_not_replaced);
     Test.add_func ("/src/bookmarks/import_browser_html", test_import_browser_html);
     Test.add_func ("/src/bookmarks/html_round_trip", test_html_round_trip);
+    Test.add_func ("/src/bookmarks/chrome_without_date", test_chrome_without_date);
     Test.add_func ("/src/bookmarks/chrome_reimport", test_chrome_reimport);
     Test.add_func ("/src/bookmarks/firefox_reimport", test_firefox_reimport);
 
