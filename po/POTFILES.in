@@ -95,7 +95,6 @@ src/resources/gtk/page-menu-button.blp
 src/resources/gtk/password-popover.blp
 src/resources/gtk/passwords-view.blp
 src/resources/gtk/prefs-appearance-page.blp
-src/resources/gtk/prefs-dialog.blp
 src/resources/gtk/prefs-features-page.blp
 src/resources/gtk/prefs-general-page.blp
 src/resources/gtk/prefs-lang-dialog.blp

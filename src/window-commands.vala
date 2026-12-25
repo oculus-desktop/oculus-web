@@ -1343,7 +1343,7 @@ private class CmdWindow {
     private static void show_search_engine (Ephy.Window window, Ephy.SearchEngine engine,
                                             Ephy.SearchEngineManager manager) {
         unowned Ephy.Shell shell = Ephy.Shell.get_default ();
-        unowned Adw.PreferencesDialog prefs_dialog = (Adw.PreferencesDialog) shell.get_prefs_dialog ();
+        unowned Ephy.PrefsDialog prefs_dialog = shell.get_prefs_dialog ();
 
         /* Don't rely on the general page being the first one opened: make sure it is
          * actually the visible one. */

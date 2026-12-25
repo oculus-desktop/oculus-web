@@ -22,8 +22,9 @@
 
 namespace Ephy {
 
-/* The preferences dialog, prefs-dialog.blp */
-public sealed class PrefsDialog : Adw.PreferencesDialog {
+/* The preferences dialog: the pages in Marble's settings view, tabs in the header bar and search */
+public sealed class PrefsDialog : Adw.Dialog {
+    private Marble.SettingsView view;
     private unowned PrefsGeneralPage general_page;
 
     private unowned Ephy.Window? parent_window;
@@ -31,29 +32,38 @@ public sealed class PrefsDialog : Adw.PreferencesDialog {
     // only used without TECH_PREVIEW and CANARY, which have the page from the start
     private unowned PrefsFeaturesPage? features_page;
 
-    class construct {
-        set_template_from_resource ("/com/oculusdesktop/web/gtk/prefs-dialog.ui");
-
-        bind_template_child_full ("general_page", false, 0);
-
-        /* Template file callbacks */
-        bind_template_callback_full ("on_closed", (GLib.Callback) on_closed);
-        bind_template_callback_full ("on_autofill_row_activated", (GLib.Callback) on_autofill_row_activated);
-        bind_template_callback_full ("on_clear_data_row_activated", (GLib.Callback) on_clear_data_row_activated);
-        bind_template_callback_full ("on_manage_webapp_additional_urls_row_activated",
-                                     (GLib.Callback) on_manage_webapp_additional_urls_row_activated);
-    }
-
     construct {
-        init_template ();
-
-        general_page = (PrefsGeneralPage) get_template_child (typeof (PrefsDialog), "general_page");
-
+        title = _("Preferences");
+        content_width = 640;
+        content_height = 580;
         set_size_request (360, 200);
-        general_page.get_search_engine_list_box ().add_search_engine_row_activated.connect (on_add_search_engine_row_activated);
+
+        view = new Marble.SettingsView () {
+            title = _("Preferences")
+        };
+        child = view;
+
+        var narrow = new Adw.Breakpoint (Adw.BreakpointCondition.parse ("max-width: 500px"));
+        narrow.add_setter (view, "narrow", true);
+        add_breakpoint (narrow);
+
+        var general = (PrefsGeneralPage) GLib.Object.new (typeof (PrefsGeneralPage));
+        general_page = general;
+        general.webapp_additional_row_activated.connect (on_manage_webapp_additional_urls_row_activated);
+        general.get_search_engine_list_box ().add_search_engine_row_activated.connect (on_add_search_engine_row_activated);
+        add_page (general);
+
+        var privacy = (PrefsPrivacyPage) GLib.Object.new (typeof (PrefsPrivacyPage));
+        privacy.autofill_row_activated.connect (on_autofill_row_activated);
+        privacy.clear_data_row_activated.connect (show_clear_data_view);
+        add_page (privacy);
+
+        add_page ((Adw.PreferencesPage) GLib.Object.new (typeof (PrefsAppearancePage)));
+
+        closed.connect (on_closed);
 
         if (Config.TECH_PREVIEW != 0 || Config.CANARY != 0) {
-            add ((Adw.PreferencesPage) GLib.Object.new (typeof (PrefsFeaturesPage), "dialog", this));
+            add_features_page ();
         } else {
             sync_features ();
             Ephy.settings_get (Prefs.EPHY_PREFS_UI_SCHEMA).changed[Prefs.EPHY_PREFS_UI_WEBKIT_FEATURES_PANEL].connect (on_features_setting_changed);
@@ -68,14 +78,52 @@ public sealed class PrefsDialog : Adw.PreferencesDialog {
         parent_window = window;
     }
 
+    public void set_visible_page_name (string name) {
+        view.visible_page_name = name;
+    }
+
+    public void push_subpage (Adw.NavigationPage page) {
+        view.push_subpage (page);
+    }
+
+    public void pop_subpage () {
+        view.pop_subpage ();
+    }
+
+    public void add_toast (Granite.Toast toast) {
+        view.add_toast (toast);
+    }
+
     public void show_clear_data_view () {
         set_visible_page_name ("privacy-page");
 
         push_subpage (new ClearDataView ());
     }
 
-    private static void on_closed (PrefsDialog self) {
-        self.general_page.on_pd_close_request ();
+    private void add_page (Adw.PreferencesPage page) {
+        view.add_page (page, page.name, page.title);
+    }
+
+    private unowned PrefsFeaturesPage add_features_page () {
+        var page = (PrefsFeaturesPage) GLib.Object.new (typeof (PrefsFeaturesPage), "dialog", this);
+        add_page (page);
+
+        // Only one breakpoint applies, the last added that fits: the narrower one does both jobs
+        var compact = new Adw.Breakpoint (Adw.BreakpointCondition.parse ("max-width: 600px"));
+        compact.add_setter (page, "adaptive-mode", Ephy.AdaptiveMode.NARROW);
+        add_breakpoint (compact);
+
+        var narrow = new Adw.Breakpoint (Adw.BreakpointCondition.parse ("max-width: 500px"));
+        narrow.add_setter (page, "adaptive-mode", Ephy.AdaptiveMode.NARROW);
+        narrow.add_setter (view, "narrow", true);
+        add_breakpoint (narrow);
+
+        unowned PrefsFeaturesPage added = page;
+        return added;
+    }
+
+    private void on_closed () {
+        general_page.on_pd_close_request ();
     }
 
     private void on_add_search_engine_row_activated () {
@@ -88,16 +136,12 @@ public sealed class PrefsDialog : Adw.PreferencesDialog {
         push_subpage (new PrefsSearchEnginePage (empty_engine, manager, true));
     }
 
-    private static void on_autofill_row_activated (Gtk.Widget privacy_page, PrefsDialog self) {
-        self.push_subpage (new AutoFillView ());
+    private void on_autofill_row_activated () {
+        push_subpage (new AutoFillView ());
     }
 
-    private static void on_manage_webapp_additional_urls_row_activated (Gtk.Widget general_page, PrefsDialog self) {
-        self.push_subpage (new WebappAdditionalURLsDialog ());
-    }
-
-    private static void on_clear_data_row_activated (Gtk.Widget privacy_page, PrefsDialog self) {
-        self.show_clear_data_view ();
+    private void on_manage_webapp_additional_urls_row_activated () {
+        push_subpage (new WebappAdditionalURLsDialog ());
     }
 
     private void on_features_setting_changed () {
@@ -108,11 +152,9 @@ public sealed class PrefsDialog : Adw.PreferencesDialog {
         bool enable_features = Ephy.settings_get (Prefs.EPHY_PREFS_UI_SCHEMA).get_boolean (Prefs.EPHY_PREFS_UI_WEBKIT_FEATURES_PANEL);
 
         if (enable_features && features_page == null) {
-            var page = (PrefsFeaturesPage) GLib.Object.new (typeof (PrefsFeaturesPage), "dialog", this);
-            features_page = page;
-            add (page);
+            features_page = add_features_page ();
         } else if (features_page != null) {
-            remove (features_page);
+            view.remove_page (features_page);
             features_page = null;
         }
     }

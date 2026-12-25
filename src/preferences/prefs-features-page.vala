@@ -39,11 +39,6 @@ public class PrefsFeaturesPage : Adw.PreferencesPage {
 
         for (uint i = 0; i < groups.length; i++)
             add (groups[i]);
-
-        var breakpoint = new Adw.Breakpoint (Adw.BreakpointCondition.parse ("max-width: 600px"));
-        breakpoint.add_setter (this, "adaptive-mode", Ephy.AdaptiveMode.NARROW);
-
-        dialog.add_breakpoint (breakpoint);
     }
 
     private static unowned Adw.PreferencesGroup get_or_create_group (GLib.GenericArray<Adw.PreferencesGroup> groups, string title) {
@@ -234,9 +229,9 @@ public class PrefsFeaturesPage : Adw.PreferencesPage {
         self.non_default_values = 0;
         self.reset_all_row.set_sensitive (false);
 
-        var toast = new Adw.Toast (_("All values reset"));
-        toast.set_button_label (_("_Undo"));
-        toast.button_clicked.connect (self.reset_all_toast_button_clicked_cb);
+        var toast = new Granite.Toast (_("All values reset"));
+        toast.set_default_action (_("Undo"));
+        toast.default_action.connect (self.reset_all_toast_button_clicked_cb);
         self.dialog.add_toast (toast);
     }
 }

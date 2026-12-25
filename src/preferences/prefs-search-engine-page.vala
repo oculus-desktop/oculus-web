@@ -223,7 +223,7 @@ public class PrefsSearchEnginePage : Adw.NavigationPage {
     }
 
     private static void on_button_row_activated (Adw.ButtonRow button_row, PrefsSearchEnginePage self) {
-        unowned Adw.PreferencesDialog prefs_dialog = (Adw.PreferencesDialog) self.get_ancestor (typeof (Adw.PreferencesDialog));
+        unowned Ephy.PrefsDialog prefs_dialog = (Ephy.PrefsDialog) self.get_ancestor (typeof (Ephy.PrefsDialog));
 
         if (!self.engine_is_new) {
             self.manager.delete_engine (self.engine);

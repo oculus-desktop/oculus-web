@@ -57,7 +57,7 @@ public sealed class SearchEngineRow : Adw.ActionRow {
     }
 
     private static void on_edit_button_clicked (Gtk.Button button, SearchEngineRow row) {
-        unowned Adw.PreferencesDialog prefs_dialog = (Adw.PreferencesDialog) row.get_ancestor (typeof (Adw.PreferencesDialog));
+        unowned Ephy.PrefsDialog prefs_dialog = (Ephy.PrefsDialog) row.get_ancestor (typeof (Ephy.PrefsDialog));
         unowned Ephy.SearchEngineManager manager = Ephy.EmbedShell.get_default ().get_search_engine_manager ();
 
         prefs_dialog.push_subpage (new PrefsSearchEnginePage (row.search_engine, manager, false));
