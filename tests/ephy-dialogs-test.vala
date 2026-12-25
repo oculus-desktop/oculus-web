@@ -268,10 +268,31 @@ private unowned Ephy.WebView view () {
     return window.active_child.web_view;
 }
 
+/* The action does nothing until the tab holds an HTML document, so it is asked again until the dialog is up */
+private unowned Adw.Dialog open_encoding () {
+    Ui.wait_until (() => {
+        Ui.act (window, "win.encoding");
+        return Ui.find (window, typeof (Ephy.EncodingDialog)) != null;
+    }, "the encoding dialog");
+    return (Adw.Dialog) Ui.find (window, typeof (Ephy.EncodingDialog));
+}
+
 private void test_encoding () {
-    Ui.act (window, "win.encoding");
-    Ui.spin (300);
-    unowned Adw.Dialog dialog = (Adw.Dialog) Ui.dialog (window, typeof (Ephy.EncodingDialog));
+    /* Blank and about: pages have no encoding to choose, so the page comes from a server */
+    var server = new Soup.Server (null);
+    server.add_handler (null, (server, message, path, query) => {
+        message.set_status (200, null);
+        message.set_response ("text/html", Soup.MemoryUse.COPY, "<title>Encoded page</title>".data);
+    });
+    try {
+        server.listen_local (0, Soup.ServerListenOptions.IPV4_ONLY);
+    } catch (Error e) {
+        assert_no_error (e);
+    }
+    view ().load_uri (server.get_uris ().data.to_string () + "encoded");
+    Ui.wait_until (() => view ().title == "Encoded page", "the page");
+
+    unowned Adw.Dialog dialog = open_encoding ();
     assert_nonnull (dialog);
     unowned Gtk.Switch automatic = (Gtk.Switch) Ui.find (dialog, typeof (Gtk.Switch));
     unowned Gtk.Stack stack = (Gtk.Stack) Ui.find (dialog, typeof (Gtk.Stack));
@@ -291,9 +312,7 @@ private void test_encoding () {
     Ui.spin (100);
 
     /* The choice is shown again, with the recent and related encodings */
-    Ui.act (window, "win.encoding");
-    Ui.spin (300);
-    dialog = (Adw.Dialog) Ui.dialog (window, typeof (Ephy.EncodingDialog));
+    dialog = open_encoding ();
     automatic = (Gtk.Switch) Ui.find (dialog, typeof (Gtk.Switch));
     assert_false (automatic.active);
     assert_cmpuint (Ui.all (dialog, typeof (Ephy.EncodingRow)).length, CompareOperator.GT, found.length);
