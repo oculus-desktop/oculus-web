@@ -1,0 +1,33 @@
+# Oculus Web ships as a Flatpak, so there is no RPM spec to take these from
+pkgconfig(iso-codes)
+iso-codes-devel
+pkgconfig(cairo)
+pkgconfig(gck-2)
+pkgconfig(gcr-4)
+pkgconfig(gdk-pixbuf-2.0)
+pkgconfig(gio-2.0)
+pkgconfig(gio-unix-2.0)
+pkgconfig(glib-2.0)
+pkgconfig(granite-9)
+pkgconfig(gsettings-desktop-schemas)
+pkgconfig(gstreamer-1.0)
+pkgconfig(gtk4)
+pkgconfig(gtk4-unix-print)
+pkgconfig(json-glib-1.0)
+pkgconfig(libadwaita-1)
+pkgconfig(libsecret-1)
+pkgconfig(libsoup-3.0)
+pkgconfig(libxml-2.0)
+pkgconfig(nettle)
+pkgconfig(libportal-gtk4)
+pkgconfig(pwquality)
+pkgconfig(sqlite3)
+pkgconfig(webkitgtk-6.0)
+pkgconfig(webkitgtk-web-process-extension-6.0)
+pkgconfig(marble-9)
+blueprint-compiler
+gsettings-desktop-schemas
+python3
+python3-gobject-base
+# The tests run in en_US.UTF-8
+glibc-langpack-en

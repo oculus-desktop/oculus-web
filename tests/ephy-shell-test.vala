@@ -278,6 +278,10 @@ private Ephy.Window shown_window () {
 }
 
 private void test_ephy_shell_background_download (bool succeed, bool quit) {
+    /* A handler lasts for one test case only. This one lets through GLib saying that there is no notification
+     * service on the test's bus to tell about the finished download */
+    Test.log_set_fatal_handler (TestUtils.log_fatal_func);
+
     unowned Ephy.Shell shell = Ephy.Shell.get_default ();
     var window = shown_window ();
     var window2 = quit ? shown_window () : null;
@@ -346,6 +350,9 @@ int main (string[] args) {
         debug ("Something wrong happened with ephy_file_helpers_init()");
         return -1;
     }
+
+    /* No "Set as Default Browser?" over the windows these tests close */
+    Ephy.settings_get (Prefs.EPHY_PREFS_SCHEMA).set_boolean (Prefs.EPHY_PREFS_ASK_FOR_DEFAULT, false);
 
     Ephy.Shell._create_instance (Ephy.EmbedShellMode.TEST);
     try {

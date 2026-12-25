@@ -91,10 +91,9 @@ private struct DirTest {
 
 private const DirTest[] DIR_TESTS = {
     { "/tmp/ephy-test-dir", false, true, true },
-    /* Unreadable */
-    { "/root/ephy-test-dir", false, false, false },
-    /* Unwritable */
-    { "/non-existent/ephy-test-dir", false, false, false }
+    /* Below a device and below procfs: nobody can create these, not even root, which CI runs as */
+    { "/dev/null/ephy-test-dir", false, false, false },
+    { "/proc/ephy-test-dir", false, false, false }
 };
 
 private void test_ephy_file_create_delete_dir () {

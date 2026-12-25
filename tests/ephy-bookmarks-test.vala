@@ -127,6 +127,11 @@ private void test_unreadable_file_is_kept () {
 }
 
 private void test_uncopyable_file_is_not_replaced () {
+    if (Posix.getuid () == 0) {
+        Test.skip ("root reads files whatever their mode says");
+        return;
+    }
+
     drain ();
     write_file (bookmarks_file (), "private");
     /* Writable, so that only the manager can keep it from being replaced */

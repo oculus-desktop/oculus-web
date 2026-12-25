@@ -75,6 +75,8 @@ namespace TestUtils {
     public bool log_fatal_func (string? log_domain, LogLevelFlags log_levels, string message) {
         if (message.contains ("secret storage") ||
             message.contains ("portal") ||
+            /* No notification service on a test bus, when a download finishes */
+            message.contains ("unable to send notifications") ||
             message.contains ("Inhibit") ||
             message.contains ("accessibility bus") ||
             message.contains ("a11y bus") ||
