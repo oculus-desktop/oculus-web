@@ -44,6 +44,14 @@ namespace Ephy.Passkeys {
         }
     }
 
+    /* Frees the view for its next request at once. The page hears of an abort before the request here has wound
+     * down, and may ask again straight away. */
+    private void give_up (WebKit.WebView view, Open open) {
+        if (pending.lookup (view) == open)
+            pending.remove (view);
+        open.stop.cancel ();
+    }
+
     /* The window, as the portal's dialogs are told which one to attach to */
     private async string window_handle (Gtk.Window window) {
         var surface = window.get_surface () as Gdk.Wayland.Toplevel;
@@ -174,14 +182,13 @@ namespace Ephy.Passkeys {
     private async void answer (WebKit.WebView view, WebKit.UserMessage message, string method, string origin,
                                string json) {
         var open = new Open ();
-        var cancellable = open.stop;
         pending.insert (view, open);
         /* Leaving the page gives the request up */
         ulong leaves = view.load_changed.connect ((event) => {
             if (event == WebKit.LoadEvent.STARTED)
-                cancellable.cancel ();
+                give_up (view, open);
         });
-        ulong closes = view.unrealize.connect (() => cancellable.cancel ());
+        ulong closes = view.unrealize.connect (() => give_up (view, open));
 
         var parent_window = yield window_handle ((Gtk.Window) view.get_root ());
         bool succeeded;
@@ -189,7 +196,8 @@ namespace Ephy.Passkeys {
 
         view.disconnect (leaves);
         view.disconnect (closes);
-        pending.remove (view);
+        if (pending.lookup (view) == open)
+            pending.remove (view);
         reply (message, succeeded, result);
     }
 
@@ -201,7 +209,7 @@ namespace Ephy.Passkeys {
         if (message.get_name () == "Passkeys.Abort") {
             var open = pending.lookup (view);
             if (open != null)
-                open.stop.cancel ();
+                give_up (view, open);
             return true;
         }
 

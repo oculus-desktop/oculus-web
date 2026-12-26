@@ -280,6 +280,15 @@ public static int main (string[] args) {
     if (runtime != null)
         Environment.set_variable ("XDG_RUNTIME_DIR", runtime, true);
     Gtk.init ();
+    /* Held as the application holds it. Otherwise the shared connection goes with the last request, taking with it
+     * what was still to be sent, such as the Close of a request given up */
+    DBusConnection session;
+    try {
+        session = Bus.get_sync (BusType.SESSION);
+    } catch (IOError e) {
+        error ("%s", e.message);
+    }
+    session.exit_on_close = false;
 
     /* No portal, no passkeys */
     assert_cmpuint (Ephy.Passkeys.features (), CompareOperator.EQ, 0);

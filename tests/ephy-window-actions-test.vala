@@ -121,7 +121,12 @@ private void test_tabs (void* fixture) {
 
     act ("win.open-application-manager");
     Ui.wait_until (() => view ().get_uri () != null && view ().get_uri ().has_suffix ("about:applications"), "the applications page");
+    /* The list is gathered on a thread, for the view that asked: it must still be there when the list arrives */
+    Ui.wait_until (() => !view ().is_loading, "the applications page to load");
+    /* A tab closes once its page has been asked about unsaved forms, which must be over before the window goes */
+    int n = tabs ().n_pages;
     act ("tab.close");
+    wait_for_tabs (n - 1);
 }
 
 private void test_navigation (void* fixture) {
