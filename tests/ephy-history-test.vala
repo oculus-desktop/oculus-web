@@ -4,13 +4,13 @@
  *  This file is part of Epiphany. GPL-3.0-or-later.
  */
 
+/* Each test gets a database of its own, gone afterwards */
+private string db_dir;
+private string db_filename;
+
 private unowned string test_db_filename () {
-    if (db_filename == null)
-        db_filename = Path.build_filename (Environment.get_tmp_dir (), "oculus-web-history-test.db");
     return db_filename;
 }
-
-private string? db_filename = null;
 
 /* What a test hands from callback to callback; dropping a reference here is how a test destroys a service while the
  * main loop runs */
@@ -28,6 +28,24 @@ private Run ensure_empty_history () {
     run.service = new Ephy.HistoryService (test_db_filename (), Ephy.SQLiteConnectionMode.READWRITE);
 
     return run;
+}
+
+private Run fixture_run;
+
+private void set_up (void* fixture) {
+    db_dir = Fixtures.make_dir ("oculus-web-history");
+    db_filename = Path.build_filename (db_dir, "history.db");
+    fixture_run = ensure_empty_history ();
+}
+
+private void tear_down (void* fixture) {
+    fixture_run.service = null;
+    fixture_run.readonly_service = null;
+    fixture_run = null;
+
+    if (FileUtils.test (test_db_filename (), FileTest.IS_REGULAR))
+        assert_cmpint (FileUtils.unlink (test_db_filename ()), CompareOperator.EQ, 0);
+    Fixtures.remove_tree (db_dir);
 }
 
 private void finish (Run run) {
@@ -61,14 +79,14 @@ private Ephy.HistoryPageVisit new_visit (string url, int64 time) {
     return new Ephy.HistoryPageVisit (url, time, Ephy.HistoryPageVisitType.TYPED);
 }
 
-private void test_create_history_service () {
-    var run = ensure_empty_history ();
+private void test_create_history_service (void* fixture) {
+    var run = fixture_run;
 
     run.service = null;
 }
 
-private void test_create_history_service_and_destroy_later () {
-    var run = ensure_empty_history ();
+private void test_create_history_service_and_destroy_later (void* fixture) {
+    var run = fixture_run;
 
     Timeout.add_once (100, () => finish (run));
 
@@ -86,16 +104,16 @@ private void page_visit_created (Run run, AsyncResult result) {
     finish (run);
 }
 
-private void test_create_history_entry () {
-    var run = ensure_empty_history ();
+private void test_create_history_entry (void* fixture) {
+    var run = fixture_run;
 
     run.service.add_visit (new_visit ("http://www.gnome.org", 0), null, (source, result) => page_visit_created (run, result));
 
     run.loop.run ();
 }
 
-private void test_readonly_mode () {
-    var run = ensure_empty_history ();
+private void test_readonly_mode (void* fixture) {
+    var run = fixture_run;
     run.readonly_service = new Ephy.HistoryService (test_db_filename (), Ephy.SQLiteConnectionMode.MEMORY);
 
     /* Having the database open read-only should not break normal connections.
@@ -158,8 +176,8 @@ private void add_visits_with_token (Run run, List<Ephy.HistoryPageVisit> visits,
     });
 }
 
-private void test_create_history_entries () {
-    var run = ensure_empty_history ();
+private void test_create_history_entries (void* fixture) {
+    var run = fixture_run;
 
     /* We use 42 here just to verify that user_data is passed properly to the callback */
     add_visits_with_token (run, create_test_page_visit_list (), 42);
@@ -203,7 +221,7 @@ private void set_url_title (Run run, AsyncResult result, bool test_result) {
 }
 
 private void test_set_url_title_helper (bool test_results) {
-    var run = ensure_empty_history ();
+    var run = fixture_run;
 
     run.service.add_visit (new_visit ("http://www.gnome.org", 0), null, (source, result) => {
         check_added_visit (run.service, result);
@@ -215,16 +233,16 @@ private void test_set_url_title_helper (bool test_results) {
     run.loop.run ();
 }
 
-private void test_set_url_title () {
+private void test_set_url_title (void* fixture) {
     test_set_url_title_helper (false);
 }
 
-private void test_set_url_title_is_correct () {
+private void test_set_url_title_is_correct (void* fixture) {
     test_set_url_title_helper (true);
 }
 
-private void test_set_url_title_url_not_existent () {
-    var run = ensure_empty_history ();
+private void test_set_url_title_url_not_existent (void* fixture) {
+    var run = fixture_run;
 
     run.service.set_url_title ("http://www.gnome.org", "GNOME", null, (source, result) => {
         assert_false (set_title_finish (run.service, result));
@@ -257,7 +275,7 @@ private void test_get_url_done (Run run, AsyncResult result, bool expected_succe
 }
 
 private void test_get_url_helper (bool add_entry) {
-    var run = ensure_empty_history ();
+    var run = fixture_run;
 
     if (add_entry) {
         run.service.add_visit (new_visit ("http://www.gnome.org", 0), null, (source, result) => {
@@ -271,11 +289,11 @@ private void test_get_url_helper (bool add_entry) {
     run.loop.run ();
 }
 
-private void test_get_url () {
+private void test_get_url (void* fixture) {
     test_get_url_helper (true);
 }
 
-private void test_get_url_not_existent () {
+private void test_get_url_not_existent (void* fixture) {
     test_get_url_helper (false);
 }
 
@@ -324,7 +342,7 @@ private void verify_complex_url_query (Run run, AsyncResult result, string basel
 
 /* Gets the most visited site that contains 'k', optionally only among those visited since @from */
 private void run_complex_url_query (int64 from, string expected_url, int expected_visit_count) {
-    var run = ensure_empty_history ();
+    var run = fixture_run;
 
     run.service.add_visits (create_visits_for_complex_tests (), null, (source, result) => {
         check_added_visits (run.service, result);
@@ -344,11 +362,11 @@ private void run_complex_url_query (int64 from, string expected_url, int expecte
     run.loop.run ();
 }
 
-private void test_complex_url_query () {
+private void test_complex_url_query (void* fixture) {
     run_complex_url_query (0, "http://www.wikipedia.org", 30);
 }
 
-private void test_complex_url_query_with_time_range () {
+private void test_complex_url_query_with_time_range (void* fixture) {
     run_complex_url_query (500, "http://www.webkitgtk.org", 2);
 }
 
@@ -380,8 +398,8 @@ private void perform_query_after_clear (Run run, AsyncResult result) {
     run.service.query_urls (query, null, (source, res) => verify_query_after_clear (run, res));
 }
 
-private void test_clear () {
-    var run = ensure_empty_history ();
+private void test_clear (void* fixture) {
+    var run = fixture_run;
 
     run.service.add_visits (create_test_page_visit_list (), null, null);
 
@@ -390,8 +408,8 @@ private void test_clear () {
     run.loop.run ();
 }
 
-private void test_cancellation () {
-    var run = ensure_empty_history ();
+private void test_cancellation (void* fixture) {
+    var run = fixture_run;
     var cancellable = new Cancellable ();
 
     run.service.find_urls (0, 0, (uint) (-1), 0, null,
@@ -432,27 +450,27 @@ int main (string[] args) {
         return -1;
     }
 
-    Test.add_func ("/embed/history/test_create_history_service", test_create_history_service);
-    Test.add_func ("/embed/history/test_create_history_service_and_destroy_later", test_create_history_service_and_destroy_later);
-    Test.add_func ("/embed/history/test_create_history_entry", test_create_history_entry);
-    Test.add_func ("/embed/history/test_readonly_mode", test_readonly_mode);
-    Test.add_func ("/embed/history/test_create_history_entries", test_create_history_entries);
-    Test.add_func ("/embed/history/test_set_url_title", test_set_url_title);
-    Test.add_func ("/embed/history/test_set_url_title_is_correct", test_set_url_title_is_correct);
-    Test.add_func ("/embed/history/test_set_url_title_url_not_existent", test_set_url_title_url_not_existent);
-    Test.add_func ("/embed/history/test_get_url", test_get_url);
-    Test.add_func ("/embed/history/test_get_url_not_existent", test_get_url_not_existent);
-    Test.add_func ("/embed/history/test_complex_url_query", test_complex_url_query);
-    Test.add_func ("/embed/history/test_complex_url_query_with_time_range", test_complex_url_query_with_time_range);
-    Test.add_func ("/embed/history/test_clear", test_clear);
-    Test.add_func ("/embed/history/test_cancellation", test_cancellation);
+
+    var suite = new TestSuite ("history");
+    Fixtures.add (suite, "test_create_history_service", set_up, test_create_history_service, tear_down);
+    Fixtures.add (suite, "test_create_history_service_and_destroy_later", set_up, test_create_history_service_and_destroy_later, tear_down);
+    Fixtures.add (suite, "test_create_history_entry", set_up, test_create_history_entry, tear_down);
+    Fixtures.add (suite, "test_readonly_mode", set_up, test_readonly_mode, tear_down);
+    Fixtures.add (suite, "test_create_history_entries", set_up, test_create_history_entries, tear_down);
+    Fixtures.add (suite, "test_set_url_title", set_up, test_set_url_title, tear_down);
+    Fixtures.add (suite, "test_set_url_title_is_correct", set_up, test_set_url_title_is_correct, tear_down);
+    Fixtures.add (suite, "test_set_url_title_url_not_existent", set_up, test_set_url_title_url_not_existent, tear_down);
+    Fixtures.add (suite, "test_get_url", set_up, test_get_url, tear_down);
+    Fixtures.add (suite, "test_get_url_not_existent", set_up, test_get_url_not_existent, tear_down);
+    Fixtures.add (suite, "test_complex_url_query", set_up, test_complex_url_query, tear_down);
+    Fixtures.add (suite, "test_complex_url_query_with_time_range", set_up, test_complex_url_query_with_time_range, tear_down);
+    Fixtures.add (suite, "test_clear", set_up, test_clear, tear_down);
+    Fixtures.add (suite, "test_cancellation", set_up, test_cancellation, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     int ret = Test.run ();
 
     Ephy.file_helpers_shutdown ();
-
-    if (FileUtils.test (test_db_filename (), FileTest.IS_REGULAR))
-        assert_cmpint (FileUtils.unlink (test_db_filename ()), CompareOperator.EQ, 0);
 
     return ret;
 }

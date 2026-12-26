@@ -51,9 +51,19 @@ private void reset_settings () {
     settings.reset (Prefs.EPHY_PREFS_INCOGNITO_SEARCH_ENGINE);
 }
 
-private void test_search_engine_manager () {
-    Ephy.SearchEngineManager? manager = new Ephy.SearchEngineManager ();
+/* A manager for each test of one, and the engines in the settings put back afterwards */
+private Ephy.SearchEngineManager manager;
 
+private void set_up (void* fixture) {
+    manager = new Ephy.SearchEngineManager ();
+}
+
+private void tear_down (void* fixture) {
+    manager = null;
+    reset_settings ();
+}
+
+private void test_search_engine_manager (void* fixture) {
     assert_true (((Object) manager) is Ephy.SearchEngineManager);
 
     /* NULL check for properties, as we expect those to kept to an empty "" string
@@ -168,10 +178,6 @@ private void test_search_engine_manager () {
     assert_true (manager.default_engine == ddg);
     manager.add_engine (wikipedia);
     assert_true (manager.default_engine == ddg);
-
-    manager = null;
-
-    reset_settings ();
 }
 
 private const string DDG_PREFIX = "https://duckduckgo.com/search?q=";
@@ -189,9 +195,7 @@ private struct BangSearchTest {
     string? expected_url;
 }
 
-private void test_parse_bang_search () {
-    var manager = new Ephy.SearchEngineManager ();
-
+private void test_parse_bang_search (void* fixture) {
     EngineData[] engines = {
         { "Duckduckgo", DDG_PREFIX + "%s", "#ddg" },
         { "Google", GOOGLE_PREFIX + "%s", "/g" },
@@ -249,8 +253,6 @@ private void test_parse_bang_search () {
     }
 
     manager.delete_engine (placeholder_engine);
-
-    reset_settings ();
 }
 
 private void test_opensearch () {
@@ -285,9 +287,12 @@ int main (string[] args) {
     }
 
     Test.add_func ("/lib/search-engine-manager/test_search_bang_for_name", test_search_bang_for_name);
-    Test.add_func ("/lib/search-engine-manager/test_search_engine_manager", test_search_engine_manager);
-    Test.add_func ("/lib/search-engine-manager/test_parse_bang_search", test_parse_bang_search);
     Test.add_func ("/lib/search-engine-manager/test_opensearch", test_opensearch);
+
+    var suite = new TestSuite ("search-engines");
+    Fixtures.add (suite, "test_search_engine_manager", set_up, test_search_engine_manager, tear_down);
+    Fixtures.add (suite, "test_parse_bang_search", set_up, test_parse_bang_search, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     int ret = Test.run ();
 

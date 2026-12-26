@@ -35,10 +35,21 @@ private void clear (Ephy.PasswordManager manager) {
         MainContext.default ().iteration (false);
 }
 
-private void test_search_during_write () {
-    var manager = new Ephy.PasswordManager ();
-    clear (manager);
+/* Each test gets a manager and an empty keyring, and leaves none of its logins behind */
+private Ephy.PasswordManager manager;
+private string csv;
 
+private void set_up (void* fixture) {
+    manager = new Ephy.PasswordManager ();
+    clear (manager);
+}
+
+private void tear_down (void* fixture) {
+    clear (manager);
+    manager = null;
+}
+
+private void test_search_during_write (void* fixture) {
     save (manager, "alice", "one");
     save (manager, "bob", "two");
     save (manager, "carol", "three");
@@ -46,10 +57,7 @@ private void test_search_during_write () {
     assert_cmpuint (logins (manager).length (), CompareOperator.EQ, 3);
 }
 
-private void test_parallel_clears () {
-    var manager = new Ephy.PasswordManager ();
-    clear (manager);
-
+private void test_parallel_clears (void* fixture) {
     save (manager, "alice", "one");
     save (manager, "alice", "two");
     save (manager, "alice", "three");
@@ -60,10 +68,7 @@ private void test_parallel_clears () {
     assert_cmpuint (logins (manager).length (), CompareOperator.EQ, 1);
 }
 
-private void test_update () {
-    var manager = new Ephy.PasswordManager ();
-    clear (manager);
-
+private void test_update (void* fixture) {
     save (manager, "alice", "one");
     manager.save_login (ORIGIN, ORIGIN, "alice", "two", "user", "pass");
     var records = logins (manager);
@@ -71,10 +76,7 @@ private void test_update () {
     assert_cmpstr (records.data.password, CompareOperator.EQ, "two");
 }
 
-private void test_autofill_write () {
-    var manager = new Ephy.PasswordManager ();
-    clear (manager);
-
+private void test_autofill_write (void* fixture) {
     /* Both use the same keyring file */
     Ephy.autofill_storage_set (Ephy.AutofillField.FIRSTNAME, "Alice", null, null);
     save (manager, "alice", "one");
@@ -82,10 +84,7 @@ private void test_autofill_write () {
     assert_cmpuint (logins (manager).length (), CompareOperator.EQ, 1);
 }
 
-private void test_csv_import (string csv) {
-    var manager = new Ephy.PasswordManager ();
-    clear (manager);
-
+private void test_csv_import (void* fixture) {
     try {
         FileUtils.set_contents (csv, "name,url,username,password\n" +
                                 "a," + ORIGIN + ",alice,one\n" +
@@ -102,10 +101,7 @@ private void test_csv_import (string csv) {
 }
 
 /* Quitting straight after a change keeps it */
-private void test_flush () {
-    var manager = new Ephy.PasswordManager ();
-    clear (manager);
-
+private void test_flush (void* fixture) {
     save (manager, "alice", "one");
     save (manager, "bob", "two");
     manager.save_login (ORIGIN, ORIGIN, "carol", "three", "user", "pass");
@@ -131,7 +127,7 @@ int main (string[] args) {
     } catch (FileError e) {
         assert_no_error (e);
     }
-    string csv = Path.build_filename (directory, "import.csv");
+    csv = Path.build_filename (directory, "import.csv");
 
     Environment.set_variable ("GSETTINGS_BACKEND", "memory", true);
     /* Before anything can reach libsecret */
@@ -154,12 +150,15 @@ int main (string[] args) {
     /* A deadlock stops the main loop, so the watchdog is a signal */
     Posix.alarm (60);
 
-    Test.add_func ("/lib/passwords/manager/search-during-write", test_search_during_write);
-    Test.add_func ("/lib/passwords/manager/parallel-clears", test_parallel_clears);
-    Test.add_func ("/lib/passwords/manager/update", test_update);
-    Test.add_func ("/lib/passwords/manager/autofill-write", test_autofill_write);
-    Test.add_data_func ("/lib/passwords/manager/csv-import", () => test_csv_import (csv));
-    Test.add_func ("/lib/passwords/manager/flush", test_flush);
+    var suite = new TestSuite ("password-manager");
+    Fixtures.add (suite, "search-during-write", set_up, test_search_during_write, tear_down);
+    Fixtures.add (suite, "parallel-clears", set_up, test_parallel_clears, tear_down);
+    Fixtures.add (suite, "update", set_up, test_update, tear_down);
+    Fixtures.add (suite, "autofill-write", set_up, test_autofill_write, tear_down);
+    Fixtures.add (suite, "csv-import", set_up, test_csv_import, tear_down);
+    Fixtures.add (suite, "flush", set_up, test_flush, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
+
     int result = Test.run ();
 
     Ephy.file_helpers_shutdown ();

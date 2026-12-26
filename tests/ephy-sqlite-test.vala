@@ -4,8 +4,12 @@
  *  This file is part of Epiphany. GPL-3.0-or-later.
  */
 
+private string database_dir;
+/* Open for the tests that start with a database */
+private Ephy.SQLiteConnection? fixture_connection;
+
 private string database_path () {
-    return Path.build_filename (Environment.get_tmp_dir (), "oculus-web-sqlite-test.db");
+    return Path.build_filename (database_dir, "oculus-web-sqlite-test.db");
 }
 
 private Ephy.SQLiteConnection open_connection (string temporary_file) {
@@ -16,6 +20,24 @@ private Ephy.SQLiteConnection open_connection (string temporary_file) {
     assert_no_error (error);
 
     return connection;
+}
+
+private void set_up_folder (void* fixture) {
+    database_dir = Fixtures.make_dir ("oculus-web-sqlite");
+}
+
+private void set_up_database (void* fixture) {
+    set_up_folder (fixture);
+    fixture_connection = open_connection (database_path ());
+}
+
+private void tear_down (void* fixture) {
+    if (fixture_connection != null) {
+        fixture_connection.close ();
+        fixture_connection.delete_database ();
+        fixture_connection = null;
+    }
+    Fixtures.remove_tree (database_dir);
 }
 
 /* Both must succeed */
@@ -44,7 +66,7 @@ private bool step (Ephy.SQLiteStatement statement) {
     return row;
 }
 
-private void test_create_connection () {
+private void test_create_connection (void* fixture) {
     string temporary_file = database_path ();
     var connection = open_connection (temporary_file);
 
@@ -62,8 +84,8 @@ private void test_create_connection () {
     assert_false (FileUtils.test (temporary_file, FileTest.IS_REGULAR));
 }
 
-private void test_create_statement () {
-    var connection = open_connection (database_path ());
+private void test_create_statement (void* fixture) {
+    unowned Ephy.SQLiteConnection connection = fixture_connection;
 
     create (connection, "CREATE TABLE TEST (id INTEGER)");
 
@@ -76,9 +98,6 @@ private void test_create_statement () {
     }
     assert_null ((void*) statement);
     assert_nonnull ((void*) error);
-
-    connection.close ();
-    connection.delete_database ();
 }
 
 private void create_table_and_insert_row (Ephy.SQLiteConnection connection) {
@@ -103,17 +122,14 @@ private void create_table_and_insert_row (Ephy.SQLiteConnection connection) {
     assert_false (step (statement));
 }
 
-private void test_create_table_and_insert_row () {
-    var connection = open_connection (database_path ());
+private void test_create_table_and_insert_row (void* fixture) {
+    unowned Ephy.SQLiteConnection connection = fixture_connection;
 
     create_table_and_insert_row (connection);
-
-    connection.close ();
-    connection.delete_database ();
 }
 
-private void test_bind_data () {
-    var connection = open_connection (database_path ());
+private void test_bind_data (void* fixture) {
+    unowned Ephy.SQLiteConnection connection = fixture_connection;
 
     try {
         connection.execute ("CREATE TABLE test (id INTEGER, text LONGVARCHAR)");
@@ -138,34 +154,30 @@ private void test_bind_data () {
     assert_cmpint (statement.get_column_count (), CompareOperator.EQ, 2);
     assert_cmpint (statement.get_column_as_int (0), CompareOperator.EQ, 3);
     assert_cmpstr (statement.get_column_as_string (1), CompareOperator.EQ, "foo");
-
-    statement = null;
-    connection.close ();
-    connection.delete_database ();
 }
 
-private void test_table_exists () {
-    var connection = open_connection (database_path ());
+private void test_table_exists (void* fixture) {
+    unowned Ephy.SQLiteConnection connection = fixture_connection;
 
     assert_false (connection.table_exists ("test"));
     assert_false (connection.table_exists ("something_fakey"));
     create_table_and_insert_row (connection);
     assert_true (connection.table_exists ("test"));
     assert_false (connection.table_exists ("something_fakey"));
-
-    connection.close ();
-    connection.delete_database ();
 }
 
 int main (string[] args) {
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
 
-    Test.add_func ("/lib/sqlite/ephy-sqlite/create_connection", test_create_connection);
-    Test.add_func ("/lib/sqlite/ephy-sqlite/create_statement", test_create_statement);
-    Test.add_func ("/lib/sqlite/ephy-sqlite/create_table_and_insert_row", test_create_table_and_insert_row);
-    Test.add_func ("/lib/sqlite/ephy-sqlite/bind_data", test_bind_data);
-    Test.add_func ("/lib/sqlite/ephy-sqlite/table_exists", test_table_exists);
+
+    var suite = new TestSuite ("sqlite");
+    Fixtures.add (suite, "create_connection", set_up_folder, test_create_connection, tear_down);
+    Fixtures.add (suite, "create_statement", set_up_database, test_create_statement, tear_down);
+    Fixtures.add (suite, "create_table_and_insert_row", set_up_database, test_create_table_and_insert_row, tear_down);
+    Fixtures.add (suite, "bind_data", set_up_database, test_bind_data, tear_down);
+    Fixtures.add (suite, "table_exists", set_up_database, test_table_exists, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     return Test.run ();
 }

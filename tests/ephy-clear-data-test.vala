@@ -195,6 +195,7 @@ int main (string[] args) {
     Environment.set_variable ("XDG_CONFIG_HOME", directory, true);
     Environment.set_variable ("XDG_CACHE_HOME", directory, true);
 
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
     Log.set_always_fatal (LogLevelFlags.LEVEL_CRITICAL | LogLevelFlags.LEVEL_ERROR);
@@ -239,6 +240,9 @@ int main (string[] args) {
         Ephy.file_delete_dir_recursively (directory);
     } catch (Error e) {
     }
+
+    /* The bus is left to go with this process (GTestDBus sees to that): a web process still running when it goes
+     * dies before writing its coverage */
 
     /* Leave without tearing down the shell and its web processes, which now and then hangs */
     TestC.fflush (null);

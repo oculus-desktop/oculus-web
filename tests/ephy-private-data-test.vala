@@ -74,6 +74,7 @@ int main (string[] args) {
     Environment.set_variable ("XDG_CONFIG_HOME", directory, true);
     Environment.set_variable ("XDG_CACHE_HOME", directory, true);
 
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
     Log.set_always_fatal (LogLevelFlags.LEVEL_CRITICAL | LogLevelFlags.LEVEL_ERROR);
@@ -99,6 +100,8 @@ int main (string[] args) {
         Ephy.file_delete_dir_recursively (directory);
     } catch (Error e) {
     }
+
+    TestBus.down ();
 
     TestC.fflush (null);
     TestC.flush_coverage ();

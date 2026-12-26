@@ -29,6 +29,7 @@ if get_option('unit_tests').enabled()
 
   bookmarks_test = executable('test-ephy-bookmarks',
     'ephy-bookmarks-test.vala',
+    'ephy-test-fixtures.vala',
     resources,
     dependencies: ephymain_dep,
     c_args: test_cargs,
@@ -41,6 +42,7 @@ if get_option('unit_tests').enabled()
 
   embed_shell_test = executable('test-ephy-embed-shell',
     'ephy-embed-shell-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
     vala_args: test_vala_args,
@@ -74,6 +76,7 @@ if get_option('unit_tests').enabled()
 
   file_helpers_test = executable('test-ephy-file-helpers',
     'ephy-file-helpers-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
     vala_args: test_vala_args,
@@ -85,6 +88,7 @@ if get_option('unit_tests').enabled()
 
   history_test = executable('test-ephy-history',
     'ephy-history-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
     vala_args: test_vala_args,
@@ -96,6 +100,7 @@ if get_option('unit_tests').enabled()
 
   location_entry_test = executable('test-location-entry',
     'ephy-location-entry-test.vala',
+    'ephy-test-fixtures.vala',
     resources,
     dependencies: ephymain_dep,
     c_args: test_cargs,
@@ -108,6 +113,7 @@ if get_option('unit_tests').enabled()
 
   migration_test = executable('test-ephy-migration',
     'ephy-migration-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
     vala_args: test_vala_args,
@@ -120,6 +126,7 @@ if get_option('unit_tests').enabled()
 
   search_engine_manager_test = executable('test-ephy-search-engine-manager',
     'ephy-search-engine-manager-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymisc_dep,
     c_args: test_cargs,
     vala_args: vala_args + ['--pkg=posix'],
@@ -144,6 +151,7 @@ if get_option('unit_tests').enabled()
 
   shell_test = executable('test-ephy-shell',
     'ephy-shell-test.vala',
+    'ephy-test-fixtures.vala',
     'ephy-test-utils.vala',
     resources,
     readability_resources,
@@ -158,6 +166,7 @@ if get_option('unit_tests').enabled()
 
   snapshot_service_test = executable('test-ephy-snapshot-service',
     'ephy-snapshot-service-test.vala',
+    'ephy-test-fixtures.vala',
     'ephy-test-utils.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
@@ -170,6 +179,7 @@ if get_option('unit_tests').enabled()
 
   sqlite_test = executable('test-ephy-sqlite',
     'ephy-sqlite-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
     vala_args: test_vala_args,
@@ -225,6 +235,7 @@ if get_option('unit_tests').enabled()
 
   web_view_test = executable('test-ephy-web-view',
     'ephy-web-view-test.vala',
+    'ephy-test-fixtures.vala',
     resources,
     readability_resources,
     dependencies: ephymain_dep,
@@ -239,6 +250,7 @@ if get_option('unit_tests').enabled()
   # Oculus: the Ask pane (oculus/ask.vala), with a stand-in for the model service
   ask_test = executable('test-oculus-ask',
     'oculus-ask-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
     vala_args: test_vala_args,
@@ -250,6 +262,7 @@ if get_option('unit_tests').enabled()
 
   ask_window_test = executable('test-oculus-ask-window',
     'oculus-ask-window-test.vala',
+    'ephy-test-fixtures.vala',
     resources,
     readability_resources,
     dependencies: ephymain_dep,
@@ -268,6 +281,7 @@ if get_option('unit_tests').enabled()
 
   autofill_test = executable('test-ephy-autofill',
     'ephy-autofill-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: [gtk_dep, webkitgtk_dep],
     c_args: test_cargs,
   )
@@ -289,6 +303,7 @@ if get_option('unit_tests').enabled()
 
   password_manager_test = executable('test-ephy-password-manager',
     'ephy-password-manager-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: ephymain_dep,
     c_args: test_cargs,
     vala_args: test_vala_args,
@@ -300,6 +315,7 @@ if get_option('unit_tests').enabled()
 
   clear_data_test = executable('test-ephy-clear-data',
     'ephy-clear-data-test.vala',
+    'ephy-test-fixtures.vala',
     resources,
     readability_resources,
     dependencies: ephymain_dep,
@@ -314,6 +330,7 @@ if get_option('unit_tests').enabled()
 
   password_roundtrip_test = executable('test-ephy-password-roundtrip',
     'ephy-password-roundtrip-test.vala',
+    'ephy-test-fixtures.vala',
     resources,
     readability_resources,
     dependencies: ephymain_dep,
@@ -328,6 +345,7 @@ if get_option('unit_tests').enabled()
 
   private_data_test = executable('test-ephy-private-data',
     'ephy-private-data-test.vala',
+    'ephy-test-fixtures.vala',
     resources,
     dependencies: ephymain_dep,
     c_args: test_cargs,
@@ -340,6 +358,7 @@ if get_option('unit_tests').enabled()
 
   web_process_extension_test = executable('test-ephy-web-process-extension',
     'ephy-web-process-extension-test.vala',
+    'ephy-test-fixtures.vala',
     dependencies: [gtk_dep, libsoup_dep, webkitgtk_dep],
     c_args: test_cargs,
     vala_args: ['--target-glib=2.84'],
@@ -375,6 +394,7 @@ if get_option('unit_tests').enabled()
          executable('test-ephy-' + name,
            'ephy-' + name + '-test.vala',
            'ephy-ui-harness.vala',
+           'ephy-test-fixtures.vala',
            resources,
            readability_resources,
            dependencies: ephymain_dep,

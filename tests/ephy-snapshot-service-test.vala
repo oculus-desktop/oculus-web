@@ -52,12 +52,25 @@ private void server_callback (Soup.Server server, Soup.ServerMessage msg, string
     body.complete ();
 }
 
-private void test_snapshot () {
+/* A view and a watched request for each test of one snapshot */
+private WebKit.WebView? view;
+private SnapshotTestData? data;
+
+private void set_up (void* fixture) {
+    view = create_web_view ();
+    data = new SnapshotTestData ();
+}
+
+private void tear_down (void* fixture) {
+    data.clear ();
+    data = null;
+    view = null;
+}
+
+private void test_snapshot (void* fixture) {
     unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
-    var view = create_web_view ();
     string url = base_uri + "/snapshot";
 
-    var data = new SnapshotTestData ();
     view.load_uri (url);
 
     data.request (service, view, null);
@@ -66,20 +79,16 @@ private void test_snapshot () {
     assert_no_error (data.error);
     assert_nonnull ((void*) data.snapshot_path);
     assert_true (FileUtils.test (data.snapshot_path, FileTest.EXISTS));
-
-    data.clear ();
 }
 
-private void test_cached_snapshot () {
+private void test_cached_snapshot (void* fixture) {
     unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
-    var view = create_web_view ();
     string url = base_uri + "/snapshot";
 
     unowned string? cached_path = service.lookup_cached_snapshot_path (url);
     assert_nonnull ((void*) cached_path);
     assert_true (FileUtils.test (cached_path, FileTest.EXISTS));
 
-    var data = new SnapshotTestData ();
     view.load_uri (url);
 
     data.request (service, view, null);
@@ -87,8 +96,6 @@ private void test_cached_snapshot () {
 
     assert_no_error (data.error);
     assert_cmpstr (data.snapshot_path, CompareOperator.EQ, cached_path);
-
-    data.clear ();
 }
 
 private class MultiSnapshotData {
@@ -141,13 +148,11 @@ private void check_cancelled (SnapshotTestData data) {
     assert_error (data.error, IOError.quark (), IOError.CANCELLED);
 }
 
-private void test_snapshot_with_cancellable () {
+private void test_snapshot_with_cancellable (void* fixture) {
     unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
-    var view = create_web_view ();
     string url = base_uri + "/with-cancellable";
     var cancellable = new Cancellable ();
 
-    var data = new SnapshotTestData ();
     view.load_uri (url);
 
     data.request (service, view, cancellable);
@@ -155,17 +160,13 @@ private void test_snapshot_with_cancellable () {
     data.loop.run ();
 
     check_cancelled (data);
-
-    data.clear ();
 }
 
-private void test_already_cancelled_snapshot () {
+private void test_already_cancelled_snapshot (void* fixture) {
     unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
-    var view = create_web_view ();
     string url = base_uri + "/already-cancelled";
     var cancellable = new Cancellable ();
 
-    var data = new SnapshotTestData ();
     view.load_uri (url);
 
     cancellable.cancel ();
@@ -173,16 +174,12 @@ private void test_already_cancelled_snapshot () {
     data.loop.run ();
 
     check_cancelled (data);
-
-    data.clear ();
 }
 
-private void test_delete_snapshot () {
+private void test_delete_snapshot (void* fixture) {
     unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
-    var view = create_web_view ();
     string url = base_uri + "/to-delete";
 
-    var data = new SnapshotTestData ();
     view.load_uri (url);
 
     data.request (service, view, null);
@@ -200,8 +197,6 @@ private void test_delete_snapshot () {
         MainContext.default ().iteration (true);
 
     assert_false (FileUtils.test (saved_path, FileTest.EXISTS));
-
-    data.clear ();
 }
 
 int main (string[] args) {
@@ -211,6 +206,7 @@ int main (string[] args) {
     Environment.set_variable ("NO_AT_BRIDGE", "1", true);
     Environment.set_variable ("GTK_A11Y", "none", true);
 
+    TestBus.up ();
     Test.init (ref args);
     Test.log_set_fatal_handler (TestUtils.log_fatal_func);
     Gtk.init ();
@@ -237,18 +233,22 @@ int main (string[] args) {
 
     network_session = new WebKit.NetworkSession (Ephy.profile_dir (), Ephy.cache_dir ());
 
-    Test.add_func ("/lib/ephy-snapshot-service/test_snapshot", test_snapshot);
-    Test.add_func ("/lib/ephy-snapshot-service/test_cached_snapshot", test_cached_snapshot);
     Test.add_func ("/lib/ephy-snapshot-service/test_many_snapshots", test_many_snapshots);
-    Test.add_func ("/lib/ephy-snapshot-service/test_snapshot_with_cancellable", test_snapshot_with_cancellable);
-    Test.add_func ("/lib/ephy-snapshot-service/test_already_cancelled_snapshot", test_already_cancelled_snapshot);
-    Test.add_func ("/lib/ephy-snapshot-service/test_delete_snapshot", test_delete_snapshot);
+
+    var suite = new TestSuite ("snapshot");
+    Fixtures.add (suite, "test_snapshot", set_up, test_snapshot, tear_down);
+    Fixtures.add (suite, "test_cached_snapshot", set_up, test_cached_snapshot, tear_down);
+    Fixtures.add (suite, "test_snapshot_with_cancellable", set_up, test_snapshot_with_cancellable, tear_down);
+    Fixtures.add (suite, "test_already_cancelled_snapshot", set_up, test_already_cancelled_snapshot, tear_down);
+    Fixtures.add (suite, "test_delete_snapshot", set_up, test_delete_snapshot, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     int ret = Test.run ();
 
     server.disconnect ();
     network_session = null;
     Ephy.file_helpers_shutdown ();
+    TestBus.down ();
 
     return ret;
 }

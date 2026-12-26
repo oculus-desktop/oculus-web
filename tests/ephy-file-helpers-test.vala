@@ -11,6 +11,15 @@ private void init_private_profile () {
     }
 }
 
+/* A private profile for each test that needs one */
+private void set_up_profile (void* fixture) {
+    init_private_profile ();
+}
+
+private void tear_down_profile (void* fixture) {
+    Ephy.file_helpers_shutdown ();
+}
+
 private void test_ephy_file_helpers_init () {
     assert_null ((void*) Ephy.profile_dir ());
     bool initialized = false;
@@ -53,10 +62,9 @@ private const DownloadsDirTest[] DOWNLOADS_TESTS = {
     { "/tmp/Downloads", "/tmp/Downloads", -1, true }
 };
 
-private void test_ephy_file_get_downloads_dir () {
+private void test_ephy_file_get_downloads_dir (void* fixture) {
     bool in_sandbox = Xdp.Portal.running_under_sandbox ();
 
-    init_private_profile ();
 
     for (int i = 0; i < DOWNLOADS_TESTS.length; i++) {
         unowned DownloadsDirTest test = DOWNLOADS_TESTS[i];
@@ -78,8 +86,6 @@ private void test_ephy_file_get_downloads_dir () {
         string downloads_dir = Ephy.file_get_downloads_dir ();
         assert_cmpstr (downloads_dir, CompareOperator.EQ, expected_dir);
     }
-
-    Ephy.file_helpers_shutdown ();
 }
 
 private struct DirTest {
@@ -96,9 +102,7 @@ private const DirTest[] DIR_TESTS = {
     { "/proc/ephy-test-dir", false, false, false }
 };
 
-private void test_ephy_file_create_delete_dir () {
-    init_private_profile ();
-
+private void test_ephy_file_create_delete_dir (void* fixture) {
     for (int i = 0; i < DIR_TESTS.length; i++) {
         unowned DirTest test = DIR_TESTS[i];
 
@@ -124,18 +128,12 @@ private void test_ephy_file_create_delete_dir () {
         if (test.exists)
             assert_true (FileUtils.test (test.dir, FileTest.EXISTS) != test.can_delete);
     }
-
-    Ephy.file_helpers_shutdown ();
 }
 
-private void test_ephy_file_desktop_dir () {
-    init_private_profile ();
-
+private void test_ephy_file_desktop_dir (void* fixture) {
     string desktop_dir = Ephy.file_desktop_dir ();
     unowned string? xdg_desktop = Environment.get_user_special_dir (UserDirectory.DESKTOP);
     assert_cmpstr (desktop_dir, CompareOperator.EQ, xdg_desktop);
-
-    Ephy.file_helpers_shutdown ();
 }
 
 private void delete_uri (string? uri) {
@@ -167,9 +165,7 @@ private string? to_uri (string path) {
     }
 }
 
-private void test_ephy_file_create_delete_tmp () {
-    init_private_profile ();
-
+private void test_ephy_file_create_delete_tmp (void* fixture) {
     /* Fails because filename has no "XXXXXX" keyword. */
     string? tmp_file = Ephy.file_tmp_filename ("test-ephy", null);
     string tmp_path = Path.build_filename (Ephy.file_tmp_dir (), "test-ephy");
@@ -207,8 +203,6 @@ private void test_ephy_file_create_delete_tmp () {
     delete_uri (to_uri (tmp_path));
 
     assert_false (FileUtils.test (tmp_file, FileTest.EXISTS));
-
-    Ephy.file_helpers_shutdown ();
 }
 
 private struct SanitizeFilenameTest {
@@ -234,9 +228,7 @@ private const SanitizeFilenameTest[] SANITIZE_FILENAME_TESTS = {
     { null, "Unnamed Download" }
 };
 
-private void test_ephy_sanitize_filename () {
-    init_private_profile ();
-
+private void test_ephy_sanitize_filename (void* fixture) {
     for (int i = 0; i < SANITIZE_FILENAME_TESTS.length; i++) {
         unowned SanitizeFilenameTest test = SANITIZE_FILENAME_TESTS[i];
         Test.message ("SANITIZE FILENAME: testing for %s", test.filename);
@@ -254,8 +246,6 @@ private void test_ephy_sanitize_filename () {
 
     long_name = Ephy.sanitize_filename ("a." + string.nfill (300, 'b'));
     assert_cmpint (long_name.length, CompareOperator.EQ, 239);
-
-    Ephy.file_helpers_shutdown ();
 }
 
 int main (string[] args) {
@@ -273,14 +263,19 @@ int main (string[] args) {
     Ephy.debug_init ();
 
     Test.add_func ("/lib/ephy-file-helpers/init", test_ephy_file_helpers_init);
-    Test.add_func ("/lib/ephy-file-helpers/get_downloads_dir", test_ephy_file_get_downloads_dir);
 
-    if (!Xdp.Portal.running_under_sandbox ())
-        Test.add_func ("/lib/ephy-file-helpers/create_delete_dir", test_ephy_file_create_delete_dir);
+    var suite = new TestSuite ("file-helpers-profile");
+    if (!Xdp.Portal.running_under_sandbox ()) {
+        Fixtures.add (suite, "create_delete_dir", set_up_profile, test_ephy_file_create_delete_dir,
+                      tear_down_profile);
+    }
 
-    Test.add_func ("/lib/ephy-file-helpers/desktop_dir", test_ephy_file_desktop_dir);
-    Test.add_func ("/lib/ephy-file-helpers/create_delete_tmp", test_ephy_file_create_delete_tmp);
-    Test.add_func ("/lib/ephy-file-helpers/sanitize_filename", test_ephy_sanitize_filename);
+
+    Fixtures.add (suite, "get_downloads_dir", set_up_profile, test_ephy_file_get_downloads_dir, tear_down_profile);
+    Fixtures.add (suite, "desktop_dir", set_up_profile, test_ephy_file_desktop_dir, tear_down_profile);
+    Fixtures.add (suite, "create_delete_tmp", set_up_profile, test_ephy_file_create_delete_tmp, tear_down_profile);
+    Fixtures.add (suite, "sanitize_filename", set_up_profile, test_ephy_sanitize_filename, tear_down_profile);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     return Test.run ();
 }

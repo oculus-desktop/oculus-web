@@ -78,6 +78,8 @@ namespace TestUtils {
             /* No notification service on a test bus, when a download finishes */
             message.contains ("unable to send notifications") ||
             message.contains ("Inhibit") ||
+            /* Nor a session manager or portal to hold off logging out for a download */
+            message.contains ("session inhibitor") ||
             message.contains ("accessibility bus") ||
             message.contains ("a11y bus") ||
             message.contains ("Can't connect") ||

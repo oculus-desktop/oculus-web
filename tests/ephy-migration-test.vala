@@ -27,24 +27,26 @@ private void delete_test_profile_dir (string tmpdir) {
     assert_true (ret);
 }
 
-private void test_do_migration_simple () {
-    string tmpdir = create_test_profile_dir ();
+/* Each test gets an empty profile */
+private string tmpdir;
 
+private void set_up (void* fixture) {
+    tmpdir = create_test_profile_dir ();
+}
+
+private void tear_down (void* fixture) {
+    delete_test_profile_dir (tmpdir);
+}
+
+private void test_do_migration_simple (void* fixture) {
     assert_true (Ephy.profile_utils_do_migration (tmpdir, -1, true));
-
-    delete_test_profile_dir (tmpdir);
 }
 
-private void test_do_migration_invalid () {
-    string tmpdir = create_test_profile_dir ();
-
+private void test_do_migration_invalid (void* fixture) {
     assert_false (Ephy.profile_utils_do_migration (tmpdir, Defines.EPHY_PROFILE_MIGRATION_VERSION + 1, true));
-
-    delete_test_profile_dir (tmpdir);
 }
 
-private void test_do_migration_session_state_backup () {
-    string tmpdir = create_test_profile_dir ();
+private void test_do_migration_session_state_backup (void* fixture) {
     string backup_file = Path.build_filename (tmpdir, "session_state.xml~");
 
     try {
@@ -59,11 +61,10 @@ private void test_do_migration_session_state_backup () {
     assert_false (FileUtils.test (backup_file, FileTest.EXISTS));
     assert_cmpint (Ephy.profile_utils_get_migration_version_for_profile_dir (tmpdir), CompareOperator.EQ,
                    Defines.EPHY_PROFILE_MIGRATION_VERSION);
-
-    delete_test_profile_dir (tmpdir);
 }
 
 int main (string[] args) {
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
 
@@ -79,13 +80,17 @@ int main (string[] args) {
         return -1;
     }
 
-    Test.add_func ("/lib/ephy-profile-utils/do_migration_simple", test_do_migration_simple);
-    Test.add_func ("/lib/ephy-profile-utils/do_migration_session_state_backup", test_do_migration_session_state_backup);
-    Test.add_func ("/lib/ephy-profile-utils/do_migration_invalid", test_do_migration_invalid);
+
+    var suite = new TestSuite ("migration");
+    Fixtures.add (suite, "do_migration_simple", set_up, test_do_migration_simple, tear_down);
+    Fixtures.add (suite, "do_migration_session_state_backup", set_up, test_do_migration_session_state_backup, tear_down);
+    Fixtures.add (suite, "do_migration_invalid", set_up, test_do_migration_invalid, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     int ret = Test.run ();
 
     Ephy.file_helpers_shutdown ();
+    TestBus.down ();
 
     return ret;
 }

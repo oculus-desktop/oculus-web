@@ -150,11 +150,21 @@ private void test_password_reply_after_navigation () {
 }
 
 int main (string[] args) {
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
 
     Test.add_func ("/embed/web-process-extension/password-reply-after-navigation",
                    test_password_reply_after_navigation);
 
-    return Test.run ();
+    int result = Test.run ();
+    /* The bus is left to go with this process (GTestDBus sees to that): a web process still running when it goes
+     * dies before writing its coverage. Time for the released view's web process to end by itself, too */
+    int64 end = get_monotonic_time () + 2 * TimeSpan.SECOND;
+    while (get_monotonic_time () < end) {
+        MainContext.default ().iteration (false);
+        Thread.usleep (2000);
+    }
+
+    return result;
 }

@@ -18,6 +18,7 @@ private void test_ephy_embed_shell_web_view_created () {
 }
 
 int main (string[] args) {
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
 
@@ -45,6 +46,7 @@ int main (string[] args) {
 
     TestC.object_unref ((void*) Ephy.EmbedShell.get_default ());
     Ephy.file_helpers_shutdown ();
+    TestBus.down ();
 
     return ret;
 }

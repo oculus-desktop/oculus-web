@@ -73,10 +73,21 @@ private void load (WebKit.WebView view, string url) {
     spin (500);
 }
 
-private void test_password_save_and_fill () {
+/* A window for each test of one page, destroyed afterwards */
+private Ephy.Window? window;
+
+private void set_up_window (void* fixture) {
+    window = new Ephy.Window ();
+}
+
+private void tear_down_window (void* fixture) {
+    window.destroy ();
+    window = null;
+}
+
+private void test_password_save_and_fill (void* fixture) {
     string url = server_origin + "/login";
 
-    var window = new Ephy.Window ();
     unowned Ephy.Embed embed = Ephy.Shell.get_default ().new_tab (window, null, 0);
     WebKit.WebView view = embed.web_view;
     window.present ();
@@ -110,8 +121,6 @@ private void test_password_save_and_fill () {
                                  "document.getElementById('pass').value");
     } while (filled != USERNAME + " " + PASSWORD && get_monotonic_time () < end);
     assert_cmpstr (filled, CompareOperator.EQ, USERNAME + " " + PASSWORD);
-
-    window.destroy ();
 }
 
 private unowned Gtk.Widget? find_widget (Gtk.Widget widget, Type type, Type not_type = Type.INVALID) {
@@ -250,8 +259,7 @@ private void test_password_one_dialog () {
     second.destroy ();
 }
 
-private void test_password_edited_username () {
-    var window = new Ephy.Window ();
+private void test_password_edited_username (void* fixture) {
     Ephy.Shell.get_default ().new_tab (window, null, 0);
     window.present ();
     spin (500);
@@ -275,16 +283,13 @@ private void test_password_edited_username () {
     wait_for_login (origin, "bob", "three");
     assert_true (has_login (origin, "alice", "one"));
     assert_cmpuint (saved_logins (origin).length (), CompareOperator.EQ, 2);
-
-    window.destroy ();
 }
 
 private unowned Adw.Banner? find_banner (Ephy.Embed embed) {
     return (Adw.Banner?) find_widget (embed, typeof (Adw.Banner));
 }
 
-private void test_password_insecure_banner () {
-    var window = new Ephy.Window ();
+private void test_password_insecure_banner (void* fixture) {
     unowned Ephy.Embed embed = Ephy.Shell.get_default ().new_tab (window, null, 0);
     Ephy.WebView view = embed.web_view;
     window.present ();
@@ -295,12 +300,10 @@ private void test_password_insecure_banner () {
         Ephy.EmbedShell.get_default ().password_form_focused (view.get_page_id (), true);
         assert_nonnull ((void*) find_banner (embed));
     }
-
-    window.destroy ();
 }
 
 /* A saved HTTP authentication password which is wrong must not be retried for ever */
-private void test_password_wrong_http_auth () {
+private void test_password_wrong_http_auth (void* fixture) {
     Ephy.EmbedShell.get_default ().get_password_manager ().save (server_origin, server_origin, USERNAME, USERNAME,
                                                                  "wrong",
                                                                  "org.gnome.Epiphany.HTTPAuthCredentials.Username",
@@ -308,7 +311,6 @@ private void test_password_wrong_http_auth () {
                                                                  true);
     wait_for_login (server_origin, USERNAME, "wrong");
 
-    var window = new Ephy.Window ();
     unowned Ephy.Embed embed = Ephy.Shell.get_default ().new_tab (window, null, 0);
     Ephy.WebView view = embed.web_view;
     window.present ();
@@ -320,7 +322,6 @@ private void test_password_wrong_http_auth () {
     assert_true (view.is_in_auth_dialog ());
 
     view.stop_loading ();
-    window.destroy ();
 }
 
 private string server_origin;
@@ -344,6 +345,7 @@ int main (string[] args) {
     Environment.set_variable ("XDG_CONFIG_HOME", directory, true);
     Environment.set_variable ("XDG_CACHE_HOME", directory, true);
 
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
     /* Warnings from the sandbox-less test environment (thumbnails, accessibility bus) are not failures */
@@ -388,12 +390,15 @@ int main (string[] args) {
         context.set_web_process_extensions_directory (Config.BUILD_ROOT + "/embed/web-process-extension");
     });
 
-    Test.add_func ("/embed/password/save-and-fill", test_password_save_and_fill);
     Test.add_func ("/embed/password/without-username", test_password_without_username);
     Test.add_func ("/embed/password/one-dialog", test_password_one_dialog);
-    Test.add_func ("/embed/password/edited-username", test_password_edited_username);
-    Test.add_func ("/embed/password/insecure-banner", test_password_insecure_banner);
-    Test.add_func ("/embed/password/wrong-http-auth", test_password_wrong_http_auth);
+    var suite = new TestSuite ("password-page");
+    Fixtures.add (suite, "save-and-fill", set_up_window, test_password_save_and_fill, tear_down_window);
+    Fixtures.add (suite, "edited-username", set_up_window, test_password_edited_username, tear_down_window);
+    Fixtures.add (suite, "insecure-banner", set_up_window, test_password_insecure_banner, tear_down_window);
+    Fixtures.add (suite, "wrong-http-auth", set_up_window, test_password_wrong_http_auth, tear_down_window);
+    TestSuite.get_root ().add_suite ((owned) suite);
+
     int result = Test.run ();
 
     Ephy.file_helpers_shutdown ();
@@ -401,6 +406,9 @@ int main (string[] args) {
         Ephy.file_delete_dir_recursively (directory);
     } catch (Error e) {
     }
+
+    /* The bus is left to go with this process (GTestDBus sees to that): a web process still running when it goes
+     * dies before writing its coverage */
 
     /* Leave without tearing down the shell and its web processes, which now and then hangs */
     TestC.fflush (null);

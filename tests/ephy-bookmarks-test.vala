@@ -80,14 +80,31 @@ private uint64 inode_of (string path) {
     }
 }
 
+/* Each test starts and ends with no bookmarks, no copies of them and nothing to import */
+private void clean_profile (void* fixture) {
+    drain ();
+    string[] names = { bookmarks_file (), bookmarks_file () + ".unreadable", bookmarks_file () + ".unreadable-2",
+                       Path.build_filename (Ephy.profile_dir (), "import.html"),
+                       Path.build_filename (Ephy.profile_dir (), "export.html"),
+                       Path.build_filename (Ephy.profile_dir (), "Bookmarks"),
+                       Path.build_filename (Environment.get_home_dir (), ".mozilla") };
+    foreach (unowned string name in names)
+        Fixtures.remove_tree (name);
+}
+
 /* The search provider loads the bookmarks while the browser may be saving them */
-private void test_loading_does_not_save () {
+private void test_loading_does_not_save (void* fixture) {
     var manager = empty_manager ();
     drain ();
     assert_false (FileUtils.test (bookmarks_file (), FileTest.EXISTS));
 
     add (manager, "https://example.com/", "Example", { "one" });
     drain ();
+
+    /* The save is written in the background, and a busy machine takes longer over it than draining the loop does */
+    int64 end = get_monotonic_time () + 10 * TimeSpan.SECOND;
+    while (!FileUtils.test (bookmarks_file (), FileTest.EXISTS) && get_monotonic_time () < end)
+        drain ();
 
     /* Saving replaces the file, which changes its inode */
     uint64 saved = inode_of (bookmarks_file ());
@@ -97,7 +114,7 @@ private void test_loading_does_not_save () {
     TestC.assert_cmpuint64 (inode_of (bookmarks_file ()), CompareOperator.EQ, saved);
 }
 
-private void test_unreadable_file_is_kept () {
+private void test_unreadable_file_is_kept (void* fixture) {
     drain ();
     string copy = bookmarks_file () + ".unreadable";
     write_file (bookmarks_file (), "not a bookmarks file");
@@ -126,7 +143,7 @@ private void test_unreadable_file_is_kept () {
     assert_cmpstr (read_file (copy + "-2"), CompareOperator.EQ, "broken again");
 }
 
-private void test_uncopyable_file_is_not_replaced () {
+private void test_uncopyable_file_is_not_replaced (void* fixture) {
     if (Posix.getuid () == 0) {
         Test.skip ("root reads files whatever their mode says");
         return;
@@ -168,7 +185,7 @@ private Ephy.BookmarksManager import_html (string html) {
     return manager;
 }
 
-private void test_import_browser_html () {
+private void test_import_browser_html (void* fixture) {
     /* As Chrome writes it: entities in names, bare ampersands in addresses */
     var manager = import_html ("""<!DOCTYPE NETSCAPE-Bookmark-file-1>
 <!-- This is an automatically generated file. -->
@@ -200,7 +217,7 @@ private void test_import_browser_html () {
     assert_true (manager.tag_exists ("one"));
 }
 
-private void test_html_round_trip () {
+private void test_html_round_trip (void* fixture) {
     var manager = empty_manager ();
     string[] urls = {
         "https://example.com/?a=1&b=2",
@@ -231,7 +248,7 @@ private void test_html_round_trip () {
     }
 }
 
-private void test_chrome_without_date () {
+private void test_chrome_without_date (void* fixture) {
     var manager = empty_manager ();
     string path = Path.build_filename (Ephy.profile_dir (), "Bookmarks");
     write_file (path, """{"roots":{"bar":{"type":"folder","name":"bar","children":[
@@ -245,7 +262,7 @@ private void test_chrome_without_date () {
     check (manager, "https://example.com/undated", "Undated", "");
 }
 
-private void test_chrome_reimport () {
+private void test_chrome_reimport (void* fixture) {
     var manager = empty_manager ();
     string path = Path.build_filename (Ephy.profile_dir (), "Bookmarks");
     write_file (path, """{"roots":{"bar":{"type":"folder","name":"bar","children":[
@@ -282,7 +299,7 @@ private string firefox_profile (string name) {
     return Path.build_filename (dir, "places.sqlite");
 }
 
-private void test_firefox_reimport () {
+private void test_firefox_reimport (void* fixture) {
     var db = new Ephy.SQLiteConnection (Ephy.SQLiteConnectionMode.READWRITE, firefox_profile ("good"));
     try {
         db.open ();
@@ -316,6 +333,7 @@ int main (string[] args) {
     }
     Environment.set_variable ("HOME", home, true);
 
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
     /* The failures under test are reported as warnings */
@@ -339,14 +357,17 @@ int main (string[] args) {
     /* Used for new ids */
     Ephy.Shell.get_default ().get_bookmarks_manager ();
 
-    Test.add_func ("/src/bookmarks/loading_does_not_save", test_loading_does_not_save);
-    Test.add_func ("/src/bookmarks/unreadable_file_is_kept", test_unreadable_file_is_kept);
-    Test.add_func ("/src/bookmarks/uncopyable_file_is_not_replaced", test_uncopyable_file_is_not_replaced);
-    Test.add_func ("/src/bookmarks/import_browser_html", test_import_browser_html);
-    Test.add_func ("/src/bookmarks/html_round_trip", test_html_round_trip);
-    Test.add_func ("/src/bookmarks/chrome_without_date", test_chrome_without_date);
-    Test.add_func ("/src/bookmarks/chrome_reimport", test_chrome_reimport);
-    Test.add_func ("/src/bookmarks/firefox_reimport", test_firefox_reimport);
+
+    var suite = new TestSuite ("bookmarks");
+    Fixtures.add (suite, "loading_does_not_save", clean_profile, test_loading_does_not_save, clean_profile);
+    Fixtures.add (suite, "unreadable_file_is_kept", clean_profile, test_unreadable_file_is_kept, clean_profile);
+    Fixtures.add (suite, "uncopyable_file_is_not_replaced", clean_profile, test_uncopyable_file_is_not_replaced, clean_profile);
+    Fixtures.add (suite, "import_browser_html", clean_profile, test_import_browser_html, clean_profile);
+    Fixtures.add (suite, "html_round_trip", clean_profile, test_html_round_trip, clean_profile);
+    Fixtures.add (suite, "chrome_without_date", clean_profile, test_chrome_without_date, clean_profile);
+    Fixtures.add (suite, "chrome_reimport", clean_profile, test_chrome_reimport, clean_profile);
+    Fixtures.add (suite, "firefox_reimport", clean_profile, test_firefox_reimport, clean_profile);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     int ret = Test.run ();
 
@@ -356,6 +377,8 @@ int main (string[] args) {
         Ephy.file_delete_dir_recursively (home);
     } catch (Error e) {
     }
+
+    TestBus.down ();
 
     return ret;
 }

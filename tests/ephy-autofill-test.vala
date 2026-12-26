@@ -89,10 +89,14 @@ private void test_fill_after_navigation () {
 }
 
 int main (string[] args) {
+    TestBus.up ();
     Test.init (ref args);
     Gtk.init ();
 
     Test.add_func ("/embed/autofill/fill-after-navigation", test_fill_after_navigation);
 
-    return Test.run ();
+    int result = Test.run ();
+    TestBus.down ();
+
+    return result;
 }

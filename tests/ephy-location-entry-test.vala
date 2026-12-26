@@ -12,6 +12,17 @@ private Ephy.TitleWidget new_title_widget () {
     return (Ephy.TitleWidget) new_location_entry ();
 }
 
+/* A title widget of its own for each test that starts with one */
+private Ephy.TitleWidget? widget;
+
+private void set_up (void* fixture) {
+    widget = new_title_widget ();
+}
+
+private void tear_down (void* fixture) {
+    widget = null;
+}
+
 private void test_entry_new () {
     Gtk.Widget entry = new_location_entry ();
 
@@ -19,33 +30,25 @@ private void test_entry_new () {
     assert_true (((Object) entry) is Ephy.LocationEntry);
 }
 
-private void test_entry_set_location () {
+private void test_entry_set_location (void* fixture) {
     unowned string set = "test";
-    var widget = new_title_widget ();
-
     widget.address = set;
     assert_cmpstr (set, CompareOperator.EQ, widget.address);
 }
 
-private void test_entry_set_location_null () {
+private void test_entry_set_location_null (void* fixture) {
     unowned string set = "test";
-    var widget = new_title_widget ();
-
     widget.address = null;
     assert_cmpstr (set, CompareOperator.NE, widget.address);
 }
 
-private void test_entry_get_location () {
+private void test_entry_get_location (void* fixture) {
     unowned string set = "test";
-    var widget = new_title_widget ();
-
     widget.address = set;
     assert_cmpstr (set, CompareOperator.EQ, widget.address);
 }
 
-private void test_entry_get_location_empty () {
-    var widget = new_title_widget ();
-
+private void test_entry_get_location_empty (void* fixture) {
     assert_cmpstr ("", CompareOperator.EQ, widget.address);
 }
 
@@ -65,6 +68,7 @@ private void test_entry_can_redo () {
 }
 
 int main (string[] args) {
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
     Ephy.debug_init ();
@@ -80,11 +84,17 @@ int main (string[] args) {
     }
 
     Test.add_func ("/src/ephy-location-entry/new", test_entry_new);
-    Test.add_func ("/src/ephy-location-entry/set_location", test_entry_set_location);
-    Test.add_func ("/src/ephy-location-entry/get_location", test_entry_get_location);
-    Test.add_func ("/src/ephy-location-entry/set_location_null", test_entry_set_location_null);
-    Test.add_func ("/src/ephy-location-entry/get_location_empty", test_entry_get_location_empty);
     Test.add_func ("/src/ephy-location-entry/can_redo", test_entry_can_redo);
 
-    return Test.run ();
+    var suite = new TestSuite ("location-entry-widget");
+    Fixtures.add (suite, "set_location", set_up, test_entry_set_location, tear_down);
+    Fixtures.add (suite, "get_location", set_up, test_entry_get_location, tear_down);
+    Fixtures.add (suite, "set_location_null", set_up, test_entry_set_location_null, tear_down);
+    Fixtures.add (suite, "get_location_empty", set_up, test_entry_get_location_empty, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
+
+    int ret = Test.run ();
+    TestBus.down ();
+
+    return ret;
 }

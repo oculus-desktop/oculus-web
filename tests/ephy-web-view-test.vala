@@ -63,6 +63,17 @@ private Ephy.WebView new_web_view () {
     return (Ephy.WebView) Ephy.WebView.new_view ();
 }
 
+/* A view of its own for each test that starts with one */
+private Ephy.WebView? fixture_view;
+
+private void set_up_view (void* fixture) {
+    fixture_view = new_web_view ();
+}
+
+private void tear_down_view (void* fixture) {
+    fixture_view = null;
+}
+
 /* Tests that EphyWebView is successfully loading the given URL. */
 private void test_ephy_web_view_load_url () {
     for (int i = 0; i < TEST_LOAD_URL.length; i++) {
@@ -188,8 +199,8 @@ private void verify_normalize_or_autosearch_urls (NormalizeOrAutosearch[] tests)
     }
 }
 
-private void test_ephy_web_view_normalize_or_autosearch () {
-    var view = new_web_view ();
+private void test_ephy_web_view_normalize_or_autosearch (void* fixture) {
+    unowned Ephy.WebView view = fixture_view;
     assert_nonnull (view);
 
     unowned Ephy.EmbedShell shell = Ephy.EmbedShell.get_default ();
@@ -237,8 +248,8 @@ private void ensure_back_forward_list_changes (MainLoop loop) {
     assert_cmpuint (back_forward_list_counter, CompareOperator.EQ, 0);
 }
 
-private void test_ephy_web_view_provisional_load_failure_updates_back_forward_list () {
-    var view = new_web_view ();
+private void test_ephy_web_view_provisional_load_failure_updates_back_forward_list (void* fixture) {
+    unowned Ephy.WebView view = fixture_view;
 
     MainLoop loop = setup_ensure_back_forward_list_changes (view);
     unowned string bad_url = "https://localhost:2984375930/";
@@ -262,10 +273,10 @@ private void visit_url_cb (Ephy.HistoryService service, Ephy.HistoryURL url) {
     assert_not_reached ();
 }
 
-private void test_ephy_web_view_error_pages_not_stored_in_history () {
+private void test_ephy_web_view_error_pages_not_stored_in_history (void* fixture) {
     unowned Ephy.EmbedShell embed_shell = Ephy.EmbedShell.get_default ();
 
-    var view = new_web_view ();
+    unowned Ephy.WebView view = fixture_view;
     var loop = new MainLoop ();
     unowned string bad_url = "https://localhost:2984375932/";
 
@@ -319,6 +330,7 @@ int main (string[] args) {
     /* FIXME: disable AC mode for now for WebView tests because CI doesn't support it. */
     Environment.set_variable ("WEBKIT_DISABLE_COMPOSITING_MODE", "1", false);
 
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
 
@@ -344,20 +356,22 @@ int main (string[] args) {
     }
 
     Test.add_func ("/embed/ephy-web-view/non_search_regex", test_ephy_web_view_non_search_regex);
-    Test.add_func ("/embed/ephy-web-view/normalize_or_autosearch", test_ephy_web_view_normalize_or_autosearch);
     Test.add_func ("/embed/ephy-web-view/load_url", test_ephy_web_view_load_url);
-    Test.add_func ("/embed/ephy-web-view/provisional_load_failure_updates_back_forward_list",
-                   test_ephy_web_view_provisional_load_failure_updates_back_forward_list);
-    Test.add_func ("/embed/ephy-web-view/error-pages-not-stored-in-history",
-                   test_ephy_web_view_error_pages_not_stored_in_history);
 
     Test.add_func ("/embed/ephy-web-view/popup_blocking", test_ephy_web_view_popup_blocking);
+
+    var suite = new TestSuite ("web-view");
+    Fixtures.add (suite, "normalize_or_autosearch", set_up_view, test_ephy_web_view_normalize_or_autosearch, tear_down_view);
+    Fixtures.add (suite, "provisional_load_failure_updates_back_forward_list", set_up_view, test_ephy_web_view_provisional_load_failure_updates_back_forward_list, tear_down_view);
+    Fixtures.add (suite, "error-pages-not-stored-in-history", set_up_view, test_ephy_web_view_error_pages_not_stored_in_history, tear_down_view);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
     int ret = Test.run ();
 
     server = null;
     TestC.object_unref ((void*) Ephy.Shell.get_default ());
     Ephy.file_helpers_shutdown ();
+    TestBus.down ();
 
     return ret;
 }

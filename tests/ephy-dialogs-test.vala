@@ -84,7 +84,7 @@ private void respond (Gtk.ResponseType response) {
     Ui.spin (200);
 }
 
-private void test_history () {
+private void test_history (void* fixture) {
     for (int i = 1; i <= 4; i++)
         visit ("https://site%d.example/page".printf (i));
 
@@ -189,7 +189,7 @@ private GenericArray<unowned Gtk.Widget> expanders (Gtk.Widget dialog) {
     return Ui.all (dialog, typeof (Adw.ExpanderRow));
 }
 
-private void test_passwords () {
+private void test_passwords (void* fixture) {
     passwords ().save ("https://one.example", "https://one.example", "alice", "alice", "first", "user", "pass", true);
     passwords ().save ("https://two.example", "https://two.example", "bob", "bob", "second", "user", "pass", true);
     assert_cmpuint (logins ().length (), CompareOperator.EQ, 2);
@@ -277,7 +277,7 @@ private unowned Adw.Dialog open_encoding () {
     return (Adw.Dialog) Ui.find (window, typeof (Ephy.EncodingDialog));
 }
 
-private void test_encoding () {
+private void test_encoding (void* fixture) {
     /* Blank and about: pages have no encoding to choose, so the page comes from a server */
     var server = new Soup.Server (null);
     server.add_handler (null, (server, message, path, query) => {
@@ -326,7 +326,7 @@ private Ephy.Permission permission (Ephy.PermissionType type, string origin) {
     return Ephy.EmbedShell.get_default ().get_permissions_manager ().get_permission (type, origin);
 }
 
-private void test_security () {
+private void test_security (void* fixture) {
     TlsCertificate certificate;
     try {
         certificate = new TlsCertificate.from_pem (CERTIFICATE, -1);
@@ -432,7 +432,7 @@ private uint mapped (Gtk.Widget widget, Type type) {
     return n;
 }
 
-private void test_bookmarks () {
+private void test_bookmarks (void* fixture) {
     var server = new Soup.Server (null);
     server.add_handler (null, (server, message, path, query) => {
         message.set_status (200, null);
@@ -573,7 +573,7 @@ private void test_bookmarks () {
     server.disconnect ();
 }
 
-private void test_privacy_report () {
+private void test_privacy_report (void* fixture) {
     Ui.act (window, "win.privacy-report");
     unowned Adw.Dialog dialog = (Adw.Dialog) Ui.dialog (window, typeof (Ephy.PrivacyReport));
     assert_true (Ui.has_label (dialog, "prevented 0 trackers"));
@@ -583,19 +583,29 @@ private void test_privacy_report () {
     Ui.spin (100);
 }
 
+/* A new window for each test */
+private void set_up (void* fixture) {
+    window = Ui.new_window ();
+}
+
+private void tear_down (void* fixture) {
+    Ui.close_windows ();
+}
+
 int main (string[] args) {
     unowned string[] argv = args;
     if (!Ui.init (ref argv, "ephy-dialogs"))
         return 77;
     Ui.start_shell ();
-    window = Ui.new_window ();
+    var suite = new TestSuite ("dialogs");
+    Fixtures.add (suite, "history-dialog", set_up, test_history, tear_down);
+    Fixtures.add (suite, "passwords-view", set_up, test_passwords, tear_down);
+    Fixtures.add (suite, "encoding-dialog", set_up, test_encoding, tear_down);
+    Fixtures.add (suite, "security-dialog", set_up, test_security, tear_down);
+    Fixtures.add (suite, "bookmarks", set_up, test_bookmarks, tear_down);
+    Fixtures.add (suite, "privacy-report", set_up, test_privacy_report, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
-    Test.add_func ("/src/history-dialog", test_history);
-    Test.add_func ("/src/passwords-view", test_passwords);
-    Test.add_func ("/src/encoding-dialog", test_encoding);
-    Test.add_func ("/src/security-dialog", test_security);
-    Test.add_func ("/src/bookmarks", test_bookmarks);
-    Test.add_func ("/src/privacy-report", test_privacy_report);
     int result = Test.run ();
 
     Ui.finish (result);

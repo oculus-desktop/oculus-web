@@ -104,6 +104,18 @@ private class Fixture {
     }
 }
 
+/* The pane in a window over two pages, for each test of it */
+private Fixture? f;
+
+private void set_up (void* fixture) {
+    f = new Fixture ();
+}
+
+private void tear_down (void* fixture) {
+    f.window.destroy ();
+    f = null;
+}
+
 private void test_limit_text () {
     assert_cmpstr (Oculus.AskHost.limit_text ("short"), CompareOperator.EQ, "short");
 
@@ -117,9 +129,7 @@ private void test_limit_text () {
     assert_true (text.str.has_prefix (cut));
 }
 
-private void test_page_changes () {
-    var f = new Fixture ();
-
+private void test_page_changes (void* fixture) {
     assert_true (f.ask ("When is high tide?").contains ("high at noon"));
 
     // A jump within the page is the same page
@@ -148,12 +158,9 @@ private void test_page_changes () {
     f.ask ("And now?");
     load (f.first, "http://page.test/elsewhere");
     assert_cmpstr (answer_of (f.host.panel), CompareOperator.NE, "");
-
-    f.window.destroy ();
 }
 
-private void test_late_answer () {
-    var f = new Fixture ();
+private void test_late_answer (void* fixture) {
     var old = f.host.panel;
 
     old.ask ("slow one", false);
@@ -166,13 +173,9 @@ private void test_late_answer () {
     assert_cmpstr (answer_of (old), CompareOperator.EQ, "");
     assert_cmpstr (answer_of (f.host.panel), CompareOperator.EQ, "");
     assert_false (busy (f.host.panel));
-
-    f.window.destroy ();
 }
 
-private void test_selection () {
-    var f = new Fixture ();
-
+private void test_selection (void* fixture) {
     f.actions.activate_action ("ask-selection", new Variant.string ("chosen words"));
     assert_true (f.host.shown);
     assert_true (f.actions.get_action_state ("toggle-ask").get_boolean ());
@@ -190,8 +193,6 @@ private void test_selection () {
     f.actions.activate_action ("ask-selection", new Variant.string ("chosen words"));
     load (f.first, "http://page.test/stars");
     assert_false (f.ask ("What is this?").contains ("chosen words"));
-
-    f.window.destroy ();
 }
 
 private Gtk.Button? button_labelled (Gtk.Widget widget, string label) {
@@ -216,9 +217,7 @@ private Granite.MessageDialog? translation_dialog () {
     return null;
 }
 
-private void test_translation () {
-    var f = new Fixture ();
-
+private void test_translation (void* fixture) {
     f.host.panel.ask ("translate this", false);
     wait_for (() => button_labelled (f.host.panel, "Show Translation") != null);
     // Nothing is shown until the person accepts the card
@@ -233,11 +232,10 @@ private void test_translation () {
     assert_cmpstr (dialog.secondary_text, CompareOperator.EQ, "<b>bonjour</b>");
     assert_false (dialog.secondary_label.use_markup);
     dialog.destroy ();
-
-    f.window.destroy ();
 }
 
 int main (string[] args) {
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
     Adw.init ();
@@ -260,14 +258,18 @@ int main (string[] args) {
     }
 
     Test.add_func ("/oculus/ask/limit-text", test_limit_text);
-    Test.add_func ("/oculus/ask/page-changes", test_page_changes);
-    Test.add_func ("/oculus/ask/late-answer", test_late_answer);
-    Test.add_func ("/oculus/ask/selection", test_selection);
-    Test.add_func ("/oculus/ask/translation", test_translation);
+    var suite = new TestSuite ("ask-pane");
+    Fixtures.add (suite, "page-changes", set_up, test_page_changes, tear_down);
+    Fixtures.add (suite, "late-answer", set_up, test_late_answer, tear_down);
+    Fixtures.add (suite, "selection", set_up, test_selection, tear_down);
+    Fixtures.add (suite, "translation", set_up, test_translation, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
+
     var status = Test.run ();
 
     service.force_exit ();
     FileUtils.unlink (Path.build_filename (dir, "api.sock"));
     DirUtils.remove (dir);
+    TestBus.down ();
     return status;
 }

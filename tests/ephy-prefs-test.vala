@@ -45,7 +45,7 @@ private void check_switch (Gtk.Widget page, string title, Settings settings, str
     assert_true (row.active == was);
 }
 
-private void test_switches () {
+private void test_switches (void* fixture) {
     var dialog = open_prefs ();
     unowned Gtk.Widget page = general (dialog);
 
@@ -86,7 +86,7 @@ private void test_switches () {
     close_prefs (dialog);
 }
 
-private void test_homepage () {
+private void test_homepage (void* fixture) {
     var dialog = open_prefs ();
     unowned Gtk.Widget page = general (dialog);
     unowned Gtk.CheckButton newtab = (Gtk.CheckButton) Ui.find (Ui.row (page, "Most Visited Pages"), typeof (Gtk.CheckButton));
@@ -139,7 +139,7 @@ private string codes () {
     return string.joinv (" ", web_settings ().get_strv (Prefs.EPHY_PREFS_WEB_LANGUAGE));
 }
 
-private void test_languages () {
+private void test_languages (void* fixture) {
     web_settings ().set_strv (Prefs.EPHY_PREFS_WEB_LANGUAGE, { "en-us", "de-DE", "system", "" });
     var dialog = open_prefs ();
     var rows = languages (dialog);
@@ -232,7 +232,7 @@ private unowned Adw.EntryRow entry_row (Gtk.Widget page, string title) {
     error ("No entry %s", title);
 }
 
-private void test_search_engines () {
+private void test_search_engines (void* fixture) {
     var dialog = open_prefs ();
     unowned Gtk.Widget page = general (dialog);
     uint before = engines ().get_n_items ();
@@ -313,7 +313,7 @@ private void test_search_engines () {
     close_prefs (dialog);
 }
 
-private void test_privacy () {
+private void test_privacy (void* fixture) {
     var dialog = open_prefs ();
     dialog.set_visible_page_name ("privacy-page");
     unowned Gtk.Widget page = Ui.find (dialog, typeof (PrefsPrivacyPage));
@@ -365,7 +365,7 @@ private Ephy.AutoFillView open_autofill (Ephy.PrefsDialog dialog) {
     return view;
 }
 
-private void test_autofill () {
+private void test_autofill (void* fixture) {
     var dialog = open_prefs ();
     var view = open_autofill (dialog);
 
@@ -414,7 +414,7 @@ private void test_autofill () {
     close_prefs (dialog);
 }
 
-private void test_appearance () {
+private void test_appearance (void* fixture) {
     var dialog = open_prefs ();
     unowned Gtk.Widget page = Ui.find (dialog, typeof (PrefsAppearancePage));
     unowned Settings reader = Ephy.settings_get (Prefs.EPHY_PREFS_READER_SCHEMA);
@@ -460,7 +460,7 @@ private uint switches_off_default (Gtk.Widget page) {
     return n;
 }
 
-private void test_features () {
+private void test_features (void* fixture) {
     unowned Settings ui = Ephy.settings_get (Prefs.EPHY_PREFS_UI_SCHEMA);
     var dialog = open_prefs ();
 
@@ -507,21 +507,31 @@ private void test_features () {
     close_prefs (dialog);
 }
 
+/* A new window for each test */
+private void set_up (void* fixture) {
+    window = Ui.new_window ();
+}
+
+private void tear_down (void* fixture) {
+    Ui.close_windows ();
+}
+
 int main (string[] args) {
     unowned string[] argv = args;
     if (!Ui.init (ref argv, "ephy-prefs"))
         return 77;
     Ui.start_shell ();
-    window = Ui.new_window ();
+    var suite = new TestSuite ("preferences");
+    Fixtures.add (suite, "switches", set_up, test_switches, tear_down);
+    Fixtures.add (suite, "homepage", set_up, test_homepage, tear_down);
+    Fixtures.add (suite, "languages", set_up, test_languages, tear_down);
+    Fixtures.add (suite, "search-engines", set_up, test_search_engines, tear_down);
+    Fixtures.add (suite, "privacy", set_up, test_privacy, tear_down);
+    Fixtures.add (suite, "autofill", set_up, test_autofill, tear_down);
+    Fixtures.add (suite, "appearance", set_up, test_appearance, tear_down);
+    Fixtures.add (suite, "features", set_up, test_features, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
-    Test.add_func ("/src/preferences/switches", test_switches);
-    Test.add_func ("/src/preferences/homepage", test_homepage);
-    Test.add_func ("/src/preferences/languages", test_languages);
-    Test.add_func ("/src/preferences/search-engines", test_search_engines);
-    Test.add_func ("/src/preferences/privacy", test_privacy);
-    Test.add_func ("/src/preferences/autofill", test_autofill);
-    Test.add_func ("/src/preferences/appearance", test_appearance);
-    Test.add_func ("/src/preferences/features", test_features);
     int result = Test.run ();
 
     Ui.finish (result);

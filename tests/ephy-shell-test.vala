@@ -13,10 +13,21 @@ private bool is_embed (Ephy.Embed embed) {
     return ((Object) embed) is Ephy.Embed;
 }
 
-private void test_ephy_shell_basic_embeds () {
+/* A window for each test of tabs, destroyed afterwards however the test left it */
+private Ephy.Window? window;
+
+private void set_up_window (void* fixture) {
+    window = new Ephy.Window ();
+}
+
+private void tear_down_window (void* fixture) {
+    window.destroy ();
+    window = null;
+}
+
+private void test_ephy_shell_basic_embeds (void* fixture) {
     unowned Ephy.Shell ephy_shell = Ephy.Shell.get_default ();
 
-    var window = new Ephy.Window ();
     assert_true (((Object) window) is Ephy.Window);
 
     /* Embed should be created. */
@@ -41,12 +52,9 @@ private void test_ephy_shell_basic_embeds () {
 
     /* A second child should exist now. */
     assert_cmpuint (window.get_children ().length (), CompareOperator.EQ, 2);
-
-    window.destroy ();
 }
 
-private void test_ephy_shell_parent_windows () {
-    var window = new Ephy.Window ();
+private void test_ephy_shell_parent_windows (void* fixture) {
 
     /* parent-window provided */
     unowned Ephy.Embed embed = new_tab (window, null);
@@ -65,12 +73,10 @@ private void test_ephy_shell_parent_windows () {
     assert_true (embed.get_root () != (Gtk.Root) window);
     assert_true (embed.get_root () == (Gtk.Root) window2);
 
-    window.destroy ();
     window2.destroy ();
 }
 
-private void test_ephy_shell_tab_load () {
-    var window = new Ephy.Window ();
+private void test_ephy_shell_tab_load (void* fixture) {
 
     MainLoop loop = TestUtils.setup_ensure_web_views_are_loaded ();
 
@@ -100,8 +106,6 @@ private void test_ephy_shell_tab_load () {
     TestUtils.ensure_web_views_are_loaded (loop);
 
     TestUtils.check_ephy_embed_address (embed, "ephy-about:memory");
-
-    window.destroy ();
 }
 
 private void check_order (Ephy.TabView tab_view, Ephy.Embed[] embeds) {
@@ -109,8 +113,7 @@ private void check_order (Ephy.TabView tab_view, Ephy.Embed[] embeds) {
         assert_cmpint (tab_view.get_page_index (embeds[i]), CompareOperator.EQ, i);
 }
 
-private void test_ephy_shell_tab_append () {
-    var window = new Ephy.Window ();
+private void test_ephy_shell_tab_append (void* fixture) {
     unowned Ephy.TabView tab_view = window.get_tab_view ();
 
     unowned Ephy.Embed embed1 = new_tab (window, null);
@@ -130,13 +133,10 @@ private void test_ephy_shell_tab_append () {
     unowned Ephy.Embed embed5 = new_tab (window, embed3,
                                          Ephy.NewTabFlags.DONT_SHOW_WINDOW | Ephy.NewTabFlags.APPEND_AFTER);
     check_order (tab_view, { embed1, embed3, embed5, embed2, embed4 });
-
-    window.destroy ();
 }
 
-private void test_ephy_shell_open_uris_tab_reuse () {
+private void test_ephy_shell_open_uris_tab_reuse (void* fixture) {
     unowned Ephy.Shell ephy_shell = Ephy.Shell.get_default ();
-    var window = new Ephy.Window ();
     unowned Ephy.TabView tab_view = window.get_tab_view ();
     string[] uris1 = { "about:memory" };
     string[] uris2 = { "about:applications" };
@@ -171,17 +171,14 @@ private void test_ephy_shell_open_uris_tab_reuse () {
     TestUtils.ensure_web_views_are_loaded (loop);
 
     assert_cmpint (tab_view.n_pages, CompareOperator.EQ, 2);
-
-    window.destroy ();
 }
 
 private unowned Gtk.Widget title_widget_of (Ephy.Window window) {
     return ((Ephy.HeaderBar) window.get_header_bar ()).get_title_widget ();
 }
 
-private void test_ephy_shell_open_uris_focus () {
+private void test_ephy_shell_open_uris_focus (void* fixture) {
     unowned Ephy.Shell ephy_shell = Ephy.Shell.get_default ();
-    var window = new Ephy.Window ();
     string[] uris = { "about:memory" };
     string[] default_uris = { "" };
 
@@ -277,13 +274,20 @@ private Ephy.Window shown_window () {
     return window;
 }
 
-private void test_ephy_shell_background_download (bool succeed, bool quit) {
+/* A window on show for each test of downloads; the test closes it */
+private void set_up_shown_window (void* fixture) {
     /* A handler lasts for one test case only. This one lets through GLib saying that there is no notification
      * service on the test's bus to tell about the finished download */
     Test.log_set_fatal_handler (TestUtils.log_fatal_func);
+    window = shown_window ();
+}
 
+private void tear_down_shown_window (void* fixture) {
+    window = null;
+}
+
+private void test_ephy_shell_background_download (bool succeed, bool quit) {
     unowned Ephy.Shell shell = Ephy.Shell.get_default ();
-    var window = shown_window ();
     var window2 = quit ? shown_window () : null;
     var stalled = new StalledDownload ();
 
@@ -306,19 +310,19 @@ private void test_ephy_shell_background_download (bool succeed, bool quit) {
     assert_cmpuint (shell.get_n_windows (), CompareOperator.EQ, 0);
 }
 
-private void test_ephy_shell_background_download_succeeds () {
+private void test_ephy_shell_background_download_succeeds (void* fixture) {
     test_ephy_shell_background_download (true, false);
 }
 
-private void test_ephy_shell_background_download_fails () {
+private void test_ephy_shell_background_download_fails (void* fixture) {
     test_ephy_shell_background_download (false, false);
 }
 
-private void test_ephy_shell_background_download_quit () {
+private void test_ephy_shell_background_download_quit (void* fixture) {
     test_ephy_shell_background_download (true, true);
 }
 
-private void test_ephy_shell_background_download_quit_fails () {
+private void test_ephy_shell_background_download_quit_fails (void* fixture) {
     test_ephy_shell_background_download (false, true);
 }
 
@@ -334,6 +338,7 @@ int main (string[] args) {
     Environment.set_variable ("NO_AT_BRIDGE", "1", true);
     Environment.set_variable ("GTK_A11Y", "none", true);
 
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
 
@@ -360,24 +365,35 @@ int main (string[] args) {
     } catch (Error e) {
     }
 
-    Test.add_func ("/src/ephy-shell/basic_embeds", test_ephy_shell_basic_embeds);
-    Test.add_func ("/src/ephy-shell/parent_windows", test_ephy_shell_parent_windows);
-    Test.add_func ("/src/ephy-shell/tab_load", test_ephy_shell_tab_load);
-    Test.add_func ("/src/ephy-shell/tab_append", test_ephy_shell_tab_append);
-    Test.add_func ("/src/ephy-shell/open_uris_tab_reuse", test_ephy_shell_open_uris_tab_reuse);
-    Test.add_func ("/src/ephy-shell/open_uris_focus", test_ephy_shell_open_uris_focus);
     Test.add_func ("/src/ephy-shell/tab_no_history", test_ephy_shell_tab_no_history);
 
+    var windows = new TestSuite ("shell-window");
+    Fixtures.add (windows, "basic_embeds", set_up_window, test_ephy_shell_basic_embeds, tear_down_window);
+    Fixtures.add (windows, "parent_windows", set_up_window, test_ephy_shell_parent_windows, tear_down_window);
+    Fixtures.add (windows, "tab_load", set_up_window, test_ephy_shell_tab_load, tear_down_window);
+    Fixtures.add (windows, "tab_append", set_up_window, test_ephy_shell_tab_append, tear_down_window);
+    Fixtures.add (windows, "open_uris_tab_reuse", set_up_window, test_ephy_shell_open_uris_tab_reuse, tear_down_window);
+    Fixtures.add (windows, "open_uris_focus", set_up_window, test_ephy_shell_open_uris_focus, tear_down_window);
+    TestSuite.get_root ().add_suite ((owned) windows);
+
     /* These close every window, so they come last */
-    Test.add_func ("/src/ephy-shell/background_download/succeeds", test_ephy_shell_background_download_succeeds);
-    Test.add_func ("/src/ephy-shell/background_download/fails", test_ephy_shell_background_download_fails);
-    Test.add_func ("/src/ephy-shell/background_download/quit", test_ephy_shell_background_download_quit);
-    Test.add_func ("/src/ephy-shell/background_download/quit_fails", test_ephy_shell_background_download_quit_fails);
+
+    var downloads = new TestSuite ("shell-background-download");
+    Fixtures.add (downloads, "succeeds", set_up_shown_window, test_ephy_shell_background_download_succeeds,
+                  tear_down_shown_window);
+    Fixtures.add (downloads, "fails", set_up_shown_window, test_ephy_shell_background_download_fails,
+                  tear_down_shown_window);
+    Fixtures.add (downloads, "quit", set_up_shown_window, test_ephy_shell_background_download_quit,
+                  tear_down_shown_window);
+    Fixtures.add (downloads, "quit_fails", set_up_shown_window, test_ephy_shell_background_download_quit_fails,
+                  tear_down_shown_window);
+    TestSuite.get_root ().add_suite ((owned) downloads);
 
     int ret = Test.run ();
 
     TestC.object_unref ((void*) Ephy.Shell.get_default ());
     Ephy.file_helpers_shutdown ();
+    TestBus.down ();
 
     return ret;
 }

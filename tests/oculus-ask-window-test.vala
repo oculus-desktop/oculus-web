@@ -104,6 +104,7 @@ int main (string[] args) {
     var socket = Path.build_filename (directory, "api.sock");
     Environment.set_variable ("OCULUS_MODELS_SOCKET", socket, true);
 
+    TestBus.up ();
     unowned string[] argv = args;
     Gtk.test_init (ref argv);
 
@@ -140,5 +141,6 @@ int main (string[] args) {
 
     service.force_exit ();
     Ephy.file_helpers_shutdown ();
+    TestBus.down ();
     return result;
 }

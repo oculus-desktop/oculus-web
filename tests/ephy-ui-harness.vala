@@ -155,6 +155,7 @@ namespace Ui {
         if (Environment.get_variable ("DISPLAY") == null && Environment.get_variable ("WAYLAND_DISPLAY") == null)
             return false;
 
+        TestBus.up ();
         Gtk.test_init (ref argv);
         Log.set_always_fatal (LogLevelFlags.LEVEL_CRITICAL | LogLevelFlags.LEVEL_ERROR);
         Ephy.debug_init ();
@@ -186,6 +187,14 @@ namespace Ui {
         });
     }
 
+    /* Closes what a test left open, so that the next one starts from a new window */
+    public void close_windows () {
+        var windows = Gtk.Window.list_toplevels ();
+        foreach (unowned Gtk.Widget toplevel in windows)
+            ((Gtk.Window) toplevel).destroy ();
+        spin (200);
+    }
+
     /* Leaves without tearing down the shell and its web processes, which now and then hangs */
     public void finish (int result) {
         Ephy.file_helpers_shutdown ();
@@ -193,6 +202,7 @@ namespace Ui {
             Ephy.file_delete_dir_recursively (directory);
         } catch (Error e) {
         }
+        TestBus.down ();
         TestC.fflush (null);
         TestC.flush_coverage ();
         TestC.exit_now (result);

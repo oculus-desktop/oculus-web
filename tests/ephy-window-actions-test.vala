@@ -79,7 +79,7 @@ private void one_tab () {
     }
 }
 
-private void test_tabs () {
+private void test_tabs (void* fixture) {
     load ("one");
     act ("win.new-tab");
     wait_for_tabs (2);
@@ -124,7 +124,7 @@ private void test_tabs () {
     act ("tab.close");
 }
 
-private void test_navigation () {
+private void test_navigation (void* fixture) {
     one_tab ();
     load ("first");
     load ("second");
@@ -147,7 +147,7 @@ private void test_navigation () {
     one_tab ();
 }
 
-private void test_reload () {
+private void test_reload (void* fixture) {
     one_tab ();
     load ("reloaded");
     view ().evaluate_javascript.begin ("document.title = 'changed'", -1, null, null, null);
@@ -171,7 +171,7 @@ private void test_reload () {
     Ui.wait_until (() => view ().title == "reloaded", "a reload");
 }
 
-private void test_zoom () {
+private void test_zoom (void* fixture) {
     one_tab ();
     load ("zoom");
     double normal = view ().zoom_level;
@@ -184,7 +184,7 @@ private void test_zoom () {
     act ("win.zoom-normal");
 }
 
-private void test_location () {
+private void test_location (void* fixture) {
     one_tab ();
     load ("where");
     act ("win.copy-location");
@@ -247,7 +247,7 @@ private void test_location () {
     one_tab ();
 }
 
-private void test_page () {
+private void test_page (void* fixture) {
     one_tab ();
     load ("source");
     act ("win.page-source");
@@ -280,7 +280,7 @@ private void test_page () {
     Ui.wait_until (() => !view ().get_reader_mode_state (), "the page again");
 }
 
-private void test_modes () {
+private void test_modes (void* fixture) {
     one_tab ();
     load ("modes");
 
@@ -309,7 +309,7 @@ private void test_modes () {
     lockdown.set_boolean (Prefs.EPHY_PREFS_LOCKDOWN_QUIT, false);
 }
 
-private void test_overview_undo () {
+private void test_overview_undo (void* fixture) {
     act ("win.show-overview-undo-toast", new Variant.string (origin + "gone"));
     unowned Gtk.Button undo = Ui.button (window, "Undo");
     assert_true (Ui.has_label (window, "Item removed from overview"));
@@ -317,7 +317,7 @@ private void test_overview_undo () {
     Ui.wait_until (() => !Ui.has_label (window, "Item removed from overview"), "the toast to go");
 }
 
-private void test_dialogs () {
+private void test_dialogs (void* fixture) {
     one_tab ();
     load ("dialogs");
 
@@ -371,7 +371,7 @@ private void put_file (string path, string contents) {
     }
 }
 
-private void test_import () {
+private void test_import (void* fixture) {
     unowned Ephy.BookmarksManager manager = Ephy.Shell.get_default ().get_bookmarks_manager ();
 
     /* With Chrome's and Chromium's bookmarks about, the dialog asks which */
@@ -407,6 +407,15 @@ private void test_import () {
     Ui.spin (200);
 }
 
+/* A new window for each test */
+private void set_up (void* fixture) {
+    window = Ui.new_window ();
+}
+
+private void tear_down (void* fixture) {
+    Ui.close_windows ();
+}
+
 int main (string[] args) {
     unowned string[] argv = args;
     if (!Ui.init (ref argv, "ephy-window-actions"))
@@ -421,18 +430,19 @@ int main (string[] args) {
         assert_no_error (e);
     }
     origin = server.get_uris ().data.to_string ();
-    window = Ui.new_window ();
+    var suite = new TestSuite ("window-actions");
+    Fixtures.add (suite, "tabs", set_up, test_tabs, tear_down);
+    Fixtures.add (suite, "navigation", set_up, test_navigation, tear_down);
+    Fixtures.add (suite, "reload", set_up, test_reload, tear_down);
+    Fixtures.add (suite, "zoom", set_up, test_zoom, tear_down);
+    Fixtures.add (suite, "location", set_up, test_location, tear_down);
+    Fixtures.add (suite, "page", set_up, test_page, tear_down);
+    Fixtures.add (suite, "modes", set_up, test_modes, tear_down);
+    Fixtures.add (suite, "overview-undo", set_up, test_overview_undo, tear_down);
+    Fixtures.add (suite, "dialogs", set_up, test_dialogs, tear_down);
+    Fixtures.add (suite, "import", set_up, test_import, tear_down);
+    TestSuite.get_root ().add_suite ((owned) suite);
 
-    Test.add_func ("/src/window/tabs", test_tabs);
-    Test.add_func ("/src/window/navigation", test_navigation);
-    Test.add_func ("/src/window/reload", test_reload);
-    Test.add_func ("/src/window/zoom", test_zoom);
-    Test.add_func ("/src/window/location", test_location);
-    Test.add_func ("/src/window/page", test_page);
-    Test.add_func ("/src/window/modes", test_modes);
-    Test.add_func ("/src/window/overview-undo", test_overview_undo);
-    Test.add_func ("/src/window/dialogs", test_dialogs);
-    Test.add_func ("/src/window/import", test_import);
     int result = Test.run ();
 
     Ui.finish (result);
