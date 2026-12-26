@@ -147,7 +147,13 @@ public sealed class AboutHandler : GLib.Object {
     }
 
     private static void applications_finished (WebKit.URISchemeRequest request, GLib.List<Ephy.WebApplication>? applications) {
-        unowned Ephy.WebView view = (Ephy.WebView) request.get_web_view ();
+        unowned Ephy.WebView? view = (Ephy.WebView?) request.get_web_view ();
+
+        /* The tab may have been closed while the list was being read */
+        if (view == null) {
+            finish_request (request, "<html></html>");
+            return;
+        }
 
         /* The load has started, but has not been committed yet, so it's not too late to register. */
         view.register_message_handler_for_next_load (Ephy.WebViewMessageHandler.ABOUT_APPS_MESSAGE_HANDLER);

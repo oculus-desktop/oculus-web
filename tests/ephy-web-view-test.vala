@@ -296,6 +296,48 @@ private void test_ephy_web_view_error_pages_not_stored_in_history (void* fixture
     history_service.disconnect (visit_id);
 }
 
+private void spin (uint milliseconds) {
+    var deadline = get_monotonic_time () + milliseconds * TimeSpan.MILLISECOND;
+    while (get_monotonic_time () < deadline) {
+        if (!MainContext.default ().iteration (false))
+            Thread.usleep (1000);
+    }
+}
+
+/* Closing the tab while about:applications is still reading the list of web apps must not log anything */
+private void test_ephy_web_view_applications_closed_while_loading () {
+    /* A web app whose desktop file is a pipe holds the reading of the list until the pipe is opened for writing */
+    var profile = Ephy.web_application_get_profile_directory ("stalled");
+    var desktop_file = Ephy.web_application_get_desktop_path ("stalled");
+    assert_cmpint (DirUtils.create_with_parents (profile, 0700), CompareOperator.EQ, 0);
+    assert_cmpint (DirUtils.create_with_parents (Path.get_dirname (desktop_file), 0700), CompareOperator.EQ, 0);
+    assert_cmpint (Posix.mkfifo (desktop_file, 0600), CompareOperator.EQ, 0);
+
+    var window = new Gtk.Window ();
+    window.set_child (new_web_view ());
+    var view = WeakRef (window.get_child ());
+    ((Ephy.WebView) window.get_child ()).load_url ("about:applications");
+
+    /* Opening without blocking succeeds only once the list is being read */
+    int pipe = -1;
+    var deadline = get_monotonic_time () + 30 * TimeSpan.SECOND;
+    while ((pipe = Posix.open (desktop_file, Posix.O_WRONLY | Posix.O_NONBLOCK)) < 0) {
+        assert_true (get_monotonic_time () < deadline);
+        spin (10);
+    }
+
+    window.set_child (null);
+    spin (100);
+    assert_null (view.get ());
+
+    Posix.close (pipe);
+    spin (500);
+
+    FileUtils.remove (desktop_file);
+    DirUtils.remove (profile);
+    window.destroy ();
+}
+
 /* window.open () from a timer, without a user gesture */
 private void test_ephy_web_view_popup_blocking () {
     unowned GLib.Settings web = Ephy.settings_get (Prefs.EPHY_PREFS_WEB_SCHEMA);
@@ -347,6 +389,12 @@ int main (string[] args) {
     }
 
     Ephy.Shell._create_instance (Ephy.EmbedShellMode.TEST);
+    /* Serves about: pages. It has to come before the first web process is started. */
+    try {
+        Ephy.Shell.get_default ().register (null);
+    } catch (Error e) {
+        error (e.message);
+    }
 
     var server = (Soup.Server) Object.new (typeof (Soup.Server));
     server.add_handler (null, server_callback);
@@ -358,6 +406,7 @@ int main (string[] args) {
     Test.add_func ("/embed/ephy-web-view/non_search_regex", test_ephy_web_view_non_search_regex);
     Test.add_func ("/embed/ephy-web-view/load_url", test_ephy_web_view_load_url);
 
+    Test.add_func ("/embed/ephy-web-view/applications_closed_while_loading", test_ephy_web_view_applications_closed_while_loading);
     Test.add_func ("/embed/ephy-web-view/popup_blocking", test_ephy_web_view_popup_blocking);
 
     var suite = new TestSuite ("web-view");
