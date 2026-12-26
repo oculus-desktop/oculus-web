@@ -2587,6 +2587,9 @@ public sealed class WebView : WebKit.WebView {
         if (name == "EphyAutoFill.GetFieldValue")
             return autofill_get_field_value (message);
 
+        if (name.has_prefix ("Passkeys."))
+            return Ephy.Passkeys.handle_message (this, message);
+
         /* We don't have appropriate API here to know when the document is done loading,
          * so the web process extension must tell us when that happens instead.
          */

@@ -349,6 +349,25 @@ if get_option('unit_tests').enabled()
        env: envs
   )
 
+  # Passkeys, with a stand-in for the portal on a private bus
+  passkeys_test = executable('test-ephy-passkeys',
+    'ephy-passkeys-test.vala',
+    resources,
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Passkeys test',
+       passkeys_test,
+       env: envs
+  )
+  if find_program('node', required: false).found()
+    test('Passkeys page script test',
+         find_program('passkeys-js-test.sh'),
+         args: meson.project_source_root()
+    )
+  endif
+
   # Windows and dialogs, driven through their widgets
   foreach name, title : {'prefs': 'Preferences test', 'dialogs': 'Dialogs test',
                          'window-actions': 'Window actions test'}

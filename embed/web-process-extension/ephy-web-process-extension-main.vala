@@ -25,10 +25,11 @@ public void web_process_extension_initialize (WebKit.WebProcessExtension webkit_
     unowned string guid;
     unowned string? profile_dir;
     bool should_remember_passwords;
+    uint passkey_features;
 
     Ephy.debug_set_fatal_criticals ();
 
-    user_data.get ("(&sm&sb)", out guid, out profile_dir, out should_remember_passwords);
+    user_data.get ("(&sm&sbu)", out guid, out profile_dir, out should_remember_passwords, out passkey_features);
 
     try {
         Ephy.file_helpers_init (profile_dir, 0);
@@ -45,5 +46,5 @@ public void web_process_extension_initialize (WebKit.WebProcessExtension webkit_
         c_atexit (web_process_extension_shutdown);
     }
 
-    main_extension.initialize (webkit_extension, guid, should_remember_passwords);
+    main_extension.initialize (webkit_extension, guid, should_remember_passwords, passkey_features);
 }

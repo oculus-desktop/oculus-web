@@ -91,8 +91,8 @@ private void initialize_web_process_extensions (WebKit.WebContext context) {
     string directory = Test.build_filename (Test.FileType.BUILT, "..", "embed", "web-process-extension");
 
     context.set_web_process_extensions_directory (directory);
-    context.set_web_process_extensions_initialization_user_data (new Variant ("(smsb)", "test-world",
-                                                                             (string?) null, true));
+    context.set_web_process_extensions_initialization_user_data (new Variant ("(smsbu)", "test-world",
+                                                                             (string?) null, true, 0));
 }
 
 private void wait_for_queries (Fixture test) {

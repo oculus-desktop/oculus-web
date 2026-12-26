@@ -11,6 +11,23 @@
 namespace Ephy {
     private const string JS_RESOURCE_DIR = "/com/oculusdesktop/web-process-extension/js/";
 
+    /* What the page's passkey function acts on. Weak, so that a function a page holds on to keeps nothing alive. */
+    private sealed class PasskeyFrame : GLib.Object {
+        public unowned WebProcessExtension extension;
+        public WebKit.WebPage page;
+        private GLib.WeakRef held;
+
+        public WebKit.Frame? frame {
+            owned get { return (WebKit.Frame?) held.get (); }
+        }
+
+        public PasskeyFrame (WebProcessExtension extension, WebKit.WebPage page, WebKit.Frame frame) {
+            this.extension = extension;
+            this.page = page;
+            held = GLib.WeakRef (frame);
+        }
+    }
+
     private sealed class WebProcessExtension : GLib.Object {
         private static unowned WebProcessExtension? instance = null;
 
@@ -25,6 +42,9 @@ namespace Ephy {
         private WebKit.ScriptWorld? script_world;
 
         private bool should_remember_passwords;
+
+        /* What Ephy.Passkeys found the portal to offer: 1 passkeys at all, 2 this computer, 4 phones */
+        private uint passkey_features;
 
         /* Frame ID to WebKitFrame, held weakly */
         private GLib.HashTable<uint64?, void*>? frames_map;
@@ -217,6 +237,94 @@ namespace Ephy {
             var js_ephy = js_context.get_value ("Ephy");
 
             return js_ephy.object_get_property ("passwordManager");
+        }
+
+        /* Passkeys. Only the page's main frame may ask, so a page's origin is the only one that can: what it is, whether
+         * it is secure and whether the person just did something is read in our own script world, out of the
+         * page's reach. */
+        private void passkey_request (WebKit.WebPage web_page, WebKit.Frame frame, string method, string json,
+                                      JSC.Value resolve, JSC.Value reject) {
+            if (method == "abort") {
+                web_page.send_message_to_view.begin (new WebKit.UserMessage ("Passkeys.Abort", null), cancellable);
+                return;
+            }
+
+            var js_context = frame.get_js_context_for_script_world (script_world);
+            string origin = js_context.evaluate ("self.origin", -1).to_string ();
+            bool allowed = js_context.evaluate ("self.isSecureContext && navigator.userActivation.isActive", -1)
+                                     .to_boolean ();
+            if (!allowed || origin == "null" || (method != "create" && method != "get")) {
+                EphyJsc.function_call (reject, typeof (string), "NotAllowedError");
+                return;
+            }
+
+            var message = new WebKit.UserMessage ("Passkeys.Request",
+                                                  new GLib.Variant ("(sss)", method, origin, json));
+            web_page.send_message_to_view.begin (message, cancellable, (object, result) => {
+                bool succeeded = false;
+                unowned string? answer = null;
+                WebKit.UserMessage? reply = null;
+                try {
+                    reply = ((WebKit.WebPage) object).send_message_to_view.end (result);
+                    unowned GLib.Variant? parameters = reply.get_parameters ();
+                    if (parameters != null)
+                        parameters.get ("(b&s)", out succeeded, out answer);
+                } catch (GLib.Error e) {
+                    if (!(e is GLib.IOError.CANCELLED))
+                        C.warning ("Error asking for a passkey: %s", e.message);
+                }
+
+                if (succeeded)
+                    EphyJsc.function_call (resolve, typeof (string), answer);
+                else
+                    EphyJsc.function_call (reject, typeof (string), answer ?? "UnknownError");
+            });
+        }
+
+        private static void js_passkeys (string? method, string? json, JSC.Value resolve, JSC.Value reject,
+                                         PasskeyFrame target) {
+            var frame = target.frame;
+            if (method == null || json == null || frame == null)
+                return;
+
+            target.extension.passkey_request (target.page, (!) frame, method, json, resolve, reject);
+        }
+
+        /* The page's own script world, before its scripts run */
+        private void default_window_object_cleared (WebKit.ScriptWorld world, WebKit.WebPage page,
+                                                    WebKit.Frame frame) {
+            if ((passkey_features & 1) == 0 || !frame.is_main_frame ())
+                return;
+
+            unowned string uri = frame.get_uri ();
+            if (!uri.has_prefix ("https:") && !uri.has_prefix ("http:"))
+                return;
+
+            var js_context = frame.get_js_context_for_script_world (world);
+            string path = JS_RESOURCE_DIR + "passkeys.js";
+            JSC.Value install;
+            try {
+                var bytes = GLib.resources_lookup_data (path, GLib.ResourceLookupFlags.NONE);
+                install = js_context.evaluate_with_source_uri ((string) bytes.get_data (), (ssize_t) bytes.get_size (),
+                                                               "resource://" + path, 1);
+            } catch (GLib.Error e) {
+                C.error ("%s", e.message);
+                return;
+            }
+
+            var target = new PasskeyFrame (this, page, frame);
+            target.@ref ();
+            var native = EphyJsc.new_function (js_context, "passkeys", (GLib.Callback) js_passkeys,
+                                               target, C.object_unref,
+                                               typeof (void), 4, typeof (string), typeof (string),
+                                               typeof (JSC.Value), typeof (JSC.Value));
+            var features = new JSC.Value.object (js_context, null, null);
+            features.object_set_property ("platform",
+                                          new JSC.Value.boolean (js_context, (passkey_features & 2) != 0));
+            features.object_set_property ("hybrid",
+                                          new JSC.Value.boolean (js_context, (passkey_features & 4) != 0));
+            EphyJsc.function_call (install, typeof (JSC.Value), js_context.get_global_object (),
+                                   typeof (JSC.Value), native, typeof (JSC.Value), features);
         }
 
         /* ================ End Private Ephy API ================ */
@@ -637,7 +745,7 @@ namespace Ephy {
         }
 
         public void initialize (WebKit.WebProcessExtension wk_extension, string guid,
-                                bool remember_passwords) {
+                                bool remember_passwords, uint passkeys) {
             if (initialized)
                 return;
 
@@ -654,6 +762,9 @@ namespace Ephy {
             extension = wk_extension;
 
             should_remember_passwords = remember_passwords;
+
+            passkey_features = passkeys;
+            WebKit.ScriptWorld.get_default ().window_object_cleared.connect (default_window_object_cleared);
 
             permissions_manager = new PermissionsManager ();
 

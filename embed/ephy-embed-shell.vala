@@ -573,10 +573,11 @@ public class EmbedShell : Adw.Application {
 
         unowned string? profile = Ephy.profile_dir_is_default () ? null : Ephy.profile_dir ();
 
-        context.set_web_process_extensions_initialization_user_data (new GLib.Variant ("(smsb)",
+        context.set_web_process_extensions_initialization_user_data (new GLib.Variant ("(smsbu)",
                                                                                        guid,
                                                                                        profile,
-                                                                                       should_remember_passwords ()));
+                                                                                       should_remember_passwords (),
+                                                                                       Ephy.Passkeys.features ()));
     }
 
     private void on_initialize_notification_permissions (WebKit.WebContext context) {

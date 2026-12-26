@@ -87,6 +87,8 @@ granite_dep = dependency('granite-9', version: '>= 9.0.0')
 gsettings_desktop_schemas = dependency('gsettings-desktop-schemas')
 gstreamer_dep = dependency('gstreamer-1.0')
 gtk_dep = dependency('gtk4', version: gtk_requirement)
+# The window handle that portal dialogs attach to
+gtk_wayland_dep = dependency('gtk4-wayland')
 gtk_unix_print_dep = dependency('gtk4-unix-print', version: gtk_requirement)
 iso_codes_dep = dependency('iso-codes', version: '>= 0.35')
 json_glib_dep = dependency('json-glib-1.0', version: '>= 1.6')
