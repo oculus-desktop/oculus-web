@@ -2668,8 +2668,10 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
         if (window == null || !window.get_visible ())
             return;
 
-        var dialog = Ephy.message_dialog_new (window, _("Save Password?"),
-                                              _("Passwords are saved only on your device and can be removed at any time."),
+        unowned string where = Ephy.EmbedShell.get_default ().syncs_passwords ()
+            ? _("Passwords are saved on your device and in Mauborgne. Deleting one here does not delete it from Mauborgne.")
+            : _("Passwords are saved only on your device and can be removed at any time.");
+        var dialog = Ephy.message_dialog_new (window, _("Save Password?"), where,
                                               "dialog-password");
         Ephy.message_dialog_add_button (dialog, _("Not Now"), Response.CLOSE);
         Ephy.message_dialog_add_button (dialog, _("Never Save"), Response.REJECT, "destructive-action");

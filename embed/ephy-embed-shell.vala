@@ -742,6 +742,11 @@ public class EmbedShell : Adw.Application {
         mauborgne_sync.start.begin ();
     }
 
+    /* Whether a password saved now goes to Mauborgne as well. Never from a private window. */
+    public bool syncs_passwords () {
+        return mauborgne_sync != null && cloud_sync.enabled;
+    }
+
     public unowned Ephy.CloudSync? get_cloud_sync () {
         return cloud_sync;
     }

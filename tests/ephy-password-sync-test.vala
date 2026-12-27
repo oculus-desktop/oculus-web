@@ -125,6 +125,31 @@ private void test_save_and_use (void* fixture) {
     Ui.wait_until (() => service.offers > offers, "the offer on choosing an account");
 }
 
+/* "Save Password?" says where the password goes */
+private void test_question_text (void* fixture) {
+    unowned Ephy.CloudSync cloud = Ephy.EmbedShell.get_default ().get_cloud_sync ();
+    unowned Ephy.Embed embed = open_page ("/login");
+    load (embed.web_view);
+    submit (embed.web_view, PASSWORD);
+    Gtk.Dialog question = Ui.question ();
+    assert_true (Ui.has_label (question, "only on your device"));
+    question.response (Response.CLOSE);
+    Ui.wait_until (() => Ui.toplevel (typeof (Granite.MessageDialog)) == null, "the question to go");
+
+    service.change (true);
+    Ui.wait_until (() => cloud.enabled, "sync to be on");
+    embed.web_view.load_uri (server_origin + "/login");
+    load (embed.web_view);
+    submit (embed.web_view, PASSWORD);
+    question = Ui.question ();
+    assert_true (Ui.has_label (question, "and in Mauborgne"));
+    assert_false (Ui.has_label (question, "only on your device"));
+    screenshot ("save-synced", question);
+    question.response (Response.CLOSE);
+    service.change (false);
+    Ui.wait_until (() => !cloud.enabled, "sync to be off");
+}
+
 private bool has_password (string password) {
     bool found = false;
     bool done = false;
@@ -204,7 +229,8 @@ private Ephy.PrefsDialog open_prefs () {
     return dialog;
 }
 
-private void screenshot (string name) {
+private void screenshot (string name, Gtk.Window? of = null) {
+    unowned Gtk.Window shot = of ?? window;
     unowned string? folder = Environment.get_variable ("SYNC_SHOTS");
     if (folder == null)
         return;
@@ -213,10 +239,10 @@ private void screenshot (string name) {
     Gtk.Settings.get_default ().gtk_icon_theme_name = "elementary";
     Gtk.Settings.get_default ().gtk_font_name = "Inter 9";
     Ui.spin (600);
-    var paintable = new Gtk.WidgetPaintable (window);
+    var paintable = new Gtk.WidgetPaintable (shot);
     var snapshot = new Gtk.Snapshot ();
-    paintable.snapshot (snapshot, window.get_width (), window.get_height ());
-    window.get_renderer ().render_texture (snapshot.to_node (), null).save_to_png (
+    paintable.snapshot (snapshot, shot.get_width (), shot.get_height ());
+    shot.get_renderer ().render_texture (snapshot.to_node (), null).save_to_png (
         Path.build_filename (folder, name + ".png"));
 }
 
@@ -297,6 +323,7 @@ int main (string[] args) {
         Fixtures.add (suite, "no-offer", set_up, test_private_window, tear_down);
     } else {
         Fixtures.add (suite, "save-and-use", set_up, test_save_and_use, tear_down);
+        Fixtures.add (suite, "question-text", set_up, test_question_text, tear_down);
         Fixtures.add (suite, "silent-save", set_up, test_silent_save, tear_down);
         Fixtures.add (suite, "http-auth", set_up, test_http_auth, tear_down);
         Fixtures.add (suite, "not-remembering", set_up, test_not_remembering, tear_down);
