@@ -164,6 +164,21 @@ if get_option('unit_tests').enabled()
        env: envs
   )
 
+  shell_pantheon_test = executable('test-ephy-shell-pantheon',
+    'ephy-shell-pantheon-test.vala',
+    'ephy-test-fixtures.vala',
+    'ephy-test-utils.vala',
+    resources,
+    readability_resources,
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Shell Pantheon test',
+       shell_pantheon_test,
+       env: envs
+  )
+
   snapshot_service_test = executable('test-ephy-snapshot-service',
     'ephy-snapshot-service-test.vala',
     'ephy-test-fixtures.vala',

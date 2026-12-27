@@ -196,30 +196,6 @@ public sealed class Shell : Ephy.EmbedShell {
         base.constructed ();
     }
 
-    private static void update_stylesheet_accent () {
-        const string[] NAMES = { "strawberry", "orange", "banana", "lime", "mint",
-                                 "blueberry", "grape", "bubblegum", "cocoa", "slate" };
-        const uint32[] COLORS = { 0xc6262e, 0xf37329, 0xf9c440, 0x68b723, 0x28bca3,
-                                  0x3689e6, 0xa56de2, 0xde3e80, 0x715344, 0x667885 };
-        unowned string best = "blueberry";
-        double best_distance = double.MAX;
-        Gdk.RGBA accent = Granite.Settings.get_default ().accent_color;
-
-        for (int i = 0; i < NAMES.length; i++) {
-            double dr = accent.red * 255 - ((COLORS[i] >> 16) & 0xff);
-            double dg = accent.green * 255 - ((COLORS[i] >> 8) & 0xff);
-            double db = accent.blue * 255 - (COLORS[i] & 0xff);
-            double distance = dr * dr + dg * dg + db * db;
-
-            if (distance < best_distance) {
-                best_distance = distance;
-                best = NAMES[i];
-            }
-        }
-
-        Gtk.Settings.get_default ().gtk_theme_name = "io.elementary.stylesheet.%s".printf (best);
-    }
-
     private void set_accel (string detailed_action_name, string accel) {
         set_accels_for_action (detailed_action_name, { accel });
     }
@@ -251,10 +227,9 @@ public sealed class Shell : Ephy.EmbedShell {
             settings.gtk_icon_theme_name = "elementary";
             settings.gtk_cursor_theme_name = "elementary";
 
-            /* The elementary stylesheet styles the libadwaita widgets; use the variant that matches the system
-             * accent colour */
-            update_stylesheet_accent ();
-            Granite.Settings.get_default ().notify["accent-color"].connect (() => update_stylesheet_accent ());
+            /* libadwaita has just put an empty stylesheet of its own in place. Hand the choice back to the system, whose
+             * elementary stylesheet has the person's accent colour and theme and styles the libadwaita widgets too */
+            settings.reset_property ("gtk-theme-name");
 
             style_provider = new Gtk.CssProvider ();
             /* The resources are part of the browser's binary, so the tests do not have them */
