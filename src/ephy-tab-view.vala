@@ -395,6 +395,11 @@ public sealed class TabView : Adw.Bin {
     public void set_tab_bar (Adw.TabBar tab_bar) {
         this.tab_bar = tab_bar;
 
+        /* The look; where the tabs' settings differ from Marble's defaults they are set below */
+        Marble.style_tab_bar (tab_bar, Marble.TabStyle.LINED);
+        tab_bar.set_autohide (true);
+        tab_bar.set_expand_tabs (true);
+
         tab_bar.setup_extra_drop_target (Gdk.DragAction.COPY, { typeof (string), typeof (GLib.File), typeof (Gdk.FileList) });
 
         tab_bar.extra_drag_drop.connect (drag_drop_cb);
@@ -407,7 +412,6 @@ public sealed class TabView : Adw.Bin {
             /* Translators: tooltip for the new tab button */
             button.set_tooltip_text (_("Open a new tab"));
             button.set_action_name ("win.new-tab");
-            button.add_css_class ("flat");
 
             tab_bar.set_start_action_widget (button);
         } else {

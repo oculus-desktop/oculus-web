@@ -21,17 +21,18 @@ namespace Ephy {
         private static ToolbarC.SetPropertyFunc vala_set_property;
         private static ToolbarC.GetPropertyFunc vala_get_property;
 
-        private unowned Gtk.Stack stack;
+        /* The bar is Marble's: the site menu takes its left button, the address is its content at rest */
+        private unowned Marble.NavigationBar nav;
 
         /* Display */
         private unowned Gtk.Button url_button;
         private unowned Gtk.Label url_button_label;
         private unowned Ephy.SiteMenuButton site_menu_button;
-        private unowned Gtk.Button combined_stop_reload_button;
-        private unowned Gtk.ProgressBar progress_bar;
 
         /* Edit */
-        private unowned Gtk.Entry? text;
+        private unowned Gtk.Text? text;
+        /* What the last edit left in the field */
+        private string? left_text;
 
         /* Popover */
         private unowned Gtk.Popover? suggestions_popover;
@@ -45,6 +46,8 @@ namespace Ephy {
 
         private uint progress_timeout;
         private double progress_fraction;
+        /* How far the line has got on its way there */
+        private double progress_shown;
 
         private bool insert_completion;
 
@@ -95,36 +98,24 @@ namespace Ephy {
         }
 
         class construct {
+            typeof (Marble.NavigationBar).ensure ();
             set_template_from_resource ("/com/oculusdesktop/web/gtk/location-entry.ui");
 
-            bind_template_child_full ("stack", false, 0);
-            bind_template_child_full ("text", false, 0);
+            bind_template_child_full ("nav", false, 0);
             bind_template_child_full ("site_menu_button", false, 0);
-            bind_template_child_full ("suggestions_popover", false, 0);
             bind_template_child_full ("scrolled_window", false, 0);
             bind_template_child_full ("suggestions_model", false, 0);
             bind_template_child_full ("suggestions_view", false, 0);
             bind_template_child_full ("url_button_label", false, 0);
-            bind_template_child_full ("combined_stop_reload_button", false, 0);
             bind_template_child_full ("url_button", false, 0);
-            bind_template_child_full ("progress_bar", false, 0);
+            bind_template_child_full ("context_menu_model", false, 0);
 
-            bind_template_callback_full ("on_editable_changed", (GLib.Callback) on_editable_changed);
-            bind_template_callback_full ("on_activate", (GLib.Callback) on_activate);
-            bind_template_callback_full ("on_suggestions_popover_notify_visible",
-                                         (GLib.Callback) on_suggestions_popover_notify_visible);
             bind_template_callback_full ("on_suggestion_activated", (GLib.Callback) on_suggestion_activated);
-            bind_template_callback_full ("on_focus_enter", (GLib.Callback) on_focus_enter);
-            bind_template_callback_full ("on_focus_leave", (GLib.Callback) on_focus_leave);
-            bind_template_callback_full ("on_key_pressed", (GLib.Callback) on_key_pressed);
             bind_template_callback_full ("on_item_pressed", (GLib.Callback) on_item_pressed);
             bind_template_callback_full ("on_item_released", (GLib.Callback) on_item_released);
             bind_template_callback_full ("on_url_button_clicked", (GLib.Callback) on_url_button_clicked);
-            bind_template_callback_full ("on_icon_press", (GLib.Callback) on_icon_press);
             bind_template_callback_full ("get_suggestion_icon", (GLib.Callback) get_suggestion_icon);
             bind_template_callback_full ("update_suggestions_popover", (GLib.Callback) update_suggestions_popover);
-            bind_template_callback_full ("middle_click_pressed_cb", (GLib.Callback) middle_click_pressed_cb);
-            bind_template_callback_full ("middle_click_released_cb", (GLib.Callback) middle_click_released_cb);
             bind_template_callback_full ("suggestion_has_subtitle", (GLib.Callback) suggestion_has_subtitle);
 
             install_action ("clipboard.paste-and-go", null, (widget, action_name, parameter) => {
@@ -200,22 +191,94 @@ namespace Ephy {
 
             init_template ();
 
-            stack = (Gtk.Stack) get_template_child (typeof (LocationEntry), "stack");
-            text = (Gtk.Entry) get_template_child (typeof (LocationEntry), "text");
+            nav = (Marble.NavigationBar) get_template_child (typeof (LocationEntry), "nav");
             site_menu_button = (Ephy.SiteMenuButton) get_template_child (typeof (LocationEntry), "site_menu_button");
-            suggestions_popover = (Gtk.Popover) get_template_child (typeof (LocationEntry), "suggestions_popover");
             scrolled_window = (Gtk.ScrolledWindow) get_template_child (typeof (LocationEntry), "scrolled_window");
             suggestions_model = (Gtk.SingleSelection) get_template_child (typeof (LocationEntry), "suggestions_model");
             suggestions_view = (Gtk.ListView) get_template_child (typeof (LocationEntry), "suggestions_view");
             url_button_label = (Gtk.Label) get_template_child (typeof (LocationEntry), "url_button_label");
-            combined_stop_reload_button =
-                (Gtk.Button) get_template_child (typeof (LocationEntry), "combined_stop_reload_button");
             url_button = (Gtk.Button) get_template_child (typeof (LocationEntry), "url_button");
-            progress_bar = (Gtk.ProgressBar) get_template_child (typeof (LocationEntry), "progress_bar");
 
-            unowned Gtk.Editable delegate_ = text.get_delegate ();
-            ToolbarC.signal_connect_object (delegate_, "delete-text", (GLib.Callback) on_delete_text, this, 0);
-            ToolbarC.signal_connect_object (delegate_, "insert-text", (GLib.Callback) on_insert_text, this, 0);
+            nav.content = url_button;
+            nav.left_widget = site_menu_button;
+            setup_stop_reload_button ();
+            setup_entry ((GLib.MenuModel) get_template_child (typeof (LocationEntry), "context_menu_model"));
+            setup_suggestions ();
+
+            ToolbarC.signal_connect_object (text, "delete-text", (GLib.Callback) on_delete_text, this, 0);
+            ToolbarC.signal_connect_object (text, "insert-text", (GLib.Callback) on_insert_text, this, 0);
+        }
+
+        /* The action stops or reloads, and says whether it can */
+        private void setup_stop_reload_button () {
+            nav.action_button.set_action_name ("toolbar.combined-stop-reload");
+
+            var gesture = new Gtk.GestureClick () { button = Gdk.BUTTON_MIDDLE };
+            gesture.pressed.connect (middle_click_pressed_cb);
+            ToolbarC.signal_connect_object (gesture, "released", (GLib.Callback) middle_click_released_cb, this, 0);
+            nav.action_button.add_controller (gesture);
+        }
+
+        private void setup_entry (GLib.MenuModel context_menu) {
+            text = nav.text_field;
+            text.input_hints = Gtk.InputHints.NO_EMOJI;
+            text.extra_menu = context_menu;
+
+            nav.text_edited.connect (on_text_edited);
+            nav.edit_started.connect (show_progress);
+            nav.edit_ended.connect (on_edit_ended);
+            nav.return_pressed.connect (on_return_pressed);
+
+            var focus = new Gtk.EventControllerFocus ();
+            ToolbarC.signal_connect_object (focus, "enter", (GLib.Callback) on_focus_enter, this, 0);
+            ToolbarC.signal_connect_object (focus, "leave", (GLib.Callback) on_focus_leave, this, 0);
+            text.add_controller (focus);
+
+            /* Captured above the entry, so that these keys are ours and not the bar's */
+            var keys = new Gtk.EventControllerKey () { propagation_phase = Gtk.PropagationPhase.CAPTURE };
+            ToolbarC.signal_connect_object (keys, "key-pressed", (GLib.Callback) on_key_pressed, this,
+                                            GLib.ConnectFlags.SWAPPED);
+            add_controller (keys);
+        }
+
+        private void setup_suggestions () {
+            suggestions_popover = nav.suggestions;
+            suggestions_popover.child = scrolled_window;
+            suggestions_popover.add_css_class ("suggestions");
+            suggestions_popover.notify["visible"].connect (on_suggestions_popover_notify_visible);
+        }
+
+        /* The progress line belongs to the address at rest */
+        private void show_progress () {
+            nav.progress = nav.editing ? 0 : progress_shown;
+        }
+
+        private void on_edit_ended () {
+            left_text = text.get_text ();
+            show_progress ();
+            update_url_button_style ();
+        }
+
+        /* With a modifier, the widget's own bindings open the address */
+        private bool on_return_pressed (Gdk.ModifierType modifiers) {
+            if ((modifiers & (Gdk.ModifierType.SHIFT_MASK | Gdk.ModifierType.ALT_MASK |
+                              Gdk.ModifierType.CONTROL_MASK)) != 0)
+                return false;
+
+            on_activate (this);
+            return true;
+        }
+
+        private void start_editing (bool select) {
+            if (nav.editing) {
+                if (select)
+                    text.grab_focus ();
+                else
+                    text.grab_focus_without_selecting ();
+                return;
+            }
+
+            nav.start_editing (text.get_text (), select);
         }
 
         /* C gets the floating reference from create(); this keeps Vala's implicit constructor off its name */
@@ -241,10 +304,11 @@ namespace Ephy {
             return (Gtk.Editable) (void*) this;
         }
 
+        /* Sets the text without it counting as typed */
         private void set_entry_text (string? new_text) {
-            ToolbarC.signal_handlers_block_by_func (text, (GLib.Callback) on_editable_changed, this);
-            text.set_text (new_text);
-            ToolbarC.signal_handlers_unblock_by_func (text, (GLib.Callback) on_editable_changed, this);
+            nav.text = new_text ?? "";
+            /* What the bar starts editing from, should it do that by itself */
+            nav.address = new_text ?? "";
         }
 
         private void schedule_dns_prefetch (string url) {
@@ -325,29 +389,13 @@ namespace Ephy {
 
         private static void update_suggestions_popover (LocationEntry self) {
             /* Skip item-changed updates when we are no longer in edit mode */
-            if (self.stack.get_visible_child_name () != "edit" || !((Gtk.Widget) self.text.get_delegate ()).has_focus)
+            if (!self.nav.editing || !self.entry_has_focus ())
                 return;
 
-            uint n_items = self.suggestions_model.get_n_items ();
-
-            if (n_items > 0) {
-                if (self.adaptive_mode == Ephy.AdaptiveMode.NARROW) {
-                    /* We are using the text entry width in narrow mode as otherwise the popover would be too wide
-                     * and therefore not drawn on mobile devices.
-                     */
-                    int width = self.text.get_width ();
-                    if (width <= 0)
-                        width = self.get_width ();
-                    self.suggestions_popover.set_size_request (width, -1);
-                } else {
-                    self.suggestions_popover.set_size_request (self.get_width (), -1);
-                }
-
-                self.suggestions_popover.present ();
-                self.suggestions_popover.popup ();
-            } else {
-                self.suggestions_popover.popdown ();
-            }
+            if (self.suggestions_model.get_n_items () > 0)
+                self.nav.show_suggestions ();
+            else
+                self.nav.hide_suggestions ();
         }
 
         private string? get_actual_display_address () {
@@ -497,12 +545,10 @@ namespace Ephy {
 
             self.suggestions_popover.popdown ();
 
-            /* Only switch to display if the window is still focused. The visible
-             * child stays at edit if the user navigated outside the window. */
-            if (self.text.has_focus || focus_widget == null) {
-                self.update_url_button_style ();
-                self.stack.set_visible_child_name ("display");
-            }
+            /* The bar ends editing by itself when the focus goes to another widget, and keeps it when the user
+             * navigated outside the window */
+            if (focus_widget == null)
+                self.nav.stop_editing ();
         }
 
         /* Moves the selection in the popover to row selected, or back to what was typed if it is negative */
@@ -523,6 +569,9 @@ namespace Ephy {
          */
         private static bool on_key_pressed (LocationEntry self, uint keyval, uint keycode, Gdk.ModifierType state,
                                             Gtk.EventControllerKey controller) {
+            if (!self.entry_has_focus ())
+                return false;
+
             if ((state & (Gdk.ModifierType.SHIFT_MASK | Gdk.ModifierType.ALT_MASK |
                           Gdk.ModifierType.CONTROL_MASK)) != 0)
                 return false;
@@ -734,36 +783,29 @@ namespace Ephy {
             }
         }
 
-        /* Connected swapped by the template to the "changed" signal of the entry */
-        private static void on_editable_changed (LocationEntry self, Gtk.Entry entry) {
-            string current = self.editable_self ().get_text ();
+        private void on_text_edited (string current) {
+            clear_idle ();
+            nav.address = current;
+            GLib.Signal.emit_by_name (this, "user-changed", current);
 
-            if (current.length > 0)
-                entry.set_icon_from_icon_name (Gtk.EntryIconPosition.SECONDARY, "edit-clear-symbolic");
-            else
-                entry.set_icon_from_icon_name (Gtk.EntryIconPosition.SECONDARY, null);
-
-            self.clear_idle ();
-            GLib.Signal.emit_by_name (self, "user-changed", current);
-
-            var window = self.get_root () as Ephy.EmbedContainer;
+            var window = get_root () as Ephy.EmbedContainer;
             if (window != null)
-                window.active_child.set_typed_input (self.editable_self ().get_text ());
+                window.active_child.set_typed_input (editable_self ().get_text ());
 
-            if (self.editable_self ().get_text () != self.jump_tab)
-                self.jump_tab = null;
+            if (editable_self ().get_text () != jump_tab)
+                jump_tab = null;
 
-            if (self.insert_completion)
-                self.idle_id = GLib.Idle.add (self.calc_and_set_prefix, GLib.Priority.HIGH);
+            if (insert_completion)
+                idle_id = GLib.Idle.add (calc_and_set_prefix, GLib.Priority.HIGH);
         }
 
-        private static void on_suggestions_popover_notify_visible (LocationEntry self) {
-            if (!self.suggestions_popover.get_visible ()) {
-                self.suggestions_model.set_selected (Gtk.INVALID_LIST_POSITION);
+        private void on_suggestions_popover_notify_visible () {
+            if (!suggestions_popover.get_visible ()) {
+                suggestions_model.set_selected (Gtk.INVALID_LIST_POSITION);
                 return;
             }
 
-            self.scrolled_window.get_vadjustment ().set_value (0);
+            scrolled_window.get_vadjustment ().set_value (0);
         }
 
         private static void on_suggestion_activated (LocationEntry self, uint position) {
@@ -865,10 +907,8 @@ namespace Ephy {
         }
 
         public override void dispose () {
-            if (suggestions_popover != null) {
-                suggestions_popover.unparent ();
-                suggestions_popover = null;
-            }
+            /* The popover goes with the bar */
+            suggestions_popover = null;
 
             clear_idle ();
 
@@ -889,13 +929,6 @@ namespace Ephy {
             self.focus_entry ();
         }
 
-        private static void on_icon_press (Gtk.Entry entry, Gtk.EntryIconPosition icon_pos, LocationEntry self) {
-            if (icon_pos != Gtk.EntryIconPosition.SECONDARY)
-                return;
-
-            self.set_entry_text ("");
-        }
-
         private static void on_insert_text (Gtk.Editable delegate_, char* new_text, int length, int* position,
                                             LocationEntry self) {
             self.insert_completion = true;
@@ -905,7 +938,7 @@ namespace Ephy {
             self.insert_completion = false;
         }
 
-        private static void middle_click_pressed_cb (Gtk.GestureClick gesture) {
+        private static void middle_click_pressed_cb (Gtk.GestureClick gesture, int n_click, double x, double y) {
             gesture.set_state (Gtk.EventSequenceState.CLAIMED);
         }
 
@@ -989,15 +1022,14 @@ namespace Ephy {
         /* Focuses the entry and selects its text, as for Ctrl+L */
         [CCode (cname = "ephy_location_entry_grab_focus")]
         public void focus_entry () {
-            stack.set_visible_child_name ("edit");
-            text.grab_focus ();
+            start_editing (true);
         }
 
         private static void progress_hide (void* data) {
             unowned LocationEntry self = (LocationEntry) data;
 
-            self.progress_bar.set_fraction (0);
-            self.progress_bar.set_visible (false);
+            self.progress_shown = 0;
+            self.show_progress ();
 
             if (self.progress_timeout != 0) {
                 GLib.Source.remove (self.progress_timeout);
@@ -1010,7 +1042,7 @@ namespace Ephy {
             uint ms;
 
             self.progress_timeout = 0;
-            double current = self.progress_bar.get_fraction ();
+            double current = self.progress_shown;
 
             /* Try to animated progress update, so increase by 0.25 and only if the change is big
              * enough update it immediately.
@@ -1022,15 +1054,15 @@ namespace Ephy {
 
             double progress = current + 0.025;
             if (progress < self.progress_fraction) {
-                self.progress_bar.set_fraction (progress);
+                self.progress_shown = progress;
                 self.progress_timeout = ToolbarC.timeout_add_once (ms, set_fraction_internal, self);
             } else {
-                self.progress_bar.set_fraction (self.progress_fraction);
+                self.progress_shown = self.progress_fraction;
                 if (self.progress_fraction == 1.0)
                     self.progress_timeout = ToolbarC.timeout_add_once (500, progress_hide, self);
             }
 
-            self.progress_bar.set_visible (true);
+            self.show_progress ();
         }
 
         public void set_progress (double fraction, bool loading) {
@@ -1040,13 +1072,8 @@ namespace Ephy {
             }
 
             if (!loading) {
-                /* Setting progress to 0 when it is already 0 can actually cause the
-                 * progress bar to be shown. Yikes....
-                 */
-                if (progress_bar.get_fraction () != 0.0) {
-                    progress_bar.set_fraction (0.0);
-                    progress_bar.set_visible (false);
-                }
+                progress_shown = 0;
+                show_progress ();
                 return;
             }
 
@@ -1060,21 +1087,16 @@ namespace Ephy {
                                               Gtk.PositionType.TOP : Gtk.PositionType.BOTTOM);
         }
 
+        /* The caret and selection stay where they were, unless the address changed since */
         public void grab_focus_without_selecting () {
-            stack.set_visible_child_name ("edit");
-            text.grab_focus_without_selecting ();
+            if (!nav.editing && left_text == text.get_text ())
+                nav.resume_editing ();
+            else
+                start_editing (false);
         }
 
         public void start_change_combined_stop_reload_state (bool loading) {
-            if (loading) {
-                combined_stop_reload_button.set_icon_name ("process-stop-symbolic");
-                /* Translators: tooltip for the stop button */
-                combined_stop_reload_button.set_tooltip_text (_("Stop"));
-            } else {
-                combined_stop_reload_button.set_icon_name ("view-refresh-symbolic");
-                /* Translators: tooltip for the refresh button */
-                combined_stop_reload_button.set_tooltip_text (_("Reload"));
-            }
+            nav.loading = loading;
         }
 
         public unowned Gtk.Widget get_site_menu_button () {
@@ -1083,7 +1105,7 @@ namespace Ephy {
 
         [CCode (cname = "ephy_location_entry_has_focus")]
         public bool entry_has_focus () {
-            return ((Gtk.Widget) text.get_delegate ()).has_focus;
+            return text.has_focus;
         }
 
         [CCode (cname = "ephy_location_entry_set_position")]

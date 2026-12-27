@@ -196,6 +196,10 @@ namespace Ephy {
             if (--data.active_sources != 0)
                 return;
 
+            /* A query that a newer one has replaced may finish after it, and must not take its rows away */
+            if (data.task.return_error_if_cancelled ())
+                return;
+
             if (icon_cancellable != null)
                 icon_cancellable.cancel ();
             icon_cancellable = new GLib.Cancellable ();

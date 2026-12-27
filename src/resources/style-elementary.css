@@ -30,56 +30,16 @@
 
 /* TODO: incognito */
 
-/* location entry */
-.location-entry {
-  min-height: 24px;
-}
-
-.narrow .location-entry {
-  font-size: small;
-}
-
-button.entry-icon,
 menubutton.entry-icon > button {
   background: none;
 }
 
-button.entry-icon > image,
 menubutton.entry-icon > button > box > image {
-  padding: 0;
-}
-
-popover.suggestions {
-  padding-top: 0.500000001rem;
-}
-
-popover.suggestions contents {
-  padding: 0;
-}
-
-popover.suggestions contents listview {
-  padding-top: 0.500000001rem;
-  padding-bottom: 0.500000001rem;
-}
-
-popover.suggestions listview > row {
   padding: 0;
 }
 
 popover.suggestions listview > row > grid {
   padding: 0.500000001rem 1.000000001rem;
-}
-
-popover.suggestions listview > row:hover,
-popover.suggestions listview > row:selected {
-  background-color: alpha(currentColor, 0.15);
-}
-
-/* Granite 9's entry is taller than the elementary stylesheet's (the original Web had a 44px header bar): the address entry sets the
- * header bar's height, so trim its padding */
-.top-bar headerbar entry {
-  padding-top: 2px;
-  padding-bottom: 2px;
 }
 
 /* Preferences: the libadwaita view switcher (round pills with icons) becomes the segmented text switcher the other Oculus apps use */
