@@ -368,6 +368,43 @@ if get_option('unit_tests').enabled()
        env: envs
   )
 
+  # Password sync, with stand-ins for Mauborgne and the keyring's sync service on a private bus
+  mauborgne_sync_test = executable('test-ephy-mauborgne-sync',
+    'ephy-mauborgne-sync-test.vala',
+    'ephy-fake-sync-services.vala',
+    'ephy-test-fixtures.vala',
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Mauborgne sync test',
+       mauborgne_sync_test,
+       env: envs,
+       timeout: 120
+  )
+
+  password_sync_test = executable('test-ephy-password-sync',
+    'ephy-password-sync-test.vala',
+    'ephy-fake-sync-services.vala',
+    'ephy-ui-harness.vala',
+    'ephy-test-fixtures.vala',
+    resources,
+    readability_resources,
+    dependencies: ephymain_dep,
+    c_args: test_cargs,
+    vala_args: test_vala_args,
+  )
+  test('Password sync test',
+       password_sync_test,
+       env: envs,
+       timeout: 120
+  )
+  test('Password sync private window test',
+       password_sync_test,
+       args: ['private'],
+       env: envs
+  )
+
   # Passkeys, with a stand-in for the portal on a private bus
   passkeys_test = executable('test-ephy-passkeys',
     'ephy-passkeys-test.vala',

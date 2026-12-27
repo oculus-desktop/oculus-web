@@ -649,6 +649,7 @@ public sealed class WebView : WebKit.WebView {
     }
 
     public void select_password_user (uint64 frame_id, string username) {
+        offer_password_sync.begin (get_root () as Gtk.Window);
         send_message_to_page.begin (new WebKit.UserMessage ("PasswordManager.SelectUser",
                                                             new GLib.Variant ("(ts)", frame_id, username)),
                                     cancellable);
@@ -2365,6 +2366,7 @@ public sealed class WebView : WebKit.WebView {
                                                   credential.get_password (),
                                                   "org.gnome.Epiphany.HTTPAuthCredentials.Username",
                                                   "org.gnome.Epiphany.HTTPAuthCredentials.Password");
+        offer_password_sync.begin (get_root () as Gtk.Window);
     }
 
     private void prepare_for_authentication_dialog (WebKit.AuthenticationRequest request) {
@@ -2396,6 +2398,7 @@ public sealed class WebView : WebKit.WebView {
             var credential = new WebKit.Credential (record.username, record.password,
                                                     WebKit.CredentialPersistence.NONE);
             request.authenticate (credential);
+            offer_password_sync.begin (get_root () as Gtk.Window);
         } else {
             prepare_for_authentication_dialog (request);
             /* Hack: display WebKit's default auth dialog by invoking the default handler, which we previously canceled. */
@@ -2467,10 +2470,12 @@ public sealed class WebView : WebKit.WebView {
         }
 
         unowned Ephy.PasswordRecord? record = records != null ? records.data : null;
-        if (record != null)
+        if (record != null) {
             reply_password (message, record.username, record.password);
-        else
+            offer_password_sync.begin (get_root () as Gtk.Window);
+        } else {
             reply_password (message, null, null);
+        }
     }
 
     private bool password_manager_handle_query_usernames_message (WebKit.UserMessage message) {

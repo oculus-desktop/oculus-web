@@ -41,6 +41,8 @@ libephymisc_sources = [
   'history/ephy-history-service-urls-table.vala',
   'history/ephy-history-service-visits-table.vala',
   'history/ephy-history-types.vala',
+  'passwords/ephy-cloud-sync.vala',
+  'passwords/ephy-mauborgne-sync.vala',
   'passwords/ephy-password-export.vala',
   'passwords/ephy-password-import.vala',
   'passwords/ephy-password-manager.vala',

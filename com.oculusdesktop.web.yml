@@ -22,6 +22,9 @@ finish-args:
   - --filesystem=xdg-run/oculus-models
   # Lets the AI gate start the model service when the setting is on
   - --talk-name=com.oculusdesktop.Models1
+  # Keeping saved passwords in Mauborgne: the setting and offer are the keyring service's, the passwords go to Mauborgne
+  - --talk-name=com.oculusdesktop.KeyringCloudSync
+  - --talk-name=io.github.jhaygood86.mauborgne.Credentials
 
 cleanup:
   - /include

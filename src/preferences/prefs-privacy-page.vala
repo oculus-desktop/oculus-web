@@ -12,6 +12,9 @@ public class PrefsPrivacyPage : Adw.PreferencesPage {
 
     /* Passwords */
     private unowned Adw.SwitchRow remember_passwords_row;
+    private unowned Adw.SwitchRow sync_passwords_row;
+    private bool showing_sync;
+    private bool changing_sync;
 
     /* Autofill Data */
     private unowned Adw.SwitchRow autofill_data_row;
@@ -32,6 +35,7 @@ public class PrefsPrivacyPage : Adw.PreferencesPage {
 
         /* Passwords */
         bind_template_child_full ("remember_passwords_row", false, 0);
+        bind_template_child_full ("sync_passwords_row", false, 0);
 
         /* Forms and Autofill */
         bind_template_child_full ("autofill_data_row", false, 0);
@@ -52,8 +56,10 @@ public class PrefsPrivacyPage : Adw.PreferencesPage {
         enable_search_suggestions_row = (Adw.SwitchRow) get_template_child (typeof (PrefsPrivacyPage), "enable_search_suggestions_row");
         remember_passwords_row = (Adw.SwitchRow) get_template_child (typeof (PrefsPrivacyPage), "remember_passwords_row");
         autofill_data_row = (Adw.SwitchRow) get_template_child (typeof (PrefsPrivacyPage), "autofill_data_row");
+        sync_passwords_row = (Adw.SwitchRow) get_template_child (typeof (PrefsPrivacyPage), "sync_passwords_row");
 
         setup_privacy_page ();
+        setup_password_sync ();
 
         search_suggestions_box.set_visible (mode != Ephy.EmbedShellMode.APPLICATION);
     }
@@ -76,6 +82,52 @@ public class PrefsPrivacyPage : Adw.PreferencesPage {
         Ephy.settings_get (Prefs.EPHY_PREFS_SCHEMA).bind (Prefs.EPHY_PREFS_USE_SEARCH_SUGGESTIONS,
                                                           enable_search_suggestions_row, "active",
                                                           GLib.SettingsBindFlags.DEFAULT);
+    }
+
+    /* The setting is the keyring service's, one for passkeys and passwords alike */
+    private void setup_password_sync () {
+        unowned Ephy.CloudSync? cloud = Ephy.EmbedShell.get_default ().get_cloud_sync ();
+        if (cloud == null)
+            return;
+
+        cloud.notify.connect (show_password_sync);
+        sync_passwords_row.notify["active"].connect (sync_passwords_toggled);
+        show_password_sync ();
+        cloud.refresh.begin ();
+    }
+
+    private void show_password_sync () {
+        unowned Ephy.CloudSync cloud = Ephy.EmbedShell.get_default ().get_cloud_sync ();
+        sync_passwords_row.visible = cloud.available;
+        /* Not while the person's choice is being carried out */
+        if (changing_sync)
+            return;
+
+        showing_sync = true;
+        sync_passwords_row.active = cloud.enabled;
+        showing_sync = false;
+        sync_passwords_row.subtitle = cloud.enabled
+                                      ? _("On. New passkeys and saved passwords go to Mauborgne")
+                                      : _("Use them on your other computers and your phone");
+    }
+
+    private void sync_passwords_toggled () {
+        if (!showing_sync)
+            change_password_sync.begin (sync_passwords_row.active);
+    }
+
+    private async void change_password_sync (bool on) {
+        unowned Ephy.CloudSync cloud = Ephy.EmbedShell.get_default ().get_cloud_sync ();
+        changing_sync = true;
+        sync_passwords_row.sensitive = false;
+
+        var parent_window = yield Ephy.Passkeys.window_handle ((Gtk.Window) get_root ());
+        yield cloud.request_change (on, parent_window);
+
+        changing_sync = false;
+        sync_passwords_row.sensitive = true;
+        /* Back to how it was, should it have failed or been cancelled */
+        show_password_sync ();
     }
 
     private static void on_autofill_row_activated (Gtk.Widget row, PrefsPrivacyPage self) {

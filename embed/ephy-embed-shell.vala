@@ -51,6 +51,8 @@ public class EmbedShell : Adw.Application {
     private Ephy.DownloadsManager? downloads_manager;
     private Ephy.PermissionsManager? permissions_manager;
     private Ephy.PasswordManager? password_manager;
+    private Ephy.CloudSync? cloud_sync;
+    private Ephy.MauborgneSync? mauborgne_sync;
     private Ephy.AboutHandler? about_handler;
     private Ephy.ViewSourceHandler? source_handler;
     private Ephy.ReaderHandler? reader_handler;
@@ -129,6 +131,14 @@ public class EmbedShell : Adw.Application {
         reader_handler = null;
         source_handler = null;
         downloads_manager = null;
+        if (mauborgne_sync != null) {
+            mauborgne_sync.stop ();
+            mauborgne_sync = null;
+        }
+        if (cloud_sync != null) {
+            cloud_sync.stop ();
+            cloud_sync = null;
+        }
         password_manager = null;
         permissions_manager = null;
         web_context = null;
@@ -333,7 +343,8 @@ public class EmbedShell : Adw.Application {
          * doesn't match the origin of the main frame (in which case we'll
          * refuse to save the password).
          */
-        if (get_view_for_page_id (page_id, origin) == null)
+        unowned Ephy.WebView? view = get_view_for_page_id (page_id, origin);
+        if (view == null)
             return;
 
         /* Since we're automatically storing the password, no user interaction is required,
@@ -341,6 +352,7 @@ public class EmbedShell : Adw.Application {
         if (!is_request) {
             password_manager.save (origin, target_origin, username, username, password,
                                    username_field, password_field, is_new);
+            Ephy.offer_password_sync.begin (view.get_root () as Gtk.Window);
             return;
         }
 
@@ -689,6 +701,7 @@ public class EmbedShell : Adw.Application {
         web_context.initialize_notification_permissions.connect (on_initialize_notification_permissions);
 
         password_manager = new Ephy.PasswordManager ();
+        start_password_sync ();
 
         unowned WebKit.WebsiteDataManager data_manager = network_session.get_website_data_manager ();
         data_manager.set_favicons_enabled (true);
@@ -710,6 +723,27 @@ public class EmbedShell : Adw.Application {
 
         if (!is_private_profile_mode ())
             web.changed["remember-passwords"].connect (remember_passwords_setting_changed_cb);
+    }
+
+    private void start_password_sync () {
+        if (mode == Ephy.EmbedShellMode.SEARCH_PROVIDER || mode == Ephy.EmbedShellMode.AUTOMATION)
+            return;
+
+        cloud_sync = new Ephy.CloudSync ();
+        cloud_sync.start.begin ();
+
+        if (is_private_profile_mode ())
+            return;
+
+        /* Web apps share the saved passwords, so only the browser merges them */
+        string? state = mode == Ephy.EmbedShellMode.APPLICATION
+                        ? null : GLib.Path.build_filename (Ephy.profile_dir (), "mauborgne-sync.json");
+        mauborgne_sync = new Ephy.MauborgneSync (password_manager, cloud_sync, state);
+        mauborgne_sync.start.begin ();
+    }
+
+    public unowned Ephy.CloudSync? get_cloud_sync () {
+        return cloud_sync;
     }
 
     public override void shutdown () {

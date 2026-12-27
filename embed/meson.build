@@ -20,6 +20,7 @@ libephyembed_sources = [
   'ephy-floating-bar.vala',
   'ephy-message-dialog.vala',
   'ephy-passkeys.vala',
+  'ephy-password-sync-offer.vala',
   'ephy-password-popover.vala',
   'ephy-reader-handler.vala',
   'ephy-search-entry.vala',

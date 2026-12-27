@@ -55,6 +55,12 @@ template $PrefsPrivacyPage: Adw.PreferencesPage {
       title: _("_Remember Passwords");
       use-underline: true;
     }
+
+    Adw.SwitchRow sync_passwords_row {
+      title: _("_Sync Passkeys and Passwords with Mauborgne");
+      use-underline: true;
+      visible: false;
+    }
   }
   Adw.PreferencesGroup {
     title: _("Forms and Autofill");

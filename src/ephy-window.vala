@@ -2718,6 +2718,7 @@ public sealed class Window : Adw.ApplicationWindow, Ephy.EmbedContainer, Ephy.Li
                               request_data.username, request_data.password, request_data.usernameField,
                               request_data.passwordField, request_data.isNew);
             }
+            Ephy.offer_password_sync.begin (Ephy.Shell.get_default ().get_active_window ());
         });
         Ephy.message_dialog_present (dialog, Response.CLOSE, true);
     }

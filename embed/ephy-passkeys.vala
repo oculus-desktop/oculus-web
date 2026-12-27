@@ -52,8 +52,8 @@ namespace Ephy.Passkeys {
         open.stop.cancel ();
     }
 
-    /* The window, as the portal's dialogs are told which one to attach to */
-    private async string window_handle (Gtk.Window window) {
+    /* The window, as dialogs of other programs are told which one to attach to */
+    public async string window_handle (Gtk.Window window) {
         var surface = window.get_surface () as Gdk.Wayland.Toplevel;
         if (surface == null)
             return "";
