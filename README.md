@@ -3,7 +3,7 @@
 The web browser of Oculus Desktop (`com.oculusdesktop.web`): Granite and the Oculus Platform, parental controls,
 activity history, and questions about the page you are reading, answered by the model that runs on your computer.
 
-Oculus Web is a fork of [GNOME Web](https://gitlab.gnome.org/GNOME/epiphany) (ADR 0040 in the Oculus `docs`
+Oculus Web originated as [GNOME Web](https://gitlab.gnome.org/GNOME/epiphany), has been heavily modified and is maintained by Oculus (ADR 0040 in the Oculus `docs`
 repository). Changes are not sent to GNOME.
 
 Oculus Web is written in Vala, so upstream changes can't be merged. `scripts/upstream-review.sh` lists the GNOME Web
