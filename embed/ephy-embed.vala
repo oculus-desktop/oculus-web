@@ -43,6 +43,10 @@ public sealed class Embed : Gtk.Box {
     private Gtk.Box top_widgets_vbox = new Gtk.Box (Gtk.Orientation.VERTICAL, 0);
     private GLib.SList<unowned Gtk.Widget> destroy_on_transition_list;
     private unowned Gtk.Overlay overlay;
+    private unowned Gtk.Box welcome;
+    private Ephy.HistoryService history_service;
+    private ulong[] history_handler_ids = {};
+    private GLib.Cancellable welcome_cancellable = new GLib.Cancellable ();
     private unowned Ephy.FloatingBar floating_bar;
     private unowned Gtk.ProgressBar? progress;
     private unowned Gtk.Label fullscreen_message_label;
@@ -91,6 +95,8 @@ public sealed class Embed : Gtk.Box {
 
         new_overlay.set_vexpand (true);
         new_overlay.set_child (new Gtk.GraphicsOffload (web_view));
+
+        add_welcome ();
 
         /* Floating message popup for fullscreen mode. */
         var label = new Gtk.Label (null);
@@ -155,6 +161,65 @@ public sealed class Embed : Gtk.Box {
         var controller = new Gtk.EventControllerMotion ();
         controller.motion.connect (floating_bar_motion_cb);
         add_controller (controller);
+    }
+
+    /* What a new tab shows while there is no history to make an overview of */
+    private void add_welcome () {
+        var page = new Granite.Placeholder (_("Welcome to Oculus Web")) {
+            description = _("Start browsing and your most-visited sites will appear here."),
+            icon = new GLib.ThemedIcon (Config.APPLICATION_ID),
+            hexpand = true,
+            vexpand = true
+        };
+
+        page.append_button (new GLib.ThemedIcon ("system-search"), _("Search the Web"),
+                            _("Type a search or an address"))
+            .clicked.connect ((button) => button.activate_action ("win.location", null));
+        page.append_button (new GLib.ThemedIcon ("user-bookmarks"), _("Import Bookmarks"),
+                            _("Bring them from another browser"))
+            .clicked.connect ((button) => button.activate_action ("app.import-bookmarks", null));
+
+        /* The placeholder is only as big as what it holds; the box covers the page around it */
+        var cover = new Gtk.Box (Gtk.Orientation.VERTICAL, 0) { visible = false };
+        welcome = cover;
+        cover.add_css_class (Granite.STYLE_CLASS_VIEW);
+        cover.append (page);
+        overlay.add_overlay (cover);
+
+        history_service = Ephy.EmbedShell.get_default ().get_global_history_service ();
+        history_handler_ids += history_service.urls_visited.connect (() => update_welcome ());
+        history_handler_ids += history_service.url_deleted.connect (() => update_welcome ());
+        history_handler_ids += history_service.host_deleted.connect (() => update_welcome ());
+        history_handler_ids += history_service.cleared.connect (() => update_welcome ());
+        web_view.notify["address"].connect (update_welcome);
+        update_welcome ();
+    }
+
+    private void update_welcome () {
+        if (!web_view.is_overview ()) {
+            welcome.visible = false;
+            return;
+        }
+
+        history_service.query_urls (Ephy.history_query_new_for_overview (), welcome_cancellable, (source, result) => {
+            GLib.List<Ephy.HistoryURL> urls;
+            try {
+                urls = ((Ephy.HistoryService) source).query_urls_finish (result);
+            } catch (GLib.Error error) {
+                return;
+            }
+
+            bool show = urls == null && web_view.is_overview ();
+            /* The page under the welcome view is empty: load it again now that it has something to show */
+            bool reload = !show && welcome.visible && web_view.is_overview ();
+            welcome.visible = show;
+            if (reload)
+                web_view.reload ();
+        });
+    }
+
+    public bool is_welcome_shown () {
+        return welcome.visible;
     }
 
     private void set_statusbar_label (string? label) {
@@ -343,6 +408,11 @@ public sealed class Embed : Gtk.Box {
 
         delayed_request = null;
         delayed_state = null;
+
+        welcome_cancellable.cancel ();
+        foreach (ulong id in history_handler_ids)
+            history_service.disconnect (id);
+        history_handler_ids = {};
 
         base.dispose ();
     }

@@ -338,6 +338,40 @@ private void test_ephy_web_view_applications_closed_while_loading () {
     window.destroy ();
 }
 
+/* Waits up to ten seconds for the tab's welcome view to be shown, or hidden */
+private void wait_for_welcome (Ephy.Embed embed, bool shown) {
+    var loop = new MainLoop ();
+    uint tries = 0;
+
+    Timeout.add (50, () => {
+        if (embed.is_welcome_shown () != shown && ++tries < 200)
+            return Source.CONTINUE;
+        loop.quit ();
+        return Source.REMOVE;
+    });
+    loop.run ();
+    assert_true (embed.is_welcome_shown () == shown);
+}
+
+private void test_ephy_web_view_welcome () {
+    unowned Ephy.HistoryService history_service = Ephy.EmbedShell.get_default ().get_global_history_service ();
+    var loop = new MainLoop ();
+    history_service.clear (null, () => loop.quit ());
+    loop.run ();
+
+    var view = new_web_view ();
+    var embed = (Ephy.Embed) Object.new (typeof (Ephy.Embed), "web-view", view, "title", "New Tab");
+    view.load_url ("about:overview");
+    wait_for_welcome (embed, true);
+
+    /* A first visit gives the overview something to show */
+    history_service.add_url_visit ("https://example.com/", null, 1, Ephy.HistoryPageVisitType.TYPED, false);
+    wait_for_welcome (embed, false);
+
+    history_service.clear (null, null);
+    wait_for_welcome (embed, true);
+}
+
 /* window.open () from a timer, without a user gesture */
 private void test_ephy_web_view_popup_blocking () {
     unowned GLib.Settings web = Ephy.settings_get (Prefs.EPHY_PREFS_WEB_SCHEMA);
@@ -408,6 +442,7 @@ int main (string[] args) {
 
     Test.add_func ("/embed/ephy-web-view/applications_closed_while_loading", test_ephy_web_view_applications_closed_while_loading);
     Test.add_func ("/embed/ephy-web-view/popup_blocking", test_ephy_web_view_popup_blocking);
+    Test.add_func ("/embed/ephy-web-view/welcome", test_ephy_web_view_welcome);
 
     var suite = new TestSuite ("web-view");
     Fixtures.add (suite, "normalize_or_autosearch", set_up_view, test_ephy_web_view_normalize_or_autosearch, tear_down_view);

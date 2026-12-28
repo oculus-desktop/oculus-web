@@ -13,8 +13,10 @@ finish-args:
   - --device=dri
   - --filesystem=xdg-download
   - --system-talk-name=org.freedesktop.GeoClue2
-  # GNOME Web's data, read once on the first start to bring it across (ADR 0040); never written
+  # GNOME Web's data, read once on the first start to bring it across (ADR 0040); never written, except that the page
+  # previews are deleted once copied
   - --filesystem=~/.var/app/org.gnome.Epiphany:ro
+  - --filesystem=~/.var/app/org.gnome.Epiphany/cache/epiphany/thumbnails
   # Parental controls and the activity history
   - --talk-name=com.oculusdesktop.FamilyAgent
   - --talk-name=com.oculusdesktop.Activity1

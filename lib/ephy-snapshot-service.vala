@@ -180,7 +180,8 @@ namespace Ephy {
                 return;
             }
 
-            unowned string url = data.web_view.get_uri ();
+            /* The address the snapshot was asked for: the page may have changed its own since */
+            unowned string url = data.url;
             var save_task = C.task_new (this, task.get_cancellable (), (source, result) => {
                 string? path = null;
                 try {
@@ -352,9 +353,17 @@ namespace Ephy {
             unowned WebKit.WebView web_view = (WebKit.WebView) any_web_view;
             assert (web_view.get_uri () != null);
 
+            get_snapshot_path_for_page_async (any_web_view, web_view.get_uri (), cancellable, (owned) callback);
+        }
+
+        /* As get_snapshot_path_async(), keeping the snapshot under @uri: a web application may change the address
+         * shown right after loading (mail.google.com adds "#inbox"), and history knows the page by the loaded one.
+         * Finished with get_snapshot_path_finish(). */
+        public void get_snapshot_path_for_page_async (Gtk.Widget any_web_view, string uri, GLib.Cancellable? cancellable,
+                                                      [CCode (scope = "async")] owned GLib.AsyncReadyCallback? callback) {
+            unowned WebKit.WebView web_view = (WebKit.WebView) any_web_view;
             var task = C.task_new (this, cancellable, (owned) callback);
 
-            unowned string uri = web_view.get_uri ();
             unowned string? path = lookup_cached_snapshot_path (uri);
 
             if (path != null) {

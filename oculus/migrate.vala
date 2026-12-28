@@ -4,7 +4,8 @@
  *
  * First start of this version of Oculus Web: bring across the data of an earlier Oculus Web (which kept it under the name
  * of GNOME Web, "epiphany") or, failing that, of GNOME Web itself, and give the web apps the new application ID. Nothing
- * is ever moved or deleted where it came from, and a failed copy leaves the new profile as it was.
+ * is ever moved or deleted where it came from, except the old page previews, and a failed copy leaves the new profile as
+ * it was.
  */
 
 // The names the folders had, and have now
@@ -14,6 +15,7 @@ const string NEW_NAME = "oculus-web";
 const string OLD_SETTINGS = "org/gnome/epiphany";
 const string NEW_SETTINGS = "com/oculusdesktop/web";
 const string MARKER = ".oculus-migrated";
+const string THUMBNAILS_MARKER = ".oculus-thumbnails";
 
 class Opts {
     public static string old_id;
@@ -216,6 +218,76 @@ void write_marker (string path, string text) {
     }
 }
 
+// The new tab page's previews, which the copy of the profile leaves behind with the rest of the cache: without them a site
+// has none until it is visited again. Its own marker, as profiles already moved need them too. A preview that is already
+// here is newer and stays. Once all are across the old ones are deleted: they are pictures of visited pages, which
+// clearing the browsing data here would otherwise not reach.
+void copy_old_thumbnails (string data_dir, string cache_dir) {
+    var marker = Path.build_filename (data_dir, NEW_NAME, THUMBNAILS_MARKER);
+    if (exists (marker)) {
+        return;
+    }
+    // An earlier Oculus Web's own come first: they are the newer ones
+    string[] sources = {
+        Path.build_filename (cache_dir, OLD_NAME, "thumbnails"),
+        Path.build_filename (Opts.old_root, "cache", OLD_NAME, "thumbnails")
+    };
+    var destination = Path.build_filename (cache_dir, NEW_NAME, "thumbnails");
+    var found = false;
+    var copied = 0;
+    try {
+        foreach (var source in sources) {
+            if (!FileUtils.test (source, FileTest.IS_DIR)) {
+                continue;
+            }
+            found = true;
+            DirUtils.create_with_parents (destination, 0700);
+            var children = File.new_for_path (source).enumerate_children ("standard::name,standard::type", FileQueryInfoFlags.NOFOLLOW_SYMLINKS);
+            FileInfo? info;
+            while ((info = children.next_file ()) != null) {
+                var name = info.get_name ();
+                var target = Path.build_filename (destination, name);
+                if (info.get_file_type () != FileType.REGULAR || !name.has_suffix (".jpg") || exists (target)) {
+                    continue;
+                }
+                // Put in place whole, so that a copy cut short is not taken for a preview
+                var part = File.new_for_path (target + ".part");
+                File.new_for_path (source).get_child (name).copy (part, FileCopyFlags.OVERWRITE);
+                part.move (File.new_for_path (target), FileCopyFlags.NONE);
+                copied++;
+            }
+        }
+    } catch (Error e) {
+        warning ("Could not bring the earlier previews across: %s", e.message);
+        return;
+    }
+    foreach (var source in sources) {
+        remove_previews (source);
+    }
+    if (found) {
+        write_marker (marker, "copied %d previews".printf (copied));
+        log_message ("copied %d previews".printf (copied));
+    }
+}
+
+// Deletes the previews in @dir, and the folder if that leaves it empty
+void remove_previews (string dir) {
+    try {
+        var children = File.new_for_path (dir).enumerate_children ("standard::name,standard::type", FileQueryInfoFlags.NOFOLLOW_SYMLINKS);
+        FileInfo? info;
+        while ((info = children.next_file ()) != null) {
+            if (info.get_file_type () == FileType.REGULAR && info.get_name ().has_suffix (".jpg")) {
+                File.new_for_path (dir).get_child (info.get_name ()).delete ();
+            }
+        }
+        DirUtils.remove (dir);
+    } catch (IOError.NOT_FOUND e) {
+        // No such folder
+    } catch (Error e) {
+        warning ("Could not delete the earlier previews in %s: %s", dir, e.message);
+    }
+}
+
 // Step two: the web apps (installed sites) are named after the browser's ID. Every part of one that carries the old ID in
 // its name or its launcher gets the new one. Runs every start, and does nothing once there is nothing left to change.
 void rename_web_apps (string data_dir, string config_dir, string cache_dir) {
@@ -319,6 +391,7 @@ int main (string[] args) {
     var cache_dir = Environment.get_user_cache_dir ();
 
     copy_old_data (data_dir, config_dir);
+    copy_old_thumbnails (data_dir, cache_dir);
     rename_web_apps (data_dir, config_dir, cache_dir);
     return 0;
 }

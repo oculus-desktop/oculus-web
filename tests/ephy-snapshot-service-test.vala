@@ -44,7 +44,10 @@ private WebKit.WebView create_web_view () {
 
 private void server_callback (Soup.Server server, Soup.ServerMessage msg, string path,
                               HashTable<string, string>? query) {
-    unowned string html = "<html><body style='background-color: green;'><h1>Snapshot Test</h1></body></html>";
+    /* "/app" changes its own address while loading */
+    unowned string html = path.has_suffix ("/app")
+        ? "<html><body style='background-color: green;'><h1>Snapshot Test</h1><script>history.replaceState(null, '', '#inbox');</script></body></html>"
+        : "<html><body style='background-color: green;'><h1>Snapshot Test</h1></body></html>";
     unowned Soup.MessageBody body = msg.get_response_body ();
 
     msg.set_status (Soup.Status.OK, null);
@@ -96,6 +99,29 @@ private void test_cached_snapshot (void* fixture) {
 
     assert_no_error (data.error);
     assert_cmpstr (data.snapshot_path, CompareOperator.EQ, cached_path);
+}
+
+/* A page that changes its address after loading, as mail.google.com does, keeps its preview under the loaded one */
+private void test_changed_address (void* fixture) {
+    unowned Ephy.SnapshotService service = Ephy.SnapshotService.get_default ();
+    string url = base_uri + "/app";
+    view.load_uri (url);
+
+    service.get_snapshot_path_for_page_async (view, url, null, (source, result) => {
+        try {
+            data.snapshot_path = ((Ephy.SnapshotService) source).get_snapshot_path_finish (result);
+        } catch (Error e) {
+            data.error = e;
+        }
+        data.loop.quit ();
+    });
+    data.loop.run ();
+
+    assert_no_error (data.error);
+    assert_true (view.get_uri ().has_suffix ("#inbox"));
+    var name = Checksum.compute_for_string (ChecksumType.MD5, url) + ".jpg";
+    assert_cmpstr (Path.get_basename (data.snapshot_path), CompareOperator.EQ, name);
+    assert_true (FileUtils.test (data.snapshot_path, FileTest.EXISTS));
 }
 
 private class MultiSnapshotData {
@@ -238,6 +264,7 @@ int main (string[] args) {
     var suite = new TestSuite ("snapshot");
     Fixtures.add (suite, "test_snapshot", set_up, test_snapshot, tear_down);
     Fixtures.add (suite, "test_cached_snapshot", set_up, test_cached_snapshot, tear_down);
+    Fixtures.add (suite, "test_changed_address", set_up, test_changed_address, tear_down);
     Fixtures.add (suite, "test_snapshot_with_cancellable", set_up, test_snapshot_with_cancellable, tear_down);
     Fixtures.add (suite, "test_already_cancelled_snapshot", set_up, test_already_cancelled_snapshot, tear_down);
     Fixtures.add (suite, "test_delete_snapshot", set_up, test_delete_snapshot, tear_down);

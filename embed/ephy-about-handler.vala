@@ -304,17 +304,8 @@ public sealed class AboutHandler : GLib.Object {
                                 _(Defines.NEW_TAB_PAGE_TITLE));
 
         if (urls.length () == 0) {
-            string? path = icon_path (Config.APPLICATION_ID + "-symbolic", 128, (Gtk.IconLookupFlags) 0);
-
-            data_str.append_printf ("  <div id=\"overview\" class=\"overview-empty\">\n" +
-                                    "    <img src=\"file://%s\"/>\n" +
-                                    "    <div><h1>%s</h1></div>\n" +
-                                    "    <div><p>%s</p></div>\n" +
-                                    "  </div>\n" +
-                                    "</body></html>\n",
-                                    path != null ? path : "",
-                                    /* Displayed when opening the browser for the first time. */
-                                    _("Welcome to Oculus Web"), _("Start browsing and your most-visited sites will appear here."));
+            /* The tab shows its welcome view over this (see Ephy.Embed) */
+            data_str.append ("<div id=\"overview\" class=\"overview-empty\"></div>\n</body></html>\n");
         } else {
             data_str.append ("<div id=\"overview\">\n");
 

@@ -557,7 +557,7 @@ public sealed class WebView : WebKit.WebView {
     private static void request_snapshot (Ephy.WebView view, string? uri, GLib.Cancellable? cancellable) {
         string? url = uri;
 
-        Ephy.SnapshotService.get_default ().get_snapshot_path_async (view, cancellable, (source, result) => {
+        Ephy.SnapshotService.get_default ().get_snapshot_path_for_page_async (view, url, cancellable, (source, result) => {
             try {
                 string? snapshot = ((Ephy.SnapshotService) source).get_snapshot_path_finish (result);
                 if (snapshot != null)
@@ -584,8 +584,9 @@ public sealed class WebView : WebKit.WebView {
             return;
         }
 
-        /* Have we already started a new load? */
-        if (get_uri () == pending_snapshot_uri) {
+        /* Cleared when a new load starts. The address may differ from get_uri() all the same: a page can change
+         * it without loading anything. */
+        if (pending_snapshot_uri != null) {
             foreach (unowned Ephy.HistoryURL history_url in urls) {
                 /* Take snapshot if this URL is one of the top history results. */
                 if (history_url.url == pending_snapshot_uri) {
@@ -1743,6 +1744,7 @@ public sealed class WebView : WebKit.WebView {
                 _document_type = Ephy.WebViewDocumentType.HTML;
 
                 remove_source (ref snapshot_timeout_id);
+                pending_snapshot_uri = null;
 
                 if (_address == null || _address == "") {
                     /* We've probably never loaded any page before. */
